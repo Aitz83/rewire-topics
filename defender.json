@@ -1,0 +1,389 @@
+{
+ "deck": "Microsoft Defender",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Defender is a family, not one product",
+   "body": "Defender XDR joins up Endpoint, Office 365, Identity and Cloud Apps. Defender for Cloud protects servers, containers and other cloud workloads.",
+   "source": "The Defender family · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does XDR add over separate security tools?",
+   "body": "It links alerts from devices, email, identities and apps into one incident, so you see the attack instead of its pieces.",
+   "source": "The Defender family · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which product protects Azure, AWS and Google Cloud workloads?",
+   "options": [
+    "Defender for Cloud",
+    "Defender for Cloud Apps",
+    "Defender for Endpoint"
+   ],
+   "answer": "Defender for Cloud",
+   "body": "The names are easy to mix up. Cloud Apps covers SaaS apps such as Salesforce or Dropbox.",
+   "source": "The Defender family · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "One find protects everywhere",
+   "body": "When Defender for Endpoint finds a malicious file on a laptop, Defender for Office 365 can remove the same file from mailboxes.",
+   "source": "The Defender family · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is an attack story?",
+   "body": "The timeline and map inside an incident, showing how the attack moved between users, devices and mail.",
+   "source": "Incidents and hunting · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "How far back does advanced hunting go in Defender XDR by default?",
+   "options": [
+    "30 days",
+    "7 days",
+    "180 days"
+   ],
+   "answer": "30 days",
+   "body": "Send data to Sentinel if you need longer.",
+   "source": "Incidents and hunting · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How do you turn a good hunting query into a detection?",
+   "body": "Save it as a custom detection rule. It then runs on a schedule, raises alerts, and can take action.",
+   "source": "Incidents and hunting · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does the Action center show?",
+   "body": "Every response action, pending, done, automatic or manual. You can approve or undo many of them there.",
+   "source": "Incidents and hunting · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is automatic attack disruption?",
+   "body": "Defender spots an active attack with high confidence, then contains the devices or disables the users involved, in the middle of the attack.",
+   "source": "Attack disruption · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which attacks is automatic disruption built for?",
+   "options": [
+    "Phishing simulations",
+    "Ransomware and business email compromise",
+    "Missing patches"
+   ],
+   "answer": "Ransomware and business email compromise",
+   "body": "It also covers adversary-in-the-middle phishing, where session cookies get stolen.",
+   "source": "Attack disruption · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Don't rush to release a contained device",
+   "body": "Disruption can be undone with a click, but work out how the attacker got in first. Otherwise you let them straight back in.",
+   "source": "Attack disruption · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"contain user\" do?",
+   "body": "It stops a compromised account from moving to other devices, by having onboarded devices refuse it.",
+   "source": "Attack disruption · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What's the main difference between Plan 1 and Plan 2?",
+   "body": "Plan 1 is prevention: antivirus and attack surface reduction. Plan 2 adds EDR, automated investigation, hunting and vulnerability management.",
+   "source": "Defender for Endpoint · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does EDR do that antivirus doesn't?",
+   "body": "It records behaviour and spots an attack in progress, even when no file is known to be bad.",
+   "source": "Defender for Endpoint · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "You isolate a device. What still works?",
+   "options": [
+    "Its connection to Defender",
+    "Web browsing",
+    "File shares"
+   ],
+   "answer": "Its connection to Defender",
+   "body": "You can keep investigating it. Outlook and Teams can be left on if you choose.",
+   "source": "Defender for Endpoint · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between isolating and containing a device?",
+   "body": "Isolate acts on the managed device itself. Contain tells your other devices to refuse traffic from one you may not manage.",
+   "source": "Defender for Endpoint · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is live response?",
+   "body": "A remote shell on a device, for collecting files, running scripts and fixing things during an investigation.",
+   "source": "Defender for Endpoint · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which feature stops malware or a local admin turning Defender off?",
+   "options": [
+    "Network protection",
+    "Safe Links",
+    "Tamper protection"
+   ],
+   "answer": "Tamper protection",
+   "body": "It locks the key security settings on the device.",
+   "source": "Defender for Endpoint · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "When is EDR in block mode useful?",
+   "body": "When another antivirus is the main one. Defender can still block threats it finds after a breach.",
+   "source": "Defender for Endpoint · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What are the three verdicts in an automated investigation?",
+   "body": "Malicious, suspicious, or no threats found.",
+   "source": "Defender for Endpoint · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Attack surface reduction blocks the tricks, not the malware",
+   "body": "Rules stop behaviour that attackers rely on, such as Office starting other programs, or theft of passwords from LSASS.",
+   "source": "Attack surface reduction · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How do you roll out attack surface reduction rules safely?",
+   "body": "Start in audit mode, review what would be blocked, add exclusions, then warn or block in rings.",
+   "source": "Attack surface reduction · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "What do attack surface reduction rules need on the device?",
+   "options": [
+    "Defender Antivirus in active mode",
+    "A third-party antivirus",
+    "Defender for Identity"
+   ],
+   "answer": "Defender Antivirus in active mode",
+   "body": "With another antivirus in charge and Defender passive, the rules don't work.",
+   "source": "Attack surface reduction · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does network protection do?",
+   "body": "It blocks connections to dangerous or banned sites from any process on the device, not just the browser.",
+   "source": "Attack surface reduction · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "When does Safe Links check a link?",
+   "body": "When the user clicks it, as well as on delivery. A link can turn bad after the email arrives.",
+   "source": "Defender for Office 365 · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Safe Attachments do?",
+   "body": "It opens the attachment in a sandbox and watches what it does before letting it through.",
+   "source": "Defender for Office 365 · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "People complain that Safe Attachments holds up their email. Which mode helps?",
+   "options": [
+    "Off",
+    "Dynamic Delivery",
+    "Monitor"
+   ],
+   "answer": "Dynamic Delivery",
+   "body": "The message arrives straight away, and the attachment follows once it's been checked.",
+   "source": "Defender for Office 365 · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is zero-hour auto purge?",
+   "body": "It pulls messages out of mailboxes after delivery, once they're found to be bad, whether they were read or not.",
+   "source": "Defender for Office 365 · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Is impersonation protection on in the default anti-phishing policy?",
+   "options": [
+    "Yes",
+    "No",
+    "Only for directors"
+   ],
+   "answer": "No",
+   "body": "You need a preset security policy or a custom one that names the people and domains to protect.",
+   "source": "Defender for Office 365 · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Use the preset policies",
+   "body": "Standard and Strict stay up to date with Microsoft's advice. Custom policies tend to go stale without anyone noticing.",
+   "source": "Defender for Office 365 · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Can a user release malware from quarantine themselves?",
+   "options": [
+    "Yes",
+    "If they're a manager",
+    "No"
+   ],
+   "answer": "No",
+   "body": "Only an admin can release messages quarantined as malware.",
+   "source": "Defender for Office 365 · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Defender for Identity protect?",
+   "body": "On-premises Active Directory. It watches domain controllers for recon, stolen credentials and lateral movement.",
+   "source": "Defender for Identity · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Where do Defender for Identity sensors go?",
+   "options": [
+    "On all domain controllers, plus AD FS, AD CS and Entra Connect",
+    "On every laptop",
+    "In Azure only"
+   ],
+   "answer": "On all domain controllers, plus AD FS, AD CS and Entra Connect",
+   "body": "One domain controller without a sensor is a blind spot.",
+   "source": "Defender for Identity · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Why does an AD FS server need the same protection as a domain controller?",
+   "body": "An attacker who controls it can forge sign-in tokens, get around MFA and become anyone.",
+   "source": "Defender for Identity · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is a DCSync attack?",
+   "body": "An attacker pretends to be a domain controller and asks for password hashes through normal replication.",
+   "source": "Defender for Identity · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is a Golden Ticket?",
+   "body": "A forged Kerberos ticket made with the KRBTGT account's hash. It gives long-lasting access to the whole domain.",
+   "source": "Defender for Identity · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is a lateral movement path?",
+   "body": "A route from an ordinary account to a sensitive one, through machines where credentials are left behind.",
+   "source": "Defender for Identity · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Defender for Cloud Apps do?",
+   "body": "It finds the SaaS apps people use, scores their risk, controls sessions, and checks app settings and permissions.",
+   "source": "Defender for Cloud Apps · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "You have more shadow IT than you think",
+   "body": "IT teams tend to guess 30 or 40 cloud apps. Microsoft says the average organisation uses more than 1,000.",
+   "source": "Defender for Cloud Apps · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "You tag an AI app \"Unsanctioned\". What enforces the block on laptops?",
+   "options": [
+    "Defender for Endpoint's network protection",
+    "Safe Links",
+    "Conditional Access"
+   ],
+   "answer": "Defender for Endpoint's network protection",
+   "body": "It can take a few hours to reach every device.",
+   "source": "Defender for Cloud Apps · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is Conditional Access App Control?",
+   "body": "A proxy for live sessions. For example, someone on a personal laptop can read files but not download them.",
+   "source": "Defender for Cloud Apps · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "An OAuth app can be a back door",
+   "body": "A user clicks \"Accept\" and an app gets lasting access to their mail, even after a password reset. App governance finds these.",
+   "source": "Defender for Cloud Apps · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What are the two halves of Defender for Cloud?",
+   "body": "Posture management, which finds weaknesses, and workload protection, which detects attacks.",
+   "source": "Defender for Cloud · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which of these is in the free tier of Defender for Cloud?",
+   "options": [
+    "Attack path analysis",
+    "Agentless scanning",
+    "Recommendations and secure score"
+   ],
+   "answer": "Recommendations and secure score",
+   "body": "Attack paths and agentless scanning need the paid Defender CSPM plan.",
+   "source": "Defender for Cloud · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does attack path analysis show?",
+   "body": "How an attacker could chain weaknesses from the internet to something valuable, so you fix what's really reachable.",
+   "source": "Defender for Cloud · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is agentless scanning?",
+   "body": "It checks a snapshot of a machine's disk for vulnerabilities, malware and secrets, with nothing installed on it.",
+   "source": "Defender for Cloud · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Which Defender for Cloud plan protects AI apps while they run?",
+   "body": "Defender for AI Services. It alerts on jailbreaks, leaked credentials and odd access.",
+   "source": "Defender for Cloud · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Your exposure score goes from 65 to 25. Is that good?",
+   "options": [
+    "Yes, lower is better",
+    "No, higher is better",
+    "It depends on licences"
+   ],
+   "answer": "Yes, lower is better",
+   "body": "Exposure score measures risk. Secure Score goes the other way: higher is better.",
+   "source": "Exposure and vulnerabilities · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is a choke point in Exposure Management?",
+   "body": "A place where many attack paths cross. Fix it and you break them all at once.",
+   "source": "Exposure and vulnerabilities · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Not every critical CVE is urgent",
+   "body": "Look at whether it's being exploited, whether the device faces the internet, and how much that device matters.",
+   "source": "Exposure and vulnerabilities · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does EPSS tell you?",
+   "body": "How likely a vulnerability is to be exploited soon. CVSS tells you how bad it would be.",
+   "source": "Exposure and vulnerabilities · Microsoft Learn"
+  }
+ ]
+}

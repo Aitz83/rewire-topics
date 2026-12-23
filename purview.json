@@ -1,0 +1,743 @@
+{
+ "deck": "Microsoft Purview",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Purview is three products in one name",
+   "body": "Data security (labels, DLP, insider risk), data governance (Data Map, Unified Catalog), and compliance (audit, eDiscovery, retention). Most security work happens in the first group.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What are the three pillars of Microsoft Purview?",
+   "body": "Data security, data governance, and risk and compliance.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Labels, DLP and insider risk work as a set",
+   "body": "Labels say how sensitive something is. DLP controls where it can go. Insider Risk Management watches how people behave with it.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which Purview solution decides whether a file may be copied to a USB stick?",
+   "options": [
+    "Compliance Manager",
+    "Data Map",
+    "Data Loss Prevention"
+   ],
+   "answer": "Data Loss Prevention",
+   "body": "DLP controls data movement, and Endpoint DLP extends that to devices.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Classification comes before control",
+   "body": "Labels, DLP, retention and insider risk all rely on the same classifiers. If detection is poor, every policy built on it is poor too.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is the difference between content explorer and activity explorer?",
+   "body": "Content explorer shows where sensitive or labelled items are. Activity explorer shows what people did with them, such as downgrading a label.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "A sensitive information type is a pattern plus proof",
+   "body": "The primary element finds a candidate, such as a 16-digit number. Supporting elements nearby, such as the word \"expiry\", raise the confidence that it's real.",
+   "source": "Sensitive information types · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What four things make up a sensitive information type?",
+   "body": "A primary element, supporting elements, a confidence level, and the proximity between them.",
+   "source": "Sensitive information types · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which confidence level gives the fewest false positives?",
+   "options": [
+    "High",
+    "Low",
+    "Medium"
+   ],
+   "answer": "High",
+   "body": "High confidence needs more supporting evidence, but it also misses more real matches.",
+   "source": "Sensitive information types · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "High confidence has a cost",
+   "body": "It cuts false positives but raises false negatives. A common pattern is high confidence with low counts, and low confidence only with high counts.",
+   "source": "Sensitive information types · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What proximity does Microsoft suggest for a new custom sensitive information type?",
+   "body": "300 characters between the primary and supporting elements. The supporting element has to fall wholly inside that window.",
+   "source": "Sensitive information types · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Exact data match looks for your actual records",
+   "body": "Instead of \"looks like a customer number\", it checks for customer numbers in your own database. Only salted hashes are uploaded.",
+   "source": "Sensitive information types · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "You want DLP to fire only on real employee IDs from your HR system. What fits best?",
+   "options": [
+    "Exact data match",
+    "A trainable classifier",
+    "Document fingerprinting"
+   ],
+   "answer": "Exact data match",
+   "body": "Exact data match compares content with values from your own table, up to 100 million rows.",
+   "source": "Sensitive information types · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "When would you use a trainable classifier instead of a pattern?",
+   "body": "When the content has no fixed format, such as contracts or CVs. It learns from examples rather than matching a regex.",
+   "source": "Sensitive information types · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is document fingerprinting for?",
+   "body": "Spotting documents based on a standard form, such as a patent template or a health form, even after it's filled in.",
+   "source": "Sensitive information types · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Name three ways to cut false positives in a classifier.",
+   "body": "Raise the confidence or count, require two information types together, or copy the built-in type and tune the copy.",
+   "source": "Sensitive information types · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "A sensitivity label travels with the file",
+   "body": "It's stored in the item's metadata, so the label and any encryption stay with it when it leaves your tenant.",
+   "source": "Sensitivity labels · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "How many sensitivity labels can one document have?",
+   "options": [
+    "One",
+    "Two",
+    "No limit"
+   ],
+   "answer": "One",
+   "body": "One label per item, though it can also carry one retention label.",
+   "source": "Sensitivity labels · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Where does the most restrictive label go in the label list?",
+   "body": "At the bottom. Order sets priority, and a lower position in the list means higher sensitivity.",
+   "source": "Sensitivity labels · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Labelling a site doesn't label its files",
+   "body": "A label on a Teams team or SharePoint site protects the container: privacy, guest access, unmanaged devices. The files inside need their own labels.",
+   "source": "Sensitivity labels · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "What does a \"Groups & sites\" label control?",
+   "options": [
+    "Access settings for the container",
+    "Encryption of every file in the site",
+    "Retention of the site's content"
+   ],
+   "answer": "Access settings for the container",
+   "body": "It sets things like privacy and guest access on the container, not on the items in it.",
+   "source": "Sensitivity labels · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What four behaviours can a label policy set?",
+   "body": "A default label, mandatory labelling, a reason for downgrading, and a link to help.",
+   "source": "Sensitivity labels · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How long should you allow for a new label policy to reach everyone?",
+   "body": "Up to 24 hours.",
+   "source": "Sensitivity labels · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Label names aren't secret inside your organisation",
+   "body": "People can see the name of a label on an item even if that label was never published to them. Don't name one after a secret project.",
+   "source": "Sensitivity labels · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does encryption on a sensitivity label use underneath?",
+   "body": "Azure Rights Management. It checks who you are and what rights you have each time the content is opened.",
+   "source": "Sensitivity labels · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Label groups replace parent labels",
+   "body": "Under the modern label scheme, a group just organises labels and can't be applied itself. Older tenants may still have parent labels and sublabels.",
+   "source": "Sensitivity labels · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "There are two kinds of auto-labelling",
+   "body": "Client-side works inside Office while someone edits and can simply recommend. Service-side policies label files at rest in SharePoint and OneDrive, and email in transit.",
+   "source": "Auto-labelling · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which kind of auto-labelling has a simulation mode?",
+   "options": [
+    "Client-side, in Office apps",
+    "Both",
+    "Service-side policies"
+   ],
+   "answer": "Service-side policies",
+   "body": "You simulate a service-side policy first, check the matches, then turn it on.",
+   "source": "Auto-labelling · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How many files a day can service-side auto-labelling label?",
+   "body": "Up to 500,000 per tenant. That's a ceiling, not a promise, so a large backlog takes time.",
+   "source": "Auto-labelling · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Someone in Word sees \"We recommend labelling this Confidential\". What produced it?",
+   "options": [
+    "A DLP rule",
+    "A retention label",
+    "Client-side auto-labelling"
+   ],
+   "answer": "Client-side auto-labelling",
+   "body": "Only client-side labelling can recommend and let the user decide.",
+   "source": "Auto-labelling · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Which licence level brings automatic labelling, E3 or E5?",
+   "body": "E5. E3 covers manual labelling.",
+   "source": "Auto-labelling · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Secure by default flips the usual rollout",
+   "body": "New files start as Confidential, All Employees, and people handle the exceptions. That beats asking everyone to classify everything from scratch.",
+   "source": "Label rollout · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "In the secure-by-default model, what are the default labels for files and for email?",
+   "body": "Files default to Confidential\\All Employees. Email defaults to General, because so much of it goes outside.",
+   "source": "Label rollout · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Keep the label list short",
+   "body": "A workable set is Public, General, Confidential and Highly Confidential, with a few sublabels. If people have to stop and think, they'll guess.",
+   "source": "Label rollout · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How can a site's label help label its files?",
+   "body": "You can derive the default file label from the site's label, so new files in a Confidential site start as Confidential.",
+   "source": "Label rollout · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "DLP is a rollout, not a switch",
+   "body": "Go from off, to simulation, to simulation with policy tips for a pilot group, to full enforcement. Blocking on day one breaks work you didn't know about.",
+   "source": "Data loss prevention · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Name five places a DLP policy can apply.",
+   "body": "Any five of Exchange, SharePoint, OneDrive, Teams, devices, on-premises repositories, Fabric and Power BI, and Copilot.",
+   "source": "Data loss prevention · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Two DLP rules match one SharePoint file: \"audit\" and \"block\". What happens?",
+   "options": [
+    "The block is enforced and both are logged",
+    "Only the audit rule applies",
+    "The user picks"
+   ],
+   "answer": "The block is enforced and both are logged",
+   "body": "The most restrictive action wins, and every match is still recorded.",
+   "source": "Data loss prevention · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How long can a DLP simulation run, and how long are results kept?",
+   "body": "It runs for up to 15 days, and results are kept for 30.",
+   "source": "Data loss prevention · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Simulation alerts stay in simulation",
+   "body": "They appear in the policy's simulation tab, not in the DLP alerts queue or Defender. Your SOC won't see them.",
+   "source": "Data loss prevention · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between \"block\" and \"block with override\"?",
+   "body": "Block is final. With override, the user can carry on after giving a reason, and that reason is logged.",
+   "source": "Data loss prevention · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Override reasons are free research",
+   "body": "They show you which business processes your policy is getting in the way of. Read them before you tighten a rule.",
+   "source": "Data loss prevention · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "What should a first DLP policy do?",
+   "options": [
+    "Audit, so you learn how data really moves",
+    "Block everything labelled Confidential",
+    "Encrypt all outgoing mail"
+   ],
+   "answer": "Audit, so you learn how data really moves",
+   "body": "Audit first, then warn, then block.",
+   "source": "Data loss prevention · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Endpoint DLP shares onboarding with Defender for Endpoint",
+   "body": "If a device is already onboarded to Defender for Endpoint, there's no second agent to deploy.",
+   "source": "Endpoint DLP · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Which actions can Endpoint DLP control?",
+   "body": "Things like copying to USB or a network share, printing, uploading to cloud sites, and pasting into a browser.",
+   "source": "Endpoint DLP · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "A laptop goes offline. What happens to its Endpoint DLP policies?",
+   "options": [
+    "They stop until it reconnects",
+    "They switch to audit",
+    "They keep working"
+   ],
+   "answer": "They keep working",
+   "body": "The device goes on enforcing the policies it already has.",
+   "source": "Endpoint DLP · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does just-in-time protection do?",
+   "body": "It holds back risky actions on a file that has never been classified, until it has been checked.",
+   "source": "Endpoint DLP · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "You're turning on just-in-time protection. What's the safer fallback to start with?",
+   "options": [
+    "Block the action",
+    "Allow users to complete the action",
+    "Quarantine the file"
+   ],
+   "answer": "Allow users to complete the action",
+   "body": "Starting with allow avoids stopping work if evaluation fails.",
+   "source": "Endpoint DLP · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "DLP can stop Copilot reading labelled files",
+   "body": "A policy on the Copilot location blocks it from processing files and emails with labels you choose. The item can still show up as a citation link.",
+   "source": "DLP for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "DLP can check a Copilot prompt too. What does it look for?",
+   "body": "Sensitive information types, such as card numbers. It can block the whole prompt or just stop it being used for web search.",
+   "source": "DLP for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Can one DLP rule for Copilot use both a label and a sensitive information type?",
+   "options": [
+    "Yes",
+    "No, they need separate rules",
+    "Only on E5"
+   ],
+   "answer": "No, they need separate rules",
+   "body": "The two conditions can't be combined in one rule.",
+   "source": "DLP for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "DSPM shows where you're exposed before you write policy",
+   "body": "Data Security Posture Management finds unprotected sensitive data, risky users and AI use, then offers one-click policies to fix them.",
+   "source": "DSPM · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does a data risk assessment in DSPM check by default?",
+   "body": "Oversharing in the 100 most-used SharePoint sites, every week.",
+   "source": "DSPM · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "What does a collection policy do?",
+   "options": [
+    "Decides which activity signals are captured",
+    "Blocks uploads to AI sites",
+    "Keeps files for legal"
+   ],
+   "answer": "Decides which activity signals are captured",
+   "body": "It tunes what Purview collects. It doesn't enforce anything.",
+   "source": "DSPM · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Insider risk looks for sequences, not single acts",
+   "body": "Downgrading a label, zipping the files and then uploading them means much more than any one of those steps.",
+   "source": "Insider Risk Management · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What starts risk scoring for a user?",
+   "body": "A triggering event, such as a resignation date from HR or a DLP alert. Until then, a policy doesn't score them.",
+   "source": "Insider Risk Management · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "How does Insider Risk Management show user names by default?",
+   "options": [
+    "Pseudonymised",
+    "In full",
+    "Only to global admins"
+   ],
+   "answer": "Pseudonymised",
+   "body": "Privacy is on by default, so analysts see made-up names.",
+   "source": "Insider Risk Management · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How far back can insider risk look after a trigger?",
+   "body": "Up to 90 days before the event.",
+   "source": "Insider Risk Management · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What safeguards sit on forensic evidence, the screen-capture feature?",
+   "body": "It's off by default, needs an add-on, and every request needs a second person's approval.",
+   "source": "Insider Risk Management · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Risky AI use has its own policy template",
+   "body": "It covers things like prompt injection attempts and sensitive data in prompts, so AI misuse adds to a user's risk picture.",
+   "source": "Insider Risk Management · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Adaptive Protection makes DLP personal",
+   "body": "A user's insider risk level changes which DLP rules apply. Most people get a warning while a high-risk user gets a block.",
+   "source": "Adaptive Protection · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What are the three Adaptive Protection risk levels?",
+   "body": "Elevated, moderate and minor.",
+   "source": "Adaptive Protection · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which control can use Adaptive Protection levels alongside DLP?",
+   "options": [
+    "Conditional Access",
+    "Customer Key",
+    "Compliance Manager"
+   ],
+   "answer": "Conditional Access",
+   "body": "Entra Conditional Access can use the risk level too, which was in preview when this card was written.",
+   "source": "Adaptive Protection · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Information Barriers keep two groups apart",
+   "body": "They stop segments, such as traders and advisers, from chatting or sharing in Teams, SharePoint and OneDrive.",
+   "source": "Information Barriers · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which of these do Information Barriers not cover?",
+   "options": [
+    "Email",
+    "Teams chat",
+    "SharePoint sites"
+   ],
+   "answer": "Email",
+   "body": "For email you need Exchange mail flow rules.",
+   "source": "Information Barriers · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Communication Compliance look for?",
+   "body": "Harassment, threats, sensitive data and regulatory problems in messages, including Teams, email and Copilot interactions.",
+   "source": "Communication Compliance · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Watching messages needs separated roles",
+   "body": "Admins set up policies, analysts triage and investigators read the content. Keep them apart, so one person can't target a colleague.",
+   "source": "Communication Compliance · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What are the four principles of retention, in order?",
+   "body": "Retention beats deletion. The longest retention wins. Explicit beats implicit for deletion. The shortest deletion period wins.",
+   "source": "Retention · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "One policy deletes a file after 5 years. A label keeps it for 7. What happens?",
+   "options": [
+    "Deleted at 5 years",
+    "An admin has to choose",
+    "Kept for 7 years"
+   ],
+   "answer": "Kept for 7 years",
+   "body": "Retention always wins over deletion.",
+   "source": "Retention · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "When do you use a retention label instead of a policy?",
+   "body": "When single items need different treatment. Policies cover whole locations, such as all mailboxes.",
+   "source": "Retention · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Deleting a retained file doesn't delete it",
+   "body": "SharePoint quietly keeps a copy in the hidden Preservation Hold library. Users see it gone, but eDiscovery can still find it.",
+   "source": "Retention · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Who can switch off a policy that has Preservation Lock?",
+   "options": [
+    "A global admin",
+    "Microsoft support",
+    "Nobody"
+   ],
+   "answer": "Nobody",
+   "body": "Once locked it can only be extended, never loosened. That's the point, and the danger.",
+   "source": "Retention · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Why should you be careful with Preservation Lock?",
+   "body": "It can't be undone. A mistake in a locked policy stays until its retention ends.",
+   "source": "Retention · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "A tidy tenant is a safer tenant",
+   "body": "Old files are what Copilot digs up and attackers steal. Deleting what you no longer need is a security control.",
+   "source": "Retention · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does marking an item as a record add?",
+   "body": "It restricts editing and deletion, logs more activity, and gives proof when the item is disposed of.",
+   "source": "Records Management · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "What sets a regulatory record apart from a normal record?",
+   "options": [
+    "Nobody can remove the label",
+    "It's encrypted",
+    "It lasts for ever"
+   ],
+   "answer": "Nobody can remove the label",
+   "body": "Not even a global admin can remove it, and the period can only be extended.",
+   "source": "Records Management · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is a disposition review?",
+   "body": "A person checks and approves content at the end of its retention, before it's permanently deleted.",
+   "source": "Records Management · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is event-based retention?",
+   "body": "The clock starts at an event, such as an employee leaving or a contract ending, not when the file was made.",
+   "source": "Records Management · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How long does Audit (Standard) keep logs?",
+   "body": "180 days.",
+   "source": "Audit · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "How long does Audit (Premium) keep Exchange, SharePoint and Entra records by default?",
+   "options": [
+    "One year",
+    "180 days",
+    "Ten years"
+   ],
+   "answer": "One year",
+   "body": "One year by default. Ten years needs an extra licence.",
+   "source": "Audit · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Audit retention is fixed when the event is logged",
+   "body": "Buying a longer plan after a breach won't bring back what has expired. Decide retention before you need it.",
+   "source": "Audit · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Which audit event shows what mail an attacker may have read?",
+   "body": "MailItemsAccessed. It helps you scope a mailbox breach instead of assuming everything was read.",
+   "source": "Audit · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Whose licence decides how long an audit record is kept?",
+   "options": [
+    "The admin searching",
+    "The user who did the activity",
+    "The mailbox owner"
+   ],
+   "answer": "The user who did the activity",
+   "body": "Retention follows the licence of the person who generated the event.",
+   "source": "Audit · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is an eDiscovery hold for?",
+   "body": "Preserving specific people's or sites' content for a legal matter. It overrides deletion while it's in place.",
+   "source": "eDiscovery · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Holds and retention do different jobs",
+   "body": "A hold is for a case: short-term and about people. Retention is for compliance: long-term and about content.",
+   "source": "eDiscovery · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "You remove a hold but the content still won't delete. Why?",
+   "body": "A delay hold can keep it for up to 30 more days, in case the hold was removed by mistake.",
+   "source": "eDiscovery · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Copilot chats can be found in eDiscovery",
+   "body": "Prompts and responses are kept in the user's mailbox, so they can be searched, held and exported like other messages.",
+   "source": "eDiscovery · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is Double Key Encryption?",
+   "body": "Content needs two keys to open: one in Azure and one you hold. Microsoft can't read it without yours.",
+   "source": "Encryption and keys · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "What do you give up with Double Key Encryption?",
+   "options": [
+    "Copilot, search and co-authoring in the browser",
+    "Label names",
+    "Offline access to all files"
+   ],
+   "answer": "Copilot, search and co-authoring in the browser",
+   "body": "Services that can't read the content can't work on it, so save it for your most sensitive few percent.",
+   "source": "Encryption and keys · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between Customer Key and Double Key Encryption?",
+   "body": "With Customer Key you control the root keys, but the service can still read your data. With Double Key Encryption it can't.",
+   "source": "Encryption and keys · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Message Encryption let you do?",
+   "body": "Send protected email to anyone, inside or outside your organisation, on any mail service.",
+   "source": "Encryption and keys · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Customer Lockbox do?",
+   "body": "It makes a Microsoft engineer wait for your approval before they can reach your content on a support case.",
+   "source": "Admin controls · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Privileged Access Management in Purview cover?",
+   "body": "Just-in-time approval for high-risk Exchange admin tasks, so nobody keeps standing access to them.",
+   "source": "Admin controls · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Admin units limit who can see what",
+   "body": "They scope a Purview admin to certain users, such as one region, so a local team can't read alerts from the whole company.",
+   "source": "Admin controls · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does the Compliance Manager score measure?",
+   "body": "Your progress on improvement actions, weighted by risk. It isn't proof that you comply with a law.",
+   "source": "Compliance Manager · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Do Microsoft's own controls count towards your compliance score?",
+   "options": [
+    "No",
+    "Yes",
+    "Only in Azure"
+   ],
+   "answer": "Yes",
+   "body": "Under shared responsibility, Microsoft's actions earn points alongside yours.",
+   "source": "Compliance Manager · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between Data Map and Unified Catalog?",
+   "body": "Data Map is the technical layer that scans and stores metadata. Unified Catalog is the business layer of domains and data products.",
+   "source": "Data governance · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Governance in Purview is being retired",
+   "body": "Data Map and Unified Catalog are in maintenance until 12 November 2027, while Microsoft moves governance to Fabric. Labels, DLP and the compliance tools aren't affected.",
+   "source": "Data governance · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Does a role in Unified Catalog let you read the data it lists?",
+   "options": [
+    "Yes, all of it",
+    "Only for owners",
+    "No, it covers metadata only"
+   ],
+   "answer": "No, it covers metadata only",
+   "body": "Catalogue roles never grant access to the source data.",
+   "source": "Data governance · Microsoft Learn"
+  }
+ ]
+}

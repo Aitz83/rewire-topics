@@ -1,0 +1,605 @@
+{
+ "deck": "Securing Copilot and AI",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Copilot doesn't break permissions, it reveals them",
+   "body": "It only uses what the user can already open. If a payroll file is shared with everyone, Copilot makes it easy to find.",
+   "source": "How Copilot reaches data · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Whose access does Copilot use to fetch company data?",
+   "options": [
+    "The signed-in user's",
+    "A shared service account",
+    "A global admin's"
+   ],
+   "answer": "The signed-in user's",
+   "body": "It runs in the user's own security context, so fixing permissions fixes Copilot.",
+   "source": "How Copilot reaches data · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"grounding\" mean in Copilot?",
+   "body": "Fetching relevant content, such as files, mail or web results, and adding it to the prompt before the model answers.",
+   "source": "How Copilot reaches data · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Are your Copilot prompts used to train the underlying models?",
+   "options": [
+    "Yes, by default",
+    "No",
+    "Only without E5"
+   ],
+   "answer": "No",
+   "body": "Prompts and responses stay in the Microsoft 365 service boundary and don't train the foundation models.",
+   "source": "How Copilot reaches data · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What's the main data difference between Copilot and Copilot Chat?",
+   "body": "Copilot is grounded in your organisation's files, mail and chats. Copilot Chat uses the web, unless the user brings content in.",
+   "source": "How Copilot reaches data · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Oversharing is the first Copilot risk to fix",
+   "body": "Clean up \"Everyone\" links, ownerless sites and broken permissions before a wide rollout. No AI control makes up for bad access.",
+   "source": "How Copilot reaches data · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Restricted Content Discovery do?",
+   "body": "It keeps a site out of Copilot and organisation-wide search, without changing who has access.",
+   "source": "SharePoint controls for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Restricted Access Control do?",
+   "body": "It limits a site to members of chosen groups. Everyone else loses access, even if they had a link.",
+   "source": "SharePoint controls for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "You need a site hidden from Copilot today, but staff must keep opening it directly. What do you use?",
+   "options": [
+    "Restricted Access Control",
+    "Restricted Content Discovery",
+    "Delete the site's labels"
+   ],
+   "answer": "Restricted Content Discovery",
+   "body": "Discovery controls hide content while leaving permissions alone.",
+   "source": "SharePoint controls for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "A finance site was shared with the whole company by mistake. What actually closes the hole?",
+   "options": [
+    "Restricted Access Control",
+    "Restricted Content Discovery",
+    "A Copilot policy"
+   ],
+   "answer": "Restricted Access Control",
+   "body": "Hiding the site from Copilot leaves it open to anyone with the link. You need to cut the access itself.",
+   "source": "SharePoint controls for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Hidden isn't the same as secured",
+   "body": "Restricted Content Discovery buys time. A site someone used recently can still surface for them, so finish by fixing the permissions.",
+   "source": "SharePoint controls for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Which reports show overshared SharePoint sites?",
+   "body": "The data access governance reports in SharePoint Advanced Management. They cover sharing links, broad access and site permissions.",
+   "source": "SharePoint controls for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is a site access review?",
+   "body": "You ask the site's owner to check and fix who has access. They know the content better than IT does.",
+   "source": "SharePoint controls for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Delete old content before you switch on Copilot",
+   "body": "Stale files give bad answers and extra exposure. Archive inactive sites and use retention policies to clear the rest.",
+   "source": "SharePoint controls for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What happens to a sensitivity label when Copilot uses the file?",
+   "body": "Copilot shows the highest-priority label among its sources, and new content can inherit it.",
+   "source": "Purview controls for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "A file is encrypted by a label. Which right must the user have for Copilot to use its content?",
+   "options": [
+    "Print",
+    "Extract (copy)",
+    "Full control"
+   ],
+   "answer": "Extract (copy)",
+   "body": "View alone isn't enough. Copilot needs the extract right to return the content.",
+   "source": "Purview controls for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "DLP for Copilot can block by label",
+   "body": "Files and emails with labels you choose won't be processed or summarised. Copilot may still return a link to the item.",
+   "source": "Purview controls for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How can DLP protect what people type into Copilot?",
+   "body": "It checks the prompt for sensitive information types, then blocks the prompt or stops it being used in a web search.",
+   "source": "Purview controls for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which Purview tool alerts you to risky AI use, such as a prompt injection attempt by staff?",
+   "options": [
+    "Insider Risk Management",
+    "Compliance Manager",
+    "Records Management"
+   ],
+   "answer": "Insider Risk Management",
+   "body": "It has a risky AI usage template, and the result adds to the user's risk level.",
+   "source": "Purview controls for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How do you investigate what someone asked Copilot?",
+   "body": "Use eDiscovery for the prompt and response text, and the audit log for who, when and which files.",
+   "source": "Purview controls for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "In the Copilot audit log, what does the JailbreakDetected flag tell you?",
+   "options": [
+    "A jailbreak attempt was made in the prompt",
+    "The response was wrong",
+    "The user's phone is rooted"
+   ],
+   "answer": "A jailbreak attempt was made in the prompt",
+   "body": "It's a true or false flag you can search or alert on.",
+   "source": "Purview controls for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does DSPM add for AI?",
+   "body": "One view of AI use, sensitive data in prompts and overshared sites, with one-click policies to fix gaps.",
+   "source": "Purview controls for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Adaptive Protection covers AI too",
+   "body": "It can stop your highest-risk users reaching sensitive content through Copilot while everybody else keeps working.",
+   "source": "Purview controls for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "People use more AI than you approved",
+   "body": "Endpoint DLP can block pasting sensitive data into tools like ChatGPT. Defender for Cloud Apps can find the apps and block them.",
+   "source": "Purview controls for Copilot · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Copilot send to Bing when it searches the web?",
+   "body": "A few words made from the prompt, without user or tenant identifiers. Not the whole prompt.",
+   "source": "Copilot and the web · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Is web search on or off by default for Copilot in a commercial tenant?",
+   "options": [
+    "On",
+    "Off",
+    "On for admins only"
+   ],
+   "answer": "On",
+   "body": "It's on by default. It's off by default in the US government clouds.",
+   "source": "Copilot and the web · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Can you see what Copilot searched for on the web?",
+   "body": "Yes. The exact queries are logged, so you can find them with audit and eDiscovery.",
+   "source": "Copilot and the web · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between direct and indirect prompt injection?",
+   "body": "Direct: the user types the attack. Indirect: the attack hides in content the AI reads, such as an email or web page.",
+   "source": "Prompt injection · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Indirect injection is the one to lose sleep over",
+   "body": "Your user does nothing wrong. They ask for a summary, and an attacker's email supplies the instructions. It's also called XPIA.",
+   "source": "Prompt injection · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "An email contains hidden text telling Copilot to leak files. What kind of attack is this?",
+   "options": [
+    "Indirect prompt injection",
+    "Jailbreak",
+    "Model poisoning"
+   ],
+   "answer": "Indirect prompt injection",
+   "body": "The attacker never talks to the model. The content does it for them.",
+   "source": "Prompt injection · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How does Defender for Office 365 help against prompt injection?",
+   "body": "Plan 2 detects injection content in inbound email before it reaches a person or an AI assistant.",
+   "source": "Prompt injection · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "No single filter stops prompt injection",
+   "body": "Assume some attacks get through. Limit what the AI can reach, limit what it can do, and ask a person before anything risky.",
+   "source": "Prompt injection · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Why does least privilege matter more with AI agents?",
+   "body": "A tricked agent can only do what its identity allows. Tight permissions decide how bad a bad day gets.",
+   "source": "Prompt injection · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What two kinds of attack does Prompt Shields detect?",
+   "body": "User prompt attacks (jailbreaks) and document attacks (instructions hidden in content).",
+   "source": "Prompt Shields · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which Prompt Shields check is off by default in Foundry?",
+   "options": [
+    "Document attack",
+    "User prompt attack",
+    "Neither"
+   ],
+   "answer": "Document attack",
+   "body": "You have to turn on document attack detection yourself. It's the one that covers indirect injection.",
+   "source": "Prompt Shields · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Prompt Shields only judge manipulation",
+   "body": "They don't tell you if an answer is true, harmful or within policy. Those risks need other controls.",
+   "source": "Prompt Shields · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "You raise Foundry's content filter to its strictest level. What happens to Prompt Shields?",
+   "options": [
+    "They get stricter too",
+    "They turn off",
+    "Nothing changes"
+   ],
+   "answer": "Nothing changes",
+   "body": "Harm filter levels don't change Prompt Shields. Set and test them separately.",
+   "source": "Prompt Shields · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is Spotlighting?",
+   "body": "An option that marks document content as less trusted, so the model is less likely to follow instructions hidden in it.",
+   "source": "Prompt Shields · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Test Prompt Shields in your users' languages",
+   "body": "They're mainly trained and tested on English, so detection can vary in others.",
+   "source": "Prompt Shields · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is a guardrail in Foundry?",
+   "body": "A named set of controls. Each one says which risk to detect, where to look, and what to do about it.",
+   "source": "Foundry guardrails · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What are the four places a Foundry guardrail can check?",
+   "body": "User input, tool calls, tool responses and output. The two tool checks are for agents only.",
+   "source": "Foundry guardrails · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which guardrail check catches an attack hidden in a web page an agent fetched?",
+   "options": [
+    "User input",
+    "Tool response",
+    "Output"
+   ],
+   "answer": "Tool response",
+   "body": "The page comes back as a tool's response, so that's where to scan it. This check was in preview when the card was written.",
+   "source": "Foundry guardrails · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "An agent's guardrail can weaken the model's",
+   "body": "For most prompt agents, the agent's own guardrail fully replaces the model's. A looser one on the agent wins.",
+   "source": "Foundry guardrails · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "A prompt agent has no guardrail of its own. Which one applies?",
+   "options": [
+    "None",
+    "The one on its model deployment",
+    "Always Microsoft's default"
+   ],
+   "answer": "The one on its model deployment",
+   "body": "It inherits from the model deployment until you assign one.",
+   "source": "Foundry guardrails · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between \"annotate\" and \"annotate and block\"?",
+   "body": "Annotate only reports the risk. Annotate and block stops the content as well. Agents support only the blocking option.",
+   "source": "Foundry guardrails · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Guardrails don't follow models brought in from outside",
+   "body": "If a prompt agent uses a connected model through an AI gateway, don't count on Foundry's guardrail to check it.",
+   "source": "Foundry guardrails · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What do network egress controls do for a hosted agent?",
+   "body": "They limit where the agent's own runtime can connect, which helps stop data being sent to an attacker's server.",
+   "source": "Foundry guardrails · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What should you do after changing a guardrail?",
+   "body": "Measure again with safe and hostile prompts, and red-team it. A tighter filter can break real use.",
+   "source": "Foundry guardrails · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "API keys are all or nothing",
+   "body": "A Foundry key gives broad access to the resource and can't tell you who used it. Entra ID gives roles, Conditional Access and a name in the log.",
+   "source": "Foundry identity and network · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "What should a production app use to call a Foundry model?",
+   "options": [
+    "A managed identity",
+    "An API key in its config",
+    "A shared user account"
+   ],
+   "answer": "A managed identity",
+   "body": "There's no secret to leak or rotate, and access is set by role.",
+   "source": "Foundry identity and network · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How do you make sure nobody uses keys on Foundry resources?",
+   "body": "Set disableLocalAuth to true, and enforce it with Azure Policy. Move every caller to Entra ID first.",
+   "source": "Foundry identity and network · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is an agent identity?",
+   "body": "A type of identity in Entra ID made for AI agents, so each agent can be given access, monitored and governed.",
+   "source": "Foundry identity and network · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "A developer only needs to build in a Foundry project. Which role is the better start?",
+   "options": [
+    "Foundry Owner",
+    "Subscription Owner",
+    "Foundry User"
+   ],
+   "answer": "Foundry User",
+   "body": "Start with the least access. These roles used to be named Azure AI User, Azure AI Owner and so on.",
+   "source": "Foundry identity and network · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How do you take Foundry off the public internet?",
+   "body": "Disable public network access and use private endpoints, with virtual network isolation for agents.",
+   "source": "Foundry identity and network · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Where should a Foundry app's remaining secrets live?",
+   "body": "In Azure Key Vault, read through a managed identity. Never in code or a prompt.",
+   "source": "Foundry identity and network · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Turn on diagnostic logs before you need them",
+   "body": "Without resource logs and agent traces, you can't rebuild what an AI app did during an incident.",
+   "source": "Foundry identity and network · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Defender for AI Services watches AI apps while they run",
+   "body": "It's a paid plan in Defender for Cloud. It checks prompts and responses, and raises alerts for jailbreaks, data leaks and stolen credentials.",
+   "source": "Defender for AI Services · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What feeds Defender for AI Services its detections?",
+   "body": "Prompt Shields from Azure AI Content Safety, plus Microsoft's threat intelligence.",
+   "source": "Defender for AI Services · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which does Defender for AI Services scan?",
+   "options": [
+    "Text only",
+    "Text and images",
+    "Text, images and audio"
+   ],
+   "answer": "Text only",
+   "body": "Image and audio tokens aren't scanned, so cover those another way.",
+   "source": "Defender for AI Services · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What role turns on Defender for AI Services for a subscription?",
+   "body": "Owner on the subscription, or a role with the matching permissions.",
+   "source": "Defender for AI Services · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"suspicious prompt evidence\" add to an alert?",
+   "body": "The suspicious part of the prompt or response, with sensitive data redacted. It makes triage much faster.",
+   "source": "Defender for AI Services · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "You turn prompt evidence off. What happens to detection?",
+   "options": [
+    "It stops",
+    "It carries on, with the text masked in alerts",
+    "It only covers jailbreaks"
+   ],
+   "answer": "It carries on, with the text masked in alerts",
+   "body": "Defender still analyses the prompts. You just can't see the text.",
+   "source": "Defender for AI Services · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "An alert says a jailbreak was \"detected\", not \"blocked\". What does that mean?",
+   "options": [
+    "The attempt wasn't stopped by the filter",
+    "It was a false alarm",
+    "The user was signed out"
+   ],
+   "answer": "The attempt wasn't stopped by the filter",
+   "body": "Check your filter settings, then look at what the model replied.",
+   "source": "Defender for AI Services · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does an \"anomalous tool invocation\" alert mean?",
+   "body": "An AI app tried to call a tool in an unusual way, which can be a sign that it has been manipulated.",
+   "source": "Defender for AI Services · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does the LLM reconnaissance alert look for?",
+   "body": "Someone probing for system instructions, model capabilities or ways round the guardrails. It often comes before a real attack.",
+   "source": "Defender for AI Services · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "A model's reply contains a password. Which Defender alert should fire?",
+   "options": [
+    "Access anomaly",
+    "Credential theft attempt",
+    "LLM reconnaissance"
+   ],
+   "answer": "Credential theft attempt",
+   "body": "It looks for credentials in model responses, so rotate the secret and find out how the model got it.",
+   "source": "Defender for AI Services · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does AI model scanning check for?",
+   "body": "Malware and unsafe serialisation in models in your Azure Machine Learning registries. Loading a bad model can run code.",
+   "source": "Defender for AI Services · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Is Purview's \"data security for AI interactions\" included in the Defender for AI Services price?",
+   "options": [
+    "Yes",
+    "No, it's a paid Purview feature",
+    "Only in the trial"
+   ],
+   "answer": "No, it's a paid Purview feature",
+   "body": "The switch sits in the Defender plan, but the feature is billed by Purview.",
+   "source": "Defender for AI Services · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "AI alerts land with everything else",
+   "body": "They flow into Defender XDR, so a jailbreak can be tied to the same user's stolen sign-in in one incident.",
+   "source": "Defender for AI Services · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between Defender CSPM and Defender for AI Services?",
+   "body": "CSPM finds weak setup before an attack. Defender for AI Services detects attacks while the app is running.",
+   "source": "AI security posture · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is an AI bill of materials?",
+   "body": "An inventory of the models, libraries and services behind your AI apps. You can't protect AI you don't know about.",
+   "source": "AI security posture · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Defender flags that an agent's MCP tool has no allowed tools list. Why does it matter?",
+   "options": [
+    "It costs more",
+    "The agent could call tools you never approved",
+    "Replies are slower"
+   ],
+   "answer": "The agent could call tools you never approved",
+   "body": "An allow list keeps the agent to approved tools, which limits misuse.",
+   "source": "AI security posture · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Name three Defender for Cloud recommendations for Foundry.",
+   "body": "Limit network access, add jailbreak control to agent guardrails, and give MCP tools an allowed list.",
+   "source": "AI security posture · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is Microsoft Agent 365?",
+   "body": "A central control plane to see, govern and secure AI agents, tied into Entra, Defender and Purview.",
+   "source": "Governing agents · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How do admins limit what Copilot Studio agents can use?",
+   "body": "With data policies in the Power Platform admin center. They cover connectors, knowledge sources, HTTP requests and publishing channels.",
+   "source": "Governing agents · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Agents should borrow the user's access",
+   "body": "A tool that runs with the maker's credentials can hand the maker's access to everyone who chats to the agent.",
+   "source": "Governing agents · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which dashboard covers Copilot, Foundry and third-party AI in one place?",
+   "options": [
+    "Copilot security dashboard",
+    "Security Dashboard for AI",
+    "Compliance Manager"
+   ],
+   "answer": "Security Dashboard for AI",
+   "body": "It combines Defender, Entra and Purview signals. It was in preview when this card was written.",
+   "source": "Governing agents · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Secure AI in layers, in this order",
+   "body": "Fix access, label data, add DLP, harden the app, then watch it run. Each layer catches what the last one missed.",
+   "source": "Governing agents · Microsoft Learn"
+  }
+ ]
+}

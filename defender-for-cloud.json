@@ -1,0 +1,647 @@
+{
+ "deck": "Defender for Cloud",
+ "cards": [
+  {
+   "kind": "recall",
+   "title": "What is Microsoft Defender for Cloud?",
+   "body": "A platform that finds weak spots in your cloud setup and detects attacks on what runs there. It covers Azure, AWS, Google Cloud and on-premises servers.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between CSPM and CWPP?",
+   "body": "CSPM finds weaknesses before an attack, such as an open storage account. CWPP protects running workloads and raises alerts during one.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is a CNAPP?",
+   "body": "A cloud-native application protection platform. It joins code security, posture management and workload protection in one place. Defender for Cloud is Microsoft's.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which question is CSPM built to answer?",
+   "options": [
+    "Who is attacking us now?",
+    "Which laptop is infected?",
+    "What could an attacker use against us?"
+   ],
+   "answer": "What could an attacker use against us?",
+   "body": "Live attacks are the job of the workload protection plans.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "How is Defender for Cloud different from Defender for Cloud Apps?",
+   "options": [
+    "They're the same product",
+    "One protects cloud infrastructure, the other SaaS use",
+    "One is for AWS only"
+   ],
+   "answer": "One protects cloud infrastructure, the other SaaS use",
+   "body": "Defender for Cloud Apps watches how people use SaaS apps. The names are easy to mix up.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Where do you use Defender for Cloud now?",
+   "body": "In the Azure portal and in the Microsoft Defender portal, where the integration became generally available in May 2026.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Turning on a plan isn't the finish line",
+   "body": "A plan needs its extensions, permissions and an owner for its alerts. Check coverage as well as the on switch.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What are the two CSPM plans?",
+   "body": "Foundational CSPM, which is free, and Defender CSPM, which is paid and adds risk context such as attack paths.",
+   "source": "CSPM plans · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which feature comes with the free plan?",
+   "options": [
+    "Attack path analysis",
+    "Secure score",
+    "Governance rules"
+   ],
+   "answer": "Secure score",
+   "body": "Foundational CSPM covers asset inventory, recommendations, secure score and the Microsoft cloud security benchmark.",
+   "source": "CSPM plans · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "You want to know which misconfiguration leads an attacker to customer data. What do you need?",
+   "options": [
+    "Foundational CSPM",
+    "Defender CSPM",
+    "Defender for Key Vault"
+   ],
+   "answer": "Defender CSPM",
+   "body": "Attack paths and risk prioritisation are only in the paid plan.",
+   "source": "CSPM plans · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Name five things that Defender CSPM adds.",
+   "body": "Any five of attack paths, security explorer, risk levels, agentless scanning, CIEM, data security posture, AI posture, governance rules and internet exposure analysis.",
+   "source": "CSPM plans · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Defender CSPM bill for?",
+   "body": "Specific resources, such as running virtual machines, storage accounts and databases. It assesses much more than it bills for.",
+   "source": "CSPM plans · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does asset inventory give you?",
+   "body": "One list of your cloud resources with their security state. It's the first place to look for something you didn't know you had.",
+   "source": "CSPM plans · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "What is the default security standard in Defender for Cloud?",
+   "options": [
+    "PCI DSS",
+    "Microsoft cloud security benchmark",
+    "ISO 27001"
+   ],
+   "answer": "Microsoft cloud security benchmark",
+   "body": "It's applied automatically when you turn Defender for Cloud on.",
+   "source": "CSPM plans · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does secure score tell you?",
+   "body": "How well your resources meet security recommendations, as one number. A higher score means less identified risk.",
+   "source": "Secure score · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "There are now two secure scores",
+   "body": "The classic one is in the Azure portal. The new risk-based Cloud secure score is in the Defender portal. They're calculated differently, so don't compare them.",
+   "source": "Secure score · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does the Cloud secure score add over the classic one?",
+   "body": "It counts how risky and how critical each asset is, so fixing a serious problem on a key system moves it more.",
+   "source": "Secure score · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Your classic score fell in July 2026, but nothing in your setup changed. What's a likely reason?",
+   "options": [
+    "A breach",
+    "New AWS and GCP recommendations now count",
+    "The score expired"
+   ],
+   "answer": "New AWS and GCP recommendations now count",
+   "body": "More than 200 multicloud recommendations started counting from 30 June 2026.",
+   "source": "Secure score · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Do preview recommendations affect the classic secure score?",
+   "options": [
+    "No",
+    "Yes, fully",
+    "Only in AWS"
+   ],
+   "answer": "No",
+   "body": "Fix them anyway if you can. They start to count once the preview ends.",
+   "source": "Secure score · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Don't manage to the score",
+   "body": "You can lift the number with easy fixes while an open path to your crown jewels stays put. Fix by risk, then watch the score follow.",
+   "source": "Secure score · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is an attack path?",
+   "body": "The chain of steps an attacker could take from outside your organisation to a critical target, such as a database with sensitive data.",
+   "source": "Risk and attack paths · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is the cloud security graph?",
+   "body": "A map of your resources and how they connect: permissions, networks, vulnerabilities, internet exposure and data. Attack paths are worked out from it.",
+   "source": "Risk and attack paths · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between attack path analysis and cloud security explorer?",
+   "body": "Attack path analysis shows you routes it has already found. Security explorer lets you ask your own questions of the same graph.",
+   "source": "Risk and attack paths · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Your attack path page is empty. What does that mean?",
+   "options": [
+    "No externally exploitable path was found",
+    "You're completely secure",
+    "The plan is broken"
+   ],
+   "answer": "No externally exploitable path was found",
+   "body": "It only shows real, outside-in threats. Check that Defender CSPM and agentless scanning are on too.",
+   "source": "Risk and attack paths · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Which factors raise the risk level of a recommendation?",
+   "body": "Internet exposure, sensitive data, the chance to move sideways, and being part of an attack path.",
+   "source": "Risk and attack paths · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Two servers have the same critical flaw. Which do you fix first?",
+   "options": [
+    "The one with the older name",
+    "The internet-facing one that can read customer data",
+    "The one that's easier to patch"
+   ],
+   "answer": "The internet-facing one that can read customer data",
+   "body": "Same flaw, different risk. That context is what you pay for in Defender CSPM.",
+   "source": "Risk and attack paths · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Break the path at its cheapest point",
+   "body": "You don't have to fix every step. Closing a public port or removing one permission can end the whole attack path.",
+   "source": "Risk and attack paths · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "A recommendation shows \"Not evaluated\" for risk. Why might that be?",
+   "options": [
+    "It's harmless",
+    "It was already fixed",
+    "The resource isn't covered by Defender CSPM"
+   ],
+   "answer": "The resource isn't covered by Defender CSPM",
+   "body": "Risk levels depend on the paid plan covering that resource.",
+   "source": "Risk and attack paths · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is exposure width?",
+   "body": "How widely a machine is open to the internet. A port open to everyone is a bigger worry than one open to a single partner's address.",
+   "source": "Risk and attack paths · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does CIEM do?",
+   "body": "Cloud infrastructure entitlement management finds identities with too much access or no recent activity, across Azure, AWS and Google Cloud.",
+   "source": "Identity, data and AI posture · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "What replaced the Permissions Creep Index in Defender for Cloud?",
+   "options": [
+    "Secure score",
+    "Nothing",
+    "Recommendations based on activity"
+   ],
+   "answer": "Recommendations based on activity",
+   "body": "The index was retired in favour of clearer findings, such as unused identities and permissions.",
+   "source": "Identity, data and AI posture · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does data security posture management add?",
+   "body": "It finds which storage and databases hold sensitive data, so risks near that data go to the top of the list.",
+   "source": "Identity, data and AI posture · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How does Defender for Cloud know what your organisation calls sensitive?",
+   "body": "It can use Microsoft Purview's sensitive information types and labels.",
+   "source": "Identity, data and AI posture · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does AI security posture management find?",
+   "body": "The AI models, services and agents you've built in the cloud, along with their weak settings and the attack paths that reach them.",
+   "source": "Identity, data and AI posture · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Workload identities need the same care as people",
+   "body": "A virtual machine's managed identity can be the bridge from a hacked web server to your data. Check what each one can reach.",
+   "source": "Identity, data and AI posture · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How does agentless machine scanning work?",
+   "body": "It takes a snapshot of the machine's disk, analyses the copy somewhere separate, then deletes it. The machine itself isn't touched.",
+   "source": "Agentless scanning · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "How often does agentless scanning run?",
+   "options": [
+    "Once every 24 hours",
+    "Every five minutes",
+    "Once a month"
+   ],
+   "answer": "Once every 24 hours",
+   "body": "It's good for finding weaknesses. It isn't a replacement for live detection.",
+   "source": "Agentless scanning · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which machine will agentless scanning miss?",
+   "options": [
+    "A Linux server",
+    "One that's switched off",
+    "One in AWS"
+   ],
+   "answer": "One that's switched off",
+   "body": "It only scans machines that are running at the scheduled time.",
+   "source": "Agentless scanning · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What can agentless scanning find?",
+   "body": "Installed software, vulnerabilities, secrets left on disk and, with the right plan, malware.",
+   "source": "Agentless scanning · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Which two plans include agentless machine scanning?",
+   "body": "Defender CSPM and Defender for Servers Plan 2.",
+   "source": "Agentless scanning · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "A VM with customer-managed disk encryption isn't being scanned. What should you check?",
+   "options": [
+    "Its operating system",
+    "Its size in memory",
+    "Whether the scanner can use the key"
+   ],
+   "answer": "Whether the scanner can use the key",
+   "body": "The scanner's identity needs permission to the key in Key Vault.",
+   "source": "Agentless scanning · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What do you get with Defender for Servers Plan 1?",
+   "body": "Mainly endpoint detection and response, by including Defender for Endpoint on your servers.",
+   "source": "Defender for Servers · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Plan 2 add over Plan 1?",
+   "body": "Agentless scanning, file integrity monitoring, just-in-time access, OS baseline checks, premium vulnerability management and a daily data allowance.",
+   "source": "Defender for Servers · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "You need file integrity monitoring for PCI DSS. Which plan do you need?",
+   "options": [
+    "Plan 1",
+    "Plan 2",
+    "Foundational CSPM"
+   ],
+   "answer": "Plan 2",
+   "body": "It isn't on by default either, so you have to set it up.",
+   "source": "Defender for Servers · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is just-in-time VM access?",
+   "body": "Management ports such as RDP and SSH stay closed. Someone asks for access, and the port opens for them for a limited time.",
+   "source": "Defender for Servers · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How much free log data does Plan 2 include?",
+   "body": "500 MB per protected machine per day, for certain security data types.",
+   "source": "Defender for Servers · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "How do on-premises servers join Defender for Servers with full features?",
+   "options": [
+    "Through Azure Arc",
+    "Through a VPN",
+    "They can't"
+   ],
+   "answer": "Through Azure Arc",
+   "body": "Arc makes an outside server show up as an Azure resource, so policies and extensions can reach it.",
+   "source": "Defender for Servers · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Defender for Containers cover?",
+   "body": "Posture, image vulnerability scanning, run-time threat detection and the supply chain, for Kubernetes in Azure, AWS and Google Cloud.",
+   "source": "Defender for Containers · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is gated deployment?",
+   "body": "A rule that audits or blocks a container from starting in the cluster if its image breaks your vulnerability policy.",
+   "source": "Defender for Containers · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is binary drift?",
+   "body": "A program running in a container that wasn't in its original image. It's a strong sign that something was added after it started.",
+   "source": "Defender for Containers · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which feature needs the Defender sensor in the cluster?",
+   "options": [
+    "Registry image scanning",
+    "Secure score",
+    "Binary drift detection"
+   ],
+   "answer": "Binary drift detection",
+   "body": "Seeing what runs inside a container takes something running on the node.",
+   "source": "Defender for Containers · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Why scan an image again after it passed?",
+   "body": "New vulnerabilities are published every day. An image that was clean last month may not be now, so Microsoft rescans daily.",
+   "source": "Defender for Containers · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Fix the image, not the container",
+   "body": "Patching a running container is lost when it restarts. Rebuild from a fixed base image and redeploy.",
+   "source": "Defender for Containers · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Defender for Storage watch for?",
+   "body": "Odd access, leaked access tokens, malware in uploaded files, and threats to storage that holds sensitive data.",
+   "source": "Storage, databases and other plans · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "How is malware scanning in Defender for Storage priced?",
+   "options": [
+    "Per user",
+    "Per GB scanned",
+    "It's always free"
+   ],
+   "answer": "Per GB scanned",
+   "body": "Set a monthly cap so a busy upload account doesn't surprise you.",
+   "source": "Storage, databases and other plans · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Defender for Databases protect?",
+   "body": "Azure SQL and SQL servers, open-source databases such as PostgreSQL and MySQL, and Cosmos DB. It looks for things like SQL injection and unusual access.",
+   "source": "Storage, databases and other plans · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Defender for Key Vault detect?",
+   "body": "Unusual attempts to reach your secrets and keys, such as access from a strange place or by an app that has never asked before.",
+   "source": "Storage, databases and other plans · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Defender for Resource Manager watch?",
+   "body": "The Azure control plane: every create, change and delete, whether made in the portal, the CLI or the API.",
+   "source": "Storage, databases and other plans · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "An attacker with a stolen admin account runs scripts on VMs through Azure itself. Which plan is built to notice?",
+   "options": [
+    "Defender for Storage",
+    "Defender for Resource Manager",
+    "Defender for APIs"
+   ],
+   "answer": "Defender for Resource Manager",
+   "body": "It watches management operations, including suspicious scripts in VM extensions.",
+   "source": "Storage, databases and other plans · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is a dangling DNS entry?",
+   "body": "A DNS name still pointing to a website you've deleted. Someone else can claim that address and take over your subdomain. Defender for App Service warns about it.",
+   "source": "Storage, databases and other plans · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which APIs does Defender for APIs protect?",
+   "options": [
+    "Those published in Azure API Management",
+    "Any API on the internet",
+    "Only AWS APIs"
+   ],
+   "answer": "Those published in Azure API Management",
+   "body": "It checks for things like APIs without authentication, unused APIs and OWASP API threats.",
+   "source": "Storage, databases and other plans · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does the AI Services plan do?",
+   "body": "It raises alerts on attacks against your generative AI apps as they happen, such as jailbreak attempts and data leaks.",
+   "source": "Storage, databases and other plans · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How do you connect AWS to Defender for Cloud?",
+   "body": "With a native connector. It uses federated sign-in to roles in AWS, so there are no long-lived keys to store.",
+   "source": "AWS, Google Cloud and Arc · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "You connect the AWS management account. What happens to new member accounts?",
+   "options": [
+    "They get connectors automatically",
+    "You add each one by hand",
+    "They're ignored"
+   ],
+   "answer": "They get connectors automatically",
+   "body": "You can exclude specific accounts if you need to.",
+   "source": "AWS, Google Cloud and Arc · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which AWS setup isn't supported for connecting the whole organisation?",
+   "options": [
+    "The management account",
+    "A delegated administrator account",
+    "A single account"
+   ],
+   "answer": "A delegated administrator account",
+   "body": "Microsoft says to use the AWS management account itself.",
+   "source": "AWS, Google Cloud and Arc · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Azure Arc do for Defender for Cloud?",
+   "body": "It lets servers and Kubernetes clusters outside Azure be managed like Azure resources, which many workload protection features need.",
+   "source": "AWS, Google Cloud and Arc · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Which code platforms connect to Defender for Cloud?",
+   "body": "Azure DevOps, GitHub and GitLab.",
+   "source": "DevOps security · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does code-to-cloud mean?",
+   "body": "Linking a problem in a running workload back to the code and pipeline that made it, so the right developer fixes it at the source.",
+   "source": "DevOps security · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which platform doesn't support pull request annotations from Defender for Cloud?",
+   "options": [
+    "GitLab",
+    "GitHub",
+    "Azure DevOps"
+   ],
+   "answer": "GitLab",
+   "body": "GitLab findings still show in Defender for Cloud, just not as comments on merge requests.",
+   "source": "DevOps security · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Scan templates before they become infrastructure",
+   "body": "One bad setting in a Terraform or Bicep file can be deployed a hundred times. It's cheapest to fix in the pull request.",
+   "source": "DevOps security · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does a governance rule do?",
+   "body": "It gives matching recommendations an owner and a due date automatically, and can email reminders each week.",
+   "source": "Governance and compliance · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "What is a grace period in a governance rule?",
+   "options": [
+    "Time when open items don't lower the score",
+    "Time before an alert fires",
+    "A free trial"
+   ],
+   "answer": "Time when open items don't lower the score",
+   "body": "It gives teams a fair chance to fix things before the score drops.",
+   "source": "Governance and compliance · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which way of choosing work for a governance rule makes the most sense?",
+   "options": [
+    "Alphabetical",
+    "Oldest resource first",
+    "By risk level"
+   ],
+   "answer": "By risk level",
+   "body": "Give critical risks a short due date and lower ones a longer one.",
+   "source": "Governance and compliance · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What's the regulatory compliance dashboard for?",
+   "body": "It maps your resources to the controls in a standard, shows gaps and produces reports for auditors.",
+   "source": "Governance and compliance · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "A compliance control is greyed out. What does it mean?",
+   "options": [
+    "You passed",
+    "It can't be checked automatically",
+    "You failed"
+   ],
+   "answer": "It can't be checked automatically",
+   "body": "You need to assess it yourself and attach evidence.",
+   "source": "Governance and compliance · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "A green dashboard isn't a certificate",
+   "body": "Defender for Cloud checks technical settings. Auditors also look at people, process and proof.",
+   "source": "Governance and compliance · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "When should you use an exemption?",
+   "body": "When a risk is accepted or handled another way. Record the reason and set an end date, so it gets looked at again.",
+   "source": "Governance and compliance · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Start with one question a day",
+   "body": "\"What are the top five critical risks, and who owns them?\" gets more fixed than a dashboard with 4,000 findings.",
+   "source": "Running it well · General practice"
+  },
+  {
+   "kind": "recall",
+   "title": "Which plans should you turn on first with a small budget?",
+   "body": "A sensible start is Defender CSPM, Servers on key machines, and the cheap broad ones such as Resource Manager and Key Vault. Then add plans by risk.",
+   "source": "Running it well · General practice"
+  },
+  {
+   "kind": "recall",
+   "title": "How do Defender for Cloud and Sentinel work together?",
+   "body": "Defender for Cloud detects threats in cloud workloads. Sentinel collects those alerts next to your other logs, so you can hunt and automate across everything.",
+   "source": "Running it well · General practice"
+  },
+  {
+   "kind": "recall",
+   "title": "How do you stop the same misconfiguration coming back?",
+   "body": "Enforce it with Azure Policy or in the pipeline. Many recommendations have a deny option that blocks new resources with that fault.",
+   "source": "Running it well · General practice"
+  }
+ ]
+}

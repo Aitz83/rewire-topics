@@ -1,0 +1,275 @@
+{
+ "deck": "Post-quantum cryptography",
+ "cards": [
+  {
+   "kind": "recall",
+   "title": "What is post-quantum cryptography?",
+   "body": "New algorithms that run on ordinary computers but should resist attack by a large quantum computer. You don't need quantum hardware to use them.",
+   "source": "The threat · NIST and general cryptography"
+  },
+  {
+   "kind": "read",
+   "title": "Harvest now, decrypt later",
+   "body": "An attacker can record encrypted traffic today and open it once quantum computers are good enough. Secrets that must last for years are already at risk.",
+   "source": "The threat · NIST and general cryptography"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which algorithms would a large quantum computer break?",
+   "options": [
+    "AES-256",
+    "SHA-256",
+    "RSA and elliptic curve"
+   ],
+   "answer": "RSA and elliptic curve",
+   "body": "Shor's algorithm solves the maths behind RSA, Diffie-Hellman and elliptic curves.",
+   "source": "The threat · NIST and general cryptography"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Shor's algorithm do?",
+   "body": "It factors large numbers and solves discrete logarithms quickly on a quantum computer. That breaks today's public-key cryptography.",
+   "source": "The threat · NIST and general cryptography"
+  },
+  {
+   "kind": "quiz",
+   "title": "What does Grover's algorithm mean for AES?",
+   "options": [
+    "AES is broken",
+    "AES must be replaced with RSA",
+    "AES-256 still has a good safety margin"
+   ],
+   "answer": "AES-256 still has a good safety margin",
+   "body": "Grover only speeds up guessing. Larger keys make up for it.",
+   "source": "The threat · NIST and general cryptography"
+  },
+  {
+   "kind": "recall",
+   "title": "What is a CRQC?",
+   "body": "A cryptographically relevant quantum computer: one powerful enough to break real keys. None is publicly known to exist, and nobody can say when one will.",
+   "source": "The threat · NIST and general cryptography"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which is more urgent to protect from harvest now, decrypt later?",
+   "options": [
+    "Key exchange",
+    "Digital signatures",
+    "Password hashes"
+   ],
+   "answer": "Key exchange",
+   "body": "Recorded traffic can be opened later. A signature can only be forged once the quantum computer exists.",
+   "source": "The threat · NIST and general cryptography"
+  },
+  {
+   "kind": "recall",
+   "title": "What is Mosca's rule of thumb?",
+   "body": "Add the years your data must stay secret to the years migration will take. If that's longer than the time until quantum computers arrive, you're already late.",
+   "source": "The threat · NIST and general cryptography"
+  },
+  {
+   "kind": "recall",
+   "title": "What are the three main NIST post-quantum standards?",
+   "body": "FIPS 203 (ML-KEM), FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA). All three came out in August 2024.",
+   "source": "The new standards · NIST"
+  },
+  {
+   "kind": "quiz",
+   "title": "What is ML-KEM used for?",
+   "options": [
+    "Signing software",
+    "Agreeing on a shared key",
+    "Hashing passwords"
+   ],
+   "answer": "Agreeing on a shared key",
+   "body": "It replaces the job done by Diffie-Hellman or elliptic curve key exchange.",
+   "source": "The new standards · NIST"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which standard is the everyday choice for digital signatures?",
+   "options": [
+    "ML-KEM",
+    "AES-GCM",
+    "ML-DSA"
+   ],
+   "answer": "ML-DSA",
+   "body": "SLH-DSA is the more cautious alternative, with bigger and slower signatures.",
+   "source": "The new standards · NIST"
+  },
+  {
+   "kind": "recall",
+   "title": "Why have SLH-DSA when there's already ML-DSA?",
+   "body": "It rests on hash functions instead of lattices. If someone finds a weakness in lattice maths, you still have a signature that works.",
+   "source": "The new standards · NIST"
+  },
+  {
+   "kind": "recall",
+   "title": "What are HQC and Falcon?",
+   "body": "Two more algorithms NIST has picked and is still standardising. HQC is for key exchange and Falcon is for signatures.",
+   "source": "The new standards · NIST"
+  },
+  {
+   "kind": "recall",
+   "title": "What do the names Kyber and Dilithium refer to?",
+   "body": "The earlier names of ML-KEM and ML-DSA. You'll still see them in older products and documents.",
+   "source": "The new standards · NIST"
+  },
+  {
+   "kind": "recall",
+   "title": "What is a KEM?",
+   "body": "A key encapsulation mechanism. One side uses the other's public key to wrap a fresh shared secret, and only the private key can unwrap it.",
+   "source": "The new standards · NIST"
+  },
+  {
+   "kind": "read",
+   "title": "The deadlines are now official",
+   "body": "NIST published the final IR 8547 in October 2026. Quantum-vulnerable algorithms leave its standards by 2035, and high-risk systems must move much earlier.",
+   "source": "Deadlines · NIST IR 8547, Oct 2026"
+  },
+  {
+   "kind": "quiz",
+   "title": "By when does NIST plan to remove RSA and elliptic curve algorithms from its standards?",
+   "options": [
+    "2035",
+    "2030",
+    "2050"
+   ],
+   "answer": "2035",
+   "body": "They become deprecated first, so waiting until 2035 is not the plan.",
+   "source": "Deadlines · NIST IR 8547, Oct 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "Do NIST's dates apply in New Zealand?",
+   "body": "Not directly. But your vendors build to them, so they'll shape what you can buy. Check the NZISM for local government rules.",
+   "source": "Deadlines · NIST IR 8547, Oct 2026"
+  },
+  {
+   "kind": "quiz",
+   "title": "Should you wait for more algorithms before you start?",
+   "options": [
+    "Yes, until HQC is done",
+    "Yes, until 2030",
+    "No, NIST says to begin now"
+   ],
+   "answer": "No, NIST says to begin now",
+   "body": "NIST expects the first three standards to cover most uses.",
+   "source": "Deadlines · NIST IR 8547, Oct 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "What is hybrid key exchange?",
+   "body": "It combines a classical method with a post-quantum one. An attacker has to break both, so you're covered if either has a flaw.",
+   "source": "Hybrid key exchange · IETF and Zscaler, 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "What is X25519MLKEM768?",
+   "body": "The common hybrid for TLS 1.3. It joins the X25519 curve with ML-KEM-768, and modern browsers use it by default.",
+   "source": "Hybrid key exchange · IETF and Zscaler, 2026"
+  },
+  {
+   "kind": "quiz",
+   "title": "How big is the browser's key share with X25519MLKEM768, compared with 32 bytes for X25519?",
+   "options": [
+    "1,216 bytes",
+    "64 bytes",
+    "256 bytes"
+   ],
+   "answer": "1,216 bytes",
+   "body": "It's 38 times bigger, which is why the first TLS message often no longer fits in one packet.",
+   "source": "Hybrid key exchange · IETF and Zscaler, 2026"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which TLS version do you need for hybrid key exchange?",
+   "options": [
+    "1.1",
+    "1.2",
+    "1.3"
+   ],
+   "answer": "1.3",
+   "body": "Moving off older TLS versions is the first real step to being quantum-ready.",
+   "source": "Hybrid key exchange · IETF and Zscaler, 2026"
+  },
+  {
+   "kind": "read",
+   "title": "A bigger handshake finds your weakest box",
+   "body": "Old firewalls, load balancers and proxies may drop a split first message. Test the network path, not just the two ends.",
+   "source": "Hybrid key exchange · IETF and Zscaler, 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "What still isn't post-quantum in most TLS sessions today?",
+   "body": "The certificates. Key exchange has moved first, while signatures in public certificates are still mostly RSA or elliptic curve.",
+   "source": "Hybrid key exchange · IETF and Zscaler, 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "What's the first step in a post-quantum migration?",
+   "body": "A cryptography inventory: where you use public-key algorithms, in what product, protecting what, and for how long.",
+   "source": "Planning a migration · General practice"
+  },
+  {
+   "kind": "recall",
+   "title": "What is a CBOM?",
+   "body": "A cryptography bill of materials. It lists the algorithms, keys, certificates and libraries in a system, much like an SBOM lists software.",
+   "source": "Planning a migration · General practice"
+  },
+  {
+   "kind": "recall",
+   "title": "What is crypto-agility?",
+   "body": "Being able to swap an algorithm through settings or an update, without rebuilding the system.",
+   "source": "Planning a migration · General practice"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which system should move first?",
+   "options": [
+    "A public website with no logins",
+    "A test server",
+    "A VPN carrying health records"
+   ],
+   "answer": "A VPN carrying health records",
+   "body": "Long-lived secrets crossing networks you don't control are the most exposed to harvesting.",
+   "source": "Planning a migration · General practice"
+  },
+  {
+   "kind": "recall",
+   "title": "Name four places people forget they use public-key cryptography.",
+   "body": "Any four of VPNs, SSH, code signing, device firmware, smart cards, email encryption, backups and links between services.",
+   "source": "Planning a migration · General practice"
+  },
+  {
+   "kind": "read",
+   "title": "Long-lived devices are the hard part",
+   "body": "A controller installed today may still be running in 2040. Ask how its firmware signatures will be updated before you buy it.",
+   "source": "Planning a migration · General practice"
+  },
+  {
+   "kind": "recall",
+   "title": "What should you ask a vendor about post-quantum support?",
+   "body": "Which standards, in which version, when it's on by default, and whether the module has been validated.",
+   "source": "Planning a migration · General practice"
+  },
+  {
+   "kind": "quiz",
+   "title": "A vendor says its own secret algorithm is \"quantum-proof\". What should you do?",
+   "options": [
+    "Buy it",
+    "Use it next to RSA",
+    "Ask for ML-KEM and ML-DSA instead"
+   ],
+   "answer": "Ask for ML-KEM and ML-DSA instead",
+   "body": "Trust public standards that have been attacked for years, not claims you can't check.",
+   "source": "Planning a migration · General practice"
+  },
+  {
+   "kind": "recall",
+   "title": "How is quantum key distribution different from post-quantum cryptography?",
+   "body": "QKD uses special hardware and physics to share keys. Post-quantum cryptography is software, which is why it's what most organisations will use.",
+   "source": "Planning a migration · General practice"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+D Microsoft Sentinel
+
+S The big picture · Microsoft Learn
+C What is Microsoft Sentinel? | A cloud-native SIEM. It collects security data from everywhere, detects threats, and helps you investigate and respond.
+R Sentinel is moving house | It's leaving the Azure portal for the Defender portal. Azure portal support ends after 31 March 2027, so plan any move now.
+Q Do you need Defender XDR or an E5 licence to use Sentinel in the Defender portal? | Yes, both | Only E5 | *No, neither | Sentinel works in the Defender portal by itself.
+C What does Sentinel store its data in? | A Log Analytics workspace, with a data lake alongside for cheap long-term storage.
+C What comes in a Content hub solution? | A bundle for one product or threat: connectors, analytics rules, workbooks, hunting queries and playbooks.
+R Sentinel and Defender XDR do different jobs | Defender XDR goes deep on Microsoft's own products. Sentinel goes wide, adding firewalls, other clouds and your own apps.
+
+S Collecting data · Microsoft Learn
+R Collect data for a reason | Start from the threats you need to detect, then find the logs that show them. Collecting everything gets you a big bill and few detections.
+C What do the Azure Monitor Agent and a data collection rule each do? | The agent collects logs from a machine. The rule says what to collect, how to change it and where to send it.
+Q A firewall sends CEF logs. Which table do they land in? | Syslog | *CommonSecurityLog | SecurityEvent | CEF goes to CommonSecurityLog. Plain syslog goes to Syslog.
+C Why might the same event show up in both Syslog and CommonSecurityLog? | Both formats use the same syslog facility, so it's collected twice. Give CEF its own facility.
+R Filter before you pay | An ingestion-time transformation can drop noisy rows or columns, or add detail, before the data is stored.
+C What can you use when there's no ready-made connector? | The Codeless Connector Framework for APIs, or the Logs Ingestion API to push your own data.
+Q A rule on TimeGenerated misses events from an overseas server. What's a likely cause? | The KQL is too long | *The source's clock or time zone doesn't match | The table is full | The time in the event and the time in Sentinel can differ, so check both when a rule misses.
+
+S Tiers and storage · Microsoft Learn
+C What are Sentinel's two storage tiers? | Analytics, for fast queries and live detections, and data lake, for cheap storage of up to 12 years.
+Q You move a table to the data lake tier only. What breaks? | Nothing | Old data is deleted | *Alert rules on that table stop | Real-time analytics rules and custom detections need the analytics tier.
+C Which logs suit the data lake tier? | High-volume, low-signal logs, such as NetFlow, proxy and storage access logs. You want them in an investigation, not in every alert rule.
+Q How long is analytics tier data kept free with Sentinel? | 30 days | *90 days | One year | You can pay to extend analytics retention to two years.
+R Lake data can come back | A KQL job can copy the rows you need from the lake to the analytics tier, so cheap storage doesn't mean lost evidence.
+C What is a summary rule for? | It boils a huge table down to small regular totals, so rules and dashboards run quickly and cheaply.
+
+S Analytics rules · Microsoft Learn
+C What are the main parts of a scheduled analytics rule? | A KQL query, how often it runs, how far back it looks, and the threshold that triggers an alert.
+Q A rule runs every hour but only looks back 30 minutes. What's wrong? | It'll make duplicates | *It misses half of each hour | Nothing | The lookback should be at least as long as the gap between runs.
+C What is a near-real-time rule? | A rule that runs every minute with about a two-minute delay. Use it for the few things that can't wait.
+C What does Fusion do? | It links weak signals from different products into one high-confidence, multistage attack incident.
+R New detections are moving to Defender | Microsoft now prefers custom detections in Defender over Sentinel analytics rules for new work. Your existing rules keep running.
+C What is entity mapping, and why does it matter? | It tells Sentinel which columns are the user, host or IP. Without it, incidents can't be linked, grouped or investigated properly.
+Q How many alerts can Sentinel group into one incident? | 15 | *150 | 1,500 | Above 150, it opens another incident.
+C What's the safest default for grouping alerts into an incident? | Group them only when all the entities match. Looser grouping can mix unrelated attacks.
+R Map rules to MITRE ATT&CK | Tag each rule with its technique, and the coverage map shows where you're blind.
+
+S Tuning and threat intelligence · Microsoft Learn
+C What are watchlists good for? | Adding your own context, such as VIPs, leavers, service accounts or known-safe IPs, to queries.
+Q A nightly vulnerability scan keeps raising incidents. What's the best first fix? | Turn the rule off | *Exclude the scanner's address with a watchlist | Close them by hand | You keep the detection for everybody else, and the exception is easy to review.
+C What is ASIM? | A common schema. It gives logs from different vendors the same column names, so one rule works across all of them.
+C What does UEBA add to Sentinel? | Normal behaviour for each user and device, so you can see what's unusual for that person.
+R Threat intelligence goes stale | An IP that was bad last year may belong to a cafe today. Give indicators an expiry date.
+
+S Automation · Microsoft Learn
+C What's the difference between an automation rule and a playbook? | An automation rule handles simple steps: assign, tag, close, or start a playbook. A playbook is a full workflow in Azure Logic Apps.
+Q Three automation rules match one incident. How do they run? | All at once | *In order, each seeing earlier changes | Only the first one runs | Order matters. A rule that closes the incident can affect the ones after it.
+C When would you give an automation rule an expiry date? | For something temporary, such as closing alerts from a planned penetration test.
+Q A playbook won't run from an automation rule. What permission is often missing? | *Sentinel's own access to the playbook's resource group | Global admin for the analyst | A Defender licence | Sentinel needs the Automation Contributor role on that resource group.
+R Start automation with things you can undo | Adding context to an incident is safe. Disabling an account at 3 am on a weak signal isn't. Get approval for the risky steps.
+C Where do you look when automation fails quietly? | The SentinelHealth table. It records failed rules, playbook runs and connectors. Alert on it.
+
+S Investigating · Microsoft Learn
+C What's the difference between an alert and an incident? | An alert is one detection. An incident is the case, holding related alerts, entities and evidence.
+C What is a hunt in Sentinel? | You start with a theory, query for proof, bookmark what you find, then turn it into an incident or a new rule.
+R A good hunt ends in a detection | If you found it by hand once, write a rule so nobody has to look for it again.
+C What are bookmarks for? | Saving interesting query results during a hunt, with notes, so you can add them to an incident.
+
+S KQL · Microsoft Learn
+C In KQL, what do where, summarize and project do? | Where filters rows, summarize groups and counts, and project picks columns.
+Q What should come first in a KQL query on a big table? | A join | *A time filter | A sort | Cutting the time range first means every later step has less to process.
+Q Which KQL operator counts failed sign-ins per user? | project | extend | *summarize | For example: summarize count() by UserPrincipalName.
+C What's the difference between has and contains in KQL? | Has matches whole terms and uses the index, so it's faster. Contains matches any part of the text.
+
+S Access and design · Microsoft Learn
+Q Which role lets an analyst manage incidents but not change rules? | Sentinel Reader | *Sentinel Responder | Sentinel Contributor | Reader only views. Contributor can also change rules and content.
+C Which role lets an analyst run a playbook by hand? | Sentinel Playbook Operator, on top of their normal role.
+C Where should you assign Sentinel roles? | On the resource group that holds the workspace, so they also cover its related resources.
+R One workspace is the starting point | Split only for a real reason, such as data residency or separate billing. Every extra workspace makes queries and rules harder.
+C How can a service provider manage many customers' Sentinel workspaces? | With Azure Lighthouse, which gives delegated access without moving the data or making guest accounts.
+
+S Cost · Microsoft Learn
+C What drives most of the cost of Sentinel? | How many gigabytes you ingest, then how long you keep it and which tier it's in.
+Q When does a commitment tier start to make sense? | From 10 GB a day | *From 100 GB a day | From 1 TB a day | You get a discount for committing. You can move up any time, but have to wait 31 days to move down.
+R Everything in a Sentinel workspace costs Sentinel rates | Put performance logs in the same workspace and you pay security prices for them. Consider a separate one.
+C What does SOC optimisation do? | It suggests data you pay for but don't use, and detections you're missing for threats like yours.

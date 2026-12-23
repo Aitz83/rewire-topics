@@ -1,0 +1,72 @@
+D Microsoft Defender
+
+S The Defender family · Microsoft Learn
+R Defender is a family, not one product | Defender XDR joins up Endpoint, Office 365, Identity and Cloud Apps. Defender for Cloud protects servers, containers and other cloud workloads.
+C What does XDR add over separate security tools? | It links alerts from devices, email, identities and apps into one incident, so you see the attack instead of its pieces.
+Q Which product protects Azure, AWS and Google Cloud workloads? | Defender for Cloud Apps | *Defender for Cloud | Defender for Endpoint | The names are easy to mix up. Cloud Apps covers SaaS apps such as Salesforce or Dropbox.
+R One find protects everywhere | When Defender for Endpoint finds a malicious file on a laptop, Defender for Office 365 can remove the same file from mailboxes.
+
+S Incidents and hunting · Microsoft Learn
+C What is an attack story? | The timeline and map inside an incident, showing how the attack moved between users, devices and mail.
+Q How far back does advanced hunting go in Defender XDR by default? | 7 days | *30 days | 180 days | Send data to Sentinel if you need longer.
+C How do you turn a good hunting query into a detection? | Save it as a custom detection rule. It then runs on a schedule, raises alerts, and can take action.
+C What does the Action center show? | Every response action, pending, done, automatic or manual. You can approve or undo many of them there.
+
+S Attack disruption · Microsoft Learn
+C What is automatic attack disruption? | Defender spots an active attack with high confidence, then contains the devices or disables the users involved, in the middle of the attack.
+Q Which attacks is automatic disruption built for? | Phishing simulations | *Ransomware and business email compromise | Missing patches | It also covers adversary-in-the-middle phishing, where session cookies get stolen.
+R Don't rush to release a contained device | Disruption can be undone with a click, but work out how the attacker got in first. Otherwise you let them straight back in.
+C What does "contain user" do? | It stops a compromised account from moving to other devices, by having onboarded devices refuse it.
+
+S Defender for Endpoint · Microsoft Learn
+C What's the main difference between Plan 1 and Plan 2? | Plan 1 is prevention: antivirus and attack surface reduction. Plan 2 adds EDR, automated investigation, hunting and vulnerability management.
+C What does EDR do that antivirus doesn't? | It records behaviour and spots an attack in progress, even when no file is known to be bad.
+Q You isolate a device. What still works? | Web browsing | *Its connection to Defender | File shares | You can keep investigating it. Outlook and Teams can be left on if you choose.
+C What's the difference between isolating and containing a device? | Isolate acts on the managed device itself. Contain tells your other devices to refuse traffic from one you may not manage.
+C What is live response? | A remote shell on a device, for collecting files, running scripts and fixing things during an investigation.
+Q Which feature stops malware or a local admin turning Defender off? | Network protection | *Tamper protection | Safe Links | It locks the key security settings on the device.
+C When is EDR in block mode useful? | When another antivirus is the main one. Defender can still block threats it finds after a breach.
+C What are the three verdicts in an automated investigation? | Malicious, suspicious, or no threats found.
+
+S Attack surface reduction · Microsoft Learn
+R Attack surface reduction blocks the tricks, not the malware | Rules stop behaviour that attackers rely on, such as Office starting other programs, or theft of passwords from LSASS.
+C How do you roll out attack surface reduction rules safely? | Start in audit mode, review what would be blocked, add exclusions, then warn or block in rings.
+Q What do attack surface reduction rules need on the device? | A third-party antivirus | *Defender Antivirus in active mode | Defender for Identity | With another antivirus in charge and Defender passive, the rules don't work.
+C What does network protection do? | It blocks connections to dangerous or banned sites from any process on the device, not just the browser.
+
+S Defender for Office 365 · Microsoft Learn
+C When does Safe Links check a link? | When the user clicks it, as well as on delivery. A link can turn bad after the email arrives.
+C What does Safe Attachments do? | It opens the attachment in a sandbox and watches what it does before letting it through.
+Q People complain that Safe Attachments holds up their email. Which mode helps? | Off | Monitor | *Dynamic Delivery | The message arrives straight away, and the attachment follows once it's been checked.
+C What is zero-hour auto purge? | It pulls messages out of mailboxes after delivery, once they're found to be bad, whether they were read or not.
+Q Is impersonation protection on in the default anti-phishing policy? | Yes | *No | Only for directors | You need a preset security policy or a custom one that names the people and domains to protect.
+R Use the preset policies | Standard and Strict stay up to date with Microsoft's advice. Custom policies tend to go stale without anyone noticing.
+Q Can a user release malware from quarantine themselves? | Yes | *No | If they're a manager | Only an admin can release messages quarantined as malware.
+
+S Defender for Identity · Microsoft Learn
+C What does Defender for Identity protect? | On-premises Active Directory. It watches domain controllers for recon, stolen credentials and lateral movement.
+Q Where do Defender for Identity sensors go? | On every laptop | *On all domain controllers, plus AD FS, AD CS and Entra Connect | In Azure only | One domain controller without a sensor is a blind spot.
+C Why does an AD FS server need the same protection as a domain controller? | An attacker who controls it can forge sign-in tokens, get around MFA and become anyone.
+C What is a DCSync attack? | An attacker pretends to be a domain controller and asks for password hashes through normal replication.
+C What is a Golden Ticket? | A forged Kerberos ticket made with the KRBTGT account's hash. It gives long-lasting access to the whole domain.
+C What is a lateral movement path? | A route from an ordinary account to a sensitive one, through machines where credentials are left behind.
+
+S Defender for Cloud Apps · Microsoft Learn
+C What does Defender for Cloud Apps do? | It finds the SaaS apps people use, scores their risk, controls sessions, and checks app settings and permissions.
+R You have more shadow IT than you think | IT teams tend to guess 30 or 40 cloud apps. Microsoft says the average organisation uses more than 1,000.
+Q You tag an AI app "Unsanctioned". What enforces the block on laptops? | Safe Links | *Defender for Endpoint's network protection | Conditional Access | It can take a few hours to reach every device.
+C What is Conditional Access App Control? | A proxy for live sessions. For example, someone on a personal laptop can read files but not download them.
+R An OAuth app can be a back door | A user clicks "Accept" and an app gets lasting access to their mail, even after a password reset. App governance finds these.
+
+S Defender for Cloud · Microsoft Learn
+C What are the two halves of Defender for Cloud? | Posture management, which finds weaknesses, and workload protection, which detects attacks.
+Q Which of these is in the free tier of Defender for Cloud? | Attack path analysis | *Recommendations and secure score | Agentless scanning | Attack paths and agentless scanning need the paid Defender CSPM plan.
+C What does attack path analysis show? | How an attacker could chain weaknesses from the internet to something valuable, so you fix what's really reachable.
+C What is agentless scanning? | It checks a snapshot of a machine's disk for vulnerabilities, malware and secrets, with nothing installed on it.
+C Which Defender for Cloud plan protects AI apps while they run? | Defender for AI Services. It alerts on jailbreaks, leaked credentials and odd access.
+
+S Exposure and vulnerabilities · Microsoft Learn
+Q Your exposure score goes from 65 to 25. Is that good? | *Yes, lower is better | No, higher is better | It depends on licences | Exposure score measures risk. Secure Score goes the other way: higher is better.
+C What is a choke point in Exposure Management? | A place where many attack paths cross. Fix it and you break them all at once.
+R Not every critical CVE is urgent | Look at whether it's being exploited, whether the device faces the internet, and how much that device matters.
+C What does EPSS tell you? | How likely a vulnerability is to be exploited soon. CVSS tells you how bad it would be.

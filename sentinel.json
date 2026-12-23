@@ -1,0 +1,425 @@
+{
+ "deck": "Microsoft Sentinel",
+ "cards": [
+  {
+   "kind": "recall",
+   "title": "What is Microsoft Sentinel?",
+   "body": "A cloud-native SIEM. It collects security data from everywhere, detects threats, and helps you investigate and respond.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Sentinel is moving house",
+   "body": "It's leaving the Azure portal for the Defender portal. Azure portal support ends after 31 March 2027, so plan any move now.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Do you need Defender XDR or an E5 licence to use Sentinel in the Defender portal?",
+   "options": [
+    "No, neither",
+    "Yes, both",
+    "Only E5"
+   ],
+   "answer": "No, neither",
+   "body": "Sentinel works in the Defender portal by itself.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Sentinel store its data in?",
+   "body": "A Log Analytics workspace, with a data lake alongside for cheap long-term storage.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What comes in a Content hub solution?",
+   "body": "A bundle for one product or threat: connectors, analytics rules, workbooks, hunting queries and playbooks.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Sentinel and Defender XDR do different jobs",
+   "body": "Defender XDR goes deep on Microsoft's own products. Sentinel goes wide, adding firewalls, other clouds and your own apps.",
+   "source": "The big picture · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Collect data for a reason",
+   "body": "Start from the threats you need to detect, then find the logs that show them. Collecting everything gets you a big bill and few detections.",
+   "source": "Collecting data · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What do the Azure Monitor Agent and a data collection rule each do?",
+   "body": "The agent collects logs from a machine. The rule says what to collect, how to change it and where to send it.",
+   "source": "Collecting data · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "A firewall sends CEF logs. Which table do they land in?",
+   "options": [
+    "Syslog",
+    "SecurityEvent",
+    "CommonSecurityLog"
+   ],
+   "answer": "CommonSecurityLog",
+   "body": "CEF goes to CommonSecurityLog. Plain syslog goes to Syslog.",
+   "source": "Collecting data · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Why might the same event show up in both Syslog and CommonSecurityLog?",
+   "body": "Both formats use the same syslog facility, so it's collected twice. Give CEF its own facility.",
+   "source": "Collecting data · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Filter before you pay",
+   "body": "An ingestion-time transformation can drop noisy rows or columns, or add detail, before the data is stored.",
+   "source": "Collecting data · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What can you use when there's no ready-made connector?",
+   "body": "The Codeless Connector Framework for APIs, or the Logs Ingestion API to push your own data.",
+   "source": "Collecting data · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "A rule on TimeGenerated misses events from an overseas server. What's a likely cause?",
+   "options": [
+    "The KQL is too long",
+    "The source's clock or time zone doesn't match",
+    "The table is full"
+   ],
+   "answer": "The source's clock or time zone doesn't match",
+   "body": "The time in the event and the time in Sentinel can differ, so check both when a rule misses.",
+   "source": "Collecting data · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What are Sentinel's two storage tiers?",
+   "body": "Analytics, for fast queries and live detections, and data lake, for cheap storage of up to 12 years.",
+   "source": "Tiers and storage · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "You move a table to the data lake tier only. What breaks?",
+   "options": [
+    "Nothing",
+    "Old data is deleted",
+    "Alert rules on that table stop"
+   ],
+   "answer": "Alert rules on that table stop",
+   "body": "Real-time analytics rules and custom detections need the analytics tier.",
+   "source": "Tiers and storage · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Which logs suit the data lake tier?",
+   "body": "High-volume, low-signal logs, such as NetFlow, proxy and storage access logs. You want them in an investigation, not in every alert rule.",
+   "source": "Tiers and storage · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "How long is analytics tier data kept free with Sentinel?",
+   "options": [
+    "30 days",
+    "90 days",
+    "One year"
+   ],
+   "answer": "90 days",
+   "body": "You can pay to extend analytics retention to two years.",
+   "source": "Tiers and storage · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Lake data can come back",
+   "body": "A KQL job can copy the rows you need from the lake to the analytics tier, so cheap storage doesn't mean lost evidence.",
+   "source": "Tiers and storage · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is a summary rule for?",
+   "body": "It boils a huge table down to small regular totals, so rules and dashboards run quickly and cheaply.",
+   "source": "Tiers and storage · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What are the main parts of a scheduled analytics rule?",
+   "body": "A KQL query, how often it runs, how far back it looks, and the threshold that triggers an alert.",
+   "source": "Analytics rules · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "A rule runs every hour but only looks back 30 minutes. What's wrong?",
+   "options": [
+    "It'll make duplicates",
+    "It misses half of each hour",
+    "Nothing"
+   ],
+   "answer": "It misses half of each hour",
+   "body": "The lookback should be at least as long as the gap between runs.",
+   "source": "Analytics rules · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is a near-real-time rule?",
+   "body": "A rule that runs every minute with about a two-minute delay. Use it for the few things that can't wait.",
+   "source": "Analytics rules · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does Fusion do?",
+   "body": "It links weak signals from different products into one high-confidence, multistage attack incident.",
+   "source": "Analytics rules · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "New detections are moving to Defender",
+   "body": "Microsoft now prefers custom detections in Defender over Sentinel analytics rules for new work. Your existing rules keep running.",
+   "source": "Analytics rules · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is entity mapping, and why does it matter?",
+   "body": "It tells Sentinel which columns are the user, host or IP. Without it, incidents can't be linked, grouped or investigated properly.",
+   "source": "Analytics rules · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "How many alerts can Sentinel group into one incident?",
+   "options": [
+    "15",
+    "1,500",
+    "150"
+   ],
+   "answer": "150",
+   "body": "Above 150, it opens another incident.",
+   "source": "Analytics rules · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What's the safest default for grouping alerts into an incident?",
+   "body": "Group them only when all the entities match. Looser grouping can mix unrelated attacks.",
+   "source": "Analytics rules · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Map rules to MITRE ATT&CK",
+   "body": "Tag each rule with its technique, and the coverage map shows where you're blind.",
+   "source": "Analytics rules · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What are watchlists good for?",
+   "body": "Adding your own context, such as VIPs, leavers, service accounts or known-safe IPs, to queries.",
+   "source": "Tuning and threat intelligence · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "A nightly vulnerability scan keeps raising incidents. What's the best first fix?",
+   "options": [
+    "Turn the rule off",
+    "Close them by hand",
+    "Exclude the scanner's address with a watchlist"
+   ],
+   "answer": "Exclude the scanner's address with a watchlist",
+   "body": "You keep the detection for everybody else, and the exception is easy to review.",
+   "source": "Tuning and threat intelligence · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is ASIM?",
+   "body": "A common schema. It gives logs from different vendors the same column names, so one rule works across all of them.",
+   "source": "Tuning and threat intelligence · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does UEBA add to Sentinel?",
+   "body": "Normal behaviour for each user and device, so you can see what's unusual for that person.",
+   "source": "Tuning and threat intelligence · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Threat intelligence goes stale",
+   "body": "An IP that was bad last year may belong to a cafe today. Give indicators an expiry date.",
+   "source": "Tuning and threat intelligence · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between an automation rule and a playbook?",
+   "body": "An automation rule handles simple steps: assign, tag, close, or start a playbook. A playbook is a full workflow in Azure Logic Apps.",
+   "source": "Automation · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Three automation rules match one incident. How do they run?",
+   "options": [
+    "All at once",
+    "In order, each seeing earlier changes",
+    "Only the first one runs"
+   ],
+   "answer": "In order, each seeing earlier changes",
+   "body": "Order matters. A rule that closes the incident can affect the ones after it.",
+   "source": "Automation · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "When would you give an automation rule an expiry date?",
+   "body": "For something temporary, such as closing alerts from a planned penetration test.",
+   "source": "Automation · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "A playbook won't run from an automation rule. What permission is often missing?",
+   "options": [
+    "Global admin for the analyst",
+    "A Defender licence",
+    "Sentinel's own access to the playbook's resource group"
+   ],
+   "answer": "Sentinel's own access to the playbook's resource group",
+   "body": "Sentinel needs the Automation Contributor role on that resource group.",
+   "source": "Automation · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Start automation with things you can undo",
+   "body": "Adding context to an incident is safe. Disabling an account at 3 am on a weak signal isn't. Get approval for the risky steps.",
+   "source": "Automation · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Where do you look when automation fails quietly?",
+   "body": "The SentinelHealth table. It records failed rules, playbook runs and connectors. Alert on it.",
+   "source": "Automation · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between an alert and an incident?",
+   "body": "An alert is one detection. An incident is the case, holding related alerts, entities and evidence.",
+   "source": "Investigating · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What is a hunt in Sentinel?",
+   "body": "You start with a theory, query for proof, bookmark what you find, then turn it into an incident or a new rule.",
+   "source": "Investigating · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "A good hunt ends in a detection",
+   "body": "If you found it by hand once, write a rule so nobody has to look for it again.",
+   "source": "Investigating · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What are bookmarks for?",
+   "body": "Saving interesting query results during a hunt, with notes, so you can add them to an incident.",
+   "source": "Investigating · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "In KQL, what do where, summarize and project do?",
+   "body": "Where filters rows, summarize groups and counts, and project picks columns.",
+   "source": "KQL · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "What should come first in a KQL query on a big table?",
+   "options": [
+    "A time filter",
+    "A join",
+    "A sort"
+   ],
+   "answer": "A time filter",
+   "body": "Cutting the time range first means every later step has less to process.",
+   "source": "KQL · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which KQL operator counts failed sign-ins per user?",
+   "options": [
+    "project",
+    "extend",
+    "summarize"
+   ],
+   "answer": "summarize",
+   "body": "For example: summarize count() by UserPrincipalName.",
+   "source": "KQL · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between has and contains in KQL?",
+   "body": "Has matches whole terms and uses the index, so it's faster. Contains matches any part of the text.",
+   "source": "KQL · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which role lets an analyst manage incidents but not change rules?",
+   "options": [
+    "Sentinel Reader",
+    "Sentinel Responder",
+    "Sentinel Contributor"
+   ],
+   "answer": "Sentinel Responder",
+   "body": "Reader only views. Contributor can also change rules and content.",
+   "source": "Access and design · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Which role lets an analyst run a playbook by hand?",
+   "body": "Sentinel Playbook Operator, on top of their normal role.",
+   "source": "Access and design · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "Where should you assign Sentinel roles?",
+   "body": "On the resource group that holds the workspace, so they also cover its related resources.",
+   "source": "Access and design · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "One workspace is the starting point",
+   "body": "Split only for a real reason, such as data residency or separate billing. Every extra workspace makes queries and rules harder.",
+   "source": "Access and design · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "How can a service provider manage many customers' Sentinel workspaces?",
+   "body": "With Azure Lighthouse, which gives delegated access without moving the data or making guest accounts.",
+   "source": "Access and design · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What drives most of the cost of Sentinel?",
+   "body": "How many gigabytes you ingest, then how long you keep it and which tier it's in.",
+   "source": "Cost · Microsoft Learn"
+  },
+  {
+   "kind": "quiz",
+   "title": "When does a commitment tier start to make sense?",
+   "options": [
+    "From 10 GB a day",
+    "From 100 GB a day",
+    "From 1 TB a day"
+   ],
+   "answer": "From 100 GB a day",
+   "body": "You get a discount for committing. You can move up any time, but have to wait 31 days to move down.",
+   "source": "Cost · Microsoft Learn"
+  },
+  {
+   "kind": "read",
+   "title": "Everything in a Sentinel workspace costs Sentinel rates",
+   "body": "Put performance logs in the same workspace and you pay security prices for them. Consider a separate one.",
+   "source": "Cost · Microsoft Learn"
+  },
+  {
+   "kind": "recall",
+   "title": "What does SOC optimisation do?",
+   "body": "It suggests data you pay for but don't use, and detections you're missing for threats like yours.",
+   "source": "Cost · Microsoft Learn"
+  }
+ ]
+}

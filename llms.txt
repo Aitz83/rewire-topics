@@ -1,0 +1,110 @@
+D Large language models
+
+S What an LLM is · LLM fundamentals
+C What is a large language model? | A neural network trained on huge amounts of text to predict the next piece of text. Repeating that prediction is how it writes answers.
+R It's prediction all the way down | An LLM doesn't look up an answer. It works out which token is likely to come next, adds it, then does it again.
+C What are parameters, or weights? | The numbers inside the model that get adjusted in training. Large models have billions. They hold everything the model has learned.
+Q Where does an LLM keep what it learned in training? | In a database of documents | *In its weights | In your chat history | It doesn't store pages to look up. Knowledge is spread across billions of numbers.
+C How do AI, machine learning, deep learning and LLMs fit together? | Each sits inside the one before. LLMs are a kind of deep learning, which is a kind of machine learning, which is a kind of AI.
+C What is a foundation model? | A large, general model that can be adapted to many jobs, instead of being trained for just one.
+C What's the difference between a model and a chatbot? | The model predicts text. The chatbot is the product around it: instructions, memory, tools, safety filters and a screen.
+
+S Tokens and embeddings · LLM fundamentals
+C What is a token? | The unit of text a model reads and writes. It can be a word, part of a word, or a punctuation mark.
+Q Roughly how many English words is 1,000 tokens? | 100 | *750 | 2,000 | It varies by language and by model. Code and many other languages use more tokens per word.
+Q Why have LLMs struggled to count the letters in a word? | They can't do maths at all | *They see tokens, not letters | They weren't trained on spelling | A word may reach the model as one or two chunks, so its letters aren't directly visible.
+C What is an embedding? | A list of numbers that stands for the meaning of some text. Texts with similar meanings end up close together.
+C What are embeddings used for outside the model? | Searching by meaning, grouping similar items, and finding the right documents to give a model.
+Q Why do tokens matter to your budget? | They don't | *You usually pay for tokens in and tokens out | Only output has tokens | Long prompts, long documents and long answers all add up.
+
+S Inside the transformer · LLM fundamentals
+C What is a transformer? | The design behind most LLMs, introduced in 2017. It uses attention to work out how the words in a text relate to each other.
+C What does attention do? | For each token, it decides which other tokens matter most. In "the cat sat because it was tired", it helps link "it" to "cat".
+C What are attention heads? | Several attention calculations running side by side. Each can pick up a different kind of relationship between words.
+C What happens as text moves through a model's layers? | Each layer refines the meaning of every token using its context. By the end, the model can score what should come next.
+Q Why does a transformer need position information? | To save memory | *Attention alone doesn't know word order | To choose a language | Without it, "dog bites man" and "man bites dog" would look the same.
+Q Why were transformers easier to scale than older recurrent networks? | They need no data | *They process tokens in parallel | They run without GPUs | Older networks read one word at a time, which made training slow.
+C What is a mixture-of-experts model? | A model with many specialist parts that only uses a few for each token. It can be very large while costing less to run.
+
+S How models are trained · LLM fundamentals
+C What are the main stages of training an LLM? | Pre-training teaches it language from huge amounts of text. Post-training teaches it to be a helpful, safe assistant.
+C What happens in pre-training? | The model guesses the next token, checks it against the real text, and adjusts its weights. This repeats over trillions of tokens.
+C What is a loss function? | A score for how wrong the model's guess was. Training is the work of making that score smaller.
+C What is a base model? | A model after pre-training only. It continues text well but doesn't reliably follow instructions.
+C What is instruction tuning? | Training on examples of requests with good answers, so the model learns to do what it's asked.
+C What is RLHF? | Reinforcement learning from human feedback. People compare answers, and the model is trained towards the kind they prefer.
+C What is a knowledge cutoff? | The point where a model's training data ends. It won't know about later events unless you give it the information.
+Q Does chatting with a model change its weights on the spot? | Yes, after every message | *No, weights stay fixed while you use it | Only if you correct it | Some providers may use chats in later training, so check the data terms.
+C What is distillation? | Training a smaller model to copy a larger one. The small one is cheaper and faster, and keeps much of the skill.
+
+S How answers are generated · LLM fundamentals
+C What is inference? | Using a trained model to produce an answer. Training happens occasionally. Inference happens every time someone sends a prompt.
+C What does temperature control? | How adventurous the word choice is. Low picks the likeliest tokens. High gives more variety, and more risk of nonsense.
+C What is top-p sampling? | The model chooses only from the smallest set of tokens whose chances add up to p. Unlikely words are left out.
+Q You ask the same question twice and get different answers. Why? | The model learned from the first one | *It samples from likely tokens | It's broken | Even a temperature of zero doesn't always guarantee the same output.
+C What is a hallucination? | A confident answer that isn't true, such as a made-up source. The model writes what's plausible, not what it has checked.
+Q Which of these cuts hallucinations the most? | Asking it to be accurate | *Giving it sources and checking the answer | A higher temperature | Grounding helps a lot, but it doesn't bring the risk to zero.
+R Fluent isn't the same as right | An LLM sounds just as sure when it's wrong. Check anything you'd be embarrassed or harmed by getting wrong.
+
+S Context and memory · LLM fundamentals
+C What is a context window? | The most text a model can work with at once, counted in tokens. It covers instructions, chat history, documents and usually the answer.
+Q How does a chatbot remember what you said earlier? | Its weights update | *The chat is sent to it again each turn | It has a hidden diary | The model itself is stateless. The app resends the conversation.
+C How do "memory" features work? | The app saves notes about you, then adds the useful ones to later prompts. The model's weights don't change.
+Q A document fits in the context window. Will the model use all of it equally well? | Yes, always | *Not necessarily | It only reads the first page | Details in the middle of very long inputs can be missed. Send what matters, not everything.
+C What is a system prompt? | Instructions from the app's developer that set the model's role and rules before you type anything.
+R A system prompt isn't a safe place for secrets | People can often get a model to reveal it. Never put passwords, keys or access rules there.
+C What is prompt caching? | Reusing the work already done on the start of a prompt that repeats. It makes long, repeated instructions faster and cheaper.
+
+S Prompting well · General practice
+C What makes a good prompt? | A clear task, the context, the format you want, and an example or two. Say what good looks like.
+C What is few-shot prompting? | Showing the model a few examples of input and output before the real task, so it copies the pattern.
+C What is chain-of-thought? | Working through steps before answering. It helps with harder problems, and reasoning models do it by default.
+Q Which prompt is likely to work best? | "Improve this" | *"Cut this email to 80 words and keep the deadline" | "Be the best writer ever" | A specific goal you can check beats praise or vague asks.
+R Tell it what to do when it doesn't know | Adding "if the document doesn't say, tell me so" gives the model a way out other than guessing.
+C Why ask for structured output, such as JSON? | So other software can use the answer reliably. Still check it before acting on it.
+
+S RAG and fine-tuning · LLM fundamentals
+C What is RAG? | Retrieval-augmented generation. The app finds relevant documents first, then gives them to the model with your question.
+C What are the steps in a basic RAG system? | Split documents into chunks, turn them into embeddings, store them, find the closest to the question, and pass those to the model.
+C What does a vector database do? | It stores embeddings and quickly finds the ones closest in meaning to your question.
+Q Your assistant must answer from policies that change weekly. What fits best? | Fine-tuning each week | *RAG | A bigger model | With RAG you update the documents. Fine-tuning is poor at keeping facts current.
+C What is fine-tuning good for? | Teaching a style, a format or a narrow skill through extra training. It's less suited to adding facts that change.
+C What is LoRA? | A cheap way to fine-tune. It trains a small set of extra weights and leaves the original model as it was.
+Q A RAG bot gives a wrong answer. What should you check first? | The model's size | *Whether it retrieved the right text | The temperature | If the right passage never arrived, no model could have used it.
+R RAG must respect permissions | If the search can see every file, so can anyone who asks. Filter by the user's own access before the text reaches the model.
+
+S Reasoning, tools and agents · LLM fundamentals
+C What is a reasoning model? | A model trained to work through a problem before it answers. It's better at maths, code and planning, but slower and dearer.
+C What is tool use, or function calling? | The model asks for a tool to be run, such as a search. The app runs it and sends back the result.
+Q When an LLM "calls a tool", what actually runs it? | The model's weights | *The software around the model | The GPU driver | The model only writes a request. Your code decides whether to carry it out, so that's where controls go.
+C What is an AI agent? | A model working in a loop: it plans, uses tools, looks at the results and carries on until the job is done.
+C What is MCP? | The Model Context Protocol, an open standard for connecting AI apps to tools and data. It saves writing a custom link for each one.
+Q An agent is 95% reliable at each step. How often does it finish 20 steps with no mistakes? | About 95% | About 70% | *About 36% | Small errors multiply. Checks along the way matter more than one check at the end.
+C What does multimodal mean? | The model handles more than text, such as images, audio or video, going in, coming out, or both.
+
+S Running models · LLM fundamentals
+C Why do LLMs run on GPUs? | They need vast numbers of simple calculations done at once, and fast memory to hold the weights. GPUs are built for both.
+Q About how much memory do the weights of a 7-billion-parameter model need at 16 bits each? | 1 GB | 7 GB | *14 GB | Each weight takes 2 bytes. The context needs more memory on top.
+C What is quantisation? | Storing weights with fewer bits, such as 4 instead of 16. The model gets smaller and often faster, with some loss of quality.
+C What is a KV cache? | Saved attention results for the text so far, so the model doesn't work them out again for each new token. Long chats make it grow.
+C What does "time to first token" measure? | The wait before an answer starts to appear. Tokens per second measures how fast it then writes.
+C What's the difference between open-weight and closed models? | You can download and run an open-weight model yourself. A closed one is only available through its provider.
+Q Does open-weight mean fully open source? | Yes, always | *No, data and code may stay private | Only for small models | Read the licence too. Some limit commercial use.
+
+S Choosing and testing · General practice
+C How do you choose a model? | Test a few on your own real tasks. Compare quality, speed, cost, privacy and context size, then take the cheapest that passes.
+C What is an eval? | A repeatable test of how well a model or app does a job, with set inputs and a way to score the results.
+R Benchmarks aren't your workload | A model can top a public table and still be poor at your task. Fifty of your own examples tell you more.
+C What is benchmark contamination? | Test questions ending up in the training data. The model may be remembering answers, not solving problems.
+C What is an LLM judge? | Using one model to score another's answers. It's quick and scales well, but check it against human ratings because it has biases.
+Q When should you rerun your evals? | Once, before launch | *When the model, prompt or data changes | Only after complaints | A small prompt edit can fix one case and quietly break five.
+
+S Security of LLMs · OWASP and general practice
+R An LLM can't firmly tell instructions from data | Everything arrives as text in one context. That's the root of prompt injection, and why it's so hard to remove.
+C What's the difference between direct and indirect prompt injection? | Direct is typed by the user. Indirect hides in something the model reads, such as a web page, email or file.
+Q What limits the damage when prompt injection gets through? | A sterner system prompt | *Giving the model very little access | A longer context | Assume some attacks will work. Least privilege and approval steps decide how bad it gets.
+C What is a jailbreak? | A prompt that gets a model to ignore its safety rules. Injection is different: it hijacks an app to do something its user didn't ask for.
+C Which three things together make an agent risky? | Access to private data, exposure to untrusted content, and a way to send data out. Remove one and stealing data gets much harder.
+Q An app puts an LLM's output straight into a web page. What could go wrong? | Nothing | *Cross-site scripting | The model retrains | Treat model output like user input. Check it and encode it.
+C What is training data poisoning? | Planting bad examples in data a model learns from, to weaken it or hide a trigger that changes how it behaves.
+C What should you check before running a downloaded model? | Who published it, its licence, and its file format. Some older formats can run code when loaded. Safetensors was made to avoid that.

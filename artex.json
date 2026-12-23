@@ -1,0 +1,347 @@
+{
+ "deck": "ARTEX and AI attack agents",
+ "cards": [
+  {
+   "kind": "recall",
+   "title": "What is ARTEX?",
+   "body": "An open-source AI penetration testing framework. A team of AI agents plans and runs an attack using ordinary hacking tools. Real attackers now use it too.",
+   "source": "What ARTEX is · CrowdStrike and Sophos, Dec 2026"
+  },
+  {
+   "kind": "quiz",
+   "title": "What is new about ARTEX?",
+   "options": [
+    "AI does the planning between steps",
+    "Its secret exploits",
+    "It can't be detected"
+   ],
+   "answer": "AI does the planning between steps",
+   "body": "It mostly runs well-known tools. What changes is speed: the software picks the next step, not a person.",
+   "source": "What ARTEX is · CrowdStrike and Sophos, Dec 2026"
+  },
+  {
+   "kind": "read",
+   "title": "ARTEX has no AI model of its own",
+   "body": "It calls outside models, such as DeepSeek, Claude or GPT. The framework supplies the plan, the memory and the tools.",
+   "source": "What ARTEX is · CrowdStrike and Sophos, Dec 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "What do the planner and worker agents in ARTEX do?",
+   "body": "Planners break the goal into steps and change the plan as results arrive. Workers run the tools and report back.",
+   "source": "What ARTEX is · CrowdStrike and Sophos, Dec 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "What is ARTEX's shared graph for?",
+   "body": "It's the team's memory. It holds the facts, findings and goals so far, so each agent builds on what the others found.",
+   "source": "What ARTEX is · CrowdStrike and Sophos, Dec 2026"
+  },
+  {
+   "kind": "read",
+   "title": "ARTEX makes one person look like a team",
+   "body": "CrowdStrike believes one campaign was probably run by a single operator, with AI agents doing most of the work.",
+   "source": "What ARTEX is · CrowdStrike and Sophos, Dec 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "When did ARTEX appear, and what happened to the original?",
+   "body": "It was released in July 2026. Its creator took it down in October 2026 after widespread abuse.",
+   "source": "Where it came from · Google Threat Intelligence, Oct 2026"
+  },
+  {
+   "kind": "quiz",
+   "title": "Did removing the original ARTEX repository end the problem?",
+   "options": [
+    "Yes",
+    "Only in Europe",
+    "No, copies and forks live on"
+   ],
+   "answer": "No, copies and forks live on",
+   "body": "Once code is public, a takedown slows people down but doesn't remove it. Plan for the technique, not the name.",
+   "source": "Where it came from · Google Threat Intelligence, Oct 2026"
+  },
+  {
+   "kind": "read",
+   "title": "Attack tools can be booby-trapped too",
+   "body": "Sophos warned about a backdoored ARTEX Docker image. Never pull one of these onto a work machine to have a look.",
+   "source": "Where it came from · Google Threat Intelligence, Oct 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "Name three agentic attack frameworks besides ARTEX.",
+   "body": "Any three of PentAGI, CAIRN, HexStrike and CyberStrikeAI.",
+   "source": "The other frameworks · Elastic Security Labs, Nov 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "How does HexStrike differ from ARTEX?",
+   "body": "It has no planner of its own. It offers about 150 tool functions over MCP to an AI assistant the operator already uses.",
+   "source": "The other frameworks · Elastic Security Labs, Nov 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "What makes CyberStrikeAI stand out from the others?",
+   "body": "It's a full operator console. It can build its own implants, run command and control, and be steered from chat apps.",
+   "source": "The other frameworks · Elastic Security Labs, Nov 2026"
+  },
+  {
+   "kind": "quiz",
+   "title": "How does Cobalt Strike differ from an agentic framework?",
+   "options": [
+    "It's faster",
+    "A human decides each step",
+    "It has no implant"
+   ],
+   "answer": "A human decides each step",
+   "body": "Agentic tools replace the human's thinking time with a planning loop.",
+   "source": "The other frameworks · Elastic Security Labs, Nov 2026"
+  },
+  {
+   "kind": "read",
+   "title": "Permission lives in the prompt, not the code",
+   "body": "Elastic looked at five frameworks, and none of them enforced authorisation in code. Some only block certain government or education domains.",
+   "source": "The other frameworks · Elastic Security Labs, Nov 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "Who has been seen using ARTEX?",
+   "body": "Both extortion groups after money and suspected state-linked spies. CrowdStrike names one China-linked group, VAPOR PANDA.",
+   "source": "Real attacks · CrowdStrike, Google and Sophos, late 2026"
+  },
+  {
+   "kind": "quiz",
+   "title": "CrowdStrike tracked one ARTEX campaign against about 290 organisations. How many had confirmed activity after the break-in?",
+   "options": [
+    "290",
+    "120",
+    "9"
+   ],
+   "answer": "9",
+   "body": "Being targeted isn't the same as being compromised. Check which number a headline uses.",
+   "source": "Real attacks · CrowdStrike, Google and Sophos, late 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "How fast have these attacks moved?",
+   "body": "Google describes one case that reached deep access in about four hours, and another in 15 minutes.",
+   "source": "Real attacks · CrowdStrike, Google and Sophos, late 2026"
+  },
+  {
+   "kind": "read",
+   "title": "They still go for credentials",
+   "body": "Google saw familiar moves: Kerberoasting, DCSync, stolen cloud keys and new admin accounts. Your existing defences still count.",
+   "source": "Real attacks · CrowdStrike, Google and Sophos, late 2026"
+  },
+  {
+   "kind": "quiz",
+   "title": "Someone says \"we saw ARTEX, so it must be China\". What's wrong with that?",
+   "options": [
+    "Nothing",
+    "Anyone can download it",
+    "ARTEX is only used by criminals"
+   ],
+   "answer": "Anyone can download it",
+   "body": "An open-source tool tells you the method, not the attacker.",
+   "source": "Real attacks · CrowdStrike, Google and Sophos, late 2026"
+  },
+  {
+   "kind": "read",
+   "title": "Speed makes agents clumsy",
+   "body": "Google saw agents overwrite each other's work and repeat commands that kept failing. One step took 240 logged events.",
+   "source": "What it gets wrong · Google and Elastic, late 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"trading stealth for velocity\" mean?",
+   "body": "The agents move fast and make a lot of noise. That's good for you, but only if someone or something reacts quickly.",
+   "source": "What it gets wrong · Google and Elastic, late 2026"
+  },
+  {
+   "kind": "quiz",
+   "title": "What stopped one agent's move to a domain controller?",
+   "options": [
+    "A firewall rule",
+    "The model refused",
+    "Endpoint protection"
+   ],
+   "answer": "Endpoint protection",
+   "body": "Google reported that ordinary endpoint protection blocked it. Basics work on AI attackers too.",
+   "source": "What it gets wrong · Google and Elastic, late 2026"
+  },
+  {
+   "kind": "read",
+   "title": "Blocking one route isn't the end",
+   "body": "An agent that hits a wall simply tries another way. Treat one blocked step as the start of an incident, not the finish.",
+   "source": "What it gets wrong · Google and Elastic, late 2026"
+  },
+  {
+   "kind": "quiz",
+   "title": "Are these attacks fully autonomous?",
+   "options": [
+    "Yes, from start to finish",
+    "No AI is really involved",
+    "Not usually, people still steer them"
+   ],
+   "answer": "Not usually, people still steer them",
+   "body": "Google saw operators supply credentials and instructions. It calls today's use early-stage.",
+   "source": "What it gets wrong · Google and Elastic, late 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "What's the strongest general sign of an AI agent at work?",
+   "body": "Tempo. Bursts of varied actions seconds apart, quicker than a person could read the results and type.",
+   "source": "Spotting it · Google, Elastic and Sophos, late 2026"
+  },
+  {
+   "kind": "read",
+   "title": "Look for one identity doing too much, too fast",
+   "body": "Google saw 27 events in 23 seconds while an agent tested its AWS permissions. Few people work like that.",
+   "source": "Spotting it · Google, Elastic and Sophos, late 2026"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which web traffic pattern suggests an agent rather than a person?",
+   "options": [
+    "Several client tools from one address within a minute",
+    "One slow scan from one tool",
+    "A single failed sign-in"
+   ],
+   "answer": "Several client tools from one address within a minute",
+   "body": "Elastic looks for three or more kinds of client and at least 20 requests a minute from one source.",
+   "source": "Spotting it · Google, Elastic and Sophos, late 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "Why link short bursts over several hours?",
+   "body": "Each burst can look minor. The agent works, thinks, then works again, so use a long lookback for each identity.",
+   "source": "Spotting it · Google, Elastic and Sophos, late 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "What outbound traffic from a server should worry you?",
+   "body": "Connections to webhook, tunnelling or callback-testing services it has no reason to use. Attackers used webhook.site to collect results.",
+   "source": "Spotting it · Google, Elastic and Sophos, late 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "What cloud identity pattern did Google see?",
+   "body": "A service principal used from a new network or hosting provider, a \"who am I?\" call, then listing and bulk reading.",
+   "source": "Spotting it · Google, Elastic and Sophos, late 2026"
+  },
+  {
+   "kind": "quiz",
+   "title": "You write a rule for the user agent \"artex-enrich/1.0\". How long will it stay useful?",
+   "options": [
+    "For years",
+    "Until someone changes the default",
+    "It never works"
+   ],
+   "answer": "Until someone changes the default",
+   "body": "Default names are a cheap early catch. Rely on behaviour for lasting detection.",
+   "source": "Spotting it · Google, Elastic and Sophos, late 2026"
+  },
+  {
+   "kind": "read",
+   "title": "Your own tools can look like agents",
+   "body": "Build servers, scanners and admin scripts are fast and varied too. Baseline them before you turn on a tempo rule.",
+   "source": "Spotting it · Google, Elastic and Sophos, late 2026"
+  },
+  {
+   "kind": "read",
+   "title": "Your response has to keep up",
+   "body": "If an attack takes 15 minutes, a 30-minute approval queue has already lost. Decide in advance what gets contained automatically.",
+   "source": "Defending · Google, Elastic, Sophos and CrowdStrike, late 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "You block the attacker's IP address. What else must you do?",
+   "body": "Revoke the identity's sessions and change its credentials, then check that the next request really fails.",
+   "source": "Defending · Google, Elastic, Sophos and CrowdStrike, late 2026"
+  },
+  {
+   "kind": "quiz",
+   "title": "You disable a user in Entra. How long might an access token keep working without continuous access evaluation?",
+   "options": [
+    "60 to 90 minutes",
+    "5 minutes",
+    "24 hours"
+   ],
+   "answer": "60 to 90 minutes",
+   "body": "That's plenty of time for an agent. Continuous access evaluation closes most of the gap.",
+   "source": "Defending · Google, Elastic, Sophos and CrowdStrike, late 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "Does revoking AWS sessions stop a stolen long-term access key?",
+   "body": "No. You need to disable or delete the key itself.",
+   "source": "Defending · Google, Elastic, Sophos and CrowdStrike, late 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "Why do short-lived credentials help against agents?",
+   "body": "Agents collect any secret they find. One that expires within the hour is worth far less than a key that never does.",
+   "source": "Defending · Google, Elastic, Sophos and CrowdStrike, late 2026"
+  },
+  {
+   "kind": "read",
+   "title": "Restrict where servers can connect",
+   "body": "Most servers need only a few outside addresses. Blocking the rest breaks tool downloads, callbacks and data theft at once.",
+   "source": "Defending · Google, Elastic, Sophos and CrowdStrike, late 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "How can deception help against AI agents?",
+   "body": "Agents tend to try whatever they find. A decoy credential or server that nobody should touch gives you a clear alert.",
+   "source": "Defending · Google, Elastic, Sophos and CrowdStrike, late 2026"
+  },
+  {
+   "kind": "quiz",
+   "title": "Which sign-in control matters most against stolen passwords?",
+   "options": [
+    "Phishing-resistant MFA",
+    "Longer passwords",
+    "SMS codes"
+   ],
+   "answer": "Phishing-resistant MFA",
+   "body": "Passkeys and security keys can't be sprayed, guessed or passed on by a fake sign-in page.",
+   "source": "Defending · Google, Elastic, Sophos and CrowdStrike, late 2026"
+  },
+  {
+   "kind": "recall",
+   "title": "Which Defender feature best suits attacks at machine speed?",
+   "body": "Automatic attack disruption. It contains devices and users during an attack, without waiting for an analyst.",
+   "source": "Using your Microsoft tools · Rewire suggestion, not from a report"
+  },
+  {
+   "kind": "recall",
+   "title": "How could you hunt for agent tempo in Sentinel?",
+   "body": "Count distinct actions per identity in short time bins, then flag identities far above their normal rate.",
+   "source": "Using your Microsoft tools · Rewire suggestion, not from a report"
+  },
+  {
+   "kind": "quiz",
+   "title": "You want a decoy account to raise an incident in Sentinel. What makes it easy?",
+   "options": [
+    "A workbook",
+    "A watchlist of decoys and a rule on any use",
+    "A longer retention period"
+   ],
+   "answer": "A watchlist of decoys and a rule on any use",
+   "body": "Nobody should ever use a decoy, so the rule can be simple and nearly free of false alarms.",
+   "source": "Using your Microsoft tools · Rewire suggestion, not from a report"
+  },
+  {
+   "kind": "recall",
+   "title": "What should you ask before using an AI pentest agent on your own network?",
+   "body": "Who approved it, what's in scope, how you stop it, where the data goes, and who's watching the logs.",
+   "source": "Using your Microsoft tools · Rewire suggestion, not from a report"
+  },
+  {
+   "kind": "read",
+   "title": "Learn the pattern, not the product",
+   "body": "ARTEX may be forgotten in a year. Fast, tireless attackers that change their plan won't be.",
+   "source": "Using your Microsoft tools · Rewire suggestion, not from a report"
+  }
+ ]
+}

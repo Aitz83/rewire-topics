@@ -1,0 +1,97 @@
+D Zscaler
+
+S Zero Trust Exchange · Zscaler Help and FAQ
+C What is the Zero Trust Exchange? | Zscaler's cloud platform. It sits between users, devices, workloads and apps like a switchboard, and connects each one only to what it's allowed.
+R Zscaler connects people to apps, not networks | A VPN puts you on the network. Zscaler joins one user to one app, so there's no network to move around in.
+C What are the main Zscaler products, in one line each? | ZIA protects internet and SaaS use, ZPA gives access to private apps, and ZDX measures the user's experience.
+C What does "inside-out connection" mean? | The private app's side dials out to Zscaler. Nothing listens for incoming connections, so there's nothing to find from the internet.
+Q A company replaces its VPN gateway with ZPA. What attack surface goes away? | Phishing emails | *An internet-facing login box | Stolen laptops | Exposed VPN gateways are a favourite target. ZPA's connectors only call out.
+R Hiding an app isn't the same as securing it | ZPA removes the open door, but a stolen session or a weak app is still a risk. You still need MFA, device checks and patching.
+
+S Cloud architecture · Zscaler Help
+C What are the three key parts of the ZIA cloud? | The Central Authority holds policy, the Public Service Edges inspect traffic, and Nanolog stores the logs.
+C What does the Central Authority do? | It's the brain. It holds policy, settings and threat intelligence, and sends them to the Service Edges. User traffic doesn't go through it.
+Q Where is a user's web traffic actually inspected? | The Central Authority | *A Public Service Edge | Nanolog | Service Edges are the inline proxies. They're the only part that customer traffic passes through.
+Q You travel from Auckland to London. What happens to your ZIA policy? | A local admin copies it | *The London edge downloads it | You get London's default | Policy follows the user, whichever Service Edge they reach.
+Q Do Public Service Edges write customer traffic to disk? | Yes, for 24 hours | *No | Only blocked files | Zscaler says they never store data to disk. Logs go to Nanolog.
+C What does the Nanolog Streaming Service do? | It streams ZIA web and firewall logs to your SIEM in real time.
+C How do ZIA and ZPA stream logs differently? | ZIA uses the Nanolog Streaming Service. ZPA has its own Log Streaming Service. Plan for both when you connect a SIEM.
+R ZIA and ZPA run on separate infrastructure | Zscaler keeps them apart so your public and internal traffic never mix on the same device.
+
+S Client Connector · Zscaler Help
+C What is Zscaler Client Connector? | The agent on a user's device. It sends traffic to Zscaler, reports on the device's health, and also feeds ZDX and endpoint DLP.
+C How does Client Connector decide between ZIA and ZPA? | If the destination matches one of your private apps, it goes to ZPA. Internet and SaaS traffic goes to ZIA.
+Q What's the main advantage of Z-Tunnel 2.0 over 1.0? | It needs no agent | *It carries all ports and protocols | It skips inspection | Tunnel 1.0 works like a web proxy, mostly for ports 80 and 443. Tunnel 2.0 sends everything.
+C What does Z-Tunnel 2.0 use to carry traffic? | DTLS or TLS. If it can't connect, it falls back to Z-Tunnel 1.0.
+Q Users keep dropping from Z-Tunnel 2.0 to 1.0 at one office. What could cause it? | Too many URL rules | *NAT using several public IPs per device | An expired licence | Control and data connections then land on different Service Edges, and the tunnel fails.
+Q An office already sends traffic over GRE. What should you avoid? | Using ZDX there | *Running Z-Tunnel 2.0 inside the GRE tunnel | Logging | Zscaler advises against it. Use Tunnel 1.0 on that trusted network, or route 2.0 around GRE.
+C What's the difference between a forwarding profile and an app profile? | A forwarding profile decides how traffic is sent on each type of network. An app profile applies settings, such as bypasses, to users and devices.
+C What is a trusted network? | A network that Client Connector recognises as yours, so it can forward traffic differently in the office than at home.
+C How can you send traffic to ZIA without the agent? | With GRE or IPsec tunnels from a site, or a PAC file in the browser. These suit offices and devices that can't run an agent.
+
+S Internet Access (ZIA) · Zscaler Help
+C What is ZIA? | A secure web gateway in the cloud. It inspects internet traffic, then applies URL, app, firewall, malware and data rules.
+C What does Single Scan, Multi-Action mean? | All the engines inspect the same traffic in memory at once. A chain of appliances would each open and scan it in turn.
+Q Outbound web traffic reaches ZIA. Which module checks it first? | Web | *Firewall | Sandbox | It must pass the firewall module before the web module looks at it.
+Q Firewall logs say "allowed", but the user was blocked. Where do you look? | The user's laptop | *The Web Insights logs | ZDX | It passed the firewall module, then broke a web policy. Only the web log shows the block.
+Q You block a URL category but allow one app in it with Cloud App Control. What happens by default? | It's blocked | *It's allowed | The user is asked | An explicit allow in Cloud App Control skips URL filtering, so watch for accidental holes.
+Q A site has no firewall policy enabled. What happens to its non-web traffic? | It's blocked | It's isolated | *It isn't scanned | ZIA doesn't inspect non-web traffic for a location unless the firewall is on there.
+C What does the cloud sandbox do? | It opens unknown files in a safe environment and watches how they behave, so it can catch malware nobody has seen before.
+C Why use bandwidth control? | It keeps business apps such as Teams running well by limiting video and other less important traffic.
+
+S TLS inspection · Zscaler Help
+C How does ZIA inspect encrypted traffic? | It acts as a proxy with two separate TLS sessions, one to the user and one to the website, and inspects what's in between.
+Q Why must devices trust Zscaler's certificate, or your own custom one? | To speed up browsing | *Zscaler re-signs each site's certificate | To log in | Without that trust, browsers warn on every inspected site.
+R No TLS inspection means very little security | Most web traffic and most malware is encrypted. Without inspection, DLP and sandboxing never see the content.
+Q Which traffic can't ZIA inspect? | Webmail | *Sites that require mutual TLS | File downloads | The site expects the user's own client certificate, and a proxy can't present it.
+C Why do some apps break under TLS inspection? | They use certificate pinning: they only trust their own certificate, so they refuse the proxy's. They need a bypass.
+R Review your bypass list like firewall rules | Every bypass is a blind spot. Give each one an owner, a reason and a review date.
+
+S Private Access (ZPA) · Zscaler Help
+C What are the main parts of ZPA? | Client Connector on the device, App Connectors beside your apps, Service Edges in the middle, and a Central Authority for policy.
+C What is an App Connector? | A small virtual machine or container near your private apps. It only makes outbound connections to Zscaler, then connects to the app.
+C Walk through a ZPA connection. | The user asks for an app. The Service Edge checks policy. An App Connector near the app dials out, and the two sides are joined.
+R The user never learns the app's real address | ZPA gives the device a synthetic IP. The real IP is never passed along the connection.
+C What is a Microtunnel? | A channel made on demand for one user reaching one app. It's carried inside the encrypted Z-Tunnel.
+Q What can a user reach in ZPA before you write any access policy? | Everything | Web apps only | *Nothing | Defining an app isn't enough. Someone has to be granted access.
+Q How does ZPA evaluate access rules? | All rules, strictest wins | *From the top, first match wins | At random | It uses the most specific app segment, then the first rule that matches. Order matters.
+C What is an application segment? | A group of apps, defined by name or IP and by port. It's the thing you grant access to.
+Q Why is a wildcard segment like *.company.local risky to leave in place? | It's slow | *It gives access to far more than people need | It breaks DNS | Use it to discover apps, then replace it with specific segments.
+C What is a Private Service Edge? | A Service Edge you host yourself, so people in the office get the same zero trust checks without going out to the cloud.
+C What is Browser Access for? | Letting someone without the agent, such as a contractor, reach a web app from their browser.
+C What does Privileged Remote Access give you? | RDP, SSH and VNC in a browser, with controlled credentials, session recording and limits on file transfer.
+C What does AppProtection add to ZPA? | It inspects the traffic to your private apps for attacks, such as SQL injection. Access control alone doesn't look inside.
+
+S Data protection · Zscaler product pages
+C What's the difference between inline and API-based protection in Zscaler? | Inline checks data as it moves. API-based scanning checks data already sitting in SaaS and cloud storage.
+C What is exact data match used for? | Finding your real records, such as actual customer numbers, instead of anything that looks like one.
+C What does indexed document matching do? | It fingerprints important documents or forms, so copies and part-copies can be recognised.
+Q Staff could photograph or screenshot a customer list. Which feature helps DLP read it? | EDM | *OCR | ZDX | OCR reads text inside images, then the other DLP checks can run on it.
+C What does endpoint DLP cover that network DLP can't? | USB drives, printing and other actions that never cross the network.
+C How does browser isolation protect data? | The page runs somewhere else, and the user only sees a picture of it. You control copy, paste, upload and download.
+
+S Digital Experience (ZDX) · Zscaler Help
+C What question does ZDX answer? | "Is it the laptop, the Wi-Fi, the internet provider, or the app?" It measures each step from the user to the app.
+Q What does a ZDX Score of 30 mean? | Good | Okay | *Poor | 0 to 33 is poor, 34 to 65 is okay, and 66 to 100 is good.
+C How often does ZDX probe an app from a device? | Every five minutes. The lowest result in each hour becomes that hour's score.
+C What's the difference between a Web probe and a Cloud Path probe? | A Web probe measures the app: page load, DNS and server response. A Cloud Path probe measures the network: delay, loss and hops.
+R ZDX helps security keep its friends | When someone says "Zscaler is slow", ZDX can show whether it's really their Wi-Fi. That stops needless bypasses.
+
+S Beyond users · Zscaler product pages
+C What does Zero Trust Branch replace? | Site-to-site VPNs and much of the SD-WAN and firewall kit in an office. Each site connects like a user would, with no shared network.
+C Why does workload segmentation matter? | If one server is hacked, it can only talk to what it needs. The attacker can't wander through the data centre.
+C What is Zscaler Deception? | Fake passwords, apps and servers that nobody should touch. Any use of one is a strong sign of an attacker.
+
+S Rollout tips · Field practice, not from Zscaler's docs
+R Run App Connectors in pairs at least | One connector is a single point of failure for every app behind it. Add enough that you can lose one, or patch one, at peak time.
+C A private app fails through ZPA for everyone. What should you check first? | Whether the App Connector itself can resolve the name and reach the app on that port. The connector makes the final connection.
+Q Where do most ZPA projects slow down? | Installing the agent | *Working out who really uses which app | Buying licences | App discovery and owner sign-off take longer than the technology.
+R Roll out TLS inspection in rings | Start with IT, then a friendly team, then everyone. Developer tools often keep their own certificate stores and break first.
+C What's your plan if the security cloud goes down? | Decide it now: which apps fail open, which fail closed, and who makes the call. Test it before you need it.
+
+S Post-quantum · Zscaler blog, Nov 2026
+C What did Zscaler add to ZIA for post-quantum encryption? | It can inspect TLS 1.3 sessions that use hybrid ML-KEM key exchange, then encrypt them again with post-quantum protection.
+R Post-quantum traffic is already on your network | Current browsers use hybrid key exchange by default. If your proxy can't handle it, sessions get downgraded, broken or skipped.
+C Why can post-quantum TLS break older firewalls? | The first message is much bigger and gets split over several packets. Some devices can't put it back together.
+Q ZIA inspects a session from a modern browser to an old server. What key exchange is used? | Classical on both sides | *Post-quantum to the browser, classical to the server | It's blocked | Each side is negotiated separately, so the half you control can still be protected.
+C How can Zscaler help with a cryptography inventory? | It logs the key exchange and signature used in each session. A visibility report shows how much traffic is classical or post-quantum.

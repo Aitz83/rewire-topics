@@ -1,0 +1,77 @@
+{
+ "topics": [
+  {
+   "name": "ARTEX and AI attack agents",
+   "cards": 45,
+   "version": "1f8b03f2",
+   "files": [
+    "artex.json"
+   ]
+  },
+  {
+   "name": "Defender for Cloud",
+   "cards": 81,
+   "version": "3089a3f7",
+   "files": [
+    "defender-for-cloud.json"
+   ]
+  },
+  {
+   "name": "Large language models",
+   "cards": 85,
+   "version": "338c63e8",
+   "files": [
+    "llms.json"
+   ]
+  },
+  {
+   "name": "Microsoft Defender",
+   "cards": 51,
+   "version": "26fd0580",
+   "files": [
+    "defender.json"
+   ]
+  },
+  {
+   "name": "Microsoft Purview",
+   "cards": 99,
+   "version": "82f4e616",
+   "files": [
+    "purview.json"
+   ]
+  },
+  {
+   "name": "Microsoft Sentinel",
+   "cards": 56,
+   "version": "5f3d6742",
+   "files": [
+    "sentinel.json"
+   ]
+  },
+  {
+   "name": "Post-quantum cryptography",
+   "cards": 34,
+   "version": "eb7cff5c",
+   "files": [
+    "pqc.json"
+   ]
+  },
+  {
+   "name": "Securing Copilot and AI",
+   "cards": 78,
+   "version": "576468b5",
+   "files": [
+    "securing-ai.json"
+   ]
+  },
+  {
+   "name": "Zscaler",
+   "cards": 135,
+   "version": "fc5ef022",
+   "files": [
+    "zscaler-ai.json",
+    "zscaler-platform.json"
+   ]
+  }
+ ]
+}
