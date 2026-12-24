@@ -2,61 +2,106 @@ D ARTEX and AI attack agents
 
 S What ARTEX is · CrowdStrike and Sophos, Dec 2026
 C What is ARTEX? | An open-source AI penetration testing framework. A team of AI agents plans and runs an attack using ordinary hacking tools. Real attackers now use it too.
+E It's a robot crew of burglars using ordinary crowbars. | One agent scans, another tries passwords, and a third writes down what worked, all without waiting for a person.
 Q What is new about ARTEX? | Its secret exploits | *AI does the planning between steps | It can't be detected | It mostly runs well-known tools. What changes is speed: the software picks the next step, not a person.
+E The tools are old. The one choosing the next tool is new. | A person might pause to read a scan. The software reads it and starts the next step in seconds.
 R ARTEX has no AI model of its own | It calls outside models, such as DeepSeek, Claude or GPT. The framework supplies the plan, the memory and the tools.
+E It's the body and the notebook. The brain is rented. | The same framework can be pointed at a different model by changing one setting.
 C What do the planner and worker agents in ARTEX do? | Planners break the goal into steps and change the plan as results arrive. Workers run the tools and report back.
+E Managers and tradespeople. | The planner says "find a way into the database". A worker runs the scan and reports an open port.
 C What is ARTEX's shared graph for? | It's the team's memory. It holds the facts, findings and goals so far, so each agent builds on what the others found.
+E It's a whiteboard the whole crew can read. | One agent writes down a password it found. Another uses it on a server ten seconds later.
 R ARTEX makes one person look like a team | CrowdStrike believes one campaign was probably run by a single operator, with AI agents doing most of the work.
+E One person with a crew of robots can do a team's work. | A lone operator goes to lunch while the agents keep working through the list of targets.
 
 S Where it came from · Google Threat Intelligence, Oct 2026
 C When did ARTEX appear, and what happened to the original? | It was released in July 2026. Its creator took it down in October 2026 after widespread abuse.
+E It was shared, misused, then pulled from the shelf. | A search for the original page finds nothing, but many copies are already out there.
 Q Did removing the original ARTEX repository end the problem? | Yes | *No, copies and forks live on | Only in Europe | Once code is public, a takedown slows people down but doesn't remove it. Plan for the technique, not the name.
+E You can take down the poster, but people have already taken photos. | A defender blocks the project's name. Next week the same code turns up under a new one.
 R Attack tools can be booby-trapped too | Sophos warned about a backdoored ARTEX Docker image. Never pull one of these onto a work machine to have a look.
+E The free lock picks may come with a tracker inside. | Someone curious runs a copy on a work laptop, and it quietly gives a stranger a way in.
 
 S The other frameworks · Elastic Security Labs, Nov 2026
 C Name three agentic attack frameworks besides ARTEX. | Any three of PentAGI, CAIRN, HexStrike and CyberStrikeAI.
+E It's a kind of tool now, not one product. | A detection written for one name misses the rest. One written for the behaviour catches several.
 C How does HexStrike differ from ARTEX? | It has no planner of its own. It offers about 150 tool functions over MCP to an AI assistant the operator already uses.
+E One is a whole crew. The other is a toolbox for the helper you already have. | The operator chats to their own assistant, which calls a scanner through the toolbox.
 C What makes CyberStrikeAI stand out from the others? | It's a full operator console. It can build its own implants, run command and control, and be steered from chat apps.
+E It's the whole workshop, with a remote control. | An operator sends a chat message from a phone, and a new implant is built and used.
 Q How does Cobalt Strike differ from an agentic framework? | It's faster | It has no implant | *A human decides each step | Agentic tools replace the human's thinking time with a planning loop.
+E One is a power tool. The other also decides where to drill. | With the older kind, nothing happens while the operator sleeps. With the newer kind, it carries on.
 R Permission lives in the prompt, not the code | Elastic looked at five frameworks, and none of them enforced authorisation in code. Some only block certain government or education domains.
+E It's a sign saying "please don't", not a lock. | Someone types "I have permission", and the tool simply carries on.
 
 S Real attacks · CrowdStrike, Google and Sophos, late 2026
 C Who has been seen using ARTEX? | Both extortion groups after money and suspected state-linked spies. CrowdStrike names one China-linked group, VAPOR PANDA.
+E Thieves and spies shop at the same store. | The same tool turns up in a ransom case one week and a quiet spying case the next.
 Q CrowdStrike tracked one ARTEX campaign against about 290 organisations. How many had confirmed activity after the break-in? | 290 | *9 | 120 | Being targeted isn't the same as being compromised. Check which number a headline uses.
+E Knocking on 290 doors isn't the same as getting into 290 houses. | A headline shouts the big number. The report shows how few places the attacker did anything inside.
 C How fast have these attacks moved? | Google describes one case that reached deep access in about four hours, and another in 15 minutes.
+E It can be over before your meeting ends. | An alert at 9:00 is read at 9:30. In the fastest case, the attacker had finished by 9:15.
 R They still go for credentials | Google saw familiar moves: Kerberoasting, DCSync, stolen cloud keys and new admin accounts. Your existing defences still count.
+E New driver, same old roads. | The agent asks for service tickets just as people did ten years ago, so the old detection still fires.
 Q Someone says "we saw ARTEX, so it must be China". What's wrong with that? | Nothing | *Anyone can download it | ARTEX is only used by criminals | An open-source tool tells you the method, not the attacker.
+E A hammer doesn't tell you who swung it. | Two break-ins used the same tool. One was after money and the other after secrets.
 
 S What it gets wrong · Google and Elastic, late 2026
 R Speed makes agents clumsy | Google saw agents overwrite each other's work and repeat commands that kept failing. One step took 240 logged events.
+E It runs so fast that it trips over its own feet. | The logs show the same failed command again and again, which no tired human would bother to do.
 C What does "trading stealth for velocity" mean? | The agents move fast and make a lot of noise. That's good for you, but only if someone or something reacts quickly.
+E It's a burglar who runs through the house with the lights on. | Hundreds of events pile up in minutes. An automatic rule reacts, while a weekly review would be too late.
 Q What stopped one agent's move to a domain controller? | A firewall rule | *Endpoint protection | The model refused | Google reported that ordinary endpoint protection blocked it. Basics work on AI attackers too.
+E An ordinary lock still stops a robot. | The agent tries to dump passwords on a server. Standard protection blocks it, and that path ends there.
 R Blocking one route isn't the end | An agent that hits a wall simply tries another way. Treat one blocked step as the start of an incident, not the finish.
+E Shut one window and it tries the next. | Its first login is blocked at 10:02. By 10:04 it's trying a different account on another server.
 Q Are these attacks fully autonomous? | Yes, from start to finish | *Not usually, people still steer them | No AI is really involved | Google saw operators supply credentials and instructions. It calls today's use early-stage.
+E Think power tool, not robot army. | A person hands over a stolen login and says where to go. The agent does the walking.
 
 S Spotting it · Google, Elastic and Sophos, late 2026
 C What's the strongest general sign of an AI agent at work? | Tempo. Bursts of varied actions seconds apart, quicker than a person could read the results and type.
+E Nobody types that fast. | Twelve different actions land in ten seconds, each depending on the answer to the last.
 R Look for one identity doing too much, too fast | Google saw 27 events in 23 seconds while an agent tested its AWS permissions. Few people work like that.
+E One pair of hands can't open 27 drawers in 23 seconds. | A build account usually makes three calls an hour. Tonight it makes dozens in a minute.
 Q Which web traffic pattern suggests an agent rather than a person? | One slow scan from one tool | *Several client tools from one address within a minute | A single failed sign-in | Elastic looks for three or more kinds of client and at least 20 requests a minute from one source.
+E It's one visitor changing coats at the door. | The same address shows up as a browser, a script and a scanner, all within a minute.
 C Why link short bursts over several hours? | Each burst can look minor. The agent works, thinks, then works again, so use a long lookback for each identity.
+E Footprints an hour apart can belong to the same person. | Five actions at 1 pm, six at 2 pm and four at 3 pm look dull until you line them up.
 C What outbound traffic from a server should worry you? | Connections to webhook, tunnelling or callback-testing services it has no reason to use. Attackers used webhook.site to collect results.
+E A fridge shouldn't be making phone calls. | A database server contacts a free tunnelling site. There's no good reason for that, so you look.
 C What cloud identity pattern did Google see? | A service principal used from a new network or hosting provider, a "who am I?" call, then listing and bulk reading.
+E A stranger with a staff badge asks "who am I?" and starts opening every cupboard. | An app identity that's always used from your build servers appears at a hosting company overseas.
 Q You write a rule for the user agent "artex-enrich/1.0". How long will it stay useful? | For years | *Until someone changes the default | It never works | Default names are a cheap early catch. Rely on behaviour for lasting detection.
+E You're catching people who forgot to take off the name tag. | The rule catches two lazy attackers. The third changed one line and walked past it.
 R Your own tools can look like agents | Build servers, scanners and admin scripts are fast and varied too. Baseline them before you turn on a tempo rule.
+E Your own robots run fast too. | A tempo rule goes live and flags the nightly backup script 40 times. A baseline first would have shown that.
 
 S Defending · Google, Elastic, Sophos and CrowdStrike, late 2026
 R Your response has to keep up | If an attack takes 15 minutes, a 30-minute approval queue has already lost. Decide in advance what gets contained automatically.
+E A fire engine that needs a form signed arrives too late. | The team agrees in advance that any admin account acting oddly is locked first and questioned after.
 C You block the attacker's IP address. What else must you do? | Revoke the identity's sessions and change its credentials, then check that the next request really fails.
+E Blocking the car doesn't take back the house key. | The attacker switches address in a minute. They're only out once the session and password are gone.
 Q You disable a user in Entra. How long might an access token keep working without continuous access evaluation? | 5 minutes | *60 to 90 minutes | 24 hours | That's plenty of time for an agent. Continuous access evaluation closes most of the gap.
+E You cancelled the card, but the shop hasn't heard yet. | An account is disabled at noon. The old token still reads mail until close to 1:30.
 C Does revoking AWS sessions stop a stolen long-term access key? | No. You need to disable or delete the key itself.
+E You ended the visit but left them the key. | The sessions stop. Minutes later the attacker starts a new one with the same access key.
 C Why do short-lived credentials help against agents? | Agents collect any secret they find. One that expires within the hour is worth far less than a key that never does.
+E Steal a day pass at 5 pm and it's nearly worthless. | An agent finds a token in a log file. It expired 20 minutes ago.
 R Restrict where servers can connect | Most servers need only a few outside addresses. Blocking the rest breaks tool downloads, callbacks and data theft at once.
+E If the doors only lead to three places, a thief can't slip away. | The agent tries to fetch its tools from a file site. The server isn't allowed to go there, so it's stuck.
 C How can deception help against AI agents? | Agents tend to try whatever they find. A decoy credential or server that nobody should touch gives you a clear alert.
+E Leave out a fake purse and see who picks it up. | A file holds a made-up admin password. The first time anyone uses it, you know someone's inside.
 Q Which sign-in control matters most against stolen passwords? | Longer passwords | SMS codes | *Phishing-resistant MFA | Passkeys and security keys can't be sprayed, guessed or passed on by a fake sign-in page.
+E You can't guess or borrow a key that never leaves someone's pocket. | An agent tries 10,000 leaked passwords. Every account wants a passkey, so none of them work.
 
 S Using your Microsoft tools · Rewire suggestion, not from a report
 C Which Defender feature best suits attacks at machine speed? | Automatic attack disruption. It contains devices and users during an attack, without waiting for an analyst.
+E It's a sprinkler, not a phone call to the fire station. | At 3:04 am an account starts encrypting files. By 3:05 it's locked, and nobody has woken up.
 C How could you hunt for agent tempo in Sentinel? | Count distinct actions per identity in short time bins, then flag identities far above their normal rate.
+E Count how many different things each person does in a minute. | A user normally does two kinds of action a minute. One does 15, and goes to the top of the list.
 Q You want a decoy account to raise an incident in Sentinel. What makes it easy? | A workbook | *A watchlist of decoys and a rule on any use | A longer retention period | Nobody should ever use a decoy, so the rule can be simple and nearly free of false alarms.
+E Make a list of fake names and ring a bell if any is used. | "svc-backup-old" isn't real. One sign-in attempt opens an incident.
 C What should you ask before using an AI pentest agent on your own network? | Who approved it, what's in scope, how you stop it, where the data goes, and who's watching the logs.
+E Before you let the dog off the lead, know the park and hold the whistle. | A tester names the ten systems in scope, the person with the stop button, and where results are kept.
 R Learn the pattern, not the product | ARTEX may be forgotten in a year. Fast, tireless attackers that change their plan won't be.
+E Learn how pickpockets work, not one pickpocket's face. | A new tool with a new name appears next year. Your rule for speed still spots it.

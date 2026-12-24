@@ -5,13 +5,17 @@
    "kind": "read",
    "title": "Defender is a family, not one product",
    "body": "Defender XDR joins up Endpoint, Office 365, Identity and Cloud Apps. Defender for Cloud protects servers, containers and other cloud workloads.",
-   "source": "The Defender family · Microsoft Learn"
+   "source": "The Defender family · Microsoft Learn",
+   "simpler": "It's a surname shared by several people with different jobs.",
+   "example": "\"We have Defender\" turns out to mean laptops only. The cloud servers had no cover at all."
   },
   {
    "kind": "recall",
    "title": "What does XDR add over separate security tools?",
    "body": "It links alerts from devices, email, identities and apps into one incident, so you see the attack instead of its pieces.",
-   "source": "The Defender family · Microsoft Learn"
+   "source": "The Defender family · Microsoft Learn",
+   "simpler": "Four witnesses tell one story, not four separate ones.",
+   "example": "A bad email, a strange process and an odd sign-in show up as one case, with the first click at the top."
   },
   {
    "kind": "quiz",
@@ -23,19 +27,25 @@
    ],
    "answer": "Defender for Cloud",
    "body": "The names are easy to mix up. Cloud Apps covers SaaS apps such as Salesforce or Dropbox.",
-   "source": "The Defender family · Microsoft Learn"
+   "source": "The Defender family · Microsoft Learn",
+   "simpler": "One guards the servers you run. The other watches the web apps you use.",
+   "example": "A team buys the Cloud Apps licence hoping to protect AWS servers, and has to go back for the other one."
   },
   {
    "kind": "read",
    "title": "One find protects everywhere",
    "body": "When Defender for Endpoint finds a malicious file on a laptop, Defender for Office 365 can remove the same file from mailboxes.",
-   "source": "The Defender family · Microsoft Learn"
+   "source": "The Defender family · Microsoft Learn",
+   "simpler": "One doctor finds the illness, and every clinic hears about it.",
+   "example": "A file caught on one laptop vanishes from 60 inboxes before most people open it."
   },
   {
    "kind": "recall",
    "title": "What is an attack story?",
    "body": "The timeline and map inside an incident, showing how the attack moved between users, devices and mail.",
-   "source": "Incidents and hunting · Microsoft Learn"
+   "source": "Incidents and hunting · Microsoft Learn",
+   "simpler": "It's the film of the attack, not a pile of photos.",
+   "example": "You see the email at 9:02, the script at 9:05 and the sign-in to a server at 9:20."
   },
   {
    "kind": "quiz",
@@ -47,25 +57,33 @@
    ],
    "answer": "30 days",
    "body": "Send data to Sentinel if you need longer.",
-   "source": "Incidents and hunting · Microsoft Learn"
+   "source": "Incidents and hunting · Microsoft Learn",
+   "simpler": "The tape only holds a month.",
+   "example": "An attacker got in six weeks ago. Without Sentinel, the first two weeks can't be searched."
   },
   {
    "kind": "recall",
    "title": "How do you turn a good hunting query into a detection?",
    "body": "Save it as a custom detection rule. It then runs on a schedule, raises alerts, and can take action.",
-   "source": "Incidents and hunting · Microsoft Learn"
+   "source": "Incidents and hunting · Microsoft Learn",
+   "simpler": "You found it once, so now let it find itself.",
+   "example": "A query for odd mail forwarding runs every hour and raises an alert the next time."
   },
   {
    "kind": "recall",
    "title": "What does the Action center show?",
    "body": "Every response action, pending, done, automatic or manual. You can approve or undo many of them there.",
-   "source": "Incidents and hunting · Microsoft Learn"
+   "source": "Incidents and hunting · Microsoft Learn",
+   "simpler": "It's a list of everything done, with an undo button beside many items.",
+   "example": "A script from the finance team was quarantined by mistake. One click brings it back."
   },
   {
    "kind": "recall",
    "title": "What is automatic attack disruption?",
    "body": "Defender spots an active attack with high confidence, then contains the devices or disables the users involved, in the middle of the attack.",
-   "source": "Attack disruption · Microsoft Learn"
+   "source": "Attack disruption · Microsoft Learn",
+   "simpler": "It pulls the fire door shut while the fire is still small.",
+   "example": "At 2 am ransomware starts on one PC. The account is disabled before the file server is touched."
   },
   {
    "kind": "quiz",
@@ -77,31 +95,41 @@
    ],
    "answer": "Ransomware and business email compromise",
    "body": "It also covers adversary-in-the-middle phishing, where session cookies get stolen.",
-   "source": "Attack disruption · Microsoft Learn"
+   "source": "Attack disruption · Microsoft Learn",
+   "simpler": "It's for attacks where every minute costs you.",
+   "example": "Someone takes over a mailbox to change an invoice. The account is disabled before the payment goes out."
   },
   {
    "kind": "read",
    "title": "Don't rush to release a contained device",
    "body": "Disruption can be undone with a click, but work out how the attacker got in first. Otherwise you let them straight back in.",
-   "source": "Attack disruption · Microsoft Learn"
+   "source": "Attack disruption · Microsoft Learn",
+   "simpler": "Don't unlock the door until you know how they got the key.",
+   "example": "A device is released on Monday. The stolen password was never changed, so they're back on Tuesday."
   },
   {
    "kind": "recall",
    "title": "What does \"contain user\" do?",
    "body": "It stops a compromised account from moving to other devices, by having onboarded devices refuse it.",
-   "source": "Attack disruption · Microsoft Learn"
+   "source": "Attack disruption · Microsoft Learn",
+   "simpler": "The other houses stop answering when that person knocks.",
+   "example": "A stolen account tries 20 PCs. Each one refuses, even though the password is right."
   },
   {
    "kind": "recall",
    "title": "What's the main difference between Plan 1 and Plan 2?",
    "body": "Plan 1 is prevention: antivirus and attack surface reduction. Plan 2 adds EDR, automated investigation, hunting and vulnerability management.",
-   "source": "Defender for Endpoint · Microsoft Learn"
+   "source": "Defender for Endpoint · Microsoft Learn",
+   "simpler": "One is a lock. The other adds cameras and a detective.",
+   "example": "With Plan 1 you know malware was blocked. With Plan 2 you can see what happened just before it."
   },
   {
    "kind": "recall",
    "title": "What does EDR do that antivirus doesn't?",
    "body": "It records behaviour and spots an attack in progress, even when no file is known to be bad.",
-   "source": "Defender for Endpoint · Microsoft Learn"
+   "source": "Defender for Endpoint · Microsoft Learn",
+   "simpler": "It watches what things do, not only what they're called.",
+   "example": "Word starts PowerShell, which downloads a file. Nothing is on a bad list, but the behaviour raises an alert."
   },
   {
    "kind": "quiz",
@@ -113,19 +141,25 @@
    ],
    "answer": "Its connection to Defender",
    "body": "You can keep investigating it. Outlook and Teams can be left on if you choose.",
-   "source": "Defender for Endpoint · Microsoft Learn"
+   "source": "Defender for Endpoint · Microsoft Learn",
+   "simpler": "The patient is in quarantine, but the doctor can still phone.",
+   "example": "A laptop can't reach the internet or the file shares, yet you still collect evidence from it."
   },
   {
    "kind": "recall",
    "title": "What's the difference between isolating and containing a device?",
    "body": "Isolate acts on the managed device itself. Contain tells your other devices to refuse traffic from one you may not manage.",
-   "source": "Defender for Endpoint · Microsoft Learn"
+   "source": "Defender for Endpoint · Microsoft Learn",
+   "simpler": "One locks somebody in their room. The other tells everyone not to open the door to them.",
+   "example": "An old printer with no agent is misbehaving, so the managed devices are told to ignore it."
   },
   {
    "kind": "recall",
    "title": "What is live response?",
    "body": "A remote shell on a device, for collecting files, running scripts and fixing things during an investigation.",
-   "source": "Defender for Endpoint · Microsoft Learn"
+   "source": "Defender for Endpoint · Microsoft Learn",
+   "simpler": "It's like sitting at the machine without walking to it.",
+   "example": "A laptop in another city has an odd file. You copy it off and delete the original in minutes."
   },
   {
    "kind": "quiz",
@@ -137,31 +171,41 @@
    ],
    "answer": "Tamper protection",
    "body": "It locks the key security settings on the device.",
-   "source": "Defender for Endpoint · Microsoft Learn"
+   "source": "Defender for Endpoint · Microsoft Learn",
+   "simpler": "It's a cover over the off switch.",
+   "example": "A user with admin rights tries to turn off scanning to install a game. The setting won't change."
   },
   {
    "kind": "recall",
    "title": "When is EDR in block mode useful?",
    "body": "When another antivirus is the main one. Defender can still block threats it finds after a breach.",
-   "source": "Defender for Endpoint · Microsoft Learn"
+   "source": "Defender for Endpoint · Microsoft Learn",
+   "simpler": "It's a second guard who steps in when the first one misses something.",
+   "example": "Another antivirus lets a tool through. Defender sees it stealing passwords and blocks it."
   },
   {
    "kind": "recall",
    "title": "What are the three verdicts in an automated investigation?",
    "body": "Malicious, suspicious, or no threats found.",
-   "source": "Defender for Endpoint · Microsoft Learn"
+   "source": "Defender for Endpoint · Microsoft Learn",
+   "simpler": "Guilty, not sure, or nothing here.",
+   "example": "Out of 14 files looked at, one is malicious and removed, two wait for approval, and the rest are fine."
   },
   {
    "kind": "read",
    "title": "Attack surface reduction blocks the tricks, not the malware",
    "body": "Rules stop behaviour that attackers rely on, such as Office starting other programs, or theft of passwords from LSASS.",
-   "source": "Attack surface reduction · Microsoft Learn"
+   "source": "Attack surface reduction · Microsoft Learn",
+   "simpler": "It bans the crowbar, not each burglar.",
+   "example": "A brand-new virus arrives in a Word file. It can't start another program, so it goes nowhere."
   },
   {
    "kind": "recall",
    "title": "How do you roll out attack surface reduction rules safely?",
    "body": "Start in audit mode, review what would be blocked, add exclusions, then warn or block in rings.",
-   "source": "Attack surface reduction · Microsoft Learn"
+   "source": "Attack surface reduction · Microsoft Learn",
+   "simpler": "Watch first, then warn, then block.",
+   "example": "Audit mode shows that the payroll macro would break. It gets an exclusion before blocking starts."
   },
   {
    "kind": "quiz",
@@ -173,25 +217,33 @@
    ],
    "answer": "Defender Antivirus in active mode",
    "body": "With another antivirus in charge and Defender passive, the rules don't work.",
-   "source": "Attack surface reduction · Microsoft Learn"
+   "source": "Attack surface reduction · Microsoft Learn",
+   "simpler": "The rules only work if the right guard is on duty.",
+   "example": "A company's rules do nothing for a year, because another antivirus was in charge the whole time."
   },
   {
    "kind": "recall",
    "title": "What does network protection do?",
    "body": "It blocks connections to dangerous or banned sites from any process on the device, not just the browser.",
-   "source": "Attack surface reduction · Microsoft Learn"
+   "source": "Attack surface reduction · Microsoft Learn",
+   "simpler": "It checks every phone call out of the house, whoever dials.",
+   "example": "A script, not a browser, tries to reach a known bad site. The connection is refused."
   },
   {
    "kind": "recall",
    "title": "When does Safe Links check a link?",
    "body": "When the user clicks it, as well as on delivery. A link can turn bad after the email arrives.",
-   "source": "Defender for Office 365 · Microsoft Learn"
+   "source": "Defender for Office 365 · Microsoft Learn",
+   "simpler": "It checks the bridge as you step on, not only when it was built.",
+   "example": "A link is clean at 8 am and turned into a fake login page at noon. The 1 pm click is blocked."
   },
   {
    "kind": "recall",
    "title": "What does Safe Attachments do?",
    "body": "It opens the attachment in a sandbox and watches what it does before letting it through.",
-   "source": "Defender for Office 365 · Microsoft Learn"
+   "source": "Defender for Office 365 · Microsoft Learn",
+   "simpler": "Someone opens the parcel in a safe room first.",
+   "example": "An invoice opens in the sandbox and tries to download a program. The user never receives it."
   },
   {
    "kind": "quiz",
@@ -203,13 +255,17 @@
    ],
    "answer": "Dynamic Delivery",
    "body": "The message arrives straight away, and the attachment follows once it's been checked.",
-   "source": "Defender for Office 365 · Microsoft Learn"
+   "source": "Defender for Office 365 · Microsoft Learn",
+   "simpler": "You get the letter now and the parcel once it's checked.",
+   "example": "A recruiter reads the email straight away. The CV opens two minutes later."
   },
   {
    "kind": "recall",
    "title": "What is zero-hour auto purge?",
    "body": "It pulls messages out of mailboxes after delivery, once they're found to be bad, whether they were read or not.",
-   "source": "Defender for Office 365 · Microsoft Learn"
+   "source": "Defender for Office 365 · Microsoft Learn",
+   "simpler": "It's a recall on something already delivered.",
+   "example": "An email seemed fine at 9. At 10 it's known to be phishing, and it disappears from every inbox."
   },
   {
    "kind": "quiz",
@@ -221,13 +277,17 @@
    ],
    "answer": "No",
    "body": "You need a preset security policy or a custom one that names the people and domains to protect.",
-   "source": "Defender for Office 365 · Microsoft Learn"
+   "source": "Defender for Office 365 · Microsoft Learn",
+   "simpler": "The guard isn't watching for impostors until you say who matters.",
+   "example": "\"The CEO\" emails payroll from a lookalike address. It gets through because nobody added the CEO's name."
   },
   {
    "kind": "read",
    "title": "Use the preset policies",
    "body": "Standard and Strict stay up to date with Microsoft's advice. Custom policies tend to go stale without anyone noticing.",
-   "source": "Defender for Office 365 · Microsoft Learn"
+   "source": "Defender for Office 365 · Microsoft Learn",
+   "simpler": "Let the experts keep the settings fresh.",
+   "example": "A custom policy from four years ago still allows a file type that attackers now use."
   },
   {
    "kind": "quiz",
@@ -239,13 +299,17 @@
    ],
    "answer": "No",
    "body": "Only an admin can release messages quarantined as malware.",
-   "source": "Defender for Office 365 · Microsoft Learn"
+   "source": "Defender for Office 365 · Microsoft Learn",
+   "simpler": "Nobody gets to open the poison cupboard themselves.",
+   "example": "A user is sure an invoice is safe. The admin looks and finds that it isn't."
   },
   {
    "kind": "recall",
    "title": "What does Defender for Identity protect?",
    "body": "On-premises Active Directory. It watches domain controllers for recon, stolen credentials and lateral movement.",
-   "source": "Defender for Identity · Microsoft Learn"
+   "source": "Defender for Identity · Microsoft Learn",
+   "simpler": "It watches the building where all the keys are kept.",
+   "example": "A PC in reception suddenly asks for a list of every admin. That's not normal, so an alert is raised."
   },
   {
    "kind": "quiz",
@@ -257,43 +321,57 @@
    ],
    "answer": "On all domain controllers, plus AD FS, AD CS and Entra Connect",
    "body": "One domain controller without a sensor is a blind spot.",
-   "source": "Defender for Identity · Microsoft Learn"
+   "source": "Defender for Identity · Microsoft Learn",
+   "simpler": "Put a camera on every door to the key room.",
+   "example": "A forgotten domain controller at a branch has no sensor. That's the one the attacker uses."
   },
   {
    "kind": "recall",
    "title": "Why does an AD FS server need the same protection as a domain controller?",
    "body": "An attacker who controls it can forge sign-in tokens, get around MFA and become anyone.",
-   "source": "Defender for Identity · Microsoft Learn"
+   "source": "Defender for Identity · Microsoft Learn",
+   "simpler": "Whoever owns the stamp can make any passport.",
+   "example": "An attacker takes the signing certificate and signs in to cloud mail as the finance director."
   },
   {
    "kind": "recall",
    "title": "What is a DCSync attack?",
    "body": "An attacker pretends to be a domain controller and asks for password hashes through normal replication.",
-   "source": "Defender for Identity · Microsoft Learn"
+   "source": "Defender for Identity · Microsoft Learn",
+   "simpler": "It's a stranger in uniform asking for a copy of all the keys.",
+   "example": "A workstation asks to \"sync\" passwords. Only domain controllers should ever do that."
   },
   {
    "kind": "recall",
    "title": "What is a Golden Ticket?",
    "body": "A forged Kerberos ticket made with the KRBTGT account's hash. It gives long-lasting access to the whole domain.",
-   "source": "Defender for Identity · Microsoft Learn"
+   "source": "Defender for Identity · Microsoft Learn",
+   "simpler": "It's a forged master pass that never seems to expire.",
+   "example": "Every password is reset, but the attacker still walks in. Only changing KRBTGT twice stops it."
   },
   {
    "kind": "recall",
    "title": "What is a lateral movement path?",
    "body": "A route from an ordinary account to a sensitive one, through machines where credentials are left behind.",
-   "source": "Defender for Identity · Microsoft Learn"
+   "source": "Defender for Identity · Microsoft Learn",
+   "simpler": "A chain of borrowed keys, each opening the next door.",
+   "example": "An admin signed in to a help desk PC. Take over that PC and you get the admin's access."
   },
   {
    "kind": "recall",
    "title": "What does Defender for Cloud Apps do?",
    "body": "It finds the SaaS apps people use, scores their risk, controls sessions, and checks app settings and permissions.",
-   "source": "Defender for Cloud Apps · Microsoft Learn"
+   "source": "Defender for Cloud Apps · Microsoft Learn",
+   "simpler": "It shows which web apps people really use, and what they do there.",
+   "example": "It finds a team keeping customer lists in a free file-sharing site that nobody approved."
   },
   {
    "kind": "read",
    "title": "You have more shadow IT than you think",
    "body": "IT teams tend to guess 30 or 40 cloud apps. Microsoft says the average organisation uses more than 1,000.",
-   "source": "Defender for Cloud Apps · Microsoft Learn"
+   "source": "Defender for Cloud Apps · Microsoft Learn",
+   "simpler": "You can't guard rooms you don't know exist.",
+   "example": "A company expects 40 apps. The first report lists several hundred, including three PDF converters."
   },
   {
    "kind": "quiz",
@@ -305,25 +383,33 @@
    ],
    "answer": "Defender for Endpoint's network protection",
    "body": "It can take a few hours to reach every device.",
-   "source": "Defender for Cloud Apps · Microsoft Learn"
+   "source": "Defender for Cloud Apps · Microsoft Learn",
+   "simpler": "The label is the decision. The laptop does the stopping.",
+   "example": "You tag a chatbot on Monday morning. By the afternoon, laptops show a block page."
   },
   {
    "kind": "recall",
    "title": "What is Conditional Access App Control?",
    "body": "A proxy for live sessions. For example, someone on a personal laptop can read files but not download them.",
-   "source": "Defender for Cloud Apps · Microsoft Learn"
+   "source": "Defender for Cloud Apps · Microsoft Learn",
+   "simpler": "You can look at the book in the library but not take it home.",
+   "example": "A contractor on their own laptop views a report. The download button gives a message instead."
   },
   {
    "kind": "read",
    "title": "An OAuth app can be a back door",
    "body": "A user clicks \"Accept\" and an app gets lasting access to their mail, even after a password reset. App governance finds these.",
-   "source": "Defender for Cloud Apps · Microsoft Learn"
+   "source": "Defender for Cloud Apps · Microsoft Learn",
+   "simpler": "You changed the locks, but you'd already given someone a key.",
+   "example": "A \"calendar helper\" still reads mail a month after the password reset. Removing the app's consent ends it."
   },
   {
    "kind": "recall",
    "title": "What are the two halves of Defender for Cloud?",
    "body": "Posture management, which finds weaknesses, and workload protection, which detects attacks.",
-   "source": "Defender for Cloud · Microsoft Learn"
+   "source": "Defender for Cloud · Microsoft Learn",
+   "simpler": "One checks the locks. The other listens for breaking glass.",
+   "example": "Monday: a storage account is open to the public. Tuesday: someone is downloading from it at speed."
   },
   {
    "kind": "quiz",
@@ -335,25 +421,33 @@
    ],
    "answer": "Recommendations and secure score",
    "body": "Attack paths and agentless scanning need the paid Defender CSPM plan.",
-   "source": "Defender for Cloud · Microsoft Learn"
+   "source": "Defender for Cloud · Microsoft Learn",
+   "simpler": "The checklist is free. The map of break-in routes costs extra.",
+   "example": "A small firm starts with the free score and fixes the ten worst items before paying for anything."
   },
   {
    "kind": "recall",
    "title": "What does attack path analysis show?",
    "body": "How an attacker could chain weaknesses from the internet to something valuable, so you fix what's really reachable.",
-   "source": "Defender for Cloud · Microsoft Learn"
+   "source": "Defender for Cloud · Microsoft Learn",
+   "simpler": "It draws the burglar's route, door by door.",
+   "example": "Public server, weak permission, customer database. Close the public port and the route is gone."
   },
   {
    "kind": "recall",
    "title": "What is agentless scanning?",
    "body": "It checks a snapshot of a machine's disk for vulnerabilities, malware and secrets, with nothing installed on it.",
-   "source": "Defender for Cloud · Microsoft Learn"
+   "source": "Defender for Cloud · Microsoft Learn",
+   "simpler": "It checks a copy, so the original never notices.",
+   "example": "A scan finds a password in a text file on a server where nobody could install an agent."
   },
   {
    "kind": "recall",
    "title": "Which Defender for Cloud plan protects AI apps while they run?",
    "body": "Defender for AI Services. It alerts on jailbreaks, leaked credentials and odd access.",
-   "source": "Defender for Cloud · Microsoft Learn"
+   "source": "Defender for Cloud · Microsoft Learn",
+   "simpler": "It's a guard that listens to the chatbot's conversations for trouble.",
+   "example": "A user keeps trying to make the bot drop its rules. The team gets an alert with the details."
   },
   {
    "kind": "quiz",
@@ -365,25 +459,33 @@
    ],
    "answer": "Yes, lower is better",
    "body": "Exposure score measures risk. Secure Score goes the other way: higher is better.",
-   "source": "Exposure and vulnerabilities · Microsoft Learn"
+   "source": "Exposure and vulnerabilities · Microsoft Learn",
+   "simpler": "Think of golf for one and rugby for the other.",
+   "example": "A manager worries that the score \"dropped\". It fell from 65 to 25, which was the whole aim."
   },
   {
    "kind": "recall",
    "title": "What is a choke point in Exposure Management?",
    "body": "A place where many attack paths cross. Fix it and you break them all at once.",
-   "source": "Exposure and vulnerabilities · Microsoft Learn"
+   "source": "Exposure and vulnerabilities · Microsoft Learn",
+   "simpler": "Block the one bridge that every road uses.",
+   "example": "40 routes pass through a single service account. Cut its rights and all 40 disappear."
   },
   {
    "kind": "read",
    "title": "Not every critical CVE is urgent",
    "body": "Look at whether it's being exploited, whether the device faces the internet, and how much that device matters.",
-   "source": "Exposure and vulnerabilities · Microsoft Learn"
+   "source": "Exposure and vulnerabilities · Microsoft Learn",
+   "simpler": "A broken window on the top floor can wait. One by the street can't.",
+   "example": "A critical flaw on an offline test PC is left until later. A medium one on the web server is fixed today."
   },
   {
    "kind": "recall",
    "title": "What does EPSS tell you?",
    "body": "How likely a vulnerability is to be exploited soon. CVSS tells you how bad it would be.",
-   "source": "Exposure and vulnerabilities · Microsoft Learn"
+   "source": "Exposure and vulnerabilities · Microsoft Learn",
+   "simpler": "One says how likely the storm is. The other says how hard it would hit.",
+   "example": "A 9.8 flaw with almost no chance of use waits. A 7.5 under heavy attack goes first."
   }
  ]
 }

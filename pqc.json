@@ -5,13 +5,17 @@
    "kind": "recall",
    "title": "What is post-quantum cryptography?",
    "body": "New algorithms that run on ordinary computers but should resist attack by a large quantum computer. You don't need quantum hardware to use them.",
-   "source": "The threat · NIST and general cryptography"
+   "source": "The threat · NIST and general cryptography",
+   "simpler": "New locks for ordinary doors, built to hold against a future tool.",
+   "example": "Your browser may already use it when you visit a big site, on the same laptop you've always had."
   },
   {
    "kind": "read",
    "title": "Harvest now, decrypt later",
    "body": "An attacker can record encrypted traffic today and open it once quantum computers are good enough. Secrets that must last for years are already at risk.",
-   "source": "The threat · NIST and general cryptography"
+   "source": "The threat · NIST and general cryptography",
+   "simpler": "Someone steals your locked safe today and waits for a better drill.",
+   "example": "Health records sent today could still embarrass someone in 20 years, so they need the new lock now."
   },
   {
    "kind": "quiz",
@@ -23,13 +27,17 @@
    ],
    "answer": "RSA and elliptic curve",
    "body": "Shor's algorithm solves the maths behind RSA, Diffie-Hellman and elliptic curves.",
-   "source": "The threat · NIST and general cryptography"
+   "source": "The threat · NIST and general cryptography",
+   "simpler": "Some locks fail completely. Others only need to be a bit thicker.",
+   "example": "The handshake that starts a secure visit breaks. The AES that protects the data after it holds up."
   },
   {
    "kind": "recall",
    "title": "What does Shor's algorithm do?",
    "body": "It factors large numbers and solves discrete logarithms quickly on a quantum computer. That breaks today's public-key cryptography.",
-   "source": "The threat · NIST and general cryptography"
+   "source": "The threat · NIST and general cryptography",
+   "simpler": "It finds the hidden pattern that the lock depends on.",
+   "example": "A key that would take longer than the age of the universe to crack might take hours or days."
   },
   {
    "kind": "quiz",
@@ -41,13 +49,17 @@
    ],
    "answer": "AES-256 still has a good safety margin",
    "body": "Grover only speeds up guessing. Larger keys make up for it.",
-   "source": "The threat · NIST and general cryptography"
+   "source": "The threat · NIST and general cryptography",
+   "simpler": "It halves the effort, so use a longer key.",
+   "example": "Trying AES-256 keys would still take more steps than anyone could ever run."
   },
   {
    "kind": "recall",
    "title": "What is a CRQC?",
    "body": "A cryptographically relevant quantum computer: one powerful enough to break real keys. None is publicly known to exist, and nobody can say when one will.",
-   "source": "The threat · NIST and general cryptography"
+   "source": "The threat · NIST and general cryptography",
+   "simpler": "It means a quantum computer that's truly strong enough to matter.",
+   "example": "Today's machines make headlines, but none can open the keys that protect your bank."
   },
   {
    "kind": "quiz",
@@ -59,19 +71,25 @@
    ],
    "answer": "Key exchange",
    "body": "Recorded traffic can be opened later. A signature can only be forged once the quantum computer exists.",
-   "source": "The threat · NIST and general cryptography"
+   "source": "The threat · NIST and general cryptography",
+   "simpler": "A sealed letter can be stolen now and opened later. A forged signature has to be made in time.",
+   "example": "A spy records VPN traffic this year. They can't forge last year's software signature in the same way."
   },
   {
    "kind": "recall",
    "title": "What is Mosca's rule of thumb?",
    "body": "Add the years your data must stay secret to the years migration will take. If that's longer than the time until quantum computers arrive, you're already late.",
-   "source": "The threat · NIST and general cryptography"
+   "source": "The threat · NIST and general cryptography",
+   "simpler": "If the job takes longer than the time you have, you've already started late.",
+   "example": "Secrets last 10 years and the move takes 5. That's 15, so a computer in 12 years is a problem."
   },
   {
    "kind": "recall",
    "title": "What are the three main NIST post-quantum standards?",
    "body": "FIPS 203 (ML-KEM), FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA). All three came out in August 2024.",
-   "source": "The new standards · NIST"
+   "source": "The new standards · NIST",
+   "simpler": "One for sharing keys and two for signing.",
+   "example": "A plan reads \"ML-KEM for the VPN, ML-DSA for our software\", and everyone knows which standard is which."
   },
   {
    "kind": "quiz",
@@ -83,7 +101,9 @@
    ],
    "answer": "Agreeing on a shared key",
    "body": "It replaces the job done by Diffie-Hellman or elliptic curve key exchange.",
-   "source": "The new standards · NIST"
+   "source": "The new standards · NIST",
+   "simpler": "It's how two strangers agree on a secret in a crowded room.",
+   "example": "Your browser and a website use it in the first moments, then switch to AES."
   },
   {
    "kind": "quiz",
@@ -95,37 +115,49 @@
    ],
    "answer": "ML-DSA",
    "body": "SLH-DSA is the more cautious alternative, with bigger and slower signatures.",
-   "source": "The new standards · NIST"
+   "source": "The new standards · NIST",
+   "simpler": "It's the everyday pen for signing.",
+   "example": "A software company signs its updates with it, so your device can tell a real one from a fake."
   },
   {
    "kind": "recall",
    "title": "Why have SLH-DSA when there's already ML-DSA?",
    "body": "It rests on hash functions instead of lattices. If someone finds a weakness in lattice maths, you still have a signature that works.",
-   "source": "The new standards · NIST"
+   "source": "The new standards · NIST",
+   "simpler": "It's a spare key made in a different factory.",
+   "example": "Someone finds a flaw in lattice maths. Firmware signed the other way is still trusted."
   },
   {
    "kind": "recall",
    "title": "What are HQC and Falcon?",
    "body": "Two more algorithms NIST has picked and is still standardising. HQC is for key exchange and Falcon is for signatures.",
-   "source": "The new standards · NIST"
+   "source": "The new standards · NIST",
+   "simpler": "Two more tools are on their way.",
+   "example": "A team reads about HQC. It notes it as a possible backup and carries on with ML-KEM today."
   },
   {
    "kind": "recall",
    "title": "What do the names Kyber and Dilithium refer to?",
    "body": "The earlier names of ML-KEM and ML-DSA. You'll still see them in older products and documents.",
-   "source": "The new standards · NIST"
+   "source": "The new standards · NIST",
+   "simpler": "Same people, new surnames.",
+   "example": "An old datasheet says \"supports Kyber\". You ask whether that means the final standard or a draft."
   },
   {
    "kind": "recall",
    "title": "What is a KEM?",
    "body": "A key encapsulation mechanism. One side uses the other's public key to wrap a fresh shared secret, and only the private key can unwrap it.",
-   "source": "The new standards · NIST"
+   "source": "The new standards · NIST",
+   "simpler": "It's a box anyone can snap shut, but only you can open.",
+   "example": "Your browser puts a fresh secret in the site's box. Only the site can get it out."
   },
   {
    "kind": "read",
    "title": "The deadlines are now official",
    "body": "NIST published the final IR 8547 in October 2026. Quantum-vulnerable algorithms leave its standards by 2035, and high-risk systems must move much earlier.",
-   "source": "Deadlines · NIST IR 8547, Oct 2026"
+   "source": "Deadlines · NIST IR 8547, Oct 2026",
+   "simpler": "The old locks now have an end date.",
+   "example": "A bank adds \"RSA gone\" to its plans, with payment systems years ahead of the final date."
   },
   {
    "kind": "quiz",
@@ -137,13 +169,17 @@
    ],
    "answer": "2035",
    "body": "They become deprecated first, so waiting until 2035 is not the plan.",
-   "source": "Deadlines · NIST IR 8547, Oct 2026"
+   "source": "Deadlines · NIST IR 8547, Oct 2026",
+   "simpler": "Shops will stop accepting the old notes, and get fussy well before then.",
+   "example": "A team planning to finish in 2035 finds its customers want proof years sooner."
   },
   {
    "kind": "recall",
    "title": "Do NIST's dates apply in New Zealand?",
    "body": "Not directly. But your vendors build to them, so they'll shape what you can buy. Check the NZISM for local government rules.",
-   "source": "Deadlines · NIST IR 8547, Oct 2026"
+   "source": "Deadlines · NIST IR 8547, Oct 2026",
+   "simpler": "Their rules aren't ours, but we buy from the same shops.",
+   "example": "A council here buys a firewall. Its new version drops old algorithms because of the US dates."
   },
   {
    "kind": "quiz",
@@ -155,19 +191,25 @@
    ],
    "answer": "No, NIST says to begin now",
    "body": "NIST expects the first three standards to cover most uses.",
-   "source": "Deadlines · NIST IR 8547, Oct 2026"
+   "source": "Deadlines · NIST IR 8547, Oct 2026",
+   "simpler": "Don't wait for the perfect raincoat while you're getting wet.",
+   "example": "One team starts its list of systems now. Another waits for HQC and is a year behind."
   },
   {
    "kind": "recall",
    "title": "What is hybrid key exchange?",
    "body": "It combines a classical method with a post-quantum one. An attacker has to break both, so you're covered if either has a flaw.",
-   "source": "Hybrid key exchange · IETF and Zscaler, 2026"
+   "source": "Hybrid key exchange · IETF and Zscaler, 2026",
+   "simpler": "Two different locks on one door.",
+   "example": "If someone breaks the new maths next year, the older lock still protects the session, and the other way round."
   },
   {
    "kind": "recall",
    "title": "What is X25519MLKEM768?",
    "body": "The common hybrid for TLS 1.3. It joins the X25519 curve with ML-KEM-768, and modern browsers use it by default.",
-   "source": "Hybrid key exchange · IETF and Zscaler, 2026"
+   "source": "Hybrid key exchange · IETF and Zscaler, 2026",
+   "simpler": "It's the double lock your browser probably already uses.",
+   "example": "Open your browser's security details on a big site and you may see the name there."
   },
   {
    "kind": "quiz",
@@ -179,7 +221,9 @@
    ],
    "answer": "1,216 bytes",
    "body": "It's 38 times bigger, which is why the first TLS message often no longer fits in one packet.",
-   "source": "Hybrid key exchange · IETF and Zscaler, 2026"
+   "source": "Hybrid key exchange · IETF and Zscaler, 2026",
+   "simpler": "It used to be a postcard. Now it's a parcel.",
+   "example": "One old firewall expects the hello to fit in one packet, and hangs when it comes in two."
   },
   {
    "kind": "quiz",
@@ -191,37 +235,49 @@
    ],
    "answer": "1.3",
    "body": "Moving off older TLS versions is the first real step to being quantum-ready.",
-   "source": "Hybrid key exchange · IETF and Zscaler, 2026"
+   "source": "Hybrid key exchange · IETF and Zscaler, 2026",
+   "simpler": "You can't fit the new lock to an old door.",
+   "example": "A server stuck on 1.2 has to be upgraded before anyone can talk about quantum."
   },
   {
    "kind": "read",
    "title": "A bigger handshake finds your weakest box",
    "body": "Old firewalls, load balancers and proxies may drop a split first message. Test the network path, not just the two ends.",
-   "source": "Hybrid key exchange · IETF and Zscaler, 2026"
+   "source": "Hybrid key exchange · IETF and Zscaler, 2026",
+   "simpler": "The bridge is fine for cars, but nobody has tried a truck.",
+   "example": "Some users can't open one site. An old proxy in the middle is dropping the bigger message."
   },
   {
    "kind": "recall",
    "title": "What still isn't post-quantum in most TLS sessions today?",
    "body": "The certificates. Key exchange has moved first, while signatures in public certificates are still mostly RSA or elliptic curve.",
-   "source": "Hybrid key exchange · IETF and Zscaler, 2026"
+   "source": "Hybrid key exchange · IETF and Zscaler, 2026",
+   "simpler": "The conversation is safe for later, but the ID card is still the old kind.",
+   "example": "A site shows the new key exchange, yet its certificate still says RSA or ECDSA."
   },
   {
    "kind": "recall",
    "title": "What's the first step in a post-quantum migration?",
    "body": "A cryptography inventory: where you use public-key algorithms, in what product, protecting what, and for how long.",
-   "source": "Planning a migration · General practice"
+   "source": "Planning a migration · General practice",
+   "simpler": "Count the locks before you order new ones.",
+   "example": "A team expects 30 uses and finds 200, including a badge printer and an old backup tool."
   },
   {
    "kind": "recall",
    "title": "What is a CBOM?",
    "body": "A cryptography bill of materials. It lists the algorithms, keys, certificates and libraries in a system, much like an SBOM lists software.",
-   "source": "Planning a migration · General practice"
+   "source": "Planning a migration · General practice",
+   "simpler": "It's an ingredients list, but for locks.",
+   "example": "A flaw is found in one library. The list shows in minutes which six systems use it."
   },
   {
    "kind": "recall",
    "title": "What is crypto-agility?",
    "body": "Being able to swap an algorithm through settings or an update, without rebuilding the system.",
-   "source": "Planning a migration · General practice"
+   "source": "Planning a migration · General practice",
+   "simpler": "It's a lamp with a changeable bulb.",
+   "example": "One team changes a setting and is done. Another has the algorithm written into its code and needs a year."
   },
   {
    "kind": "quiz",
@@ -233,25 +289,33 @@
    ],
    "answer": "A VPN carrying health records",
    "body": "Long-lived secrets crossing networks you don't control are the most exposed to harvesting.",
-   "source": "Planning a migration · General practice"
+   "source": "Planning a migration · General practice",
+   "simpler": "Move the things that stay secret longest and travel furthest.",
+   "example": "Medical data crosses the internet every day and matters for life. The brochure site can wait."
   },
   {
    "kind": "recall",
    "title": "Name four places people forget they use public-key cryptography.",
    "body": "Any four of VPNs, SSH, code signing, device firmware, smart cards, email encryption, backups and links between services.",
-   "source": "Planning a migration · General practice"
+   "source": "Planning a migration · General practice",
+   "simpler": "The locks you never see are the ones you forget.",
+   "example": "Websites are done, and then someone asks how the office door cards are signed."
   },
   {
    "kind": "read",
    "title": "Long-lived devices are the hard part",
    "body": "A controller installed today may still be running in 2040. Ask how its firmware signatures will be updated before you buy it.",
-   "source": "Planning a migration · General practice"
+   "source": "Planning a migration · General practice",
+   "simpler": "Think about the thing that'll still be bolted to the wall in 2040.",
+   "example": "A water pump controller can only trust one old signature type. Replacing it means a site visit."
   },
   {
    "kind": "recall",
    "title": "What should you ask a vendor about post-quantum support?",
    "body": "Which standards, in which version, when it's on by default, and whether the module has been validated.",
-   "source": "Planning a migration · General practice"
+   "source": "Planning a migration · General practice",
+   "simpler": "\"Which one, since when, is it on, and who checked?\"",
+   "example": "A vendor says \"quantum-ready\". The four questions show that it's a beta that is off by default."
   },
   {
    "kind": "quiz",
@@ -263,13 +327,17 @@
    ],
    "answer": "Ask for ML-KEM and ML-DSA instead",
    "body": "Trust public standards that have been attacked for years, not claims you can't check.",
-   "source": "Planning a migration · General practice"
+   "source": "Planning a migration · General practice",
+   "simpler": "Don't trust a lock that nobody else has been allowed to pick.",
+   "example": "A salesperson won't explain the method \"for security reasons\". That's your answer."
   },
   {
    "kind": "recall",
    "title": "How is quantum key distribution different from post-quantum cryptography?",
    "body": "QKD uses special hardware and physics to share keys. Post-quantum cryptography is software, which is why it's what most organisations will use.",
-   "source": "Planning a migration · General practice"
+   "source": "Planning a migration · General practice",
+   "simpler": "One needs a special pipe between two buildings. The other is an update.",
+   "example": "A bank tries QKD between two sites. Its 10,000 laptops get the new maths through a normal patch."
   }
  ]
 }

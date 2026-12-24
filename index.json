@@ -3,20 +3,22 @@
   {
    "name": "Architect scenarios",
    "cards": 24,
-   "version": "625af856",
+   "version": "d7053a7d",
    "files": [
     "scenarios.json"
    ],
-   "group": "Security"
+   "group": "Security",
+   "explained": 24
   },
   {
    "name": "ARTEX and AI attack agents",
    "cards": 45,
-   "version": "1f8b03f2",
+   "version": "dc0f41b1",
    "files": [
     "artex.json"
    ],
-   "group": "Security"
+   "group": "Security",
+   "explained": 45
   },
   {
    "name": "Conditional Access",
@@ -31,11 +33,12 @@
   {
    "name": "Defender for Cloud",
    "cards": 81,
-   "version": "3089a3f7",
+   "version": "953fa25f",
    "files": [
     "defender-for-cloud.json"
    ],
-   "group": "Security"
+   "group": "Security",
+   "explained": 81
   },
   {
    "name": "Detection Engineering and KQL",
@@ -60,20 +63,22 @@
   {
    "name": "Large language models",
    "cards": 85,
-   "version": "338c63e8",
+   "version": "f35bd917",
    "files": [
     "llms.json"
    ],
-   "group": "Security"
+   "group": "Security",
+   "explained": 85
   },
   {
    "name": "Microsoft Defender",
    "cards": 51,
-   "version": "26fd0580",
+   "version": "ba0a70a6",
    "files": [
     "defender.json"
    ],
-   "group": "Security"
+   "group": "Security",
+   "explained": 51
   },
   {
    "name": "Microsoft Defender for Identity",
@@ -119,29 +124,32 @@
   {
    "name": "Microsoft Sentinel",
    "cards": 56,
-   "version": "5f3d6742",
+   "version": "090175bc",
    "files": [
     "sentinel.json"
    ],
-   "group": "Security"
+   "group": "Security",
+   "explained": 56
   },
   {
    "name": "Money basics",
    "cards": 22,
-   "version": "a4717739",
+   "version": "3cb69ff2",
    "files": [
     "money-basics.json"
    ],
-   "group": "Everyday"
+   "group": "Everyday",
+   "explained": 22
   },
   {
    "name": "Post-quantum cryptography",
    "cards": 34,
-   "version": "eb7cff5c",
+   "version": "fcbc0005",
    "files": [
     "pqc.json"
    ],
-   "group": "Security"
+   "group": "Security",
+   "explained": 34
   },
   {
    "name": "Purview: Data Loss Prevention",
@@ -187,20 +195,22 @@
   {
    "name": "Staying safe online",
    "cards": 18,
-   "version": "485ea52e",
+   "version": "0b13c250",
    "files": [
     "online-safety.json"
    ],
-   "group": "Everyday"
+   "group": "Everyday",
+   "explained": 18
   },
   {
    "name": "The solar system",
    "cards": 19,
-   "version": "1d1af29e",
+   "version": "1c1a3eb9",
    "files": [
     "solar-system.json"
    ],
-   "group": "Everyday"
+   "group": "Everyday",
+   "explained": 19
   },
   {
    "name": "Vulnerability Management",
@@ -225,12 +235,13 @@
   {
    "name": "Zscaler",
    "cards": 135,
-   "version": "fc5ef022",
+   "version": "a5ddcf07",
    "files": [
     "zscaler-ai.json",
     "zscaler-platform.json"
    ],
-   "group": "Security"
+   "group": "Security",
+   "explained": 135
   }
  ]
 }

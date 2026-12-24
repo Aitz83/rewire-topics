@@ -5,25 +5,33 @@
    "kind": "recall",
    "title": "What is the Zero Trust Exchange?",
    "body": "Zscaler's cloud platform. It sits between users, devices, workloads and apps like a switchboard, and connects each one only to what it's allowed.",
-   "source": "Zero Trust Exchange · Zscaler Help and FAQ"
+   "source": "Zero Trust Exchange · Zscaler Help and FAQ",
+   "simpler": "It's an old telephone exchange that checks who you are before joining your call.",
+   "example": "You open the payroll app. The exchange checks you and your laptop, then connects you to payroll only."
   },
   {
    "kind": "read",
    "title": "Zscaler connects people to apps, not networks",
    "body": "A VPN puts you on the network. Zscaler joins one user to one app, so there's no network to move around in.",
-   "source": "Zero Trust Exchange · Zscaler Help and FAQ"
+   "source": "Zero Trust Exchange · Zscaler Help and FAQ",
+   "simpler": "A VPN gives you a key to the building. This walks you to one room.",
+   "example": "A contractor needs one web app. They never see the file servers, not even by name."
   },
   {
    "kind": "recall",
    "title": "What are the main Zscaler products, in one line each?",
    "body": "ZIA protects internet and SaaS use, ZPA gives access to private apps, and ZDX measures the user's experience.",
-   "source": "Zero Trust Exchange · Zscaler Help and FAQ"
+   "source": "Zero Trust Exchange · Zscaler Help and FAQ",
+   "simpler": "One for the web, one for your own apps, one for \"why is it slow?\"",
+   "example": "You browse the news through ZIA, open the HR system through ZPA, and ZDX explains the lag."
   },
   {
    "kind": "recall",
    "title": "What does \"inside-out connection\" mean?",
    "body": "The private app's side dials out to Zscaler. Nothing listens for incoming connections, so there's nothing to find from the internet.",
-   "source": "Zero Trust Exchange · Zscaler Help and FAQ"
+   "source": "Zero Trust Exchange · Zscaler Help and FAQ",
+   "simpler": "You can't knock on a door that isn't there.",
+   "example": "An attacker scans the company's addresses and finds nothing, because the app phones out instead."
   },
   {
    "kind": "quiz",
@@ -35,25 +43,33 @@
    ],
    "answer": "An internet-facing login box",
    "body": "Exposed VPN gateways are a favourite target. ZPA's connectors only call out.",
-   "source": "Zero Trust Exchange · Zscaler Help and FAQ"
+   "source": "Zero Trust Exchange · Zscaler Help and FAQ",
+   "simpler": "You take away the front door that everyone was picking.",
+   "example": "A flaw in VPN boxes hits the news on Friday. A company that removed theirs has a quiet weekend."
   },
   {
    "kind": "read",
    "title": "Hiding an app isn't the same as securing it",
    "body": "ZPA removes the open door, but a stolen session or a weak app is still a risk. You still need MFA, device checks and patching.",
-   "source": "Zero Trust Exchange · Zscaler Help and FAQ"
+   "source": "Zero Trust Exchange · Zscaler Help and FAQ",
+   "simpler": "A hidden house can still be robbed by someone with the key.",
+   "example": "Someone steals a signed-in session from a laptop. A device check and MFA are what stop them."
   },
   {
    "kind": "recall",
    "title": "What are the three key parts of the ZIA cloud?",
    "body": "The Central Authority holds policy, the Public Service Edges inspect traffic, and Nanolog stores the logs.",
-   "source": "Cloud architecture · Zscaler Help"
+   "source": "Cloud architecture · Zscaler Help",
+   "simpler": "One thinks, one checks, one remembers.",
+   "example": "A rule is written in the first, a download is stopped at the second, and the third keeps the record."
   },
   {
    "kind": "recall",
    "title": "What does the Central Authority do?",
    "body": "It's the brain. It holds policy, settings and threat intelligence, and sends them to the Service Edges. User traffic doesn't go through it.",
-   "source": "Cloud architecture · Zscaler Help"
+   "source": "Cloud architecture · Zscaler Help",
+   "simpler": "It's head office. It sets the rules but never handles the parcels.",
+   "example": "You change a rule once, and every inspection point in the world gets the new version."
   },
   {
    "kind": "quiz",
@@ -65,7 +81,9 @@
    ],
    "answer": "A Public Service Edge",
    "body": "Service Edges are the inline proxies. They're the only part that customer traffic passes through.",
-   "source": "Cloud architecture · Zscaler Help"
+   "source": "Cloud architecture · Zscaler Help",
+   "simpler": "It's the checkpoint on the road, not head office.",
+   "example": "A malicious download is caught at the edge nearest the user, not in some central building."
   },
   {
    "kind": "quiz",
@@ -77,7 +95,9 @@
    ],
    "answer": "The London edge downloads it",
    "body": "Policy follows the user, whichever Service Edge they reach.",
-   "source": "Cloud architecture · Zscaler Help"
+   "source": "Cloud architecture · Zscaler Help",
+   "simpler": "Your rules travel with you, like a passport.",
+   "example": "Gambling sites are blocked for you at home. You land in London, and they're still blocked."
   },
   {
    "kind": "quiz",
@@ -89,37 +109,49 @@
    ],
    "answer": "No",
    "body": "Zscaler says they never store data to disk. Logs go to Nanolog.",
-   "source": "Cloud architecture · Zscaler Help"
+   "source": "Cloud architecture · Zscaler Help",
+   "simpler": "They look at the letter and pass it on without keeping a copy.",
+   "example": "A customer asks where their files are stored. The content was only ever checked in memory."
   },
   {
    "kind": "recall",
    "title": "What does the Nanolog Streaming Service do?",
    "body": "It streams ZIA web and firewall logs to your SIEM in real time.",
-   "source": "Cloud architecture · Zscaler Help"
+   "source": "Cloud architecture · Zscaler Help",
+   "simpler": "It's a live feed of the visitor log.",
+   "example": "A user hits a phishing site at 10:01. Your SIEM can see it soon after."
   },
   {
    "kind": "recall",
    "title": "How do ZIA and ZPA stream logs differently?",
    "body": "ZIA uses the Nanolog Streaming Service. ZPA has its own Log Streaming Service. Plan for both when you connect a SIEM.",
-   "source": "Cloud architecture · Zscaler Help"
+   "source": "Cloud architecture · Zscaler Help",
+   "simpler": "Two buildings, two sets of visitor books.",
+   "example": "A team connects one feed and wonders where the private app logs are. They need the second one."
   },
   {
    "kind": "read",
    "title": "ZIA and ZPA run on separate infrastructure",
    "body": "Zscaler keeps them apart so your public and internal traffic never mix on the same device.",
-   "source": "Cloud architecture · Zscaler Help"
+   "source": "Cloud architecture · Zscaler Help",
+   "simpler": "Two separate pipes, so the water never mixes.",
+   "example": "A problem in the web service doesn't put your private app traffic on the same machine."
   },
   {
    "kind": "recall",
    "title": "What is Zscaler Client Connector?",
    "body": "The agent on a user's device. It sends traffic to Zscaler, reports on the device's health, and also feeds ZDX and endpoint DLP.",
-   "source": "Client Connector · Zscaler Help"
+   "source": "Client Connector · Zscaler Help",
+   "simpler": "It's the small helper on your laptop that knows which way to send things.",
+   "example": "It notices that your disk encryption is off, and policy then blocks the finance app."
   },
   {
    "kind": "recall",
    "title": "How does Client Connector decide between ZIA and ZPA?",
    "body": "If the destination matches one of your private apps, it goes to ZPA. Internet and SaaS traffic goes to ZIA.",
-   "source": "Client Connector · Zscaler Help"
+   "source": "Client Connector · Zscaler Help",
+   "simpler": "It reads the address and picks the right road.",
+   "example": "\"wiki.company.local\" goes one way and \"news.co.nz\" goes the other. You don't notice."
   },
   {
    "kind": "quiz",
@@ -131,13 +163,17 @@
    ],
    "answer": "It carries all ports and protocols",
    "body": "Tunnel 1.0 works like a web proxy, mostly for ports 80 and 443. Tunnel 2.0 sends everything.",
-   "source": "Client Connector · Zscaler Help"
+   "source": "Client Connector · Zscaler Help",
+   "simpler": "One carries only web pages. The other carries everything.",
+   "example": "A program phones home on an odd port. The old tunnel misses it and the new one sees it."
   },
   {
    "kind": "recall",
    "title": "What does Z-Tunnel 2.0 use to carry traffic?",
    "body": "DTLS or TLS. If it can't connect, it falls back to Z-Tunnel 1.0.",
-   "source": "Client Connector · Zscaler Help"
+   "source": "Client Connector · Zscaler Help",
+   "simpler": "It tries the fast road first, then falls back to the old one.",
+   "example": "A hotel blocks the traffic it prefers. You still get web protection through the older tunnel."
   },
   {
    "kind": "quiz",
@@ -149,7 +185,9 @@
    ],
    "answer": "NAT using several public IPs per device",
    "body": "Control and data connections then land on different Service Edges, and the tunnel fails.",
-   "source": "Client Connector · Zscaler Help"
+   "source": "Client Connector · Zscaler Help",
+   "simpler": "Half your call goes to one office and half to another, so nobody can follow it.",
+   "example": "One site has a pool of public addresses. Pinning each device to one address stops the drops."
   },
   {
    "kind": "quiz",
@@ -161,37 +199,49 @@
    ],
    "answer": "Running Z-Tunnel 2.0 inside the GRE tunnel",
    "body": "Zscaler advises against it. Use Tunnel 1.0 on that trusted network, or route 2.0 around GRE.",
-   "source": "Client Connector · Zscaler Help"
+   "source": "Client Connector · Zscaler Help",
+   "simpler": "Don't post a parcel inside another parcel.",
+   "example": "An office gets slow, broken pages after the agent is upgraded. The double tunnel was the reason."
   },
   {
    "kind": "recall",
    "title": "What's the difference between a forwarding profile and an app profile?",
    "body": "A forwarding profile decides how traffic is sent on each type of network. An app profile applies settings, such as bypasses, to users and devices.",
-   "source": "Client Connector · Zscaler Help"
+   "source": "Client Connector · Zscaler Help",
+   "simpler": "One picks the road. The other sets the rules for the car.",
+   "example": "At the office, web traffic uses the site's tunnel. An app setting lets one banking tool bypass inspection."
   },
   {
    "kind": "recall",
    "title": "What is a trusted network?",
    "body": "A network that Client Connector recognises as yours, so it can forward traffic differently in the office than at home.",
-   "source": "Client Connector · Zscaler Help"
+   "source": "Client Connector · Zscaler Help",
+   "simpler": "It knows when it's home.",
+   "example": "Your laptop sees the company's DNS server and uses the office route. In a cafe it uses the full tunnel."
   },
   {
    "kind": "recall",
    "title": "How can you send traffic to ZIA without the agent?",
    "body": "With GRE or IPsec tunnels from a site, or a PAC file in the browser. These suit offices and devices that can't run an agent.",
-   "source": "Client Connector · Zscaler Help"
+   "source": "Client Connector · Zscaler Help",
+   "simpler": "Send the whole office through one pipe.",
+   "example": "Meeting room TVs and printers can't run an agent, so the site's tunnel covers them."
   },
   {
    "kind": "recall",
    "title": "What is ZIA?",
    "body": "A secure web gateway in the cloud. It inspects internet traffic, then applies URL, app, firewall, malware and data rules.",
-   "source": "Internet Access (ZIA) · Zscaler Help"
+   "source": "Internet Access (ZIA) · Zscaler Help",
+   "simpler": "It's a security guard between you and the whole internet.",
+   "example": "You click a bad link. The page is checked first, and you get a warning instead of malware."
   },
   {
    "kind": "recall",
    "title": "What does Single Scan, Multi-Action mean?",
    "body": "All the engines inspect the same traffic in memory at once. A chain of appliances would each open and scan it in turn.",
-   "source": "Internet Access (ZIA) · Zscaler Help"
+   "source": "Internet Access (ZIA) · Zscaler Help",
+   "simpler": "Everyone looks at the bag at the same time, not in a queue.",
+   "example": "One file is checked for viruses, secrets and policy in one go, so the user hardly waits."
   },
   {
    "kind": "quiz",
@@ -203,7 +253,9 @@
    ],
    "answer": "Firewall",
    "body": "It must pass the firewall module before the web module looks at it.",
-   "source": "Internet Access (ZIA) · Zscaler Help"
+   "source": "Internet Access (ZIA) · Zscaler Help",
+   "simpler": "Get past the gate first, then the front desk.",
+   "example": "A site is allowed in web rules but still fails. The firewall rule stopped it at the gate."
   },
   {
    "kind": "quiz",
@@ -215,7 +267,9 @@
    ],
    "answer": "The Web Insights logs",
    "body": "It passed the firewall module, then broke a web policy. Only the web log shows the block.",
-   "source": "Internet Access (ZIA) · Zscaler Help"
+   "source": "Internet Access (ZIA) · Zscaler Help",
+   "simpler": "You got in the gate but were turned away at the desk.",
+   "example": "The help desk sees \"allowed\" and is puzzled. The web log says \"blocked: gambling\"."
   },
   {
    "kind": "quiz",
@@ -227,7 +281,9 @@
    ],
    "answer": "It's allowed",
    "body": "An explicit allow in Cloud App Control skips URL filtering, so watch for accidental holes.",
-   "source": "Internet Access (ZIA) · Zscaler Help"
+   "source": "Internet Access (ZIA) · Zscaler Help",
+   "simpler": "A VIP pass skips the normal queue, checks and all.",
+   "example": "\"File sharing\" is blocked, but one app was allowed by name, so staff can still upload there."
   },
   {
    "kind": "quiz",
@@ -239,25 +295,33 @@
    ],
    "answer": "It isn't scanned",
    "body": "ZIA doesn't inspect non-web traffic for a location unless the firewall is on there.",
-   "source": "Internet Access (ZIA) · Zscaler Help"
+   "source": "Internet Access (ZIA) · Zscaler Help",
+   "simpler": "If nobody's told to guard the side door, nobody does.",
+   "example": "A branch office runs a program on an odd port. With the firewall off there, nobody sees it."
   },
   {
    "kind": "recall",
    "title": "What does the cloud sandbox do?",
    "body": "It opens unknown files in a safe environment and watches how they behave, so it can catch malware nobody has seen before.",
-   "source": "Internet Access (ZIA) · Zscaler Help"
+   "source": "Internet Access (ZIA) · Zscaler Help",
+   "simpler": "Open the strange parcel in a blast-proof room.",
+   "example": "A brand-new file tries to encrypt the test machine. Nobody else ever gets a copy."
   },
   {
    "kind": "recall",
    "title": "Why use bandwidth control?",
    "body": "It keeps business apps such as Teams running well by limiting video and other less important traffic.",
-   "source": "Internet Access (ZIA) · Zscaler Help"
+   "source": "Internet Access (ZIA) · Zscaler Help",
+   "simpler": "Keep a lane free for the ambulance.",
+   "example": "On the day of a big match, video streams are slowed and the sales call stays clear."
   },
   {
    "kind": "recall",
    "title": "How does ZIA inspect encrypted traffic?",
    "body": "It acts as a proxy with two separate TLS sessions, one to the user and one to the website, and inspects what's in between.",
-   "source": "TLS inspection · Zscaler Help"
+   "source": "TLS inspection · Zscaler Help",
+   "simpler": "It opens the letter, reads it, seals it again and sends it on.",
+   "example": "A download from a secure site hides malware. It's caught in the middle, before it reaches you."
   },
   {
    "kind": "quiz",
@@ -269,13 +333,17 @@
    ],
    "answer": "Zscaler re-signs each site's certificate",
    "body": "Without that trust, browsers warn on every inspected site.",
-   "source": "TLS inspection · Zscaler Help"
+   "source": "TLS inspection · Zscaler Help",
+   "simpler": "You have to know the guard's seal, or every letter looks tampered with.",
+   "example": "A new Mac shows warnings on every site. Installing the certificate fixes them all."
   },
   {
    "kind": "read",
    "title": "No TLS inspection means very little security",
    "body": "Most web traffic and most malware is encrypted. Without inspection, DLP and sandboxing never see the content.",
-   "source": "TLS inspection · Zscaler Help"
+   "source": "TLS inspection · Zscaler Help",
+   "simpler": "It's a guard checking sealed envelopes by weight.",
+   "example": "A user uploads a customer list to a personal site. Without inspection, the log only shows a visit."
   },
   {
    "kind": "quiz",
@@ -287,49 +355,65 @@
    ],
    "answer": "Sites that require mutual TLS",
    "body": "The site expects the user's own client certificate, and a proxy can't present it.",
-   "source": "TLS inspection · Zscaler Help"
+   "source": "TLS inspection · Zscaler Help",
+   "simpler": "The other side wants to see your ID, and the guard can't show it for you.",
+   "example": "A supplier's site fails through the proxy. It asks for the laptop's own certificate, so it gets a bypass."
   },
   {
    "kind": "recall",
    "title": "Why do some apps break under TLS inspection?",
    "body": "They use certificate pinning: they only trust their own certificate, so they refuse the proxy's. They need a bypass.",
-   "source": "TLS inspection · Zscaler Help"
+   "source": "TLS inspection · Zscaler Help",
+   "simpler": "It only opens for one face and won't talk to the guard.",
+   "example": "A banking app shows \"no connection\" while the browser works fine. It needs an exception."
   },
   {
    "kind": "read",
    "title": "Review your bypass list like firewall rules",
    "body": "Every bypass is a blind spot. Give each one an owner, a reason and a review date.",
-   "source": "TLS inspection · Zscaler Help"
+   "source": "TLS inspection · Zscaler Help",
+   "simpler": "Every gap in the fence needs a name on it.",
+   "example": "A bypass added for a project in 2022 is still there. Nobody remembers why, so it goes."
   },
   {
    "kind": "recall",
    "title": "What are the main parts of ZPA?",
    "body": "Client Connector on the device, App Connectors beside your apps, Service Edges in the middle, and a Central Authority for policy.",
-   "source": "Private Access (ZPA) · Zscaler Help"
+   "source": "Private Access (ZPA) · Zscaler Help",
+   "simpler": "A helper on your laptop, one by the app, a switchboard in the middle and a rule book.",
+   "example": "When access fails, you check each of the four in turn and find the one that's unhappy."
   },
   {
    "kind": "recall",
    "title": "What is an App Connector?",
    "body": "A small virtual machine or container near your private apps. It only makes outbound connections to Zscaler, then connects to the app.",
-   "source": "Private Access (ZPA) · Zscaler Help"
+   "source": "Private Access (ZPA) · Zscaler Help",
+   "simpler": "It's a doorman who only makes calls and never answers the door.",
+   "example": "You put one beside the HR server. No firewall port has to be opened from outside."
   },
   {
    "kind": "recall",
    "title": "Walk through a ZPA connection.",
    "body": "The user asks for an app. The Service Edge checks policy. An App Connector near the app dials out, and the two sides are joined.",
-   "source": "Private Access (ZPA) · Zscaler Help"
+   "source": "Private Access (ZPA) · Zscaler Help",
+   "simpler": "You ask, the rules are checked, and then both sides are joined.",
+   "example": "You open the wiki. In a second or so, the connector near it has called out and you're reading."
   },
   {
    "kind": "read",
    "title": "The user never learns the app's real address",
    "body": "ZPA gives the device a synthetic IP. The real IP is never passed along the connection.",
-   "source": "Private Access (ZPA) · Zscaler Help"
+   "source": "Private Access (ZPA) · Zscaler Help",
+   "simpler": "You're given a room number that means nothing outside.",
+   "example": "An attacker on the laptop sees an address that doesn't exist on the real network, so there's nothing to scan."
   },
   {
    "kind": "recall",
    "title": "What is a Microtunnel?",
    "body": "A channel made on demand for one user reaching one app. It's carried inside the encrypted Z-Tunnel.",
-   "source": "Private Access (ZPA) · Zscaler Help"
+   "source": "Private Access (ZPA) · Zscaler Help",
+   "simpler": "It's a private lane for one person going to one place.",
+   "example": "You open two apps and get two separate lanes. Close one and the other isn't affected."
   },
   {
    "kind": "quiz",
@@ -341,7 +425,9 @@
    ],
    "answer": "Nothing",
    "body": "Defining an app isn't enough. Someone has to be granted access.",
-   "source": "Private Access (ZPA) · Zscaler Help"
+   "source": "Private Access (ZPA) · Zscaler Help",
+   "simpler": "Every door starts locked.",
+   "example": "An admin defines the new app and nobody can open it. Then they add a rule for the sales team."
   },
   {
    "kind": "quiz",
@@ -353,13 +439,17 @@
    ],
    "answer": "From the top, first match wins",
    "body": "It uses the most specific app segment, then the first rule that matches. Order matters.",
-   "source": "Private Access (ZPA) · Zscaler Help"
+   "source": "Private Access (ZPA) · Zscaler Help",
+   "simpler": "It reads the list from the top and stops at the first line that fits.",
+   "example": "A broad \"allow staff\" rule sits above \"block contractors\", so the block never happens."
   },
   {
    "kind": "recall",
    "title": "What is an application segment?",
    "body": "A group of apps, defined by name or IP and by port. It's the thing you grant access to.",
-   "source": "Private Access (ZPA) · Zscaler Help"
+   "source": "Private Access (ZPA) · Zscaler Help",
+   "simpler": "It's a labelled bundle of doors.",
+   "example": "\"Finance apps, port 443\" is one bundle, and only the finance team is given it."
   },
   {
    "kind": "quiz",
@@ -371,49 +461,65 @@
    ],
    "answer": "It gives access to far more than people need",
    "body": "Use it to discover apps, then replace it with specific segments.",
-   "source": "Private Access (ZPA) · Zscaler Help"
+   "source": "Private Access (ZPA) · Zscaler Help",
+   "simpler": "It's a master key you made just for moving day.",
+   "example": "A wildcard finds 60 apps in a month. Six months on, everyone can still reach all 60."
   },
   {
    "kind": "recall",
    "title": "What is a Private Service Edge?",
    "body": "A Service Edge you host yourself, so people in the office get the same zero trust checks without going out to the cloud.",
-   "source": "Private Access (ZPA) · Zscaler Help"
+   "source": "Private Access (ZPA) · Zscaler Help",
+   "simpler": "It's the same checkpoint, but in your own building.",
+   "example": "A factory's internet goes down for an hour. Staff inside can still open the local system safely."
   },
   {
    "kind": "recall",
    "title": "What is Browser Access for?",
    "body": "Letting someone without the agent, such as a contractor, reach a web app from their browser.",
-   "source": "Private Access (ZPA) · Zscaler Help"
+   "source": "Private Access (ZPA) · Zscaler Help",
+   "simpler": "A visitor can use one room through the window.",
+   "example": "An auditor opens the report app from their own laptop with only a browser, for two weeks."
   },
   {
    "kind": "recall",
    "title": "What does Privileged Remote Access give you?",
    "body": "RDP, SSH and VNC in a browser, with controlled credentials, session recording and limits on file transfer.",
-   "source": "Private Access (ZPA) · Zscaler Help"
+   "source": "Private Access (ZPA) · Zscaler Help",
+   "simpler": "The mechanic works through a screen, with a camera on.",
+   "example": "A vendor fixes a server by browser. They never see the password, and the session is recorded."
   },
   {
    "kind": "recall",
    "title": "What does AppProtection add to ZPA?",
    "body": "It inspects the traffic to your private apps for attacks, such as SQL injection. Access control alone doesn't look inside.",
-   "source": "Private Access (ZPA) · Zscaler Help"
+   "source": "Private Access (ZPA) · Zscaler Help",
+   "simpler": "The right person can still carry something dangerous.",
+   "example": "A real employee's laptop is infected and sends an attack to the HR app. It's blocked inside the allowed connection."
   },
   {
    "kind": "recall",
    "title": "What's the difference between inline and API-based protection in Zscaler?",
    "body": "Inline checks data as it moves. API-based scanning checks data already sitting in SaaS and cloud storage.",
-   "source": "Data protection · Zscaler product pages"
+   "source": "Data protection · Zscaler product pages",
+   "simpler": "One checks bags at the door. The other searches the cupboards.",
+   "example": "A file shared publicly last year is found by the second kind. The first would never see it."
   },
   {
    "kind": "recall",
    "title": "What is exact data match used for?",
    "body": "Finding your real records, such as actual customer numbers, instead of anything that looks like one.",
-   "source": "Data protection · Zscaler product pages"
+   "source": "Data protection · Zscaler product pages",
+   "simpler": "It knows your real customers, not just what a number looks like.",
+   "example": "A random ten-digit number is ignored. One that belongs to a real customer is blocked."
   },
   {
    "kind": "recall",
    "title": "What does indexed document matching do?",
    "body": "It fingerprints important documents or forms, so copies and part-copies can be recognised.",
-   "source": "Data protection · Zscaler product pages"
+   "source": "Data protection · Zscaler product pages",
+   "simpler": "It knows the document's fingerprint, even when a page is torn out.",
+   "example": "Someone copies three paragraphs of the merger plan into an email, and it's still recognised."
   },
   {
    "kind": "quiz",
@@ -425,25 +531,33 @@
    ],
    "answer": "OCR",
    "body": "OCR reads text inside images, then the other DLP checks can run on it.",
-   "source": "Data protection · Zscaler product pages"
+   "source": "Data protection · Zscaler product pages",
+   "simpler": "It can read words in a photo.",
+   "example": "A screenshot of a customer list is uploaded to a chat app. The text is read and the upload is stopped."
   },
   {
    "kind": "recall",
    "title": "What does endpoint DLP cover that network DLP can't?",
    "body": "USB drives, printing and other actions that never cross the network.",
-   "source": "Data protection · Zscaler product pages"
+   "source": "Data protection · Zscaler product pages",
+   "simpler": "It watches your hands, not only the road.",
+   "example": "Someone copies a client folder to a USB stick on a plane, with no internet, and it's still blocked."
   },
   {
    "kind": "recall",
    "title": "How does browser isolation protect data?",
    "body": "The page runs somewhere else, and the user only sees a picture of it. You control copy, paste, upload and download.",
-   "source": "Data protection · Zscaler product pages"
+   "source": "Data protection · Zscaler product pages",
+   "simpler": "You watch the page through glass.",
+   "example": "A nurse can read a risky site, but the download and paste buttons do nothing."
   },
   {
    "kind": "recall",
    "title": "What question does ZDX answer?",
    "body": "\"Is it the laptop, the Wi-Fi, the internet provider, or the app?\" It measures each step from the user to the app.",
-   "source": "Digital Experience (ZDX) · Zscaler Help"
+   "source": "Digital Experience (ZDX) · Zscaler Help",
+   "simpler": "It finds which part of the journey is slow.",
+   "example": "\"Teams is terrible today.\" ZDX shows it's the user's home Wi-Fi, not the company's network."
   },
   {
    "kind": "quiz",
@@ -455,55 +569,73 @@
    ],
    "answer": "Poor",
    "body": "0 to 33 is poor, 34 to 65 is okay, and 66 to 100 is good.",
-   "source": "Digital Experience (ZDX) · Zscaler Help"
+   "source": "Digital Experience (ZDX) · Zscaler Help",
+   "simpler": "It's a school mark, and 30 is a fail.",
+   "example": "An office drops from 82 to 30 after lunch. That tells you when to start looking."
   },
   {
    "kind": "recall",
    "title": "How often does ZDX probe an app from a device?",
    "body": "Every five minutes. The lowest result in each hour becomes that hour's score.",
-   "source": "Digital Experience (ZDX) · Zscaler Help"
+   "source": "Digital Experience (ZDX) · Zscaler Help",
+   "simpler": "It checks often, and the worst moment is what counts.",
+   "example": "One bad reading at 10:20 makes the 10 o'clock score low, even though the rest was fine."
   },
   {
    "kind": "recall",
    "title": "What's the difference between a Web probe and a Cloud Path probe?",
    "body": "A Web probe measures the app: page load, DNS and server response. A Cloud Path probe measures the network: delay, loss and hops.",
-   "source": "Digital Experience (ZDX) · Zscaler Help"
+   "source": "Digital Experience (ZDX) · Zscaler Help",
+   "simpler": "One times the shop's service. The other checks the road to it.",
+   "example": "The page is slow but the road is clear, so you call the app team, not the network team."
   },
   {
    "kind": "read",
    "title": "ZDX helps security keep its friends",
    "body": "When someone says \"Zscaler is slow\", ZDX can show whether it's really their Wi-Fi. That stops needless bypasses.",
-   "source": "Digital Experience (ZDX) · Zscaler Help"
+   "source": "Digital Experience (ZDX) · Zscaler Help",
+   "simpler": "Proof stops the blame game.",
+   "example": "A director wants security switched off. The chart shows their hotel Wi-Fi was the slow part."
   },
   {
    "kind": "recall",
    "title": "What does Zero Trust Branch replace?",
    "body": "Site-to-site VPNs and much of the SD-WAN and firewall kit in an office. Each site connects like a user would, with no shared network.",
-   "source": "Beyond users · Zscaler product pages"
+   "source": "Beyond users · Zscaler product pages",
+   "simpler": "Each office becomes a cafe, with nothing to cross between them.",
+   "example": "Malware in the Hamilton office can't reach Dunedin, because the two were never joined."
   },
   {
    "kind": "recall",
    "title": "Why does workload segmentation matter?",
    "body": "If one server is hacked, it can only talk to what it needs. The attacker can't wander through the data centre.",
-   "source": "Beyond users · Zscaler product pages"
+   "source": "Beyond users · Zscaler product pages",
+   "simpler": "Fire doors between the rooms.",
+   "example": "A web server is hacked. It can only talk to its one database, so the payroll server is safe."
   },
   {
    "kind": "recall",
    "title": "What is Zscaler Deception?",
    "body": "Fake passwords, apps and servers that nobody should touch. Any use of one is a strong sign of an attacker.",
-   "source": "Beyond users · Zscaler product pages"
+   "source": "Beyond users · Zscaler product pages",
+   "simpler": "Leave out a wallet with a bell on it.",
+   "example": "A fake \"backup-admin\" login sits on a laptop. Someone uses it, and you know they're inside."
   },
   {
    "kind": "read",
    "title": "Run App Connectors in pairs at least",
    "body": "One connector is a single point of failure for every app behind it. Add enough that you can lose one, or patch one, at peak time.",
-   "source": "Rollout tips · Field practice, not from Zscaler's docs"
+   "source": "Rollout tips · Field practice, not from Zscaler's docs",
+   "simpler": "Never have only one bridge.",
+   "example": "One connector is updated at noon and 12 apps go dark. With two, nobody notices."
   },
   {
    "kind": "recall",
    "title": "A private app fails through ZPA for everyone. What should you check first?",
    "body": "Whether the App Connector itself can resolve the name and reach the app on that port. The connector makes the final connection.",
-   "source": "Rollout tips · Field practice, not from Zscaler's docs"
+   "source": "Rollout tips · Field practice, not from Zscaler's docs",
+   "simpler": "Ask the person standing next to the door whether it opens.",
+   "example": "From the connector, the app's name doesn't resolve. Fix the DNS and everyone's back."
   },
   {
    "kind": "quiz",
@@ -515,37 +647,49 @@
    ],
    "answer": "Working out who really uses which app",
    "body": "App discovery and owner sign-off take longer than the technology.",
-   "source": "Rollout tips · Field practice, not from Zscaler's docs"
+   "source": "Rollout tips · Field practice, not from Zscaler's docs",
+   "simpler": "The locks are easy. Finding out who needs a key is hard.",
+   "example": "The agent is installed in two weeks. Agreeing who uses 200 old apps takes six months."
   },
   {
    "kind": "read",
    "title": "Roll out TLS inspection in rings",
    "body": "Start with IT, then a friendly team, then everyone. Developer tools often keep their own certificate stores and break first.",
-   "source": "Rollout tips · Field practice, not from Zscaler's docs"
+   "source": "Rollout tips · Field practice, not from Zscaler's docs",
+   "simpler": "Test the water with your own toe first.",
+   "example": "IT finds that a coding tool breaks on day one. It's fixed before 500 developers ever see it."
   },
   {
    "kind": "recall",
    "title": "What's your plan if the security cloud goes down?",
    "body": "Decide it now: which apps fail open, which fail closed, and who makes the call. Test it before you need it.",
-   "source": "Rollout tips · Field practice, not from Zscaler's docs"
+   "source": "Rollout tips · Field practice, not from Zscaler's docs",
+   "simpler": "Know where the torch is before the power goes out.",
+   "example": "The plan says email stays open, finance stays shut, and the duty manager decides."
   },
   {
    "kind": "recall",
    "title": "What did Zscaler add to ZIA for post-quantum encryption?",
    "body": "It can inspect TLS 1.3 sessions that use hybrid ML-KEM key exchange, then encrypt them again with post-quantum protection.",
-   "source": "Post-quantum · Zscaler blog, Nov 2026"
+   "source": "Post-quantum · Zscaler blog, Nov 2026",
+   "simpler": "The guard learned to read the new kind of envelope.",
+   "example": "A browser uses the newer handshake. The visit is still inspected, not skipped."
   },
   {
    "kind": "read",
    "title": "Post-quantum traffic is already on your network",
    "body": "Current browsers use hybrid key exchange by default. If your proxy can't handle it, sessions get downgraded, broken or skipped.",
-   "source": "Post-quantum · Zscaler blog, Nov 2026"
+   "source": "Post-quantum · Zscaler blog, Nov 2026",
+   "simpler": "The new traffic is already here, whether you planned for it or not.",
+   "example": "A team thinks this is a 2030 problem. A log shows that half its visits already use it."
   },
   {
    "kind": "recall",
    "title": "Why can post-quantum TLS break older firewalls?",
    "body": "The first message is much bigger and gets split over several packets. Some devices can't put it back together.",
-   "source": "Post-quantum · Zscaler blog, Nov 2026"
+   "source": "Post-quantum · Zscaler blog, Nov 2026",
+   "simpler": "The hello got too big for one envelope.",
+   "example": "A few sites won't load through one old firewall. It throws away the second half of the message."
   },
   {
    "kind": "quiz",
@@ -557,13 +701,17 @@
    ],
    "answer": "Post-quantum to the browser, classical to the server",
    "body": "Each side is negotiated separately, so the half you control can still be protected.",
-   "source": "Post-quantum · Zscaler blog, Nov 2026"
+   "source": "Post-quantum · Zscaler blog, Nov 2026",
+   "simpler": "The guard speaks the new language to you and the old one to them.",
+   "example": "You're on a new laptop visiting an old supplier site. Your side of the trip gets the stronger lock."
   },
   {
    "kind": "recall",
    "title": "How can Zscaler help with a cryptography inventory?",
    "body": "It logs the key exchange and signature used in each session. A visibility report shows how much traffic is classical or post-quantum.",
-   "source": "Post-quantum · Zscaler blog, Nov 2026"
+   "source": "Post-quantum · Zscaler blog, Nov 2026",
+   "simpler": "It keeps a tally of which locks people used.",
+   "example": "The report shows that one old partner site makes up most of the weak traffic, so you call them."
   }
  ]
 }

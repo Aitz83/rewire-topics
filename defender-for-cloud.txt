@@ -2,107 +2,188 @@ D Defender for Cloud
 
 S The big picture · Microsoft Learn
 C What is Microsoft Defender for Cloud? | A platform that finds weak spots in your cloud setup and detects attacks on what runs there. It covers Azure, AWS, Google Cloud and on-premises servers.
+E It checks the locks on your cloud and listens for break-ins. | It shows that a database has no firewall, and later warns that someone is guessing its password.
 C What's the difference between CSPM and CWPP? | CSPM finds weaknesses before an attack, such as an open storage account. CWPP protects running workloads and raises alerts during one.
+E One is a home safety inspection. The other is the burglar alarm. | CSPM says a port is open to the world. CWPP says someone is trying to get in through it.
 C What is a CNAPP? | A cloud-native application protection platform. It joins code security, posture management and workload protection in one place. Defender for Cloud is Microsoft's.
+E One toolbox, not three in different sheds. | The same place shows a bad line in code, the open server it created and the attack on that server.
 Q Which question is CSPM built to answer? | Who is attacking us now? | *What could an attacker use against us? | Which laptop is infected? | Live attacks are the job of the workload protection plans.
+E It asks "how could they get in?", not "who is in the house?" | It points out that a test server can reach customer data, before anyone has used it.
 Q How is Defender for Cloud different from Defender for Cloud Apps? | They're the same product | *One protects cloud infrastructure, the other SaaS use | One is for AWS only | Defender for Cloud Apps watches how people use SaaS apps. The names are easy to mix up.
+E One guards the buildings you run. The other watches the shops you visit. | An open AWS storage bucket is a job for one. Staff uploading files to Dropbox is a job for the other.
 C Where do you use Defender for Cloud now? | In the Azure portal and in the Microsoft Defender portal, where the integration became generally available in May 2026.
+E The same tool now has two doors. | Cloud engineers open it in Azure. The security team sees the same alerts next to its laptop alerts.
 R Turning on a plan isn't the finish line | A plan needs its extensions, permissions and an owner for its alerts. Check coverage as well as the on switch.
+E Buying a smoke alarm isn't the same as fitting the battery. | The Servers plan is on, but half the machines are missing the agent, so they're not covered.
 
 S CSPM plans · Microsoft Learn
 C What are the two CSPM plans? | Foundational CSPM, which is free, and Defender CSPM, which is paid and adds risk context such as attack paths.
+E One is a free check-up. The other is a full scan that tells you what matters most. | A small team starts free. It pays when 900 findings leave it unsure where to begin.
 Q Which feature comes with the free plan? | Attack path analysis | *Secure score | Governance rules | Foundational CSPM covers asset inventory, recommendations, secure score and the Microsoft cloud security benchmark.
+E The report card is free. The detective work isn't. | A manager sees a score of 48% and a list of fixes without paying for a plan.
 Q You want to know which misconfiguration leads an attacker to customer data. What do you need? | Foundational CSPM | *Defender CSPM | Defender for Key Vault | Attack paths and risk prioritisation are only in the paid plan.
+E You need the map, not only the list of broken locks. | The free list shows 300 items. The paid plan shows the two that lead to customer records.
 C Name five things that Defender CSPM adds. | Any five of attack paths, security explorer, risk levels, agentless scanning, CIEM, data security posture, AI posture, governance rules and internet exposure analysis.
+E It adds the "so what?" to every finding. | One finding now shows that the server faces the internet, holds secrets and is run by an unused account.
 C What does Defender CSPM bill for? | Specific resources, such as running virtual machines, storage accounts and databases. It assesses much more than it bills for.
+E You pay for the big rooms, but it inspects the cupboards too. | A team with 20 servers and 5 databases is billed for those, though it also sees findings on networks.
 C What does asset inventory give you? | One list of your cloud resources with their security state. It's the first place to look for something you didn't know you had.
+E You can't protect what you don't know you have. | Someone finds a server from a project that ended two years ago. It's still on, and still online.
 Q What is the default security standard in Defender for Cloud? | PCI DSS | ISO 27001 | *Microsoft cloud security benchmark | It's applied automatically when you turn Defender for Cloud on.
+E It comes with a sensible checklist already filled in. | On day one a team sees results for Microsoft's benchmark without picking a standard.
 
 S Secure score · Microsoft Learn
 C What does secure score tell you? | How well your resources meet security recommendations, as one number. A higher score means less identified risk.
+E It's a health score for your cloud settings. | Turning on MFA for admins lifts it by several points in one afternoon.
 R There are now two secure scores | The classic one is in the Azure portal. The new risk-based Cloud secure score is in the Defender portal. They're calculated differently, so don't compare them.
+E Two thermometers with different scales. | A report shows 70 in one portal and 45 in the other. Nothing broke. They measure different things.
 C What does the Cloud secure score add over the classic one? | It counts how risky and how critical each asset is, so fixing a serious problem on a key system moves it more.
+E A hole in the bank counts for more than a hole in the shed. | Fixing one flaw on the payment database moves the score more than ten fixes on test machines.
 Q Your classic score fell in July 2026, but nothing in your setup changed. What's a likely reason? | A breach | *New AWS and GCP recommendations now count | The score expired | More than 200 multicloud recommendations started counting from 30 June 2026.
+E They added questions to the exam, so your mark changed. | A team spends a day looking for a mistake. The AWS checks had simply started to count.
 Q Do preview recommendations affect the classic secure score? | Yes, fully | *No | Only in AWS | Fix them anyway if you can. They start to count once the preview ends.
+E Practice questions don't count until the real exam. | A preview item is fixed early. When it goes live, the score doesn't move, while others' scores drop.
 R Don't manage to the score | You can lift the number with easy fixes while an open path to your crown jewels stays put. Fix by risk, then watch the score follow.
+E Don't tidy the hallway while the back door's open. | A team closes 50 easy items and celebrates. The public server that reaches customer data is still there.
 
 S Risk and attack paths · Microsoft Learn
 C What is an attack path? | The chain of steps an attacker could take from outside your organisation to a critical target, such as a database with sensitive data.
+E It's the stepping stones across the river. | An open web server, a stored password and a database: three small steps to something serious.
 C What is the cloud security graph? | A map of your resources and how they connect: permissions, networks, vulnerabilities, internet exposure and data. Attack paths are worked out from it.
+E It's a map of what's connected to what. | It knows that a web server uses an identity, and that the identity can read a storage account.
 C What's the difference between attack path analysis and cloud security explorer? | Attack path analysis shows you routes it has already found. Security explorer lets you ask your own questions of the same graph.
+E One hands you the answer. The other lets you ask. | You ask, "Which internet-facing machines have a critical flaw and can read storage?" and get four.
 Q Your attack path page is empty. What does that mean? | You're completely secure | *No externally exploitable path was found | The plan is broken | It only shows real, outside-in threats. Check that Defender CSPM and agentless scanning are on too.
+E No known route in, but check that the scouts are really out looking. | A page has been empty for months. Scanning was off, and turning it on brings up six paths.
 C Which factors raise the risk level of a recommendation? | Internet exposure, sensitive data, the chance to move sideways, and being part of an attack path.
+E How easy is it to reach, and what's behind it? | The same weak setting is low risk on an empty test account and critical beside payroll data.
 Q Two servers have the same critical flaw. Which do you fix first? | The one with the older name | *The internet-facing one that can read customer data | The one that's easier to patch | Same flaw, different risk. That context is what you pay for in Defender CSPM.
+E Fix the window by the street with the jewels behind it. | Server A sits on a private network. Server B faces the internet and reads orders. B goes first.
 R Break the path at its cheapest point | You don't have to fix every step. Closing a public port or removing one permission can end the whole attack path.
+E Pull out one stone and nobody crosses. | Patching would take weeks. Closing the public port took five minutes and ended the path.
 Q A recommendation shows "Not evaluated" for risk. Why might that be? | It's harmless | *The resource isn't covered by Defender CSPM | It was already fixed | Risk levels depend on the paid plan covering that resource.
+E It wasn't looked at, which isn't the same as safe. | A subscription bought in a merger shows "Not evaluated". It turns out nobody had turned the plan on there.
 C What is exposure width? | How widely a machine is open to the internet. A port open to everyone is a bigger worry than one open to a single partner's address.
+E Is the gate open to the whole city or to one friend? | A port allows every address on the internet. Limiting it to the supplier's address drops the risk.
 
 S Identity, data and AI posture · Microsoft Learn
 C What does CIEM do? | Cloud infrastructure entitlement management finds identities with too much access or no recent activity, across Azure, AWS and Google Cloud.
+E It finds people with too many keys, and keys nobody uses. | A contractor who left in March can still delete servers in two clouds.
 Q What replaced the Permissions Creep Index in Defender for Cloud? | Secure score | *Recommendations based on activity | Nothing | The index was retired in favour of clearer findings, such as unused identities and permissions.
+E Not one mystery number, but a list of what to fix. | The old index said 72. Now it says "these 14 accounts haven't been used for months".
 C What does data security posture management add? | It finds which storage and databases hold sensitive data, so risks near that data go to the top of the list.
+E It finds out where the valuables are kept. | It spots passport scans in a storage account called "temp2", so that account moves up the list.
 C How does Defender for Cloud know what your organisation calls sensitive? | It can use Microsoft Purview's sensitive information types and labels.
+E It uses the labels your organisation already has. | Purview already knows what a staff number looks like, so files containing one are flagged as sensitive.
 C What does AI security posture management find? | The AI models, services and agents you've built in the cloud, along with their weak settings and the attack paths that reach them.
+E It lists your AI and checks its locks. | It finds a chatbot made by a trial team, open to the internet, with access to a customer index.
 R Workload identities need the same care as people | A virtual machine's managed identity can be the bridge from a hacked web server to your data. Check what each one can reach.
+E Machines have keys too, and those can be stolen. | A hacked web server uses its own identity to read a vault. No person's password was needed.
 
 S Agentless scanning · Microsoft Learn
 C How does agentless machine scanning work? | It takes a snapshot of the machine's disk, analyses the copy somewhere separate, then deletes it. The machine itself isn't touched.
+E It photocopies the book, reads the copy, then shreds it. | A busy production server is scanned at noon, and nobody notices any slowdown.
 Q How often does agentless scanning run? | Every five minutes | *Once every 24 hours | Once a month | It's good for finding weaknesses. It isn't a replacement for live detection.
+E It's a daily check-up, not a heart monitor. | An attack at 10 am won't wait for tonight's scan. That's what the live agent is for.
 Q Which machine will agentless scanning miss? | A Linux server | *One that's switched off | One in AWS | It only scans machines that are running at the scheduled time.
+E The doctor can't examine someone who isn't there. | A server that runs only at month end is off when the scan comes round, so its flaws stay hidden.
 C What can agentless scanning find? | Installed software, vulnerabilities, secrets left on disk and, with the right plan, malware.
+E It lists what's installed, what's broken and what was left lying around. | It finds an old Java version and a cloud key saved in a notes file.
 C Which two plans include agentless machine scanning? | Defender CSPM and Defender for Servers Plan 2.
+E Two different tickets include the same ride. | A team with Servers Plan 2 is told to buy Defender CSPM "for scanning". It already has the scanning.
 Q A VM with customer-managed disk encryption isn't being scanned. What should you check? | Its operating system | *Whether the scanner can use the key | Its size in memory | The scanner's identity needs permission to the key in Key Vault.
+E The cupboard is locked, and the inspector has no key. | One VM never shows results. Giving the scanner access to its key fixes that by the next day.
 
 S Defender for Servers · Microsoft Learn
 C What do you get with Defender for Servers Plan 1? | Mainly endpoint detection and response, by including Defender for Endpoint on your servers.
+E It's the same guard your laptops have, now on the servers. | A server starts running a password-stealing tool. The alert arrives just like one from a laptop.
 C What does Plan 2 add over Plan 1? | Agentless scanning, file integrity monitoring, just-in-time access, OS baseline checks, premium vulnerability management and a daily data allowance.
+E It adds the cameras, the checklists and the timed locks. | With Plan 2 a team learns that someone changed a system file, and can open admin ports only on request.
 Q You need file integrity monitoring for PCI DSS. Which plan do you need? | Plan 1 | *Plan 2 | Foundational CSPM | It isn't on by default either, so you have to set it up.
+E Knowing that a file changed takes the bigger plan and a switch turned on. | A shop buys Plan 2 but never sets it up. The auditor asks for the change records and there are none.
 C What is just-in-time VM access? | Management ports such as RDP and SSH stay closed. Someone asks for access, and the port opens for them for a limited time.
+E The door only exists while you need it. | An engineer asks for two hours on one server. Password guessers find a closed port all day.
 C How much free log data does Plan 2 include? | 500 MB per protected machine per day, for certain security data types.
+E Each covered machine brings a small luggage allowance. | 100 servers give a pool of 50 GB a day for certain security logs, which cuts the Sentinel bill.
 Q How do on-premises servers join Defender for Servers with full features? | Through a VPN | *Through Azure Arc | They can't | Arc makes an outside server show up as an Azure resource, so policies and extensions can reach it.
+E It gives an outside server a cloud ID card. | A server in the office basement shows up in Azure and gets the same checks as the others.
 
 S Defender for Containers · Microsoft Learn
 C What does Defender for Containers cover? | Posture, image vulnerability scanning, run-time threat detection and the supply chain, for Kubernetes in Azure, AWS and Google Cloud.
+E It checks the recipe, the cooking and the finished meal. | It finds an old library in an image, a risky cluster setting and a strange process, all in one place.
 C What is gated deployment? | A rule that audits or blocks a container from starting in the cluster if its image breaks your vulnerability policy.
+E A bouncer checks each container's record at the door. | An image with a critical flaw is refused, and the developer is told why.
 C What is binary drift? | A program running in a container that wasn't in its original image. It's a strong sign that something was added after it started.
+E Somebody brought in a tool that wasn't packed. | A web container starts running a crypto miner. It was never in the image, so it stands out.
 Q Which feature needs the Defender sensor in the cluster? | Registry image scanning | *Binary drift detection | Secure score | Seeing what runs inside a container takes something running on the node.
+E To see inside the room, you need a camera inside the room. | Image scans are clean, but only the sensor sees a new program start at 3 am.
 C Why scan an image again after it passed? | New vulnerabilities are published every day. An image that was clean last month may not be now, so Microsoft rescans daily.
+E Food that was safe last month may be recalled today. | An image passes on Monday. On Thursday a new flaw is published, and the rescan catches it.
 R Fix the image, not the container | Patching a running container is lost when it restarts. Rebuild from a fixed base image and redeploy.
+E Fix the mould, not the biscuit. | Someone patches a live container by hand. It restarts overnight and the flaw is back.
 
 S Storage, databases and other plans · Microsoft Learn
 C What does Defender for Storage watch for? | Odd access, leaked access tokens, malware in uploaded files, and threats to storage that holds sensitive data.
+E It watches who comes into the storeroom and what they leave there. | A customer uploads a "receipt" that's really malware, and it's flagged before staff open it.
 Q How is malware scanning in Defender for Storage priced? | Per user | *Per GB scanned | It's always free | Set a monthly cap so a busy upload account doesn't surprise you.
+E It's a taxi meter, so set a limit. | A site that takes video uploads scans terabytes. A cap keeps the bill where the team expected it.
 C What does Defender for Databases protect? | Azure SQL and SQL servers, open-source databases such as PostgreSQL and MySQL, and Cosmos DB. It looks for things like SQL injection and unusual access.
+E It notices when someone asks the database odd questions. | A web form suddenly sends a query that tries to list every table. That raises an alert.
 C What does Defender for Key Vault detect? | Unusual attempts to reach your secrets and keys, such as access from a strange place or by an app that has never asked before.
+E It notices when a stranger tries the safe. | An app that has only ever read one secret suddenly asks for all 200.
 C What does Defender for Resource Manager watch? | The Azure control plane: every create, change and delete, whether made in the portal, the CLI or the API.
+E It watches the control room, not the machines. | At 4 am an account deletes the backups and turns off logging. No server saw it, but this plan did.
 Q An attacker with a stolen admin account runs scripts on VMs through Azure itself. Which plan is built to notice? | Defender for Storage | *Defender for Resource Manager | Defender for APIs | It watches management operations, including suspicious scripts in VM extensions.
+E They're using the building's own remote control. | No malware was sent. The attacker used Azure's "run command" on ten servers, and that's what gets noticed.
 C What is a dangling DNS entry? | A DNS name still pointing to a website you've deleted. Someone else can claim that address and take over your subdomain. Defender for App Service warns about it.
+E You moved out but left your name on the letterbox. | promo.example.com points to a deleted site. A scammer claims it and collects logins under your name.
 Q Which APIs does Defender for APIs protect? | Any API on the internet | *Those published in Azure API Management | Only AWS APIs | It checks for things like APIs without authentication, unused APIs and OWASP API threats.
+E It guards the counters that go through your own front desk. | An API published directly from a server isn't covered. Once moved behind API Management, it is.
 C What does the AI Services plan do? | It raises alerts on attacks against your generative AI apps as they happen, such as jailbreak attempts and data leaks.
+E It listens for people trying to trick your chatbot. | Someone hides instructions in a message to make the bot reveal its data. The team gets an alert.
 
 S AWS, Google Cloud and Arc · Microsoft Learn
 C How do you connect AWS to Defender for Cloud? | With a native connector. It uses federated sign-in to roles in AWS, so there are no long-lived keys to store.
+E It shows a visitor badge each time, so there's no key to lose. | An old tool kept an AWS key in a file. The connector uses a role, so there's nothing to steal.
 Q You connect the AWS management account. What happens to new member accounts? | You add each one by hand | *They get connectors automatically | They're ignored | You can exclude specific accounts if you need to.
+E Invite the family once, and new babies are included. | A team opens a new AWS account on Friday. It shows up in Defender for Cloud without anyone asking.
 Q Which AWS setup isn't supported for connecting the whole organisation? | The management account | *A delegated administrator account | A single account | Microsoft says to use the AWS management account itself.
+E You have to go in by the main door. | A security team tries to connect from its delegated account and gets stuck. The management account works.
 C What does Azure Arc do for Defender for Cloud? | It lets servers and Kubernetes clusters outside Azure be managed like Azure resources, which many workload protection features need.
+E It's a translator, so outside machines speak Azure. | A Kubernetes cluster in your own data centre is protected like one in the cloud.
 
 S DevOps security · Microsoft Learn
 C Which code platforms connect to Defender for Cloud? | Azure DevOps, GitHub and GitLab.
+E It connects to the places where developers keep their work. | A leaked key in a GitHub repo shows up beside the server it opens.
 C What does code-to-cloud mean? | Linking a problem in a running workload back to the code and pipeline that made it, so the right developer fixes it at the source.
+E Follow the crumbs back to the kitchen. | A weak setting in production leads to one file and the team that owns it. They fix it once.
 Q Which platform doesn't support pull request annotations from Defender for Cloud? | GitHub | Azure DevOps | *GitLab | GitLab findings still show in Defender for Cloud, just not as comments on merge requests.
+E One noticeboard doesn't take pinned notes, so read the list in the office. | A GitLab team wonders why it gets no comments. The findings are there, in the portal.
 R Scan templates before they become infrastructure | One bad setting in a Terraform or Bicep file can be deployed a hundred times. It's cheapest to fix in the pull request.
+E Fix the stamp before you stamp a hundred pages. | A comment on a pull request flags public storage. The developer changes one word, and it's never deployed.
 
 S Governance and compliance · Microsoft Learn
 C What does a governance rule do? | It gives matching recommendations an owner and a due date automatically, and can email reminders each week.
+E It puts a name and a date on every chore. | Critical items go to the platform lead with seven days to fix them. A Monday email lists what's late.
 Q What is a grace period in a governance rule? | Time before an alert fires | *Time when open items don't lower the score | A free trial | It gives teams a fair chance to fix things before the score drops.
+E It's time to do your homework before marks are taken off. | A team has 14 days to fix an item. Its score stays put until day 15.
 Q Which way of choosing work for a governance rule makes the most sense? | Alphabetical | *By risk level | Oldest resource first | Give critical risks a short due date and lower ones a longer one.
+E Put the fire out first, then paint the fence. | Critical items get a week, high ones a month, and the rest a quarter.
 C What's the regulatory compliance dashboard for? | It maps your resources to the controls in a standard, shows gaps and produces reports for auditors.
+E It ticks the auditor's boxes that a computer can tick. | Before a PCI audit, a team prints the report and finds four failing controls it can fix in time.
 Q A compliance control is greyed out. What does it mean? | You passed | You failed | *It can't be checked automatically | You need to assess it yourself and attach evidence.
+E The machine can't tell, so a person has to. | "Staff are trained each year" is grey. Someone uploads the training record as proof.
 R A green dashboard isn't a certificate | Defender for Cloud checks technical settings. Auditors also look at people, process and proof.
+E A clean kitchen isn't a food licence. | Every technical check is green, but the auditor finds nobody reviews who has access.
 C When should you use an exemption? | When a risk is accepted or handled another way. Record the reason and set an end date, so it gets looked at again.
+E It's a signed note saying "we know", with a date on it. | A public website is meant to be public. The exemption says so, and comes up again in a year.
 
 S Running it well · General practice
 R Start with one question a day | "What are the top five critical risks, and who owns them?" gets more fixed than a dashboard with 4,000 findings.
+E Pick five things and give each a name. | A ten-minute daily chat clears more in a month than a yearly project to "fix everything".
 C Which plans should you turn on first with a small budget? | A sensible start is Defender CSPM, Servers on key machines, and the cheap broad ones such as Resource Manager and Key Vault. Then add plans by risk.
+E Buy the map first, then guards for the best rooms. | A team covers its 15 key servers, vaults and the control plane, and leaves test machines for later.
 C How do Defender for Cloud and Sentinel work together? | Defender for Cloud detects threats in cloud workloads. Sentinel collects those alerts next to your other logs, so you can hunt and automate across everything.
+E One is an expert witness. The other runs the whole case. | A cloud alert meets a VPN log in Sentinel, and together they show who it was.
 C How do you stop the same misconfiguration coming back? | Enforce it with Azure Policy or in the pipeline. Many recommendations have a deny option that blocks new resources with that fault.
+E Don't mop again. Fix the tap. | Public storage keeps coming back. A policy that refuses to create it ends the problem for good.

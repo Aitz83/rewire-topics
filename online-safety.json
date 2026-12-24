@@ -6,7 +6,9 @@
    "kind": "read",
    "title": "Long beats complicated",
    "body": "Four or more random words make a strong password that you can still remember. Leave out family names, birthdays and addresses.",
-   "source": "Passwords · Own Your Online (NCSC NZ)"
+   "source": "Passwords · Own Your Online (NCSC NZ)",
+   "simpler": "A silly sentence beats a clever code.",
+   "example": "\"teapot-glacier-violin-sock\" is easy to picture and very hard to guess. Make up your own, though."
   },
   {
    "kind": "quiz",
@@ -18,25 +20,33 @@
    ],
    "answer": "Four random words joined together",
    "body": "Length and randomness matter most. Names, dates and swapped letters are the first things attackers try.",
-   "source": "Passwords · Own Your Online (NCSC NZ)"
+   "source": "Passwords · Own Your Online (NCSC NZ)",
+   "simpler": "Length wins, and tricks like @ for a fool nobody.",
+   "example": "A guessing program tries P@ssw0rd in the first second. Four random words could take it centuries."
   },
   {
    "kind": "recall",
    "title": "Why use a different password for every account?",
    "body": "If one site leaks your password, attackers try it everywhere else. A different one keeps the damage to one account.",
-   "source": "Passwords · Own Your Online (NCSC NZ)"
+   "source": "Passwords · Own Your Online (NCSC NZ)",
+   "simpler": "You wouldn't use one key for your house, car and work.",
+   "example": "A small shopping site is hacked. The thieves try the same password on your email, and it fails."
   },
   {
    "kind": "recall",
    "title": "What does a password manager do?",
    "body": "It creates and stores a strong password for each account, so you only have to remember one.",
-   "source": "Passwords · Own Your Online (NCSC NZ)"
+   "source": "Passwords · Own Your Online (NCSC NZ)",
+   "simpler": "It's a safe that remembers all your keys.",
+   "example": "You sign up to a new site. It makes a long password and fills it in the next time."
   },
   {
    "kind": "recall",
    "title": "What is two-factor authentication?",
    "body": "A second check when you sign in, such as a code on your phone. A stolen password isn't enough on its own.",
-   "source": "Two-step sign-in · Own Your Online (NCSC NZ)"
+   "source": "Two-step sign-in · Own Your Online (NCSC NZ)",
+   "simpler": "It's two locks: something you know and something you have.",
+   "example": "A thief has your password from a leak. They're asked for a code that's on your phone."
   },
   {
    "kind": "quiz",
@@ -48,19 +58,25 @@
    ],
    "answer": "An authenticator app or security key",
    "body": "Texts are less secure, but any second step is much better than none.",
-   "source": "Two-step sign-in · Own Your Online (NCSC NZ)"
+   "source": "Two-step sign-in · Own Your Online (NCSC NZ)",
+   "simpler": "A code made on your phone is harder to steal than one sent to it.",
+   "example": "A scammer talks a phone company into moving your number. Your app's codes never move."
   },
   {
    "kind": "read",
    "title": "Protect your email first",
    "body": "Whoever controls your email can reset your other passwords. Turn on the second step there, then for banking and social media.",
-   "source": "Two-step sign-in · Own Your Online (NCSC NZ)"
+   "source": "Two-step sign-in · Own Your Online (NCSC NZ)",
+   "simpler": "It's the spare key to everything else.",
+   "example": "Someone gets into your email and presses \"forgot password\" on your bank. The code goes to them."
   },
   {
    "kind": "recall",
    "title": "A text from your bank has a link to log in. What do you do?",
    "body": "Don't tap it. Open the bank's app yourself, or call the number on its official website.",
-   "source": "Spotting scams · Own Your Online (NCSC NZ)"
+   "source": "Spotting scams · Own Your Online (NCSC NZ)",
+   "simpler": "Go through your own front door, not the one they offer.",
+   "example": "The text says your account is locked. You open the app yourself, and nothing's wrong."
   },
   {
    "kind": "quiz",
@@ -72,31 +88,41 @@
    ],
    "answer": "Call them on a number you already have",
    "body": "Their account may be taken over, so a reply could go to the scammer.",
-   "source": "Spotting scams · Own Your Online (NCSC NZ)"
+   "source": "Spotting scams · Own Your Online (NCSC NZ)",
+   "simpler": "Hear their voice before you send a cent.",
+   "example": "\"Mum, I lost my phone, can you pay this?\" You ring the old number, and your child answers."
   },
   {
    "kind": "read",
    "title": "Hang up, then call back",
    "body": "If a caller makes you unsure, end the call. Look up the organisation's official number and ring that instead.",
-   "source": "Spotting scams · Own Your Online (NCSC NZ)"
+   "source": "Spotting scams · Own Your Online (NCSC NZ)",
+   "simpler": "A real bank won't mind if you ring back.",
+   "example": "\"This is the fraud team.\" You hang up and ring the number on your card. They never called you."
   },
   {
    "kind": "recall",
    "title": "Someone calls and wants to control your computer to fix it. What do you do?",
    "body": "Refuse and hang up. If you already let them in, take it offline, restart it and call your bank.",
-   "source": "Spotting scams · Own Your Online (NCSC NZ)"
+   "source": "Spotting scams · Own Your Online (NCSC NZ)",
+   "simpler": "You didn't call a plumber, so don't let one in.",
+   "example": "\"Your computer has a virus.\" You never asked for help, so you put the phone down."
   },
   {
    "kind": "read",
    "title": "Updates are security fixes",
    "body": "They close holes that attackers already know about. Turn on automatic updates for your phone, computer and apps.",
-   "source": "Looking after devices · Own Your Online (NCSC NZ)"
+   "source": "Looking after devices · Own Your Online (NCSC NZ)",
+   "simpler": "It's fixing a broken window that burglars already know about.",
+   "example": "An update comes out on Tuesday. By Friday, attackers are trying the old hole on everyone who waited."
   },
   {
    "kind": "recall",
    "title": "Why delete apps you no longer use?",
    "body": "Each one is another way in, and old apps may have stopped getting fixes.",
-   "source": "Looking after devices · Own Your Online (NCSC NZ)"
+   "source": "Looking after devices · Own Your Online (NCSC NZ)",
+   "simpler": "Every extra door is one more to lock.",
+   "example": "An old torch app from 2017 can still see your contacts. Deleting it takes five seconds."
   },
   {
    "kind": "quiz",
@@ -108,31 +134,41 @@
    ],
    "answer": "Your bank",
    "body": "The bank may be able to stop or reverse it, and speed matters.",
-   "source": "When it goes wrong · Own Your Online (NCSC NZ)"
+   "source": "When it goes wrong · Own Your Online (NCSC NZ)",
+   "simpler": "Ring the people who can stop the money.",
+   "example": "You notice after ten minutes. The bank holds the payment before it leaves."
   },
   {
    "kind": "recall",
    "title": "Someone has your card details. What do you do?",
    "body": "Block the card straight away, often in your bank's app, then tell the bank.",
-   "source": "When it goes wrong · Own Your Online (NCSC NZ)"
+   "source": "When it goes wrong · Own Your Online (NCSC NZ)",
+   "simpler": "Cancel the key before anyone uses it.",
+   "example": "You see a $3 charge you don't know. You block the card in the app, then call."
   },
   {
    "kind": "recall",
    "title": "Someone got into one of your accounts. What do you do?",
    "body": "Change the password, turn on two-factor authentication and sign out any device you don't know.",
-   "source": "When it goes wrong · Own Your Online (NCSC NZ)"
+   "source": "When it goes wrong · Own Your Online (NCSC NZ)",
+   "simpler": "Change the lock, add a second one, and send everybody out.",
+   "example": "You see a phone in another city signed in. One tap signs it out."
   },
   {
    "kind": "recall",
    "title": "Your password was in a data leak. What do you change?",
    "body": "That password, and every other account where you used the same one.",
-   "source": "When it goes wrong · Own Your Online (NCSC NZ)"
+   "source": "When it goes wrong · Own Your Online (NCSC NZ)",
+   "simpler": "If a key was copied, change every lock it fits.",
+   "example": "A forum leaks your password. You'd used it for your power account too, so you change both."
   },
   {
    "kind": "recall",
    "title": "Where do you report a scam or cyber incident in New Zealand?",
    "body": "To the National Cyber Security Centre at ncsc.govt.nz. If someone is in danger, call 111.",
-   "source": "When it goes wrong · Own Your Online (NCSC NZ)"
+   "source": "When it goes wrong · Own Your Online (NCSC NZ)",
+   "simpler": "There's a place that wants to hear about it.",
+   "example": "You report a fake parcel text. Your report helps warn other people."
   }
  ]
 }

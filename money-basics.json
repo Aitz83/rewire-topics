@@ -6,7 +6,9 @@
    "kind": "read",
    "title": "Start with a small emergency fund",
    "body": "Sorted suggests a $1,000 starter fund, then building up to three to six months of expenses. It keeps a surprise bill from turning into debt.",
-   "source": "Saving · Sorted, 2026"
+   "source": "Saving · Sorted, 2026",
+   "simpler": "It's a spare tyre for your money.",
+   "example": "The car needs $600 of work. You pay from the fund, not a credit card."
   },
   {
    "kind": "quiz",
@@ -18,25 +20,33 @@
    ],
    "answer": "A savings account you can reach quickly",
    "body": "It needs to be easy to get to and steady in value, but separate from everyday spending.",
-   "source": "Saving · Sorted, 2026"
+   "source": "Saving · Sorted, 2026",
+   "simpler": "Close enough to reach, but not in your pocket.",
+   "example": "You keep it in a separate online account. It takes a minute to move, so you don't spend it by accident."
   },
   {
    "kind": "recall",
    "title": "What is compound interest?",
    "body": "Earning interest on your savings and on the interest they've already earned. The longer you leave it, the faster it grows.",
-   "source": "Saving · Sorted, 2026"
+   "source": "Saving · Sorted, 2026",
+   "simpler": "Your money has babies, and then they have babies.",
+   "example": "$100 earns $5. Next year you earn interest on $105, not $100."
   },
   {
    "kind": "read",
    "title": "$100 at 10% becomes $259 in ten years",
    "body": "Without compounding it would be $200. The extra $59 is interest earned on interest.",
-   "source": "Saving · Sorted, 2026"
+   "source": "Saving · Sorted, 2026",
+   "simpler": "It's a snowball, not a straight line.",
+   "example": "In year one you gain $10. In year ten you gain about $24, without adding a cent."
   },
   {
    "kind": "recall",
    "title": "What is the rule of 72?",
    "body": "Divide 72 by the interest rate to estimate how many years your money takes to double. At 6%, that's about 12 years.",
-   "source": "Saving · Sorted, 2026"
+   "source": "Saving · Sorted, 2026",
+   "simpler": "It's a quick sum for \"how long until it doubles?\"",
+   "example": "At 4%, you wait about 18 years. At 9%, about 8."
   },
   {
    "kind": "quiz",
@@ -48,37 +58,49 @@
    ],
    "answer": "9 years",
    "body": "72 divided by 8 is 9.",
-   "source": "Saving · Sorted, 2026"
+   "source": "Saving · Sorted, 2026",
+   "simpler": "72 shared between 8.",
+   "example": "$1,000 put away for a child aged 9 could be about $2,000 when they turn 18."
   },
   {
    "kind": "read",
    "title": "A budget is three sums",
    "body": "Add up your income after tax. Add up what you spend and save. Take one from the other to see if you have money left or a gap.",
-   "source": "Budgeting · Sorted, 2026"
+   "source": "Budgeting · Sorted, 2026",
+   "simpler": "Money in, money out, and what's left.",
+   "example": "$1,000 a week comes in and $940 goes out. You have $60 to plan with."
   },
   {
    "kind": "recall",
    "title": "How much history should you look at before writing a budget?",
    "body": "About three months of transactions. One month can hide bills that don't come up every time.",
-   "source": "Budgeting · Sorted, 2026"
+   "source": "Budgeting · Sorted, 2026",
+   "simpler": "One month doesn't show the whole picture.",
+   "example": "Looking back three months, you find the car insurance that you'd forgotten."
   },
   {
    "kind": "recall",
    "title": "What is the 50-30-20 rule?",
    "body": "About half of your income for needs, 30% for wants and 20% for savings or debt. It's a starting point and won't suit everyone.",
-   "source": "Budgeting · Sorted, 2026"
+   "source": "Budgeting · Sorted, 2026",
+   "simpler": "Half for must-haves, some for fun, some for later.",
+   "example": "On $1,000 a week, that's $500, $300 and $200. With high rent, yours may look different."
   },
   {
    "kind": "recall",
    "title": "What is the avalanche method?",
    "body": "Pay the minimum on every debt, then put anything extra on the one with the highest interest rate.",
-   "source": "Debt · Sorted, 2026"
+   "source": "Debt · Sorted, 2026",
+   "simpler": "Put out the hottest fire first.",
+   "example": "A 20% card and a 7% car loan: any extra goes to the card."
   },
   {
    "kind": "recall",
    "title": "What is the snowball method?",
    "body": "Pay the minimum on every debt, then put anything extra on the smallest one. Quick wins help you keep going.",
-   "source": "Debt · Sorted, 2026"
+   "source": "Debt · Sorted, 2026",
+   "simpler": "Knock over the smallest one first.",
+   "example": "You clear a $300 debt in a month, feel good, and move on to the $2,000 one."
   },
   {
    "kind": "quiz",
@@ -90,31 +112,41 @@
    ],
    "answer": "Avalanche",
    "body": "It clears the most expensive debt first. The snowball can still be better if it keeps you motivated.",
-   "source": "Debt · Sorted, 2026"
+   "source": "Debt · Sorted, 2026",
+   "simpler": "The dearest debt costs you most each day it stays.",
+   "example": "Two people owe the same. The one who clears the 25% card first pays less in the end."
   },
   {
    "kind": "read",
    "title": "Debt compounds too",
    "body": "The same maths that grows savings also grows what you owe. That's why high-interest cards get expensive so quickly.",
-   "source": "Debt · Sorted, 2026"
+   "source": "Debt · Sorted, 2026",
+   "simpler": "The snowball can roll towards you too.",
+   "example": "You owe $1,000 at 20% and pay nothing. In a year it's about $1,200 or more."
   },
   {
    "kind": "read",
    "title": "Combining debts only helps if you stop borrowing",
    "body": "One loan at a lower rate can save money. If you then fill the empty credit card again, you end up owing more.",
-   "source": "Debt · Sorted, 2026"
+   "source": "Debt · Sorted, 2026",
+   "simpler": "Don't refill the bucket you just emptied.",
+   "example": "Three cards become one loan. Cutting up two of the cards stops the old habit."
   },
   {
    "kind": "recall",
    "title": "What does diversifying mean?",
    "body": "Spreading money across many investments, so one going badly doesn't sink the lot.",
-   "source": "Investing · Sorted, 2026"
+   "source": "Investing · Sorted, 2026",
+   "simpler": "Don't put all your eggs in one basket.",
+   "example": "You own bits of 500 companies. One goes broke, and you hardly notice."
   },
   {
    "kind": "recall",
    "title": "What is a managed or index fund?",
    "body": "A pool of money from many investors, spread over many investments. You own a small slice of all of it.",
-   "source": "Investing · Sorted, 2026"
+   "source": "Investing · Sorted, 2026",
+   "simpler": "Many people chip in and share one big basket.",
+   "example": "You put in $50 and own a tiny slice of hundreds of companies."
   },
   {
    "kind": "quiz",
@@ -126,25 +158,33 @@
    ],
    "answer": "A chance of a higher return",
    "body": "Higher risk can mean higher returns, but nothing is guaranteed and you can lose money.",
-   "source": "Investing · Sorted, 2026"
+   "source": "Investing · Sorted, 2026",
+   "simpler": "A bumpier road that may go further, or may not.",
+   "example": "A growth fund drops 20% one year. Someone who needed the money that month loses out."
   },
   {
    "kind": "read",
    "title": "Small fees add up",
    "body": "Funds charge a yearly fee. Sorted says the difference between funds can reach tens of thousands of dollars over many years.",
-   "source": "Investing · Sorted, 2026"
+   "source": "Investing · Sorted, 2026",
+   "simpler": "A small leak empties a big tank over time.",
+   "example": "On $50,000, a 1% fee is $500 a year and a 0.3% fee is $150."
   },
   {
    "kind": "recall",
    "title": "How much of your pay goes into KiwiSaver if you don't choose a rate?",
    "body": "3.5% before tax, since April 2026. You can choose 4%, 6%, 8% or 10% instead.",
-   "source": "KiwiSaver · Inland Revenue and Sorted, 2026"
+   "source": "KiwiSaver · Inland Revenue and Sorted, 2026",
+   "simpler": "A slice goes into your retirement pot before you see it.",
+   "example": "On $1,000 a week before tax, that's $35 from you, and your employer adds some too."
   },
   {
    "kind": "read",
    "title": "The government adds up to $260.72 a year",
    "body": "It pays 25 cents for each dollar you put in. You need to be 16 to 65 and earn $180,000 or less.",
-   "source": "KiwiSaver · Inland Revenue and Sorted, 2026"
+   "source": "KiwiSaver · Inland Revenue and Sorted, 2026",
+   "simpler": "It's a small thank-you for saving.",
+   "example": "You put in $400 this year. The government adds $100."
   },
   {
    "kind": "quiz",
@@ -156,13 +196,17 @@
    ],
    "answer": "$1,042.86",
    "body": "At 25 cents per dollar, $1,042.86 earns the full $260.72.",
-   "source": "KiwiSaver · Inland Revenue and Sorted, 2026"
+   "source": "KiwiSaver · Inland Revenue and Sorted, 2026",
+   "simpler": "Four dollars from you brings one more.",
+   "example": "About $20 a week for a year gets you there. Check your total in June and top it up."
   },
   {
    "kind": "recall",
    "title": "When can you usually take your KiwiSaver out?",
    "body": "At 65. You may get it earlier for a first home after three years, or for serious hardship, serious illness or moving overseas for good.",
-   "source": "KiwiSaver · Inland Revenue and Sorted, 2026"
+   "source": "KiwiSaver · Inland Revenue and Sorted, 2026",
+   "simpler": "The pot is locked until you're older, with a few special keys.",
+   "example": "After four years of saving, a couple uses theirs towards their first home."
   }
  ]
 }

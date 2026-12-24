@@ -5,13 +5,17 @@
    "kind": "recall",
    "title": "What is Microsoft Sentinel?",
    "body": "A cloud-native SIEM. It collects security data from everywhere, detects threats, and helps you investigate and respond.",
-   "source": "The big picture · Microsoft Learn"
+   "source": "The big picture · Microsoft Learn",
+   "simpler": "One place where every alarm and logbook in the company ends up.",
+   "example": "A strange sign-in, a firewall alert and a new admin account appear side by side, so one analyst sees one story."
   },
   {
    "kind": "read",
    "title": "Sentinel is moving house",
    "body": "It's leaving the Azure portal for the Defender portal. Azure portal support ends after 31 March 2027, so plan any move now.",
-   "source": "The big picture · Microsoft Learn"
+   "source": "The big picture · Microsoft Learn",
+   "simpler": "The shop is moving to a new address, and the old door will be locked.",
+   "example": "A team lists its bookmarks, playbooks and training that point to the Azure portal, then moves them one at a time."
   },
   {
    "kind": "quiz",
@@ -23,37 +27,49 @@
    ],
    "answer": "No, neither",
    "body": "Sentinel works in the Defender portal by itself.",
-   "source": "The big picture · Microsoft Learn"
+   "source": "The big picture · Microsoft Learn",
+   "simpler": "You can use the new building without buying everything in it.",
+   "example": "A company with only firewall and Linux logs runs Sentinel in the Defender portal with no other Defender product."
   },
   {
    "kind": "recall",
    "title": "What does Sentinel store its data in?",
    "body": "A Log Analytics workspace, with a data lake alongside for cheap long-term storage.",
-   "source": "The big picture · Microsoft Learn"
+   "source": "The big picture · Microsoft Learn",
+   "simpler": "A desk for today's papers, and a cheap warehouse for the old ones.",
+   "example": "Sign-ins from this week sit in the workspace. Years of proxy logs sit in the lake."
   },
   {
    "kind": "recall",
    "title": "What comes in a Content hub solution?",
    "body": "A bundle for one product or threat: connectors, analytics rules, workbooks, hunting queries and playbooks.",
-   "source": "The big picture · Microsoft Learn"
+   "source": "The big picture · Microsoft Learn",
+   "simpler": "It's a starter kit for one product.",
+   "example": "You install a firewall vendor's solution and get its connector, rules and a dashboard together."
   },
   {
    "kind": "read",
    "title": "Sentinel and Defender XDR do different jobs",
    "body": "Defender XDR goes deep on Microsoft's own products. Sentinel goes wide, adding firewalls, other clouds and your own apps.",
-   "source": "The big picture · Microsoft Learn"
+   "source": "The big picture · Microsoft Learn",
+   "simpler": "One knows its own family very well. The other knows the whole street.",
+   "example": "Defender spots malware on a laptop. Sentinel adds the firewall log showing where that laptop sent data."
   },
   {
    "kind": "read",
    "title": "Collect data for a reason",
    "body": "Start from the threats you need to detect, then find the logs that show them. Collecting everything gets you a big bill and few detections.",
-   "source": "Collecting data · Microsoft Learn"
+   "source": "Collecting data · Microsoft Learn",
+   "simpler": "Decide what you're looking for before you fill the house with cameras.",
+   "example": "To catch password spraying, a team needs sign-in logs. It skips the printer logs nobody would ever query."
   },
   {
    "kind": "recall",
    "title": "What do the Azure Monitor Agent and a data collection rule each do?",
    "body": "The agent collects logs from a machine. The rule says what to collect, how to change it and where to send it.",
-   "source": "Collecting data · Microsoft Learn"
+   "source": "Collecting data · Microsoft Learn",
+   "simpler": "One is the courier. The other is the delivery instructions.",
+   "example": "A rule tells the agent to send only failed logons from 40 servers to one workspace."
   },
   {
    "kind": "quiz",
@@ -65,25 +81,33 @@
    ],
    "answer": "CommonSecurityLog",
    "body": "CEF goes to CommonSecurityLog. Plain syslog goes to Syslog.",
-   "source": "Collecting data · Microsoft Learn"
+   "source": "Collecting data · Microsoft Learn",
+   "simpler": "Labelled parcels go to one shelf, and loose ones to another.",
+   "example": "An analyst finds nothing in Syslog. The firewall's CEF events were in CommonSecurityLog all along."
   },
   {
    "kind": "recall",
    "title": "Why might the same event show up in both Syslog and CommonSecurityLog?",
    "body": "Both formats use the same syslog facility, so it's collected twice. Give CEF its own facility.",
-   "source": "Collecting data · Microsoft Learn"
+   "source": "Collecting data · Microsoft Learn",
+   "simpler": "Two people were told to pick up the same mail.",
+   "example": "A bill jumps after a new firewall is added. Moving CEF to its own facility stops the double copies."
   },
   {
    "kind": "read",
    "title": "Filter before you pay",
    "body": "An ingestion-time transformation can drop noisy rows or columns, or add detail, before the data is stored.",
-   "source": "Collecting data · Microsoft Learn"
+   "source": "Collecting data · Microsoft Learn",
+   "simpler": "Throw out the junk mail before you pay to store it.",
+   "example": "A rule drops a chatty \"connection allowed\" event, and the daily volume falls by a third."
   },
   {
    "kind": "recall",
    "title": "What can you use when there's no ready-made connector?",
    "body": "The Codeless Connector Framework for APIs, or the Logs Ingestion API to push your own data.",
-   "source": "Collecting data · Microsoft Learn"
+   "source": "Collecting data · Microsoft Learn",
+   "simpler": "If the shop has no adapter, build a simple one.",
+   "example": "A small HR app has an API but no connector. A codeless connector pulls its audit log every few minutes."
   },
   {
    "kind": "quiz",
@@ -95,13 +119,17 @@
    ],
    "answer": "The source's clock or time zone doesn't match",
    "body": "The time in the event and the time in Sentinel can differ, so check both when a rule misses.",
-   "source": "Collecting data · Microsoft Learn"
+   "source": "Collecting data · Microsoft Learn",
+   "simpler": "Two clocks disagree, so you looked in the wrong hour.",
+   "example": "A server sends local time marked as UTC. Its events look 12 hours old, so the rule skips them."
   },
   {
    "kind": "recall",
    "title": "What are Sentinel's two storage tiers?",
    "body": "Analytics, for fast queries and live detections, and data lake, for cheap storage of up to 12 years.",
-   "source": "Tiers and storage · Microsoft Learn"
+   "source": "Tiers and storage · Microsoft Learn",
+   "simpler": "One is quick and dear. The other is slow and cheap.",
+   "example": "You alert on sign-ins from the fast tier, and look up two-year-old proxy records in the lake."
   },
   {
    "kind": "quiz",
@@ -113,13 +141,17 @@
    ],
    "answer": "Alert rules on that table stop",
    "body": "Real-time analytics rules and custom detections need the analytics tier.",
-   "source": "Tiers and storage · Microsoft Learn"
+   "source": "Tiers and storage · Microsoft Learn",
+   "simpler": "The guard only watches the front room. Move the painting to storage and nobody's watching it.",
+   "example": "A team moves DNS logs to save money, and its DNS tunnelling rule goes silent."
   },
   {
    "kind": "recall",
    "title": "Which logs suit the data lake tier?",
    "body": "High-volume, low-signal logs, such as NetFlow, proxy and storage access logs. You want them in an investigation, not in every alert rule.",
-   "source": "Tiers and storage · Microsoft Learn"
+   "source": "Tiers and storage · Microsoft Learn",
+   "simpler": "Keep it in case you need it, but don't stare at it all day.",
+   "example": "After a breach, investigators search NetFlow to see how much data left. No daily rule ever used it."
   },
   {
    "kind": "quiz",
@@ -131,25 +163,33 @@
    ],
    "answer": "90 days",
    "body": "You can pay to extend analytics retention to two years.",
-   "source": "Tiers and storage · Microsoft Learn"
+   "source": "Tiers and storage · Microsoft Learn",
+   "simpler": "The first three months of shelf space are included.",
+   "example": "A team that needs a year of fast searches pays only for the nine months after the free period."
   },
   {
    "kind": "read",
    "title": "Lake data can come back",
    "body": "A KQL job can copy the rows you need from the lake to the analytics tier, so cheap storage doesn't mean lost evidence.",
-   "source": "Tiers and storage · Microsoft Learn"
+   "source": "Tiers and storage · Microsoft Learn",
+   "simpler": "You can fetch a box back from the warehouse.",
+   "example": "Investigating an old account, you copy just that user's rows from last year and query them quickly."
   },
   {
    "kind": "recall",
    "title": "What is a summary rule for?",
    "body": "It boils a huge table down to small regular totals, so rules and dashboards run quickly and cheaply.",
-   "source": "Tiers and storage · Microsoft Learn"
+   "source": "Tiers and storage · Microsoft Learn",
+   "simpler": "Keep the daily totals so you needn't recount every receipt.",
+   "example": "A rule stores hourly traffic per IP address. The dashboard reads a few thousand rows, not billions."
   },
   {
    "kind": "recall",
    "title": "What are the main parts of a scheduled analytics rule?",
    "body": "A KQL query, how often it runs, how far back it looks, and the threshold that triggers an alert.",
-   "source": "Analytics rules · Microsoft Learn"
+   "source": "Analytics rules · Microsoft Learn",
+   "simpler": "What to look for, how often, how far back, and how much is too much.",
+   "example": "\"Every hour, check the last hour for more than 20 failed sign-ins by one user.\""
   },
   {
    "kind": "quiz",
@@ -161,31 +201,41 @@
    ],
    "answer": "It misses half of each hour",
    "body": "The lookback should be at least as long as the gap between runs.",
-   "source": "Analytics rules · Microsoft Learn"
+   "source": "Analytics rules · Microsoft Learn",
+   "simpler": "You check the oven once an hour but only remember the last half hour.",
+   "example": "An attack at 10:10 is missed by a run at 11:00 that looks back only to 10:30."
   },
   {
    "kind": "recall",
    "title": "What is a near-real-time rule?",
    "body": "A rule that runs every minute with about a two-minute delay. Use it for the few things that can't wait.",
-   "source": "Analytics rules · Microsoft Learn"
+   "source": "Analytics rules · Microsoft Learn",
+   "simpler": "It's a guard who checks every minute.",
+   "example": "Someone uses the emergency admin account. The team hears within minutes, not at the next hourly run."
   },
   {
    "kind": "recall",
    "title": "What does Fusion do?",
    "body": "It links weak signals from different products into one high-confidence, multistage attack incident.",
-   "source": "Analytics rules · Microsoft Learn"
+   "source": "Analytics rules · Microsoft Learn",
+   "simpler": "Three small oddities by the same person add up to one big worry.",
+   "example": "An odd sign-in followed by a mass download is raised as one incident, though neither was alarming alone."
   },
   {
    "kind": "read",
    "title": "New detections are moving to Defender",
    "body": "Microsoft now prefers custom detections in Defender over Sentinel analytics rules for new work. Your existing rules keep running.",
-   "source": "Analytics rules · Microsoft Learn"
+   "source": "Analytics rules · Microsoft Learn",
+   "simpler": "Build new things in the new workshop. The old ones still work.",
+   "example": "A team writes its next rule as a custom detection and leaves its 80 older rules running."
   },
   {
    "kind": "recall",
    "title": "What is entity mapping, and why does it matter?",
    "body": "It tells Sentinel which columns are the user, host or IP. Without it, incidents can't be linked, grouped or investigated properly.",
-   "source": "Analytics rules · Microsoft Learn"
+   "source": "Analytics rules · Microsoft Learn",
+   "simpler": "It puts name tags on the people in the story.",
+   "example": "Two alerts both tag the user \"j.smith\", so Sentinel can join them into one case."
   },
   {
    "kind": "quiz",
@@ -197,25 +247,33 @@
    ],
    "answer": "150",
    "body": "Above 150, it opens another incident.",
-   "source": "Analytics rules · Microsoft Learn"
+   "source": "Analytics rules · Microsoft Learn",
+   "simpler": "A folder holds only so many pages before you start another.",
+   "example": "A noisy rule fires 400 times, and the team gets three incidents. Fixing the rule is better than closing them."
   },
   {
    "kind": "recall",
    "title": "What's the safest default for grouping alerts into an incident?",
    "body": "Group them only when all the entities match. Looser grouping can mix unrelated attacks.",
-   "source": "Analytics rules · Microsoft Learn"
+   "source": "Analytics rules · Microsoft Learn",
+   "simpler": "Only staple pages together when they're truly about the same thing.",
+   "example": "Grouping by IP address alone puts 30 staff behind one office address into one confusing case."
   },
   {
    "kind": "read",
    "title": "Map rules to MITRE ATT&CK",
    "body": "Tag each rule with its technique, and the coverage map shows where you're blind.",
-   "source": "Analytics rules · Microsoft Learn"
+   "source": "Analytics rules · Microsoft Learn",
+   "simpler": "Colour in the map and the white patches show themselves.",
+   "example": "The map shows plenty of rules for sign-ins and none for data theft, so that's next month's work."
   },
   {
    "kind": "recall",
    "title": "What are watchlists good for?",
    "body": "Adding your own context, such as VIPs, leavers, service accounts or known-safe IPs, to queries.",
-   "source": "Tuning and threat intelligence · Microsoft Learn"
+   "source": "Tuning and threat intelligence · Microsoft Learn",
+   "simpler": "It's your own sticky-note list that the system can read.",
+   "example": "HR's leavers list goes into a watchlist. A rule flags any sign-in by someone on it."
   },
   {
    "kind": "quiz",
@@ -227,31 +285,41 @@
    ],
    "answer": "Exclude the scanner's address with a watchlist",
    "body": "You keep the detection for everybody else, and the exception is easy to review.",
-   "source": "Tuning and threat intelligence · Microsoft Learn"
+   "source": "Tuning and threat intelligence · Microsoft Learn",
+   "simpler": "Tell the guard dog who the postie is. Don't get rid of the dog.",
+   "example": "The scanner's address is excluded. A week later the same rule catches a real scan from a laptop."
   },
   {
    "kind": "recall",
    "title": "What is ASIM?",
    "body": "A common schema. It gives logs from different vendors the same column names, so one rule works across all of them.",
-   "source": "Tuning and threat intelligence · Microsoft Learn"
+   "source": "Tuning and threat intelligence · Microsoft Learn",
+   "simpler": "Everyone fills in the same form, whatever language they speak.",
+   "example": "One rule for failed sign-ins works on three vendors' logs, because the columns share names."
   },
   {
    "kind": "recall",
    "title": "What does UEBA add to Sentinel?",
    "body": "Normal behaviour for each user and device, so you can see what's unusual for that person.",
-   "source": "Tuning and threat intelligence · Microsoft Learn"
+   "source": "Tuning and threat intelligence · Microsoft Learn",
+   "simpler": "It learns your usual routine and notices when you break it.",
+   "example": "An accountant who never touches servers signs in to ten of them at midnight."
   },
   {
    "kind": "read",
    "title": "Threat intelligence goes stale",
    "body": "An IP that was bad last year may belong to a cafe today. Give indicators an expiry date.",
-   "source": "Tuning and threat intelligence · Microsoft Learn"
+   "source": "Tuning and threat intelligence · Microsoft Learn",
+   "simpler": "Old \"wanted\" posters get innocent people stopped.",
+   "example": "An indicator from two years ago blocks a customer whose provider was given that address last month."
   },
   {
    "kind": "recall",
    "title": "What's the difference between an automation rule and a playbook?",
    "body": "An automation rule handles simple steps: assign, tag, close, or start a playbook. A playbook is a full workflow in Azure Logic Apps.",
-   "source": "Automation · Microsoft Learn"
+   "source": "Automation · Microsoft Learn",
+   "simpler": "One is a light switch. The other is a whole recipe.",
+   "example": "An automation rule assigns the case. A playbook looks up the user, asks their manager and resets the session."
   },
   {
    "kind": "quiz",
@@ -263,13 +331,17 @@
    ],
    "answer": "In order, each seeing earlier changes",
    "body": "Order matters. A rule that closes the incident can affect the ones after it.",
-   "source": "Automation · Microsoft Learn"
+   "source": "Automation · Microsoft Learn",
+   "simpler": "They queue up, and each sees what the last one did.",
+   "example": "Rule 1 lowers the severity. Rule 2 pages someone only for high severity, so nobody is paged."
   },
   {
    "kind": "recall",
    "title": "When would you give an automation rule an expiry date?",
    "body": "For something temporary, such as closing alerts from a planned penetration test.",
-   "source": "Automation · Microsoft Learn"
+   "source": "Automation · Microsoft Learn",
+   "simpler": "A visitor's pass should stop working when the visit ends.",
+   "example": "Test alerts are closed automatically until Friday. On Monday, the same alert is taken seriously again."
   },
   {
    "kind": "quiz",
@@ -281,49 +353,65 @@
    ],
    "answer": "Sentinel's own access to the playbook's resource group",
    "body": "Sentinel needs the Automation Contributor role on that resource group.",
-   "source": "Automation · Microsoft Learn"
+   "source": "Automation · Microsoft Learn",
+   "simpler": "The helper has the instructions but not the key to the room.",
+   "example": "The rule looks right but nothing happens. Giving Sentinel the role on the playbook's group fixes it."
   },
   {
    "kind": "read",
    "title": "Start automation with things you can undo",
    "body": "Adding context to an incident is safe. Disabling an account at 3 am on a weak signal isn't. Get approval for the risky steps.",
-   "source": "Automation · Microsoft Learn"
+   "source": "Automation · Microsoft Learn",
+   "simpler": "Let the robot fetch the file, not fire the person.",
+   "example": "A playbook adds the user's location at once. Disabling the account waits for a click from the analyst."
   },
   {
    "kind": "recall",
    "title": "Where do you look when automation fails quietly?",
    "body": "The SentinelHealth table. It records failed rules, playbook runs and connectors. Alert on it.",
-   "source": "Automation · Microsoft Learn"
+   "source": "Automation · Microsoft Learn",
+   "simpler": "It's the smoke alarm for your smoke alarms.",
+   "example": "A connector's password expired on Tuesday. A health alert catches it before a week of logs is lost."
   },
   {
    "kind": "recall",
    "title": "What's the difference between an alert and an incident?",
    "body": "An alert is one detection. An incident is the case, holding related alerts, entities and evidence.",
-   "source": "Investigating · Microsoft Learn"
+   "source": "Investigating · Microsoft Learn",
+   "simpler": "One is a single clue. The other is the case file.",
+   "example": "\"Odd sign-in\" and \"new mail rule\" are two clues in one case about a taken-over mailbox."
   },
   {
    "kind": "recall",
    "title": "What is a hunt in Sentinel?",
    "body": "You start with a theory, query for proof, bookmark what you find, then turn it into an incident or a new rule.",
-   "source": "Investigating · Microsoft Learn"
+   "source": "Investigating · Microsoft Learn",
+   "simpler": "You go looking for trouble instead of waiting for the bell.",
+   "example": "\"If someone were abusing remote tools, we'd see them on finance PCs.\" You search, and find one."
   },
   {
    "kind": "read",
    "title": "A good hunt ends in a detection",
    "body": "If you found it by hand once, write a rule so nobody has to look for it again.",
-   "source": "Investigating · Microsoft Learn"
+   "source": "Investigating · Microsoft Learn",
+   "simpler": "Don't find the same leak twice by hand.",
+   "example": "A hunt finds odd scheduled tasks. By Friday there's a rule that spots the next one."
   },
   {
    "kind": "recall",
    "title": "What are bookmarks for?",
    "body": "Saving interesting query results during a hunt, with notes, so you can add them to an incident.",
-   "source": "Investigating · Microsoft Learn"
+   "source": "Investigating · Microsoft Learn",
+   "simpler": "A sticky tab on the page you'll want to show someone.",
+   "example": "You save the odd sign-in row with a note, then attach it when the case is opened."
   },
   {
    "kind": "recall",
    "title": "In KQL, what do where, summarize and project do?",
    "body": "Where filters rows, summarize groups and counts, and project picks columns.",
-   "source": "KQL · Microsoft Learn"
+   "source": "KQL · Microsoft Learn",
+   "simpler": "Pick the rows, count them, then choose which columns to show.",
+   "example": "Keep failed sign-ins, count them per user, and show just the name and the number."
   },
   {
    "kind": "quiz",
@@ -335,7 +423,9 @@
    ],
    "answer": "A time filter",
    "body": "Cutting the time range first means every later step has less to process.",
-   "source": "KQL · Microsoft Learn"
+   "source": "KQL · Microsoft Learn",
+   "simpler": "Open the right month's drawer before you start reading.",
+   "example": "A query over 90 days times out. Add \"last day\" as the first line and it finishes in seconds."
   },
   {
    "kind": "quiz",
@@ -347,13 +437,17 @@
    ],
    "answer": "summarize",
    "body": "For example: summarize count() by UserPrincipalName.",
-   "source": "KQL · Microsoft Learn"
+   "source": "KQL · Microsoft Learn",
+   "simpler": "It turns a long list into a tally.",
+   "example": "40,000 rows become 12 names with a count beside each. One name has 900."
   },
   {
    "kind": "recall",
    "title": "What's the difference between has and contains in KQL?",
    "body": "Has matches whole terms and uses the index, so it's faster. Contains matches any part of the text.",
-   "source": "KQL · Microsoft Learn"
+   "source": "KQL · Microsoft Learn",
+   "simpler": "One looks up a word in the index. The other reads every page.",
+   "example": "Searching for \"admin\" with has skips \"administrator\". Contains finds both, but more slowly."
   },
   {
    "kind": "quiz",
@@ -365,37 +459,49 @@
    ],
    "answer": "Sentinel Responder",
    "body": "Reader only views. Contributor can also change rules and content.",
-   "source": "Access and design · Microsoft Learn"
+   "source": "Access and design · Microsoft Learn",
+   "simpler": "They can work the cases but can't rewrite the rule book.",
+   "example": "A new analyst closes and assigns incidents, but can't switch off a noisy rule by accident."
   },
   {
    "kind": "recall",
    "title": "Which role lets an analyst run a playbook by hand?",
    "body": "Sentinel Playbook Operator, on top of their normal role.",
-   "source": "Access and design · Microsoft Learn"
+   "source": "Access and design · Microsoft Learn",
+   "simpler": "It's permission to press the button, not to rewire it.",
+   "example": "A Responder can't run the \"block address\" playbook until this role is added."
   },
   {
    "kind": "recall",
    "title": "Where should you assign Sentinel roles?",
    "body": "On the resource group that holds the workspace, so they also cover its related resources.",
-   "source": "Access and design · Microsoft Learn"
+   "source": "Access and design · Microsoft Learn",
+   "simpler": "Give the key to the whole flat, not just one cupboard.",
+   "example": "Assigned only on the workspace, an analyst can't open related workbooks. The resource group fixes that."
   },
   {
    "kind": "read",
    "title": "One workspace is the starting point",
    "body": "Split only for a real reason, such as data residency or separate billing. Every extra workspace makes queries and rules harder.",
-   "source": "Access and design · Microsoft Learn"
+   "source": "Access and design · Microsoft Learn",
+   "simpler": "One kitchen is easier to run than five.",
+   "example": "Two regions must keep data at home, so there are two workspaces. A third \"for tidiness\" is turned down."
   },
   {
    "kind": "recall",
    "title": "How can a service provider manage many customers' Sentinel workspaces?",
    "body": "With Azure Lighthouse, which gives delegated access without moving the data or making guest accounts.",
-   "source": "Access and design · Microsoft Learn"
+   "source": "Access and design · Microsoft Learn",
+   "simpler": "The owner hands over a work pass and keeps the building.",
+   "example": "A provider sees 12 customers' incidents from its own account, and any customer can end that access."
   },
   {
    "kind": "recall",
    "title": "What drives most of the cost of Sentinel?",
    "body": "How many gigabytes you ingest, then how long you keep it and which tier it's in.",
-   "source": "Cost · Microsoft Learn"
+   "source": "Cost · Microsoft Learn",
+   "simpler": "You pay by weight, then for shelf time.",
+   "example": "Turning on one debug log doubles the bill. Nobody had looked at the volume by table."
   },
   {
    "kind": "quiz",
@@ -407,19 +513,25 @@
    ],
    "answer": "From 100 GB a day",
    "body": "You get a discount for committing. You can move up any time, but have to wait 31 days to move down.",
-   "source": "Cost · Microsoft Learn"
+   "source": "Cost · Microsoft Learn",
+   "simpler": "Buy in bulk once you know you'll use it.",
+   "example": "A company takes in about 120 GB a day, so it commits to 100 GB and pays less per GB."
   },
   {
    "kind": "read",
    "title": "Everything in a Sentinel workspace costs Sentinel rates",
    "body": "Put performance logs in the same workspace and you pay security prices for them. Consider a separate one.",
-   "source": "Cost · Microsoft Learn"
+   "source": "Cost · Microsoft Learn",
+   "simpler": "Don't store garden tools in a bank vault.",
+   "example": "Server performance counters move to a plain workspace, and Sentinel's bill drops with nothing lost."
   },
   {
    "kind": "recall",
    "title": "What does SOC optimisation do?",
    "body": "It suggests data you pay for but don't use, and detections you're missing for threats like yours.",
-   "source": "Cost · Microsoft Learn"
+   "source": "Cost · Microsoft Learn",
+   "simpler": "It tells you what you're paying for and not using, and what you're missing.",
+   "example": "It points out a large table that no rule reads, and suggests rules that would use it."
   }
  ]
 }

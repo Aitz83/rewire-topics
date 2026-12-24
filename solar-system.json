@@ -6,7 +6,9 @@
    "kind": "read",
    "title": "Sunlight is about eight minutes old",
    "body": "Light takes 8.35 minutes to cover the 150 million km from the Sun to Earth. You see the Sun as it was, not as it is.",
-   "source": "Sun and Earth · NASA"
+   "source": "Sun and Earth · NASA",
+   "simpler": "It's like getting a postcard that was sent eight minutes ago.",
+   "example": "If the Sun went out right now, you'd still have about eight minutes of daylight."
   },
   {
    "kind": "quiz",
@@ -18,25 +20,33 @@
    ],
    "answer": "About 100 times",
    "body": "The Sun is about 1.4 million km across. Earth is about 12,756 km.",
-   "source": "Sun and Earth · NASA"
+   "source": "Sun and Earth · NASA",
+   "simpler": "You could line up about 100 Earths across it.",
+   "example": "If the Sun were a big beach ball, Earth would be about the size of a pea."
   },
   {
    "kind": "recall",
    "title": "Why do we have leap years?",
    "body": "Earth takes about 365.25 days to go around the Sun. The extra quarter adds up to a day every four years.",
-   "source": "Sun and Earth · NASA"
+   "source": "Sun and Earth · NASA",
+   "simpler": "We save up the leftover quarters and spend them on one day.",
+   "example": "Without leap years, Christmas would drift about 24 days in a century."
   },
   {
    "kind": "recall",
    "title": "Why do we have seasons?",
    "body": "Earth is tilted by 23.4 degrees, so each half leans towards the Sun for part of the year.",
-   "source": "Sun and Earth · NASA"
+   "source": "Sun and Earth · NASA",
+   "simpler": "Earth leans, so we take turns facing the Sun.",
+   "example": "In December, New Zealand leans towards the Sun and has summer while London has winter."
   },
   {
    "kind": "recall",
    "title": "Why do we always see the same side of the Moon?",
    "body": "It turns once in the same time it takes to go around Earth, about 27 days.",
-   "source": "The Moon · NASA"
+   "source": "The Moon · NASA",
+   "simpler": "Walk around a friend while always facing them.",
+   "example": "People in Auckland and Paris see the same face of the Moon, just the other way up."
   },
   {
    "kind": "quiz",
@@ -48,13 +58,17 @@
    ],
    "answer": "One-sixth of Earth's",
    "body": "Someone who weighs 60 kg on scales here would read about 10 kg there.",
-   "source": "The Moon · NASA"
+   "source": "The Moon · NASA",
+   "simpler": "You'd feel six times lighter.",
+   "example": "A 12 kg suitcase would feel like 2 kg. You could jump much higher too."
   },
   {
    "kind": "read",
    "title": "The Moon swings between extremes",
    "body": "It reaches about 127°C in full sun and drops to about -173°C in the dark, because it has almost no air to hold heat.",
-   "source": "The Moon · NASA"
+   "source": "The Moon · NASA",
+   "simpler": "It has no blanket of air.",
+   "example": "A rock in the sun could boil water, while one in deep shadow is colder than anywhere on Earth."
   },
   {
    "kind": "quiz",
@@ -66,31 +80,41 @@
    ],
    "answer": "Venus",
    "body": "Venus is about 467°C. Its thick air traps heat, so it beats Mercury, which is closer to the Sun.",
-   "source": "Rocky planets · NASA"
+   "source": "Rocky planets · NASA",
+   "simpler": "It's a car parked in the sun with the windows up.",
+   "example": "Lead would melt on the ground there, even on the side facing away from the Sun."
   },
   {
    "kind": "read",
    "title": "A day on Venus is longer than its year",
    "body": "It takes 243 Earth days to spin once, but only 225 to go around the Sun. It also spins backwards compared with Earth.",
-   "source": "Rocky planets · NASA"
+   "source": "Rocky planets · NASA",
+   "simpler": "Your birthday would come round before the day was over.",
+   "example": "A slow turn takes 243 of our days. A trip round the Sun takes only 225."
   },
   {
    "kind": "recall",
    "title": "How long is a year on Mercury?",
    "body": "88 Earth days. It's the smallest planet and the closest to the Sun.",
-   "source": "Rocky planets · NASA"
+   "source": "Rocky planets · NASA",
+   "simpler": "It has a short track because it's on the inside lane.",
+   "example": "A ten-year-old here would have had more than 40 birthdays there."
   },
   {
    "kind": "recall",
    "title": "How long is a day on Mars?",
    "body": "24.6 hours, only a little longer than ours. A Martian year is 687 Earth days.",
-   "source": "Rocky planets · NASA"
+   "source": "Rocky planets · NASA",
+   "simpler": "You'd get a slightly longer sleep-in every day.",
+   "example": "Rover teams on Earth sometimes live on Mars time, starting work about 40 minutes later each day."
   },
   {
    "kind": "read",
    "title": "Mars has a volcano as wide as a US state",
    "body": "The base of Olympus Mons covers about the same area as Arizona. It's the largest volcano in the solar system.",
-   "source": "Rocky planets · NASA"
+   "source": "Rocky planets · NASA",
+   "simpler": "It's so wide you couldn't see it was a mountain.",
+   "example": "If you stood at the edge, the rest would curve away past the horizon."
   },
   {
    "kind": "quiz",
@@ -102,19 +126,25 @@
    ],
    "answer": "Jupiter",
    "body": "Jupiter spins once in 9.9 hours, even though it's about 11 times wider than Earth.",
-   "source": "Giant planets · NASA"
+   "source": "Giant planets · NASA",
+   "simpler": "The biggest one spins the fastest.",
+   "example": "In one Earth day, Jupiter gets through almost two and a half of its own."
   },
   {
    "kind": "read",
    "title": "Jupiter's red spot is a giant storm",
    "body": "The Great Red Spot is bigger than Earth and has been raging for well over a century.",
-   "source": "Giant planets · NASA"
+   "source": "Giant planets · NASA",
+   "simpler": "It's a hurricane that never seems to end.",
+   "example": "People with early telescopes sketched a spot there long before anyone had a camera."
   },
   {
    "kind": "recall",
    "title": "What's unusual about Saturn's density?",
    "body": "On average it's less dense than water, because it's mostly hydrogen and helium.",
-   "source": "Giant planets · NASA"
+   "source": "Giant planets · NASA",
+   "simpler": "In a big enough bath, it would float.",
+   "example": "A piece of pine floats for the same reason. For its size, it's lighter than water."
   },
   {
    "kind": "quiz",
@@ -126,25 +156,33 @@
    ],
    "answer": "It spins on its side",
    "body": "It's tilted by almost 98 degrees, so each pole gets about 21 years of winter.",
-   "source": "Giant planets · NASA"
+   "source": "Giant planets · NASA",
+   "simpler": "It rolls round the Sun like a ball.",
+   "example": "A child born at one pole as winter began would be 21 before the Sun came up."
   },
   {
    "kind": "read",
    "title": "Neptune has the wildest winds",
    "body": "They blow at more than 1,900 km an hour. Neptune takes about 165 Earth years to go around the Sun.",
-   "source": "Giant planets · NASA"
+   "source": "Giant planets · NASA",
+   "simpler": "Its wind would beat any plane you've flown on.",
+   "example": "A passenger jet goes about 900 km an hour. The wind there can be twice as fast."
   },
   {
    "kind": "recall",
    "title": "When did Pluto stop being called a planet?",
    "body": "In 2006, when astronomers put it in a new group called dwarf planets.",
-   "source": "Pluto · NASA"
+   "source": "Pluto · NASA",
+   "simpler": "It got moved to a different team.",
+   "example": "Older school posters show nine planets. Newer ones show eight."
   },
   {
    "kind": "read",
    "title": "Pluto has a moon half its own size",
    "body": "Charon is the largest of Pluto's five known moons. Sunlight takes about 5.5 hours to reach them.",
-   "source": "Pluto · NASA"
+   "source": "Pluto · NASA",
+   "simpler": "It's more like a pair than a planet with a moon.",
+   "example": "A video call to Pluto would be hopeless. You'd wait 11 hours for a reply to \"hello\"."
   }
  ]
 }

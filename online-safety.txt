@@ -2,24 +2,42 @@ D Staying safe online
 G Everyday
 S Passwords · Own Your Online (NCSC NZ)
 R Long beats complicated | Four or more random words make a strong password that you can still remember. Leave out family names, birthdays and addresses.
+E A silly sentence beats a clever code. | "teapot-glacier-violin-sock" is easy to picture and very hard to guess. Make up your own, though.
 Q Which is the strongest password? | Aroha1987! | *Four random words joined together | P@ssw0rd | Length and randomness matter most. Names, dates and swapped letters are the first things attackers try.
+E Length wins, and tricks like @ for a fool nobody. | A guessing program tries P@ssw0rd in the first second. Four random words could take it centuries.
 C Why use a different password for every account? | If one site leaks your password, attackers try it everywhere else. A different one keeps the damage to one account.
+E You wouldn't use one key for your house, car and work. | A small shopping site is hacked. The thieves try the same password on your email, and it fails.
 C What does a password manager do? | It creates and stores a strong password for each account, so you only have to remember one.
+E It's a safe that remembers all your keys. | You sign up to a new site. It makes a long password and fills it in the next time.
 S Two-step sign-in · Own Your Online (NCSC NZ)
 C What is two-factor authentication? | A second check when you sign in, such as a code on your phone. A stolen password isn't enough on its own.
+E It's two locks: something you know and something you have. | A thief has your password from a leak. They're asked for a code that's on your phone.
 Q Which second step is best if you have the choice? | A text message | *An authenticator app or security key | A security question | Texts are less secure, but any second step is much better than none.
+E A code made on your phone is harder to steal than one sent to it. | A scammer talks a phone company into moving your number. Your app's codes never move.
 R Protect your email first | Whoever controls your email can reset your other passwords. Turn on the second step there, then for banking and social media.
+E It's the spare key to everything else. | Someone gets into your email and presses "forgot password" on your bank. The code goes to them.
 S Spotting scams · Own Your Online (NCSC NZ)
 C A text from your bank has a link to log in. What do you do? | Don't tap it. Open the bank's app yourself, or call the number on its official website.
+E Go through your own front door, not the one they offer. | The text says your account is locked. You open the app yourself, and nothing's wrong.
 Q A friend messages asking for money urgently. What's the best first move? | Send a small amount | Reply to the same message to check | *Call them on a number you already have | Their account may be taken over, so a reply could go to the scammer.
+E Hear their voice before you send a cent. | "Mum, I lost my phone, can you pay this?" You ring the old number, and your child answers.
 R Hang up, then call back | If a caller makes you unsure, end the call. Look up the organisation's official number and ring that instead.
+E A real bank won't mind if you ring back. | "This is the fraud team." You hang up and ring the number on your card. They never called you.
 C Someone calls and wants to control your computer to fix it. What do you do? | Refuse and hang up. If you already let them in, take it offline, restart it and call your bank.
+E You didn't call a plumber, so don't let one in. | "Your computer has a virus." You never asked for help, so you put the phone down.
 S Looking after devices · Own Your Online (NCSC NZ)
 R Updates are security fixes | They close holes that attackers already know about. Turn on automatic updates for your phone, computer and apps.
+E It's fixing a broken window that burglars already know about. | An update comes out on Tuesday. By Friday, attackers are trying the old hole on everyone who waited.
 C Why delete apps you no longer use? | Each one is another way in, and old apps may have stopped getting fixes.
+E Every extra door is one more to lock. | An old torch app from 2017 can still see your contacts. Deleting it takes five seconds.
 S When it goes wrong · Own Your Online (NCSC NZ)
 Q You just sent money to a scammer. Who do you contact first? | *Your bank | The scammer | The social media site | The bank may be able to stop or reverse it, and speed matters.
+E Ring the people who can stop the money. | You notice after ten minutes. The bank holds the payment before it leaves.
 C Someone has your card details. What do you do? | Block the card straight away, often in your bank's app, then tell the bank.
+E Cancel the key before anyone uses it. | You see a $3 charge you don't know. You block the card in the app, then call.
 C Someone got into one of your accounts. What do you do? | Change the password, turn on two-factor authentication and sign out any device you don't know.
+E Change the lock, add a second one, and send everybody out. | You see a phone in another city signed in. One tap signs it out.
 C Your password was in a data leak. What do you change? | That password, and every other account where you used the same one.
+E If a key was copied, change every lock it fits. | A forum leaks your password. You'd used it for your power account too, so you change both.
 C Where do you report a scam or cyber incident in New Zealand? | To the National Cyber Security Centre at ncsc.govt.nz. If someone is in danger, call 111.
+E There's a place that wants to hear about it. | You report a fake parcel text. Your report helps warn other people.
