@@ -1,6 +1,15 @@
 {
  "topics": [
   {
+   "name": "Architect scenarios",
+   "cards": 24,
+   "version": "625af856",
+   "files": [
+    "scenarios.json"
+   ],
+   "group": "Security"
+  },
+  {
    "name": "ARTEX and AI attack agents",
    "cards": 45,
    "version": "1f8b03f2",

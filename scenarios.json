@@ -1,0 +1,317 @@
+{
+ "deck": "Architect scenarios",
+ "cards": [
+  {
+   "kind": "scenario",
+   "setup": "Your company is giving Copilot to 2,000 staff next month. Nobody has reviewed SharePoint sharing in years.",
+   "title": "What do you check first?",
+   "options": [
+    "Which sites and files are shared too widely",
+    "Whether staff have done prompt training",
+    "Which AI model Copilot uses"
+   ],
+   "answer": "Which sites and files are shared too widely",
+   "body": "Copilot answers from anything a user can already open. Broad sharing that nobody noticed becomes easy to find on day one.",
+   "source": "Copilot and data · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "The review finds 40 SharePoint sites with doubtful permissions. The Copilot launch is in a week and can't move.",
+   "title": "What's the best holding move?",
+   "options": [
+    "Delete the 40 sites",
+    "Tell staff not to search for sensitive things",
+    "Turn on Restricted Content Discovery for those sites, then fix access"
+   ],
+   "answer": "Turn on Restricted Content Discovery for those sites, then fix access",
+   "body": "It keeps the sites out of Copilot and company-wide search while you work. It doesn't change permissions, so the real fix is still to come.",
+   "source": "Copilot and data · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "Legal wants Copilot to stay away from files labelled Highly Confidential, though lawyers must still open them.",
+   "title": "Which control fits best?",
+   "options": [
+    "Removing the lawyers' access",
+    "A Purview DLP policy for Copilot that matches the label",
+    "Turning off Copilot for the whole company"
+   ],
+   "answer": "A Purview DLP policy for Copilot that matches the label",
+   "body": "The policy stops Copilot using the content of labelled files, and people can still open them. Files may still be named in citations.",
+   "source": "Copilot and data · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "Staff are pasting customer records into a free AI chatbot because the approved tool is slow to get.",
+   "title": "What works best?",
+   "options": [
+    "Block sensitive pastes and make the approved tool easy to get",
+    "Send a reminder about the policy",
+    "Block every AI site and leave it there"
+   ],
+   "answer": "Block sensitive pastes and make the approved tool easy to get",
+   "body": "Blocking alone pushes people to phones and other sites. They have a real need, so give them a safe way to meet it.",
+   "source": "Copilot and data · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "A manager asks for proof that Copilot is safe before signing off a wider rollout.",
+   "title": "What's the most useful thing to bring?",
+   "options": [
+    "The vendor's security brochure",
+    "A promise that it follows permissions",
+    "Pilot results: what was overshared, what was fixed and what's still open"
+   ],
+   "answer": "Pilot results: what was overshared, what was fixed and what's still open",
+   "body": "A sign-off is a decision about remaining risk. Evidence from your own data shows what that risk is, and who should own it.",
+   "source": "Copilot and data · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "A team wants an agent that reads support emails from the public and can issue refunds.",
+   "title": "What worries you most?",
+   "options": [
+    "The agent's replies might be too long",
+    "The model may be updated later",
+    "An email could carry instructions that trigger a refund"
+   ],
+   "answer": "An email could carry instructions that trigger a refund",
+   "body": "This is indirect prompt injection. The agent reads untrusted text and can move money, so one bad email could cost real dollars.",
+   "source": "AI agents · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "The refund agent must go ahead. You can require one safeguard before launch.",
+   "title": "Which one do you pick?",
+   "options": [
+    "A longer system prompt telling it to be careful",
+    "A content filter on its replies",
+    "A person approves refunds above a small limit, enforced outside the model"
+   ],
+   "answer": "A person approves refunds above a small limit, enforced outside the model",
+   "body": "A limit in code holds even when the model is fooled. Prompts and filters lower the odds but can be talked around.",
+   "source": "AI agents · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "A developer has given an agent an admin's API key so that it \"just works\" for the demo.",
+   "title": "What do you ask for instead?",
+   "options": [
+    "The same key, changed every month",
+    "Its own identity with only the access this task needs",
+    "The key moved into the system prompt"
+   ],
+   "answer": "Its own identity with only the access this task needs",
+   "body": "With its own identity you can limit, log and switch off the agent. A shared admin key makes every mistake an admin's mistake.",
+   "source": "AI agents · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "You discover 60 agents built by different teams. Nobody can say who owns half of them.",
+   "title": "What comes first?",
+   "options": [
+    "Turn them all off today",
+    "Write an agent standard for next year",
+    "List them with an owner, their access and their tools"
+   ],
+   "answer": "List them with an owner, their access and their tools",
+   "body": "You can't judge risk you can't see. The list shows which few need urgent action, and agents nobody claims can then be retired.",
+   "source": "AI agents · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "A team wants to connect an agent to an MCP server they found on GitHub.",
+   "title": "What's the sensible answer?",
+   "options": [
+    "Yes, because the code is open source",
+    "No, because MCP is unsafe",
+    "Review it, pin the version and allow only the tools needed"
+   ],
+   "answer": "Review it, pin the version and allow only the tools needed",
+   "body": "An MCP server is third-party code that can see data and take actions. Treat it like any other supplier: check it, fix the version and limit it.",
+   "source": "AI agents · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "You're about to require MFA for everyone through one Conditional Access policy.",
+   "title": "What do you do before turning it on?",
+   "options": [
+    "Nothing, because MFA is always safe",
+    "Exclude all the administrators",
+    "Exclude emergency accounts and run it in report-only first"
+   ],
+   "answer": "Exclude emergency accounts and run it in report-only first",
+   "body": "Report-only shows who would be locked out. The emergency accounts get you back in if the policy goes wrong, so protect and watch them closely.",
+   "source": "Zero trust · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "A supplier needs to look after one server. They've asked for VPN access to the network.",
+   "title": "What do you offer?",
+   "options": [
+    "VPN access with a strong password",
+    "A shared admin account",
+    "Access to that one server, for set hours, with MFA and logging"
+   ],
+   "answer": "Access to that one server, for set hours, with MFA and logging",
+   "body": "A VPN often opens far more than the task needs. If the supplier is breached, narrow access limits what the attacker can reach.",
+   "source": "Zero trust · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "Finance runs an old app that can't do modern sign-in. Replacing it will take 18 months.",
+   "title": "What's the best plan for now?",
+   "options": [
+    "Put it behind a proxy that checks identity, and isolate it",
+    "Accept the risk and wait",
+    "Give it its own local passwords"
+   ],
+   "answer": "Put it behind a proxy that checks identity, and isolate it",
+   "body": "The proxy adds modern checks in front of an app that can't do them, and isolation limits the damage if it's breached.",
+   "source": "Zero trust · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "An engineer has had permanent Global Administrator rights for years and says they need them \"just in case\".",
+   "title": "What do you suggest?",
+   "options": [
+    "Leave it, because they're trusted",
+    "Make the role available on request, for a limited time",
+    "Remove it with no replacement"
+   ],
+   "answer": "Make the role available on request, for a limited time",
+   "body": "The issue isn't trust. A stolen account with standing rights gives an attacker everything, at any hour.",
+   "source": "Zero trust · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "Defender for Cloud shows 900 recommendations. Your team can fix about 20 a week.",
+   "title": "Where do you start?",
+   "options": [
+    "With those on an attack path to something important",
+    "With the oldest",
+    "With the quickest, to raise the score"
+   ],
+   "answer": "With those on an attack path to something important",
+   "body": "An attack path links an exposed way in to a valuable target. Breaking one of those cuts more risk than dozens of tidy-ups.",
+   "source": "Cloud posture · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "You find a storage account open to the internet. It holds customer files, and nobody knows what uses it.",
+   "title": "What do you do first?",
+   "options": [
+    "Raise a ticket for next sprint",
+    "Delete the storage account",
+    "Agree an urgent block with the owner, and check the access logs"
+   ],
+   "answer": "Agree an urgent block with the owner, and check the access logs",
+   "body": "Customer data is exposed now, so close it quickly. The logs show what will break and whether anyone has already taken a copy.",
+   "source": "Cloud posture · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "Teams keep creating public storage by mistake. You've fixed the same problem four times.",
+   "title": "What's the lasting fix?",
+   "options": [
+    "Use policy to deny public storage, with a way to ask for exceptions",
+    "Email the teams again",
+    "Scan more often"
+   ],
+   "answer": "Use policy to deny public storage, with a way to ask for exceptions",
+   "body": "Prevention beats finding it again. The exception route matters, because without one people work around the rule.",
+   "source": "Cloud posture · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "A project wants to go live on Friday. Its design has one serious gap that will take three weeks to fix.",
+   "title": "What's your best move?",
+   "options": [
+    "Set out the risk, a stopgap and a fix date, for the risk owner to decide",
+    "Block it and say no more",
+    "Approve it quietly to keep the peace"
+   ],
+   "answer": "Set out the risk, a stopgap and a fix date, for the risk owner to decide",
+   "body": "Your job is to make the choice clear. The person who owns the business risk should accept it in writing, with an end date.",
+   "source": "Cloud posture · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "At 2 am an alert shows a staff member signing in from a new country, then creating an inbox rule that hides mail.",
+   "title": "What do you do first?",
+   "options": [
+    "Email the user to ask about it",
+    "Wait for a second alert",
+    "Revoke their sessions, reset sign-in and remove the rule"
+   ],
+   "answer": "Revoke their sessions, reset sign-in and remove the rule",
+   "body": "Hiding mail is a common sign of a taken-over account. The attacker may read any email you send, so contain it first and phone the user.",
+   "source": "Security operations · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "Your SIEM bill has doubled. Most of the growth is firewall logs that no detection uses.",
+   "title": "What's the best response?",
+   "options": [
+    "Move them to cheaper storage and keep what detections need",
+    "Stop collecting firewall logs",
+    "Ask for more budget"
+   ],
+   "answer": "Move them to cheaper storage and keep what detections need",
+   "body": "Match the cost of a log to its use. You may still need raw firewall logs in an investigation, so keep them somewhere cheaper.",
+   "source": "Security operations · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "One detection rule fires 300 times a day. Analysts now close its alerts without looking.",
+   "title": "What do you do?",
+   "options": [
+    "Tell analysts to look harder",
+    "Tune it to what's worth acting on, then test it still catches the attack",
+    "Turn it off for good"
+   ],
+   "answer": "Tune it to what's worth acting on, then test it still catches the attack",
+   "body": "A rule that's always ignored protects nobody. Tuning wins back attention, and the test proves you haven't tuned out the real thing.",
+   "source": "Security operations · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "The board has read about quantum computers and asks what you're doing about them.",
+   "title": "What's the best first step?",
+   "options": [
+    "Buy quantum key distribution equipment",
+    "Wait until a quantum computer breaks RSA",
+    "List where you use public-key encryption and which data must stay secret longest"
+   ],
+   "answer": "List where you use public-key encryption and which data must stay secret longest",
+   "body": "You can't plan a move without knowing what to move. Long-lived secrets go first, because attackers can record them now and decrypt them later.",
+   "source": "Post-quantum · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "You're choosing a VPN product that you'll keep for ten years.",
+   "title": "Which question matters most for post-quantum?",
+   "options": [
+    "Does it use AES-256?",
+    "When will it support ML-KEM, and can algorithms be changed by an update?",
+    "Is the vendor building a quantum computer?"
+   ],
+   "answer": "When will it support ML-KEM, and can algorithms be changed by an update?",
+   "body": "Key exchange is the part at risk, and ML-KEM is the standard replacement. AES-256 is already considered strong enough.",
+   "source": "Post-quantum · Practice scenario, a judgement call"
+  },
+  {
+   "kind": "scenario",
+   "setup": "A vendor says its secret in-house algorithm is \"quantum-proof\" and better than the NIST standards.",
+   "title": "How do you respond?",
+   "options": [
+    "Decline, and ask for standard algorithms in a validated module",
+    "Trial it on your most sensitive data",
+    "Trust it if it costs more"
+   ],
+   "answer": "Decline, and ask for standard algorithms in a validated module",
+   "body": "Encryption earns trust through years of public attack. A secret algorithm has had none, however good the pitch sounds.",
+   "source": "Post-quantum · Practice scenario, a judgement call"
+  }
+ ]
+}
