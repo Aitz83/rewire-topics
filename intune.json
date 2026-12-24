@@ -1,0 +1,397 @@
+{
+ "deck": "Microsoft Intune",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Intune sets the rules, Entra enforces them",
+   "body": "Intune decides if a device is compliant and tells Entra ID. Conditional Access then uses that answer to let someone in or not.",
+   "source": "The basics · Microsoft Learn",
+   "simpler": "Intune is the vehicle inspector. Conditional Access is the police officer who checks for the sticker.",
+   "example": "A laptop's encryption is turned off. Intune marks it as not compliant, and the next sign-in to email is refused."
+  },
+  {
+   "kind": "recall",
+   "title": "Compliance policy and configuration profile: what's the difference?",
+   "body": "A compliance policy checks a device against rules. A configuration profile changes its settings.",
+   "source": "The basics · Microsoft Learn",
+   "simpler": "One marks the homework. The other does it.",
+   "example": "A profile turns on disk encryption. A compliance policy checks that it's on, and reports the laptop where it failed."
+  },
+  {
+   "kind": "quiz",
+   "title": "A compliance policy and a configuration profile disagree on password length. Which one wins?",
+   "options": [
+    "The newest one",
+    "The compliance policy",
+    "The configuration profile"
+   ],
+   "answer": "The compliance policy",
+   "body": "Compliance settings take precedence over configuration settings.",
+   "source": "The basics · Microsoft Learn",
+   "simpler": "The minimum standard beats the preference.",
+   "example": "A profile sets six characters and compliance asks for eight. The device ends up needing eight."
+  },
+  {
+   "kind": "recall",
+   "title": "Two configuration profiles set the same setting differently. What happens?",
+   "body": "Intune reports a conflict, and you have to fix it yourself.",
+   "source": "The basics · Microsoft Learn",
+   "simpler": "Two bosses gave opposite orders, so Intune asks you to sort it out.",
+   "example": "Two teams each push a different screen-lock time. The setting shows as a conflict until one team removes theirs."
+  },
+  {
+   "kind": "read",
+   "title": "Devices check in about every eight hours",
+   "body": "A change isn't instant. Newly enrolled devices check in more often, and a user or admin can force a sync.",
+   "source": "The basics · Microsoft Learn",
+   "simpler": "The device picks up its mail a few times a day, not every second.",
+   "example": "An admin changes a policy and sees nothing for an hour. They press Sync on a test device and it arrives."
+  },
+  {
+   "kind": "quiz",
+   "title": "What do assignment filters do?",
+   "options": [
+    "Delete old devices",
+    "Sort reports",
+    "Narrow an assignment by device properties"
+   ],
+   "answer": "Narrow an assignment by device properties",
+   "body": "You could assign a policy to everyone, but only on company-owned devices.",
+   "source": "The basics · Microsoft Learn",
+   "simpler": "You send it to the whole street, then say \"only the blue houses\".",
+   "example": "An app goes to all staff, and a filter skips personal phones. No extra groups are needed."
+  },
+  {
+   "kind": "recall",
+   "title": "What are scope tags for?",
+   "body": "They limit which objects an admin can see and manage, such as one region's devices.",
+   "source": "The basics · Microsoft Learn",
+   "simpler": "Each helper gets keys to their own floor.",
+   "example": "The Auckland help desk can wipe Auckland laptops. They can't even see Sydney's."
+  },
+  {
+   "kind": "read",
+   "title": "Check the default for devices with no policy",
+   "body": "By default, a device with no compliance policy counts as compliant. If you use Conditional Access, change that to not compliant.",
+   "source": "Compliance · Microsoft Learn",
+   "simpler": "Silence shouldn't count as a pass.",
+   "example": "A forgotten group of tablets has no compliance policy. With the default setting, they all pass the compliant device check."
+  },
+  {
+   "kind": "recall",
+   "title": "What is a grace period in compliance?",
+   "body": "Time given to fix a problem before the device is marked as not compliant.",
+   "source": "Compliance · Microsoft Learn",
+   "simpler": "It's a warning before a fine.",
+   "example": "A laptop misses an update. Its user gets an email and three days to install it before losing access."
+  },
+  {
+   "kind": "quiz",
+   "title": "How long before a silent device loses its compliant status, by default?",
+   "options": [
+    "7 days",
+    "120 days",
+    "30 days"
+   ],
+   "answer": "30 days",
+   "body": "The status validity period can be set from 1 to 120 days.",
+   "source": "Compliance · Microsoft Learn",
+   "simpler": "If we haven't heard from you for a month, we stop trusting the old result.",
+   "example": "A laptop sits in a drawer over summer. When it's switched on, it has to check in before it can reach email."
+  },
+  {
+   "kind": "recall",
+   "title": "What does the \"retire\" action for noncompliance do by itself?",
+   "body": "It puts the device on a list. An admin still has to choose to retire it.",
+   "source": "Compliance · Microsoft Learn",
+   "simpler": "It nominates the device. A person makes the final call.",
+   "example": "An admin expects old devices to vanish on day 60. They're waiting on the list for someone to approve."
+  },
+  {
+   "kind": "read",
+   "title": "Custom compliance fills the gaps",
+   "body": "On Windows, a PowerShell script finds a value and a JSON file says what's acceptable. Use it for checks Intune doesn't offer.",
+   "source": "Compliance · Microsoft Learn",
+   "simpler": "If the standard inspection misses something, write your own question.",
+   "example": "A company needs a certain security agent running. A script checks the service, and laptops without it are marked as not compliant."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why connect Defender for Endpoint to compliance?",
+   "options": [
+    "So a device under attack can lose access",
+    "To install Windows updates",
+    "To back up files"
+   ],
+   "answer": "So a device under attack can lose access",
+   "body": "The device's risk level becomes part of the compliance result.",
+   "source": "Compliance · Microsoft Learn",
+   "simpler": "If the laptop is sick, it stays home until it's better.",
+   "example": "Defender finds malware and raises the risk to high. Compliance fails, and the laptop can't open company apps until it's cleaned."
+  },
+  {
+   "kind": "scenario",
+   "setup": "A user says \"my laptop is blocked\". Intune shows it isn't compliant because BitLocker is off.",
+   "title": "What's the right fix?",
+   "options": [
+    "Exclude the user from Conditional Access",
+    "Turn on BitLocker, sync, and check again",
+    "Delete the device from Intune"
+   ],
+   "answer": "Turn on BitLocker, sync, and check again",
+   "body": "Fix the cause. An exclusion hides it and often gets forgotten.",
+   "source": "Compliance · Microsoft Learn",
+   "simpler": "Fix the brakes instead of throwing away the inspection.",
+   "example": "Encryption had been paused for a firmware update. It's resumed, the device syncs, and access comes back within minutes."
+  },
+  {
+   "kind": "read",
+   "title": "You can protect the app without managing the phone",
+   "body": "App protection policies guard work data inside apps, even on phones that aren't enrolled. That suits personal devices.",
+   "source": "App protection · Microsoft Learn",
+   "simpler": "It's a locked box for work inside a phone you don't own.",
+   "example": "Someone reads work email on their own phone. The app asks for a PIN, and work text can't be pasted into a personal chat."
+  },
+  {
+   "kind": "recall",
+   "title": "What does a selective wipe remove?",
+   "body": "Only the work data in managed apps. Photos, messages and personal apps stay.",
+   "source": "App protection · Microsoft Learn",
+   "simpler": "It takes back the folder, not the bag.",
+   "example": "A staff member leaves. Their work mail disappears from Outlook, and their holiday photos are untouched."
+  },
+  {
+   "kind": "quiz",
+   "title": "What can't app protection do on a phone that isn't enrolled?",
+   "options": [
+    "Install Wi-Fi settings or certificates",
+    "Require a PIN",
+    "Block copy and paste"
+   ],
+   "answer": "Install Wi-Fi settings or certificates",
+   "body": "Those need device management, not only app protection.",
+   "source": "App protection · Microsoft Learn",
+   "simpler": "If you don't manage the phone, you can't change the phone.",
+   "example": "A team wants personal phones on the office Wi-Fi with certificates. That needs enrolment, or a different way to join."
+  },
+  {
+   "kind": "recall",
+   "title": "Which app acts as the broker for app protection on Android, and on iPhone?",
+   "body": "Company Portal on Android. Microsoft Authenticator on iPhone.",
+   "source": "App protection · Microsoft Learn",
+   "simpler": "A helper app does the introductions, and it's a different one on each phone.",
+   "example": "A user's policy won't apply on Android. Company Portal isn't installed, and adding it fixes the problem without enrolling."
+  },
+  {
+   "kind": "read",
+   "title": "Conditional launch reacts to the phone's state",
+   "body": "You can block access or wipe work data if a phone is rooted, out of date or offline for too long.",
+   "source": "App protection · Microsoft Learn",
+   "simpler": "The box checks the room before it opens.",
+   "example": "A phone has been jailbroken. The work app refuses to open, and removes its data if that's how you set it."
+  },
+  {
+   "kind": "quiz",
+   "title": "A person leaves and keeps their own enrolled phone. Which action fits?",
+   "options": [
+    "Retire",
+    "Wipe",
+    "Reset passcode"
+   ],
+   "answer": "Retire",
+   "body": "Retire removes company data and settings, and leaves personal data alone.",
+   "source": "Remote actions · Microsoft Learn",
+   "simpler": "Take back what's yours, and leave the rest.",
+   "example": "Retire removes the work email and Wi-Fi profile. A wipe would have erased their family photos."
+  },
+  {
+   "kind": "recall",
+   "title": "What does a wipe do?",
+   "body": "It resets the device to factory settings.",
+   "source": "Remote actions · Microsoft Learn",
+   "simpler": "It goes back to how it left the shop.",
+   "example": "A company laptop is stolen from a car. Wipe is right here, because everything on it belongs to the company."
+  },
+  {
+   "kind": "read",
+   "title": "Wipe is a weapon in the wrong hands",
+   "body": "An attacker with an Intune admin account could wipe a whole fleet. Protect those roles with strong sign-in and approvals.",
+   "source": "Remote actions · Microsoft Learn",
+   "simpler": "The button that saves one lost laptop can also erase a thousand good ones.",
+   "example": "A stolen admin session tries a bulk wipe. A second person has to approve it, and they call to ask why."
+  },
+  {
+   "kind": "recall",
+   "title": "What is Multi Admin Approval?",
+   "body": "A second admin must approve certain changes before they happen, such as scripts, apps, policies or device wipes.",
+   "source": "Remote actions · Microsoft Learn",
+   "simpler": "Two keys to launch.",
+   "example": "An admin uploads a new script. It waits until a colleague reads it and approves."
+  },
+  {
+   "kind": "quiz",
+   "title": "Does Multi Admin Approval cover changes made through Microsoft Graph?",
+   "options": [
+    "No, only the portal",
+    "Yes, it covers API calls too",
+    "Only for global admins"
+   ],
+   "answer": "Yes, it covers API calls too",
+   "body": "Otherwise an attacker could simply use the API.",
+   "source": "Remote actions · Microsoft Learn",
+   "simpler": "Locking the front door only helps if the back door is locked as well.",
+   "example": "An automation starts failing after approvals are turned on. Its requests are waiting for a second person, just like everyone else's."
+  },
+  {
+   "kind": "read",
+   "title": "Local admin rights are the attacker's favourite gift",
+   "body": "With them, malware can turn off defences and steal credentials. Make standard user the normal state.",
+   "source": "Securing Windows · Microsoft Learn",
+   "simpler": "Don't give everyone the master key so they can change a light bulb.",
+   "example": "A user opens a bad attachment. Without admin rights, the malware can't disable the antivirus."
+  },
+  {
+   "kind": "recall",
+   "title": "What does Endpoint Privilege Management do?",
+   "body": "It lets standard users run approved files with raised rights, without making them admins.",
+   "source": "Securing Windows · Microsoft Learn",
+   "simpler": "One job gets a pass, not the whole person.",
+   "example": "An engineer needs a driver tool that asks for admin. A rule raises only that tool, matched by its file hash."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which elevation rule is the tightest?",
+   "options": [
+    "Any file from a trusted publisher",
+    "One matched by the file's hash",
+    "Any file in Downloads"
+   ],
+   "answer": "One matched by the file's hash",
+   "body": "A publisher rule covers everything that publisher signs. A hash matches one exact file.",
+   "source": "Securing Windows · Microsoft Learn",
+   "simpler": "\"This exact book\" is safer than \"anything by this author\".",
+   "example": "A rule trusts a big vendor's certificate. It also raises an old, vulnerable tool from the same vendor."
+  },
+  {
+   "kind": "recall",
+   "title": "What does Windows LAPS solve?",
+   "body": "Shared local admin passwords. Each device gets its own, changed regularly and stored in the directory.",
+   "source": "Securing Windows · Microsoft Learn",
+   "simpler": "Every door gets a different key, and the keys change.",
+   "example": "An attacker finds the local admin password on one PC. It opens nothing else."
+  },
+  {
+   "kind": "quiz",
+   "title": "Should you assign a LAPS policy to users or devices?",
+   "options": [
+    "Users",
+    "Devices",
+    "Either, it makes no difference"
+   ],
+   "answer": "Devices",
+   "body": "The password belongs to the device, so target device groups.",
+   "source": "Securing Windows · Microsoft Learn",
+   "simpler": "The lock is on the door, so label the door and not the visitor.",
+   "example": "It's assigned to users by mistake. Shared machines get mixed results until it moves to a device group."
+  },
+  {
+   "kind": "read",
+   "title": "LAPS manages an account, so check that it exists",
+   "body": "The policy looks after one local admin account. Depending on the setup, it won't create one for you, so confirm that the account is there.",
+   "source": "Securing Windows · Microsoft Learn",
+   "simpler": "It changes the locks, but doesn't build the door.",
+   "example": "The policy names an account that was never made. The report looks busy, but no password is stored."
+  },
+  {
+   "kind": "recall",
+   "title": "What do security baselines give you?",
+   "body": "Microsoft's recommended settings, ready to assign. Test them first, since some will break older apps.",
+   "source": "Securing Windows · Microsoft Learn",
+   "simpler": "It's a sensible starting recipe that you then season.",
+   "example": "A pilot shows that one baseline setting blocks an old printer tool. The team changes that one setting and keeps the rest."
+  },
+  {
+   "kind": "read",
+   "title": "EPM decides who gets a lift. App Control decides what may run.",
+   "body": "Endpoint Privilege Management raises approved files. App Control for Business stops unapproved software from running at all. They solve different problems.",
+   "source": "Securing Windows · Microsoft Learn",
+   "simpler": "One is a step ladder. The other is the guest list.",
+   "example": "EPM is in place, yet someone still runs a portable game. That's a job for App Control."
+  },
+  {
+   "kind": "read",
+   "title": "Update rings spread the risk",
+   "body": "A small group gets updates first, then more people, then everyone. A bad update hurts a few people rather than the company.",
+   "source": "Updates and apps · Microsoft Learn",
+   "simpler": "Taste the soup before you serve it.",
+   "example": "Ring one finds that an update breaks a VPN client. The other rings are paused that afternoon."
+  },
+  {
+   "kind": "quiz",
+   "title": "What's the difference between a deferral and a deadline?",
+   "options": [
+    "They're the same",
+    "A deferral delays the offer, a deadline forces the install",
+    "A deadline removes updates"
+   ],
+   "answer": "A deferral delays the offer, a deadline forces the install",
+   "body": "Use both: wait a little, then make sure it happens.",
+   "source": "Updates and apps · Microsoft Learn",
+   "simpler": "\"Not yet\" and \"no later than\".",
+   "example": "Updates wait seven days for testing. After that, users have three days before the restart happens for them."
+  },
+  {
+   "kind": "recall",
+   "title": "Why use detection rules on a Win32 app?",
+   "body": "They tell Intune if the app is already installed, so it doesn't install it again and again.",
+   "source": "Updates and apps · Microsoft Learn",
+   "simpler": "It checks the cupboard before buying more milk.",
+   "example": "The rule looks for the wrong file version. The app reinstalls every day until the rule is fixed."
+  },
+  {
+   "kind": "scenario",
+   "setup": "You must push a script to 5,000 laptops today to fix a security hole.",
+   "title": "How do you start?",
+   "options": [
+    "Assign it to all devices",
+    "Email the script to users",
+    "Assign it to a small mixed group, check results, then widen"
+   ],
+   "answer": "Assign it to a small mixed group, check results, then widen",
+   "body": "Even urgent fixes need a quick test. An hour can save a week.",
+   "source": "Updates and apps · Microsoft Learn",
+   "simpler": "Even in a hurry, look before you jump.",
+   "example": "The first 20 laptops show the script fails on one model. It's corrected before it reaches the other 4,980."
+  },
+  {
+   "kind": "recall",
+   "title": "What can enrolment restrictions do?",
+   "body": "Block device types, old versions or personal devices from enrolling.",
+   "source": "Enrolment · Microsoft Learn",
+   "simpler": "They decide who may join the club.",
+   "example": "The company allows only corporate Windows laptops to enrol. A home PC is turned away at the start."
+  },
+  {
+   "kind": "quiz",
+   "title": "Company-owned or personal: why does the label matter?",
+   "options": [
+    "It affects what admins can see and do",
+    "It changes the price",
+    "It sets the language"
+   ],
+   "answer": "It affects what admins can see and do",
+   "body": "On personal devices, for example, admins see less, which protects privacy.",
+   "source": "Enrolment · Microsoft Learn",
+   "simpler": "A borrowed car and your own car come with different rules.",
+   "example": "Someone worries that IT can see all the apps on their phone. Marked as personal, it shows IT much less."
+  },
+  {
+   "kind": "read",
+   "title": "Android work profiles split one phone in two",
+   "body": "Work apps live in their own space with their own rules. The company controls that side only.",
+   "source": "Enrolment · Microsoft Learn",
+   "simpler": "It's a duplex: one roof, two front doors.",
+   "example": "A person pauses the work side for the weekend. Work apps go quiet, and personal apps carry on."
+  }
+ ]
+}

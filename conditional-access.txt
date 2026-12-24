@@ -1,0 +1,117 @@
+D Conditional Access
+
+S How it works · Microsoft Learn
+R Conditional Access is an if-then statement | If this user, on this app, in these conditions, then require this. It runs after the first sign-in step, so it isn't a defence against password guessing by itself.
+E It's a door host with a rule book: if you look like this, I need to see that. | If someone in finance opens the payroll app from outside the office, then they need MFA and a managed laptop.
+Q Two policies apply to one sign-in. One wants MFA and one wants a compliant device. What happens? | The newest policy wins | The stricter policy wins | *Both must be satisfied | Policies add up. There's no priority order.
+E Every rule that fits you applies at once. | An admin expects the "trusted office" policy to override the MFA one. It doesn't, because each policy adds its own demand.
+R No matching policy means access is allowed | If nothing applies to a sign-in, the token is issued. Leaving someone out of a policy isn't the same as blocking them.
+E No rule about you means you walk straight in. | A policy requires MFA for "All staff". A contractor who isn't in that group signs in with only a password. A separate block or catch-all policy closes the gap.
+C Which licences do you need for Conditional Access, and for risk conditions? | Entra ID P1 for Conditional Access. P2 for user risk and sign-in risk.
+E The basic rules come with P1. Rules that react to signs of an attack need P2. | A small company on P1 wants to block risky sign-ins automatically. It can require MFA everywhere today, but the risk condition needs the higher licence.
+Q Can you use security defaults and Conditional Access together? | Yes, they add up | *No, you turn security defaults off first | Only for guests | Security defaults are a simple on or off baseline. Conditional Access replaces them with your own rules.
+E It's a set menu or à la carte, not both. | A growing business moves to Conditional Access. It has its new policies ready to go before it turns the defaults off, so there's no gap.
+C How many Conditional Access policies can one tenant have? | 240, counting report-only and disabled ones.
+E There's a ceiling, and drafts count towards it. | A team makes one policy per app and hits trouble in a year. Grouping apps that need the same rules keeps the list short.
+R Blocking beats granting | If any matching policy blocks, access is blocked, whatever the others allow. That makes a broad block policy powerful, and dangerous.
+E One "no" is enough. | A block policy meant for one country is saved with every location selected. Everyone is locked out, including the person who saved it.
+
+S Conditions and scope · Microsoft Learn
+C What does a named location let you do? | Define IP ranges or countries that policies can include or exclude.
+E You give a place a name, then write rules about it. | A business only works in New Zealand and Australia. It names those countries and blocks sign-ins from everywhere else, with an exception group for travel.
+Q Is an office IP address enough reason to skip MFA? | Yes, the office is safe | *No, it's a weak signal | Only for managers | An attacker inside the network, or on its VPN, gets the same address.
+E Being in the building doesn't prove who you are. | Malware on an office PC uses a stolen password. The sign-in comes from the office address, so an MFA exception waves it through.
+R Target all resources, then make exceptions | Listing apps one by one leaves new apps unprotected. Start with all resources and exclude only what you've tested.
+E Lock everything, then hand out the few exceptions. | A team protects 12 named apps. Someone adds a 13th on Friday, and it has no MFA until the next review.
+C User risk and sign-in risk: what's the difference? | User risk says this account is probably compromised. Sign-in risk says this particular sign-in probably isn't the owner.
+E One is about the person's account over time. The other is about this moment. | Someone's password turns up in a leak, which raises user risk. A sign-in from a strange network raises sign-in risk, even for a clean account.
+Q What does a filter for devices do? | Finds lost devices | *Targets or excludes devices by their properties | Blocks old browsers | For example, you could allow admin portals only from devices marked as admin workstations.
+E It lets a rule say "only devices like this". | Admin portals are blocked for every device except those tagged as privileged workstations. A stolen admin password is no use from a home PC.
+R User policies don't cover service principals | Policies aimed at users don't apply to an app signing in as itself. Conditional Access for workload identities covers that separately.
+E Rules for staff don't bind the robots. | Every person needs MFA. A script's leaked secret still works from any country, because no policy covers the app's own identity.
+C What are user actions in a policy? | Things like registering security information or joining a device. You can put conditions on the action, not only on an app.
+E You can guard certain moments, as well as certain doors. | An attacker with a stolen password tries to add their own phone for MFA. A policy that protects registration stops them.
+
+S Grant controls · Microsoft Learn
+R All or one: check the switch | With several grant controls selected, the default asks for all of them. You can change it to need only one.
+E "Passport and licence" is very different from "passport or licence". | A policy should accept a compliant device or MFA. It's left on the default, so people on compliant devices are still asked for MFA.
+C What is an authentication strength? | A named set of sign-in methods a policy will accept, such as phishing-resistant MFA.
+E It says not only "prove it twice" but "prove it with one of these". | A normal user can use the Authenticator app. An admin opening the Entra portal has to use a passkey.
+Q Which of these counts as phishing-resistant? | An SMS code | *A FIDO2 security key | Authenticator phone sign-in | The key checks the real website's address, so a fake page gets nothing.
+E The method itself refuses to work on a fake site, so there's nothing for you to spot. | Someone is tricked by a perfect copy of the sign-in page. Their code would have been stolen, but their security key won't respond.
+C Does an authentication strength stop someone typing a password first? | No. It controls what's needed for access, not what they can try first.
+E It guards the finish line, not the start. | A user types a password, then is asked for a passkey. The help desk thinks the policy failed, but it's working as designed.
+R Approved client app has retired | That grant was retired in early March 2026. Use the app protection policy grant instead.
+E An old kind of rule has gone. A better one does the job. | A policy from 2021 still asks for an approved client app. The team swaps it for the app protection grant and tests on both phone platforms.
+Q A device is enrolled and compliant, but the user opens an InPrivate window in Edge. What does the policy see? | A compliant device | *A device it can't confirm as compliant | A blocked user | The private window doesn't pass the device's identity.
+E In a private window the browser doesn't show the laptop's badge. | A user swears their laptop is fine, yet they're blocked. Opening the same page in a normal window works.
+C What must be true before "require password change" helps a risky user? | They must already be registered for MFA, and the policy must target all resources.
+E They need a second way to prove who they are before you let them pick a new password. | A new starter has never set up MFA and their password leaks. They can't fix it themselves, so the help desk has to.
+P A manager wants staff to read email on their own phones, without the company managing the phones. | Which grant fits best? | Require a compliant device | *Require an app protection policy | Block mobile devices | App protection guards work data inside the app, with no enrolment.
+E Protect the work inside the app and leave the rest of the phone alone. | Staff use Outlook with a PIN, and can't copy work email into a personal app. If they leave, only the work data is wiped.
+
+S Session controls · Microsoft Learn
+C What does a session control do that a grant control doesn't? | It limits what happens after access is given, such as how long you stay signed in.
+E Grant controls are about getting in. Session controls are the house rules. | A contractor on their own laptop can open documents in the browser, but can't download them.
+R Asking more often isn't always safer | Constant prompts teach people to approve without thinking. Keep short sign-in frequency for admins and risky situations.
+E Cry wolf enough and people stop looking. | Staff are asked for MFA every hour. When an attacker's prompt arrives, someone taps approve out of habit.
+C What does continuous access evaluation do? | It lets key services react to events such as a disabled account in near real time, instead of waiting for the token to expire.
+E Your wristband can be cancelled mid-concert, not just checked at the gate. | Someone is dismissed at 10:00 and their account is disabled. Outlook and Teams cut them off within minutes, not at the end of the hour.
+Q With continuous access evaluation, how long can tokens last? | 5 minutes | About an hour | *Up to 28 hours | Tokens can live longer because they can be cancelled at any time.
+E If you can cancel a pass instantly, you don't need to reissue it every hour. | An engineer sees a 28-hour token and worries. It's safe because the service checks for critical events along the way.
+R Token protection ties the token to the device | It accepts only sign-in tokens bound to the device they were issued to. A copied token is useless elsewhere.
+E The ticket only works in the hand it was given to. | Malware copies a session token to another machine. With token protection, that token is refused there.
+C Conditional Access App Control: how does it watch a session? | It routes the browser session through Defender for Cloud Apps, which can block downloads or uploads as they happen.
+E A chaperone walks through the site with you. | A partner opens a sensitive library from an unmanaged PC. They can read it, but the download button is blocked.
+Q Where was token protection still only in preview for browsers when this card was written? | *Azure Resource Manager web apps | Exchange on Windows | SharePoint on iOS | Native apps on Windows, iOS, iPadOS and macOS were generally available, for Exchange, SharePoint and Teams.
+E Apps came first. Web browsers are catching up. | A team turns it on for desktop apps, then tests the browser separately instead of assuming it's covered.
+
+S Risky sign-in methods · Microsoft Learn
+R Legacy authentication can't do MFA | Old protocols such as basic POP and IMAP only send a password. Blocking them is one of the first policies to build.
+E An old door with no camera makes the new cameras pointless. | MFA is on for everyone, but an attacker signs in through an old mail protocol that never asks for it.
+C What is device code flow, and why is it risky? | You enter a code on another device to sign in. Attackers send victims a code, so the victim signs the attacker in.
+E It was built for TVs with no keyboard. Scammers use it to get you to approve their screen. | A message says "enter this code to join the meeting". The code signs the attacker in to the victim's mailbox.
+Q What should you do about device code flow? | Allow it for everyone | *Block it, except for documented needs | Require a longer code | Few people need it. Meeting room devices are a common exception.
+E Close it, then open it only for the few who can explain why. | Sign-in logs show only two meeting rooms use it. The policy blocks everyone else.
+C What is authentication transfer? | Moving a signed-in session from a PC to a phone by scanning a QR code.
+E It's passing your entry stamp from one hand to the other. | It's handy, but a session can end up on a phone nobody manages. Many organisations block it by policy.
+P A user reports a strange "enter this code" message and says they did it five minutes ago. | What matters most right now? | Tell them to ignore it | *Revoke their sessions, then check what was accessed | Change the Wi-Fi password | The attacker already holds a signed-in session, so a password change alone may not be enough.
+E They've let someone in. Get that person out first, then look at what was touched. | The team revokes sessions, resets the password, and finds a new inbox rule forwarding invoices. They remove it the same hour.
+
+S Emergency access · Microsoft Learn
+R Keep two break-glass accounts | Have at least two cloud-only Global Administrator accounts for the day your normal sign-in breaks. Exclude them from policies that could lock them out.
+E It's the spare key in the sealed box. | A bad policy blocks every admin on a Sunday. Someone opens the safe, signs in with the emergency account and turns the policy off.
+Q How should a break-glass account sign in? | A long password only | *A passkey or certificate that differs from normal admins' method | SMS to the IT manager | Microsoft now requires MFA for these accounts too, and a different method survives a shared failure.
+E The spare key shouldn't depend on the thing that just broke. | Admins use the Authenticator app and that service has an outage. The hardware key in the safe still works.
+C How often should you test break-glass accounts? | At least every 90 days, and whenever the people who hold them change.
+E An untested spare key is a hope, not a plan. | A test finds that one of the two keys was reset by accident. It was an easy fix that day, and would have been a disaster in an outage.
+R Alert on every break-glass sign-in | Nobody should use these accounts day to day. Any sign-in is a test you planned, an emergency you know about, or an attack.
+E If the glass is broken, someone should come running. | An alert fires at 3 am. No test was booked, so the on-call engineer treats it as a break-in.
+
+S Rolling out safely · Microsoft Learn
+R Start every policy in report-only | It records what would have happened without doing it. Give it at least a week, so you see month-end jobs and people on leave.
+E It's a dress rehearsal with a real audience. | Report-only shows the new policy would block 14 people using an old app. The team fixes the app first.
+C What does the What If tool do? | It shows which policies would apply to a user, app, place and device you describe.
+E You ask "what would happen if…" without anyone having to try it. | A director is flying to Singapore. The admin checks What If and finds a country block, days before the trip.
+Q A user is blocked and doesn't know why. Where do you look first? | *The sign-in log's Conditional Access tab | The Intune device list | The audit log | It lists each policy and whether it passed, failed or didn't apply.
+E The log shows which rule said no. | The entry shows "device not compliant", not a wrong password. The fix is in Intune, so nobody wastes time on a reset.
+C What are protected actions? | Sensitive admin tasks, such as changing Conditional Access policies, that can demand stronger sign-in at that moment.
+E Even with the key to the office, the safe asks again. | An attacker steals an admin's session and tries to turn off a policy. They're asked for a passkey they don't have.
+R Treat policies as code | Export them through Microsoft Graph, keep them in source control and review changes like software. You get history, approval and a way back.
+E Write the rules in a shared notebook where every change is signed. | Someone excludes a big group "for a minute". The next comparison with the saved version shows the change, and it's reversed.
+C A policy was deleted by mistake. How long can you restore it? | 30 days. After that, you rebuild it from your own copy.
+E There's a recycle bin, but it gets emptied. | A clean-up removes a policy with an unclear name. It's back in minutes because someone noticed the same week.
+Q What makes a good policy name? | The author's initials | *A number, the apps, the response, and who it's for | The date only | Policies have no owner field, so the name has to do a lot of work.
+E You should know what it does without opening it. | "CA014 - All apps - Require MFA - Guests" is clear in a sign-in log. "New policy (2)" isn't.
+R Exclusions are where policies rot | Every exception is a hole. Put exclusions in one group, give it an owner, and review its members regularly.
+E One propped-open door undoes a good lock. | "Temporary" exclusions from a project two years ago still skip MFA. An access review finds nine people who no longer need it.
+P You have to require MFA for 3,000 people. Report-only looks clean. | What's the best next step? | Turn it on for everyone tonight | *Turn it on for a pilot group, then widen it in waves | Wait another year | Waves limit the damage from anything report-only couldn't show.
+E Dip a toe in, then a foot. | The first 100 people reveal that a shared kiosk account can't do MFA. It's fixed before the other 2,900 are affected.
+C Why use automated tests such as Maester on your tenant? | They check your settings against expected answers, so a weakened policy shows up as a failed test.
+E It's a checklist a robot runs every night. | A test expects legacy authentication to be blocked. One morning it fails, because a policy was switched to report-only for troubleshooting and forgotten.
+
+S Guests and agents · Microsoft Learn
+C How can you avoid asking guests for MFA twice? | Trust the MFA done in their home tenant, through cross-tenant access settings.
+E You accept the other company's badge check instead of repeating it. | Partners complain about a second MFA setup. After trust is configured for that one partner, their own MFA counts.
+Q Can an AI agent's own identity satisfy MFA? | Yes, with a certificate | *No, so policies for agent identities block instead | Only in Teams | An agent has no phone or fingerprint. When this card was written, block was the control available for agent identities.
+E You can't ask a robot for its thumbprint. You can only decide whether it gets in. | A company blocks every agent identity except those its security team has marked as approved.

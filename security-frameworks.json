@@ -1,0 +1,294 @@
+{
+ "deck": "Security Frameworks and NZISM",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "A framework is a map, not the journey",
+   "body": "It helps you see what you've missed and talk about it clearly. Following one doesn't make you secure by itself.",
+   "source": "What frameworks are for · Practice",
+   "simpler": "A recipe book doesn't cook dinner.",
+   "example": "A company has every policy the framework asks for. Nobody has tested a restore from backup."
+  },
+  {
+   "kind": "recall",
+   "title": "Framework, standard, control: what's the difference?",
+   "body": "A framework organises your thinking, a standard sets requirements you can be checked against, and a control is the thing you actually do.",
+   "source": "What frameworks are for · Practice",
+   "simpler": "The plan, the rule, and the lock on the door.",
+   "example": "\"Protect access\" is a goal in a framework. \"Use MFA for admins\" is a control you can test."
+  },
+  {
+   "kind": "quiz",
+   "title": "Three frameworks all ask for MFA. What's the smart move?",
+   "options": [
+    "Do it three times",
+    "Do it once and map it to all three",
+    "Choose one and ignore the others"
+   ],
+   "answer": "Do it once and map it to all three",
+   "body": "A control map saves work and keeps audits calm.",
+   "source": "What frameworks are for · Practice",
+   "simpler": "Cook once and feed three guests.",
+   "example": "One MFA report answers the NZISM, ISO and customer questions. The team stops collecting the same evidence every quarter."
+  },
+  {
+   "kind": "read",
+   "title": "Compliance is the floor",
+   "body": "Passing an audit shows you met a set of rules on a given day. Attackers don't read the report.",
+   "source": "What frameworks are for · Practice",
+   "simpler": "A warrant of fitness doesn't make you a safe driver.",
+   "example": "A firm passes in May and is breached in July, through a supplier that was out of scope."
+  },
+  {
+   "kind": "recall",
+   "title": "What is the NZISM?",
+   "body": "The New Zealand Information Security Manual, the government's guide to protecting its information and systems. It's published by the GCSB's NCSC.",
+   "source": "New Zealand · GCSB and NCSC",
+   "simpler": "It's the house rules for government systems.",
+   "example": "An agency wants a new cloud service. The team opens the manual to see which controls apply before it signs anything."
+  },
+  {
+   "kind": "quiz",
+   "title": "Who's expected to use the NZISM?",
+   "options": [
+    "Only the military",
+    "Government agencies, and others are encouraged to",
+    "Banks only"
+   ],
+   "answer": "Government agencies, and others are encouraged to",
+   "body": "Crown entities, councils and private companies are encouraged to use it too, especially if they supply government.",
+   "source": "New Zealand · GCSB and NCSC",
+   "simpler": "It's written for government, but useful to its neighbours.",
+   "example": "A software company wants government work. It maps its controls to the manual first, and the talks go faster."
+  },
+  {
+   "kind": "recall",
+   "title": "\"Must\" and \"should\" in the NZISM: what's the difference?",
+   "body": "\"Must\" controls are the baseline. \"Should\" controls are recommended, and skipping one needs a considered decision.",
+   "source": "New Zealand · GCSB and NCSC",
+   "simpler": "One is the law of the house. The other is strong advice, and you explain yourself if you don't take it.",
+   "example": "A team skips a \"should\" control. They write down why, and who accepted the risk."
+  },
+  {
+   "kind": "recall",
+   "title": "What do certification and accreditation mean for a government system?",
+   "body": "Certification checks that the controls work. Accreditation is a senior person accepting the remaining risk and letting it run.",
+   "source": "New Zealand · GCSB and NCSC",
+   "simpler": "The mechanic checks the plane. The captain decides to fly.",
+   "example": "Testing finds two gaps. The accountable person accepts one for three months and wants the other fixed first."
+  },
+  {
+   "kind": "read",
+   "title": "Check the current version",
+   "body": "The NZISM is updated regularly. Read the online version before you quote a control number, because numbers and wording change.",
+   "source": "New Zealand · GCSB and NCSC",
+   "simpler": "Don't travel with last year's timetable.",
+   "example": "A design refers to a control that has been rewritten. The reviewer notices, and the team links to the live page from then on."
+  },
+  {
+   "kind": "recall",
+   "title": "What does the Privacy Act 2020 ask after a serious privacy breach?",
+   "body": "Tell the Privacy Commissioner and the affected people if it has caused, or is likely to cause, serious harm.",
+   "source": "New Zealand · GCSB and NCSC",
+   "simpler": "If someone could really be hurt by it, you have to speak up.",
+   "example": "A file with addresses goes to the wrong person, including one of someone in hiding. That's serious, whatever the file's size."
+  },
+  {
+   "kind": "recall",
+   "title": "What are the six functions of NIST CSF 2.0?",
+   "body": "Govern, identify, protect, detect, respond and recover.",
+   "source": "NIST and CIS · NIST and CIS",
+   "simpler": "Set the rules, know your stuff, guard it, notice trouble, deal with it, get back up.",
+   "example": "A team scores itself. It's strong on protect and weak on recover, so it books a restore test."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which function did CSF 2.0 add?",
+   "options": [
+    "Govern",
+    "Recover",
+    "Detect"
+   ],
+   "answer": "Govern",
+   "body": "It puts strategy, roles and risk decisions in the centre.",
+   "source": "NIST and CIS · NIST and CIS",
+   "simpler": "Someone has to steer, not only row.",
+   "example": "Five teams bought five tools. A governance review asks who decides, and three of the tools go."
+  },
+  {
+   "kind": "recall",
+   "title": "What are NIST SP 800-53 and SP 800-40 about?",
+   "body": "800-53 is a large catalogue of controls. 800-40 is guidance on patching across an organisation.",
+   "source": "NIST and CIS · NIST and CIS",
+   "simpler": "One is the whole hardware store. The other is the book on fixing leaks.",
+   "example": "A team needs detail on access control and goes to 800-53. For its patching plan, it reads 800-40."
+  },
+  {
+   "kind": "recall",
+   "title": "How do the CIS Controls help you prioritise?",
+   "body": "They come in three implementation groups. Group 1 is basic hygiene that everyone should have.",
+   "source": "NIST and CIS · NIST and CIS",
+   "simpler": "Learn to walk, then run, then race.",
+   "example": "A 30-person firm does Group 1: know your devices, patch, back up, use MFA. That stops most common attacks."
+  },
+  {
+   "kind": "quiz",
+   "title": "A small team has no framework at all. Where's a practical place to start?",
+   "options": [
+    "All of 800-53",
+    "CIS Implementation Group 1",
+    "ISO certification"
+   ],
+   "answer": "CIS Implementation Group 1",
+   "body": "It's short and practical, and it covers the attacks you're most likely to see.",
+   "source": "NIST and CIS · NIST and CIS",
+   "simpler": "Start with the seatbelt before the racing harness.",
+   "example": "In two months they know every laptop and every admin account. That was more than they'd managed in two years."
+  },
+  {
+   "kind": "recall",
+   "title": "What does ISO/IEC 27001 certify?",
+   "body": "An organisation's information security management system: how it finds, treats and reviews risk. It doesn't certify a product.",
+   "source": "ISO and Essential Eight · ISO and ACSC",
+   "simpler": "It checks how you run the kitchen, not whether this meal is good.",
+   "example": "A supplier says its app is \"ISO 27001 certified\". You ask for the scope, and it covers only their office IT."
+  },
+  {
+   "kind": "recall",
+   "title": "What's a Statement of Applicability?",
+   "body": "The ISO 27001 document that lists which controls you use, which you don't, and why.",
+   "source": "ISO and Essential Eight · ISO and ACSC",
+   "simpler": "It's the menu with your choices ticked and your reasons noted.",
+   "example": "A customer asks why physical controls are missing. The statement explains that the company has no data centre."
+  },
+  {
+   "kind": "recall",
+   "title": "Name four of Australia's Essential Eight.",
+   "body": "Any four of: patch applications, patch operating systems, MFA, restrict admin rights, application control, restrict Office macros, harden user applications, and regular backups.",
+   "source": "ISO and Essential Eight · ISO and ACSC",
+   "simpler": "Eight habits that make most break-ins much harder.",
+   "example": "A company on both sides of the Tasman uses the eight for its Australian work and maps them to the NZISM at home."
+  },
+  {
+   "kind": "quiz",
+   "title": "What do Essential Eight maturity levels describe?",
+   "options": [
+    "The age of your systems",
+    "How well the controls hold up against more capable attackers",
+    "How many staff you have"
+   ],
+   "answer": "How well the controls hold up against more capable attackers",
+   "body": "Aim for the same level across all eight before going higher on one.",
+   "source": "ISO and Essential Eight · ISO and ACSC",
+   "simpler": "Bring the whole fence up to your waist before one post goes up to the sky.",
+   "example": "A firm is at level three for patching and zero for backups. Ransomware would still end it."
+  },
+  {
+   "kind": "recall",
+   "title": "What are the three principles Microsoft uses for zero trust?",
+   "body": "Verify explicitly, use least privilege, and assume breach.",
+   "source": "Zero trust · NIST SP 800-207",
+   "simpler": "Check every time, give only what's needed, and plan for a burglar already inside.",
+   "example": "A manager on the office network still needs MFA, sees only their own files, and is still monitored."
+  },
+  {
+   "kind": "read",
+   "title": "Zero trust is a direction, not a box to buy",
+   "body": "You move there one step at a time: identity, devices, apps, data, network. No single product gets you there.",
+   "source": "Zero trust · NIST SP 800-207",
+   "simpler": "You get fit with habits, not with one pair of shoes.",
+   "example": "A vendor promises \"zero trust in a week\". The team starts with MFA and device checks, and keeps going for two years."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does a policy enforcement point do?",
+   "options": [
+    "Writes the policy",
+    "Stores passwords",
+    "Allows or blocks each request, based on the decision made elsewhere"
+   ],
+   "answer": "Allows or blocks each request, based on the decision made elsewhere",
+   "body": "The thinking happens in one place and the gate is in another.",
+   "source": "Zero trust · NIST SP 800-207",
+   "simpler": "The referee decides, and the gate opens or stays shut.",
+   "example": "Conditional Access makes the decision. The app gets a token, or it doesn't."
+  },
+  {
+   "kind": "recall",
+   "title": "What does SPF do?",
+   "body": "It lists which servers may send mail for your domain.",
+   "source": "Email trust · Email standards",
+   "simpler": "It's a public list of your approved couriers.",
+   "example": "A marketing tool sends mail as your company but isn't on the list. Its messages land in spam."
+  },
+  {
+   "kind": "recall",
+   "title": "What does DKIM add?",
+   "body": "A digital signature on each message, so the receiver can tell that it came from your domain and wasn't changed.",
+   "source": "Email trust · Email standards",
+   "simpler": "It's a wax seal on the letter.",
+   "example": "A forwarded newsletter fails SPF, because it came through another server. The seal is still good, so it's delivered."
+  },
+  {
+   "kind": "recall",
+   "title": "What does DMARC do with SPF and DKIM?",
+   "body": "It checks that they match the visible sender, and tells receivers what to do if they don't: nothing, quarantine or reject.",
+   "source": "Email trust · Email standards",
+   "simpler": "It says \"if the seal is wrong, send it back\", and asks for a report.",
+   "example": "Someone fakes your boss's address. With reject in place, the message never reaches a mailbox."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want to move DMARC to reject. What comes first?",
+   "options": [
+    "Turn it on tonight",
+    "Remove SPF",
+    "Read the reports and fix every genuine sender"
+   ],
+   "answer": "Read the reports and fix every genuine sender",
+   "body": "Going too fast blocks your own invoices.",
+   "source": "Email trust · Email standards",
+   "simpler": "Check that all your own couriers have badges before you turn others away.",
+   "example": "The reports show that the payroll provider isn't signed. It's fixed in a week, and then reject is safe."
+  },
+  {
+   "kind": "recall",
+   "title": "What does MTA-STS do?",
+   "body": "It tells other mail servers to use encrypted delivery to your domain, and to refuse if they can't.",
+   "source": "Email trust · Email standards",
+   "simpler": "\"Only use the armoured van to bring me mail.\"",
+   "example": "An attacker tries to strip encryption on the way. The sending server sees your policy and won't deliver over an open line."
+  },
+  {
+   "kind": "read",
+   "title": "New Zealand agencies are moving to open email standards",
+   "body": "The Secure Government Email approach replaces the older SEEMail with SPF, DKIM, DMARC, and enforced encryption between servers.",
+   "source": "Email trust · Email standards",
+   "simpler": "It swaps a private club for good public locks that everyone can use.",
+   "example": "A supplier emails an agency. Now both sides use the same open standards, so no special gateway is needed."
+  },
+  {
+   "kind": "scenario",
+   "setup": "A board member asks, \"Are we secure?\" You have 30 seconds.",
+   "title": "What's the best answer?",
+   "options": [
+    "\"Yes, we passed the audit\"",
+    "\"Nobody is ever secure\"",
+    "\"Here are our top risks, what we've done, and what we need from you\""
+   ],
+   "answer": "\"Here are our top risks, what we've done, and what we need from you\"",
+   "body": "Give them a decision they can make, not a feeling.",
+   "source": "Using them well · Practice",
+   "simpler": "Tell the captain about the rocks, not just that the boat is nice.",
+   "example": "\"Our biggest risk is supplier access. We've cut it by half. We need your backing to finish it by June.\""
+  },
+  {
+   "kind": "recall",
+   "title": "What makes good evidence for a control?",
+   "body": "It's recent, comes from the system itself, and shows the control working, not only that a policy exists.",
+   "source": "Using them well · Practice",
+   "simpler": "A photo of the locked door beats a note saying \"we lock doors\".",
+   "example": "An auditor gets an export of the MFA policy and a month of sign-ins. The question is closed in one email."
+  }
+ ]
+}

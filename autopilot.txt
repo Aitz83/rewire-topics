@@ -1,0 +1,65 @@
+D Windows Autopilot
+
+S The idea · Microsoft Learn
+R Autopilot turns a shop laptop into a work laptop | The user opens the box, connects to the internet and signs in. The device sets itself up from the cloud, with no custom image.
+E The laptop goes straight from the supplier to the person, and dresses itself for work. | A new starter in Dunedin gets a laptop by courier. They sign in, wait, and it's ready, though IT never touched it.
+C Which two versions of Autopilot exist? | Windows Autopilot, which needs devices registered first, and Autopilot device preparation, which doesn't.
+E One knows your laptop before it arrives. The other gets to know it when you sign in. | A company with registered stock keeps using the first. A new subsidiary with no history starts on the second.
+Q Does Autopilot replace Windows with a company image? | Yes, always | *No, it configures the Windows that's already there | Only on desktops | It applies settings and apps on top of the installed Windows.
+E It decorates the house instead of rebuilding it. | A team retires its old imaging server. New models no longer need a fresh image with new drivers each time.
+
+S Registering devices · Microsoft Learn
+C What is a hardware hash? | A fingerprint of the device's hardware, used to recognise it as yours.
+E It's how the cloud knows this laptop belongs to you before anyone signs in. | A supplier uploads the hashes with the order. When a laptop is first switched on, it shows the company's own sign-in page.
+Q Who's best placed to register new laptops? | Each user | *The manufacturer or reseller | The help desk, by hand | They can register at purchase, so nobody has to unbox the devices.
+E Let the shop write your name on the box. | An order of 200 laptops arrives already registered. The team skips two days of collecting hashes.
+R A new motherboard means a new fingerprint | The hash comes from the hardware. After a board or TPM replacement, register the device again.
+E If you change the fingerprint, the old record no longer matches. | A repaired laptop starts up as a normal home PC. The board had been replaced, so the old registration no longer fits.
+C Why shouldn't you delete the Entra object made at registration? | Autopilot uses it as the device's anchor for groups and joining. Deleting it can break setup.
+E It's a placeholder with the device's name on it. Don't throw it out for being empty. | A tidy-up script removes "unused" device objects. The next batch of new laptops fails to set up.
+Q Should you register someone's personal laptop? | Yes, it's quicker | *No, registered devices are treated as corporate | Only if it's new | Registering claims the device for the organisation.
+E Registering is like putting the company's name on the ownership papers. | A contractor's own laptop is registered by mistake. After a reset, it asks for the company sign-in at home.
+
+S Setup modes · Microsoft Learn
+C What happens in user-driven mode? | The user signs in during setup, and the device joins and configures itself for them.
+E The person does the first sign-in, and everything follows from that. | A new starter signs in at the kitchen table. Their apps and settings arrive while they make a coffee.
+C What is self-deploying mode for? | Shared devices and kiosks, where no user signs in during setup.
+E Plug it in and walk away. | A reception screen is switched on and connected. It sets itself up with nobody typing a name.
+Q What does pre-provisioning do? | Skips security settings | *Lets IT or a partner do the slow part before the user gets the device | Installs Windows from USB | The user then finishes a much shorter setup.
+E The kitchen does the prep, so the meal is quick to serve. | A partner loads the big apps in a warehouse. The user waits a few minutes, not an hour.
+R Two modes need a real TPM 2.0 | Self-deploying and pre-provisioning prove the device's identity with its TPM. That means physical hardware, not a virtual machine.
+E There's no person to vouch for the device, so the chip has to. | An engineer tests kiosk setup in a virtual machine and it always fails. On a real laptop, it works the first time.
+C A self-deployed device won't set up again after a reset. What's the usual fix? | Delete its Intune device record, then try again.
+E The old record is blocking the new one, so clear it first. | A kiosk gets wiped and then fails at setup. Once the old Intune record is removed, it enrols.
+
+S Enrollment Status Page · Microsoft Learn
+R The status page holds the door until the device is ready | It can stop a user reaching the desktop until chosen apps and settings are in place.
+E Nobody boards until the safety checks are done. | Without it, a user starts work before the security agent is installed. With it, the desktop waits.
+C What are the three phases of the Enrollment Status Page? | Device preparation, device setup, and account setup.
+E First the device proves itself, then it gets its things, then you get yours. | Setup stops in the second phase. That points to a device app, not the user's account.
+Q Setup takes 90 minutes. What's the first thing to look at? | The user's password | *How many apps block the desktop | The laptop's colour | Block only on what's needed for security or the first hour of work.
+E Pack what you need for day one. The rest can follow later. | Thirty apps were set as required. The team keeps five, and setup drops to a fraction of the time.
+C Why avoid mixing LOB (MSI) and Win32 apps in classic Autopilot? | Both can try to install at once and clash, which makes setup fail.
+E Two builders fight over one doorway. | Setups fail at random. After every app is repackaged as Win32, the failures stop.
+
+S Device preparation · Microsoft Learn
+R Device preparation skips registration | The newer version needs no hardware hash. The user signs in, and their group decides what the device gets.
+E Show your work ID and you're in, with no guest list to write first. | A team buys five laptops from a local shop. They're ready the same day, because nobody had to collect hashes.
+Q Which join type does device preparation support? | *Entra join only | Hybrid join only | Both | If you still need hybrid join, use classic Autopilot.
+E The newer path is for cloud-only devices. | A company with an old file server assumes it needs hybrid join. A test shows cloud-joined laptops reach the server fine, so it takes the newer path.
+C Who must own the device security group in device preparation? | The Intune Provisioning Client service. Without it, devices can't be added to the group during setup.
+E The robot that adds the devices needs permission to change the list. | Setup fails and the group is always empty. Its owner was a person, not the service.
+C How many apps and scripts can device preparation wait for? | Up to 25 essential apps and 10 scripts when this card was written.
+E There's a limit on what can hold up the desktop, which keeps setup short. | A team wants 40 apps on day one. They choose the essential ones, and let the others install later.
+Q A registered device has a classic profile and its user also has a device preparation policy. Which one runs? | Device preparation | *The classic Autopilot profile | Both, one after the other | The registered profile normally takes precedence. A device association changes that.
+E The device was already on the first list, so the first list wins. | A pilot of the newer version seems to do nothing. The test laptops were still registered for the old one.
+
+S When it goes wrong · Microsoft Learn
+P Self-deploying mode fails with 0x800705B4 on older laptops, but newer ones work. | What's the likely cause? | A wrong password | *No working TPM 2.0 | A full mailbox | This timeout is common when the device can't prove itself with a TPM 2.0.
+E The older machines don't have the chip this mode depends on. | The team checks the models and finds they only have TPM 1.2. Those laptops go to user-driven mode.
+R Hybrid join adds moving parts | The device has to reach a domain controller during setup, which is hard from home. Choose Entra join for new devices unless something truly needs hybrid.
+E It's much easier to join one club than two at once. | Home workers keep failing setup because the VPN isn't up yet. Moving them to Entra join takes the problem away.
+C What does Autopilot Reset do? | It removes the user's files, apps and settings, and gets the same device ready for the next person, keeping its join and management.
+E It changes the sheets without rebuilding the hotel. | Someone changes jobs. Their laptop is reset and handed to the next person that afternoon.
+Q Does finishing the status page prove every security policy has applied? | Yes, it tracks everything | *No, check compliance as well | Only on Windows 11 | The page doesn't track every policy, so let compliance and Conditional Access be the real gate.
+E Leaving the changing room doesn't mean your shoes are tied. | A laptop reaches the desktop before encryption finishes. The compliance check keeps it out of sensitive apps until it's done.

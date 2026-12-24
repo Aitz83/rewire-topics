@@ -1,0 +1,93 @@
+D Microsoft Intune
+
+S The basics · Microsoft Learn
+R Intune sets the rules, Entra enforces them | Intune decides if a device is compliant and tells Entra ID. Conditional Access then uses that answer to let someone in or not.
+E Intune is the vehicle inspector. Conditional Access is the police officer who checks for the sticker. | A laptop's encryption is turned off. Intune marks it as not compliant, and the next sign-in to email is refused.
+C Compliance policy and configuration profile: what's the difference? | A compliance policy checks a device against rules. A configuration profile changes its settings.
+E One marks the homework. The other does it. | A profile turns on disk encryption. A compliance policy checks that it's on, and reports the laptop where it failed.
+Q A compliance policy and a configuration profile disagree on password length. Which one wins? | The newest one | *The compliance policy | The configuration profile | Compliance settings take precedence over configuration settings.
+E The minimum standard beats the preference. | A profile sets six characters and compliance asks for eight. The device ends up needing eight.
+C Two configuration profiles set the same setting differently. What happens? | Intune reports a conflict, and you have to fix it yourself.
+E Two bosses gave opposite orders, so Intune asks you to sort it out. | Two teams each push a different screen-lock time. The setting shows as a conflict until one team removes theirs.
+R Devices check in about every eight hours | A change isn't instant. Newly enrolled devices check in more often, and a user or admin can force a sync.
+E The device picks up its mail a few times a day, not every second. | An admin changes a policy and sees nothing for an hour. They press Sync on a test device and it arrives.
+Q What do assignment filters do? | Delete old devices | *Narrow an assignment by device properties | Sort reports | You could assign a policy to everyone, but only on company-owned devices.
+E You send it to the whole street, then say "only the blue houses". | An app goes to all staff, and a filter skips personal phones. No extra groups are needed.
+C What are scope tags for? | They limit which objects an admin can see and manage, such as one region's devices.
+E Each helper gets keys to their own floor. | The Auckland help desk can wipe Auckland laptops. They can't even see Sydney's.
+
+S Compliance · Microsoft Learn
+R Check the default for devices with no policy | By default, a device with no compliance policy counts as compliant. If you use Conditional Access, change that to not compliant.
+E Silence shouldn't count as a pass. | A forgotten group of tablets has no compliance policy. With the default setting, they all pass the compliant device check.
+C What is a grace period in compliance? | Time given to fix a problem before the device is marked as not compliant.
+E It's a warning before a fine. | A laptop misses an update. Its user gets an email and three days to install it before losing access.
+Q How long before a silent device loses its compliant status, by default? | 7 days | *30 days | 120 days | The status validity period can be set from 1 to 120 days.
+E If we haven't heard from you for a month, we stop trusting the old result. | A laptop sits in a drawer over summer. When it's switched on, it has to check in before it can reach email.
+C What does the "retire" action for noncompliance do by itself? | It puts the device on a list. An admin still has to choose to retire it.
+E It nominates the device. A person makes the final call. | An admin expects old devices to vanish on day 60. They're waiting on the list for someone to approve.
+R Custom compliance fills the gaps | On Windows, a PowerShell script finds a value and a JSON file says what's acceptable. Use it for checks Intune doesn't offer.
+E If the standard inspection misses something, write your own question. | A company needs a certain security agent running. A script checks the service, and laptops without it are marked as not compliant.
+Q Why connect Defender for Endpoint to compliance? | To install Windows updates | *So a device under attack can lose access | To back up files | The device's risk level becomes part of the compliance result.
+E If the laptop is sick, it stays home until it's better. | Defender finds malware and raises the risk to high. Compliance fails, and the laptop can't open company apps until it's cleaned.
+P A user says "my laptop is blocked". Intune shows it isn't compliant because BitLocker is off. | What's the right fix? | Exclude the user from Conditional Access | *Turn on BitLocker, sync, and check again | Delete the device from Intune | Fix the cause. An exclusion hides it and often gets forgotten.
+E Fix the brakes instead of throwing away the inspection. | Encryption had been paused for a firmware update. It's resumed, the device syncs, and access comes back within minutes.
+
+S App protection · Microsoft Learn
+R You can protect the app without managing the phone | App protection policies guard work data inside apps, even on phones that aren't enrolled. That suits personal devices.
+E It's a locked box for work inside a phone you don't own. | Someone reads work email on their own phone. The app asks for a PIN, and work text can't be pasted into a personal chat.
+C What does a selective wipe remove? | Only the work data in managed apps. Photos, messages and personal apps stay.
+E It takes back the folder, not the bag. | A staff member leaves. Their work mail disappears from Outlook, and their holiday photos are untouched.
+Q What can't app protection do on a phone that isn't enrolled? | Require a PIN | Block copy and paste | *Install Wi-Fi settings or certificates | Those need device management, not only app protection.
+E If you don't manage the phone, you can't change the phone. | A team wants personal phones on the office Wi-Fi with certificates. That needs enrolment, or a different way to join.
+C Which app acts as the broker for app protection on Android, and on iPhone? | Company Portal on Android. Microsoft Authenticator on iPhone.
+E A helper app does the introductions, and it's a different one on each phone. | A user's policy won't apply on Android. Company Portal isn't installed, and adding it fixes the problem without enrolling.
+R Conditional launch reacts to the phone's state | You can block access or wipe work data if a phone is rooted, out of date or offline for too long.
+E The box checks the room before it opens. | A phone has been jailbroken. The work app refuses to open, and removes its data if that's how you set it.
+
+S Remote actions · Microsoft Learn
+Q A person leaves and keeps their own enrolled phone. Which action fits? | Wipe | *Retire | Reset passcode | Retire removes company data and settings, and leaves personal data alone.
+E Take back what's yours, and leave the rest. | Retire removes the work email and Wi-Fi profile. A wipe would have erased their family photos.
+C What does a wipe do? | It resets the device to factory settings.
+E It goes back to how it left the shop. | A company laptop is stolen from a car. Wipe is right here, because everything on it belongs to the company.
+R Wipe is a weapon in the wrong hands | An attacker with an Intune admin account could wipe a whole fleet. Protect those roles with strong sign-in and approvals.
+E The button that saves one lost laptop can also erase a thousand good ones. | A stolen admin session tries a bulk wipe. A second person has to approve it, and they call to ask why.
+C What is Multi Admin Approval? | A second admin must approve certain changes before they happen, such as scripts, apps, policies or device wipes.
+E Two keys to launch. | An admin uploads a new script. It waits until a colleague reads it and approves.
+Q Does Multi Admin Approval cover changes made through Microsoft Graph? | No, only the portal | *Yes, it covers API calls too | Only for global admins | Otherwise an attacker could simply use the API.
+E Locking the front door only helps if the back door is locked as well. | An automation starts failing after approvals are turned on. Its requests are waiting for a second person, just like everyone else's.
+
+S Securing Windows · Microsoft Learn
+R Local admin rights are the attacker's favourite gift | With them, malware can turn off defences and steal credentials. Make standard user the normal state.
+E Don't give everyone the master key so they can change a light bulb. | A user opens a bad attachment. Without admin rights, the malware can't disable the antivirus.
+C What does Endpoint Privilege Management do? | It lets standard users run approved files with raised rights, without making them admins.
+E One job gets a pass, not the whole person. | An engineer needs a driver tool that asks for admin. A rule raises only that tool, matched by its file hash.
+Q Which elevation rule is the tightest? | Any file from a trusted publisher | *One matched by the file's hash | Any file in Downloads | A publisher rule covers everything that publisher signs. A hash matches one exact file.
+E "This exact book" is safer than "anything by this author". | A rule trusts a big vendor's certificate. It also raises an old, vulnerable tool from the same vendor.
+C What does Windows LAPS solve? | Shared local admin passwords. Each device gets its own, changed regularly and stored in the directory.
+E Every door gets a different key, and the keys change. | An attacker finds the local admin password on one PC. It opens nothing else.
+Q Should you assign a LAPS policy to users or devices? | Users | *Devices | Either, it makes no difference | The password belongs to the device, so target device groups.
+E The lock is on the door, so label the door and not the visitor. | It's assigned to users by mistake. Shared machines get mixed results until it moves to a device group.
+R LAPS manages an account, so check that it exists | The policy looks after one local admin account. Depending on the setup, it won't create one for you, so confirm that the account is there.
+E It changes the locks, but doesn't build the door. | The policy names an account that was never made. The report looks busy, but no password is stored.
+C What do security baselines give you? | Microsoft's recommended settings, ready to assign. Test them first, since some will break older apps.
+E It's a sensible starting recipe that you then season. | A pilot shows that one baseline setting blocks an old printer tool. The team changes that one setting and keeps the rest.
+R EPM decides who gets a lift. App Control decides what may run. | Endpoint Privilege Management raises approved files. App Control for Business stops unapproved software from running at all. They solve different problems.
+E One is a step ladder. The other is the guest list. | EPM is in place, yet someone still runs a portable game. That's a job for App Control.
+
+S Updates and apps · Microsoft Learn
+R Update rings spread the risk | A small group gets updates first, then more people, then everyone. A bad update hurts a few people rather than the company.
+E Taste the soup before you serve it. | Ring one finds that an update breaks a VPN client. The other rings are paused that afternoon.
+Q What's the difference between a deferral and a deadline? | They're the same | *A deferral delays the offer, a deadline forces the install | A deadline removes updates | Use both: wait a little, then make sure it happens.
+E "Not yet" and "no later than". | Updates wait seven days for testing. After that, users have three days before the restart happens for them.
+C Why use detection rules on a Win32 app? | They tell Intune if the app is already installed, so it doesn't install it again and again.
+E It checks the cupboard before buying more milk. | The rule looks for the wrong file version. The app reinstalls every day until the rule is fixed.
+P You must push a script to 5,000 laptops today to fix a security hole. | How do you start? | Assign it to all devices | *Assign it to a small mixed group, check results, then widen | Email the script to users | Even urgent fixes need a quick test. An hour can save a week.
+E Even in a hurry, look before you jump. | The first 20 laptops show the script fails on one model. It's corrected before it reaches the other 4,980.
+
+S Enrolment · Microsoft Learn
+C What can enrolment restrictions do? | Block device types, old versions or personal devices from enrolling.
+E They decide who may join the club. | The company allows only corporate Windows laptops to enrol. A home PC is turned away at the start.
+Q Company-owned or personal: why does the label matter? | It changes the price | *It affects what admins can see and do | It sets the language | On personal devices, for example, admins see less, which protects privacy.
+E A borrowed car and your own car come with different rules. | Someone worries that IT can see all the apps on their phone. Marked as personal, it shows IT much less.
+R Android work profiles split one phone in two | Work apps live in their own space with their own rules. The company controls that side only.
+E It's a duplex: one roof, two front doors. | A person pauses the work side for the weekend. Work apps go quiet, and personal apps carry on.

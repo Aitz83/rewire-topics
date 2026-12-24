@@ -19,6 +19,16 @@
    "group": "Security"
   },
   {
+   "name": "Conditional Access",
+   "cards": 50,
+   "version": "ec1130b9",
+   "files": [
+    "conditional-access.json"
+   ],
+   "group": "Security",
+   "explained": 50
+  },
+  {
    "name": "Defender for Cloud",
    "cards": 81,
    "version": "3089a3f7",
@@ -26,6 +36,26 @@
     "defender-for-cloud.json"
    ],
    "group": "Security"
+  },
+  {
+   "name": "Detection Engineering and KQL",
+   "cards": 33,
+   "version": "dc13e654",
+   "files": [
+    "detection-engineering.json"
+   ],
+   "group": "Security",
+   "explained": 33
+  },
+  {
+   "name": "Identity Governance",
+   "cards": 28,
+   "version": "0418c985",
+   "files": [
+    "identity-governance.json"
+   ],
+   "group": "Security",
+   "explained": 28
   },
   {
    "name": "Large language models",
@@ -46,13 +76,45 @@
    "group": "Security"
   },
   {
-   "name": "Microsoft Purview",
-   "cards": 99,
-   "version": "82f4e616",
+   "name": "Microsoft Defender for Identity",
+   "cards": 39,
+   "version": "54fcdb07",
    "files": [
+    "defender-for-identity.json"
+   ],
+   "group": "Security",
+   "explained": 39
+  },
+  {
+   "name": "Microsoft Entra",
+   "cards": 45,
+   "version": "4e02f2dd",
+   "files": [
+    "entra.json"
+   ],
+   "group": "Security",
+   "explained": 45
+  },
+  {
+   "name": "Microsoft Intune",
+   "cards": 39,
+   "version": "e90dcff2",
+   "files": [
+    "intune.json"
+   ],
+   "group": "Security",
+   "explained": 39
+  },
+  {
+   "name": "Microsoft Purview",
+   "cards": 130,
+   "version": "40f21cba",
+   "files": [
+    "purview-2.json",
     "purview.json"
    ],
-   "group": "Security"
+   "group": "Security",
+   "explained": 130
   },
   {
    "name": "Microsoft Sentinel",
@@ -82,13 +144,45 @@
    "group": "Security"
   },
   {
-   "name": "Securing Copilot and AI",
-   "cards": 78,
-   "version": "576468b5",
+   "name": "Purview: Data Loss Prevention",
+   "cards": 42,
+   "version": "1c151326",
    "files": [
+    "purview-dlp.json"
+   ],
+   "group": "Security",
+   "explained": 42
+  },
+  {
+   "name": "Purview: Insider Risk Management",
+   "cards": 40,
+   "version": "c4f08cb1",
+   "files": [
+    "purview-insider-risk.json"
+   ],
+   "group": "Security",
+   "explained": 40
+  },
+  {
+   "name": "Securing Copilot and AI",
+   "cards": 123,
+   "version": "894dd744",
+   "files": [
+    "securing-ai-2.json",
     "securing-ai.json"
    ],
-   "group": "Security"
+   "group": "Security",
+   "explained": 123
+  },
+  {
+   "name": "Security Frameworks and NZISM",
+   "cards": 30,
+   "version": "fe4641bd",
+   "files": [
+    "security-frameworks.json"
+   ],
+   "group": "Security",
+   "explained": 30
   },
   {
    "name": "Staying safe online",
@@ -107,6 +201,26 @@
     "solar-system.json"
    ],
    "group": "Everyday"
+  },
+  {
+   "name": "Vulnerability Management",
+   "cards": 26,
+   "version": "54236ffb",
+   "files": [
+    "vulnerability-management.json"
+   ],
+   "group": "Security",
+   "explained": 26
+  },
+  {
+   "name": "Windows Autopilot",
+   "cards": 26,
+   "version": "e513a71a",
+   "files": [
+    "autopilot.json"
+   ],
+   "group": "Security",
+   "explained": 26
   },
   {
    "name": "Zscaler",

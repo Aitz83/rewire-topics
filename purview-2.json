@@ -1,0 +1,315 @@
+{
+ "deck": "Microsoft Purview",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Investigations that read the data for you",
+   "body": "Data Security Investigations uses AI to work through large piles of leaked files and mail, so you learn what was in them, not only how many there were.",
+   "source": "Data Security Investigations · Microsoft Learn",
+   "simpler": "After a break-in, it tells you what was in the stolen boxes, not just that ten are missing.",
+   "example": "An attacker copied 40,000 emails. The tool finds the 200 that hold passwords or personal data, so the team knows who to tell."
+  },
+  {
+   "kind": "recall",
+   "title": "Name three things Data Security Investigations can look for in content.",
+   "body": "Credentials, security risks and personal data. It can also suggest steps to reduce the harm.",
+   "source": "Data Security Investigations · Microsoft Learn",
+   "simpler": "Find the keys, find the danger, find the people affected.",
+   "example": "The review finds a database password in an old attachment. It's changed that night, before anyone uses it."
+  },
+  {
+   "kind": "quiz",
+   "title": "AI has sorted a big data set into categories. How should you treat the result?",
+   "options": [
+    "As complete and final",
+    "As a prioritised view that can miss things",
+    "As legal advice"
+   ],
+   "answer": "As a prioritised view that can miss things",
+   "body": "It looks at a prioritised part of the data, so don't call it a full review.",
+   "source": "Data Security Investigations · Microsoft Learn",
+   "simpler": "It's a smart first sort, not the last word.",
+   "example": "Legal asks, \"Is this every affected person?\" The honest answer is that it's a strong start, and a wider search follows."
+  },
+  {
+   "kind": "recall",
+   "title": "Where can you start a Data Security Investigation from?",
+   "body": "From Purview, or from an incident in Defender XDR.",
+   "source": "Data Security Investigations · Microsoft Learn",
+   "simpler": "You can walk in from either door.",
+   "example": "An analyst working on a mailbox breach opens an investigation straight from the incident, without copying names across."
+  },
+  {
+   "kind": "read",
+   "title": "Old file shares can be labelled too",
+   "body": "The information protection scanner finds, and can label, files on Windows shares and SharePoint Server. That's where a lot of forgotten data lives.",
+   "source": "On-premises scanner · Microsoft Learn",
+   "simpler": "It's a torch for the basement.",
+   "example": "A company tidies its cloud and forgets a 15-year-old share. The scanner finds scans of passports there."
+  },
+  {
+   "kind": "quiz",
+   "title": "What should the scanner do on its first run?",
+   "options": [
+    "Label everything",
+    "Delete old files",
+    "Discovery only, to see what's there"
+   ],
+   "answer": "Discovery only, to see what's there",
+   "body": "Discovery needs only read access and changes nothing.",
+   "source": "On-premises scanner · Microsoft Learn",
+   "simpler": "Look before you touch.",
+   "example": "The first run lists 90,000 sensitive files. The team fixes a bad rule before letting the scanner label anything."
+  },
+  {
+   "kind": "recall",
+   "title": "What does the scanner need to run?",
+   "body": "A Windows server, a SQL Server database, and a service account that's synced to Entra ID.",
+   "source": "On-premises scanner · Microsoft Learn",
+   "simpler": "A worker, a notebook, and a name badge.",
+   "example": "The scanner can't get its policy. Its account exists only on-premises, and syncing it fixes the problem."
+  },
+  {
+   "kind": "recall",
+   "title": "What can't a recipient do with \"Do Not Forward\"?",
+   "body": "Forward, print or copy the message. Encrypt-Only protects the message but leaves those actions open.",
+   "source": "Encryption in practice · Microsoft Learn",
+   "simpler": "One says \"for your eyes only\". The other is a sealed envelope they can do what they like with.",
+   "example": "A manager sends a restructure plan with Do Not Forward. The Forward button is greyed out for everyone who gets it."
+  },
+  {
+   "kind": "quiz",
+   "title": "You remove someone's access to an encrypted file. Can they still open a copy?",
+   "options": [
+    "Possibly, until their offline use licence runs out",
+    "Never",
+    "Always"
+   ],
+   "answer": "Possibly, until their offline use licence runs out",
+   "body": "A cached licence lasts 30 days by default. Use a shorter time for sensitive labels.",
+   "source": "Encryption in practice · Microsoft Learn",
+   "simpler": "The library cancelled your card, but the book you took home still opens.",
+   "example": "A contractor leaves on Friday. With a 30-day licence they can read a saved file for weeks, and with zero offline access they can't."
+  },
+  {
+   "kind": "read",
+   "title": "Encryption doesn't stop a camera",
+   "body": "Rights can block copying and printing in supported apps, but someone can still photograph a screen. Treat it as a strong control with limits.",
+   "source": "Encryption in practice · Microsoft Learn",
+   "simpler": "You can lock the book to the desk, but not stop someone taking a picture.",
+   "example": "A protected plan leaks as a phone photo. A visible watermark with the reader's name shows whose screen it was."
+  },
+  {
+   "kind": "recall",
+   "title": "Why turn on co-authoring for encrypted files?",
+   "body": "So people can edit protected documents together in desktop apps, and keep AutoSave.",
+   "source": "Encryption in practice · Microsoft Learn",
+   "simpler": "Without it, a locked document lets in one writer at a time.",
+   "example": "A finance team hates the Confidential label because it breaks teamwork. Co-authoring goes on, and the complaints stop."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Legal wants every file encrypted \"to be safe\".",
+   "title": "What do you suggest?",
+   "options": [
+    "Agree and turn it on",
+    "Encrypt what's truly sensitive, and label the rest",
+    "Refuse to encrypt anything"
+   ],
+   "answer": "Encrypt what's truly sensitive, and label the rest",
+   "body": "Encryption can break search, apps and sharing with partners. Save it for data that deserves the friction.",
+   "source": "Encryption in practice · Microsoft Learn",
+   "simpler": "Put the jewels in the safe, not the cutlery.",
+   "example": "A pilot shows that partners can't open brochures. The team limits encryption to two labels."
+  },
+  {
+   "kind": "read",
+   "title": "AI prompts are records too",
+   "body": "You can keep or delete AI prompts and replies with retention policies, just as you do with chat.",
+   "source": "Retention for AI · Microsoft Learn",
+   "simpler": "If you'd keep the email, think about keeping the question to the AI.",
+   "example": "A regulator asks how a decision was made. The prompts from that week are still there, because a policy keeps them for a year."
+  },
+  {
+   "kind": "recall",
+   "title": "Which three AI locations can retention cover separately?",
+   "body": "Microsoft Copilot experiences, enterprise AI apps, and other AI apps.",
+   "source": "Retention for AI · Microsoft Learn",
+   "simpler": "Ours, the ones we bought, and the ones people found.",
+   "example": "A company keeps Copilot prompts for a year and prompts to outside tools for 30 days. Each has its own policy."
+  },
+  {
+   "kind": "quiz",
+   "title": "You have an old retention policy for \"Teams chats and Copilot interactions\". What changes on 15 January 2027?",
+   "options": [
+    "Nothing",
+    "It covers Teams chats only, so Copilot needs its own policy",
+    "Both are deleted"
+   ],
+   "answer": "It covers Teams chats only, so Copilot needs its own policy",
+   "body": "This was Microsoft's plan when this card was written, so check your policies before then.",
+   "source": "Retention for AI · Microsoft Learn",
+   "simpler": "The combined ticket now only covers one ride.",
+   "example": "A team assumes Copilot is covered. After the change, only chats would be kept, so they add a Copilot policy in December."
+  },
+  {
+   "kind": "recall",
+   "title": "What do you need before prompts to other AI apps can be kept?",
+   "body": "A collection policy that captures them.",
+   "source": "Retention for AI · Microsoft Learn",
+   "simpler": "You can't keep what you never collected.",
+   "example": "A retention policy for outside AI tools stays empty. The collection policy comes next, and content starts to appear."
+  },
+  {
+   "kind": "recall",
+   "title": "What is an adaptive scope?",
+   "body": "A group of users, sites or groups chosen by a query, such as \"department is Finance\". It updates itself.",
+   "source": "Adaptive scopes · Microsoft Learn",
+   "simpler": "It's a guest list that rewrites itself.",
+   "example": "Someone moves to finance. The next day, finance's retention rules cover them, and nobody edited a list."
+  },
+  {
+   "kind": "quiz",
+   "title": "When does a static scope still make sense?",
+   "options": [
+    "Never",
+    "Always for sites",
+    "When the list is small and doesn't change"
+   ],
+   "answer": "When the list is small and doesn't change",
+   "body": "Adaptive scopes shine when people move, join and leave.",
+   "source": "Adaptive scopes · Microsoft Learn",
+   "simpler": "A fixed list is fine for a fixed group.",
+   "example": "One archive site needs a rule for ever. A query would add nothing."
+  },
+  {
+   "kind": "read",
+   "title": "Bad directory data makes bad scopes",
+   "body": "An adaptive scope trusts attributes like department and country. If those are wrong, the wrong people are covered.",
+   "source": "Adaptive scopes · Microsoft Learn",
+   "simpler": "A smart list built on sloppy data is confidently wrong.",
+   "example": "Half of finance has a blank department field. Their mail isn't kept, until HR data is cleaned up."
+  },
+  {
+   "kind": "read",
+   "title": "Labels work in meetings too",
+   "body": "A label can protect a Teams meeting, for example by controlling who skips the lobby or who may record.",
+   "source": "Labels in depth · Microsoft Learn",
+   "simpler": "Put the sticker on the conversation, not only on the paper.",
+   "example": "A board meeting gets a Highly Confidential label. Guests wait in the lobby, and nobody can hit record by habit."
+  },
+  {
+   "kind": "recall",
+   "title": "What can visual markings from a label do?",
+   "body": "Add a header, footer or watermark, so people see how sensitive it is at a glance.",
+   "source": "Labels in depth · Microsoft Learn",
+   "simpler": "It's a red stamp on every page.",
+   "example": "A printed page left on a desk says \"Confidential\" across the top. A cleaner hands it in instead of binning it."
+  },
+  {
+   "kind": "quiz",
+   "title": "People keep picking the wrong label. What usually helps most?",
+   "options": [
+    "Longer training",
+    "Stricter punishments",
+    "Fewer labels with clear names and a good default"
+   ],
+   "answer": "Fewer labels with clear names and a good default",
+   "body": "If the choice is easy, most people make it right.",
+   "source": "Labels in depth · Microsoft Learn",
+   "simpler": "Don't teach people to read a bad map. Draw a better one.",
+   "example": "Label names change from \"Tier 2B\" to \"Confidential - Finance only\". Mistakes fall within a month."
+  },
+  {
+   "kind": "scenario",
+   "setup": "A partner says they can't open a Confidential file you emailed.",
+   "title": "What do you check first?",
+   "options": [
+    "Whether the label's encryption includes them",
+    "Their printer",
+    "Your internet speed"
+   ],
+   "answer": "Whether the label's encryption includes them",
+   "body": "If the label grants rights only to your staff, outsiders are blocked by design.",
+   "source": "Labels in depth · Microsoft Learn",
+   "simpler": "Check whether their name is on the list at the door.",
+   "example": "The label allows all employees only. The team adds a sublabel for named partners instead of removing protection."
+  },
+  {
+   "kind": "recall",
+   "title": "How does labelling help Copilot give safer answers?",
+   "body": "It respects label rights, and what it makes can inherit the label from its sources.",
+   "source": "Labels in depth · Microsoft Learn",
+   "simpler": "The assistant reads the stickers too.",
+   "example": "A summary made from a Confidential report comes out labelled Confidential, so it can't be shared by accident."
+  },
+  {
+   "kind": "read",
+   "title": "Know what each tool is for before you're under pressure",
+   "body": "Audit shows actions. eDiscovery finds content. Data Security Investigations works out the impact. DLP and insider risk raise the alarm.",
+   "source": "Running an investigation · Microsoft Learn",
+   "simpler": "The alarm, the camera, the filing cabinet, and the damage report.",
+   "example": "A file leaks at 4 pm. DLP shows the upload, audit shows the history, and eDiscovery finds the other copies."
+  },
+  {
+   "kind": "quiz",
+   "title": "A user deletes emails the day an investigation starts. What saves you?",
+   "options": [
+    "A hold placed early",
+    "The recycle bin",
+    "Their manager's copy"
+   ],
+   "answer": "A hold placed early",
+   "body": "Place the hold before the person learns about the case.",
+   "source": "Running an investigation · Microsoft Learn",
+   "simpler": "Lock the filing cabinet before you announce the audit.",
+   "example": "The hold goes on at 9 am and the meeting is at 10. Everything deleted at 10:30 is still there."
+  },
+  {
+   "kind": "recall",
+   "title": "Why should few people have eDiscovery rights?",
+   "body": "They can search and export other people's mail and files. That's one of the most sensitive powers in Microsoft 365.",
+   "source": "Running an investigation · Microsoft Learn",
+   "simpler": "It's the key that opens everyone's diary.",
+   "example": "A review finds that a whole help desk can run searches. The list drops from 25 people to three."
+  },
+  {
+   "kind": "recall",
+   "title": "Why does pay-as-you-go matter for AI outside Microsoft 365?",
+   "body": "Purview features for other AI apps, such as audit and retention, are billed by use, not by your user licences.",
+   "source": "Running an investigation · Microsoft Learn",
+   "simpler": "The house alarm is included. The one for the holiday home has a meter.",
+   "example": "A team turns on capture for every AI site and gets a surprise bill. It narrows the scope to the apps that matter."
+  },
+  {
+   "kind": "read",
+   "title": "Governance fails on people, not settings",
+   "body": "Give every label, policy and exception an owner. Agree on who decides when the business and security disagree.",
+   "source": "Making it work · Microsoft Learn",
+   "simpler": "A garden with no gardener becomes a jungle.",
+   "example": "An exception from 2023 still lets one team bypass DLP. Nobody owns it, so nobody dares to remove it."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which order makes sense for a new Purview programme?",
+   "options": [
+    "Block, label, discover",
+    "Discover, label, protect, then monitor",
+    "Buy, install, forget"
+   ],
+   "answer": "Discover, label, protect, then monitor",
+   "body": "You can't label what you haven't found, or protect what you haven't labelled.",
+   "source": "Making it work · Microsoft Learn",
+   "simpler": "Find it, name it, guard it, watch it.",
+   "example": "A team starts with blocking and gets angry calls. It goes back, finds where data lives, and tries again with better aim."
+  },
+  {
+   "kind": "recall",
+   "title": "What's a good way to show progress to executives?",
+   "body": "A few trends: sensitive files open to everyone, labelled content, risky sharing, and overrides.",
+   "source": "Making it work · Microsoft Learn",
+   "simpler": "Show them the line going down, not the list of features.",
+   "example": "\"Files open to everyone fell from 9,000 to 600\" gets budget. \"We deployed 14 policies\" gets a nod."
+  }
+ ]
+}

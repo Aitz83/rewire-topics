@@ -5,19 +5,25 @@
    "kind": "read",
    "title": "Purview is three products in one name",
    "body": "Data security (labels, DLP, insider risk), data governance (Data Map, Unified Catalog), and compliance (audit, eDiscovery, retention). Most security work happens in the first group.",
-   "source": "The big picture · Microsoft Learn"
+   "source": "The big picture · Microsoft Learn",
+   "simpler": "Purview is a shopping centre, not a shop. Know which shop you need before you walk in.",
+   "example": "Someone asks for \"help with Purview\". They want to stop a data leak, so you go straight to data security and skip the catalogue."
   },
   {
    "kind": "recall",
    "title": "What are the three pillars of Microsoft Purview?",
    "body": "Data security, data governance, and risk and compliance.",
-   "source": "The big picture · Microsoft Learn"
+   "source": "The big picture · Microsoft Learn",
+   "simpler": "Protect the data, know the data, and prove you followed the rules.",
+   "example": "A manager asks why three teams all own Purview. Security runs DLP, the data team runs the catalogue, and legal runs eDiscovery."
   },
   {
    "kind": "read",
    "title": "Labels, DLP and insider risk work as a set",
    "body": "Labels say how sensitive something is. DLP controls where it can go. Insider Risk Management watches how people behave with it.",
-   "source": "The big picture · Microsoft Learn"
+   "source": "The big picture · Microsoft Learn",
+   "simpler": "The label is the sticker, DLP is the guard who reads it, and insider risk notices who keeps testing the guard.",
+   "example": "A Confidential plan is blocked from upload. The same person tries three more ways, and that pattern reaches the insider risk team."
   },
   {
    "kind": "quiz",
@@ -29,31 +35,41 @@
    ],
    "answer": "Data Loss Prevention",
    "body": "DLP controls data movement, and Endpoint DLP extends that to devices.",
-   "source": "The big picture · Microsoft Learn"
+   "source": "The big picture · Microsoft Learn",
+   "simpler": "If it's about data moving somewhere, think DLP.",
+   "example": "A salesperson drags a price list onto a USB drive. The laptop stops the copy and explains why."
   },
   {
    "kind": "read",
    "title": "Classification comes before control",
    "body": "Labels, DLP, retention and insider risk all rely on the same classifiers. If detection is poor, every policy built on it is poor too.",
-   "source": "The big picture · Microsoft Learn"
+   "source": "The big picture · Microsoft Learn",
+   "simpler": "If you can't recognise it, you can't protect it.",
+   "example": "A rule for bank accounts also matches order numbers. Labels, alerts and reports are now all wrong in the same way."
   },
   {
    "kind": "recall",
    "title": "What is the difference between content explorer and activity explorer?",
    "body": "Content explorer shows where sensitive or labelled items are. Activity explorer shows what people did with them, such as downgrading a label.",
-   "source": "The big picture · Microsoft Learn"
+   "source": "The big picture · Microsoft Learn",
+   "simpler": "One is a map of where things are. The other is a diary of what happened.",
+   "example": "You find 200 health records on an old site with content explorer. Activity explorer shows who removed the label from them."
   },
   {
    "kind": "read",
    "title": "A sensitive information type is a pattern plus proof",
    "body": "The primary element finds a candidate, such as a 16-digit number. Supporting elements nearby, such as the word \"expiry\", raise the confidence that it's real.",
-   "source": "Sensitive information types · Microsoft Learn"
+   "source": "Sensitive information types · Microsoft Learn",
+   "simpler": "A 16-digit number alone could be anything. With \"expiry\" beside it, it's probably a card.",
+   "example": "An order number looks like a card number. There's no \"Visa\" or \"expiry\" nearby, so the confidence stays low."
   },
   {
    "kind": "recall",
    "title": "What four things make up a sensitive information type?",
    "body": "A primary element, supporting elements, a confidence level, and the proximity between them.",
-   "source": "Sensitive information types · Microsoft Learn"
+   "source": "Sensitive information types · Microsoft Learn",
+   "simpler": "What it looks like, what's near it, how sure we are, and how near counts.",
+   "example": "A custom type for staff IDs looks for \"E\" and six digits, with the word \"employee\" close by."
   },
   {
    "kind": "quiz",
@@ -65,25 +81,33 @@
    ],
    "answer": "High",
    "body": "High confidence needs more supporting evidence, but it also misses more real matches.",
-   "source": "Sensitive information types · Microsoft Learn"
+   "source": "Sensitive information types · Microsoft Learn",
+   "simpler": "The more proof you ask for, the less often you're wrong, and the more you miss.",
+   "example": "At high confidence the alerts drop from 300 to 20. One real list without headings slips by."
   },
   {
    "kind": "read",
    "title": "High confidence has a cost",
    "body": "It cuts false positives but raises false negatives. A common pattern is high confidence with low counts, and low confidence only with high counts.",
-   "source": "Sensitive information types · Microsoft Learn"
+   "source": "Sensitive information types · Microsoft Learn",
+   "simpler": "Asking for more proof cuts mistakes and also misses a few real ones.",
+   "example": "A team blocks at high confidence and only reports at low confidence with many matches. They get strong blocks and a safety net."
   },
   {
    "kind": "recall",
    "title": "What proximity does Microsoft suggest for a new custom sensitive information type?",
    "body": "300 characters between the primary and supporting elements. The supporting element has to fall wholly inside that window.",
-   "source": "Sensitive information types · Microsoft Learn"
+   "source": "Sensitive information types · Microsoft Learn",
+   "simpler": "The clue has to be close to the number, not somewhere on page nine.",
+   "example": "\"Passport\" appears in a heading on page one and a number sits on page five. They're too far apart to count as a match."
   },
   {
    "kind": "read",
    "title": "Exact data match looks for your actual records",
    "body": "Instead of \"looks like a customer number\", it checks for customer numbers in your own database. Only salted hashes are uploaded.",
-   "source": "Sensitive information types · Microsoft Learn"
+   "source": "Sensitive information types · Microsoft Learn",
+   "simpler": "It checks against your real list instead of guessing from the shape.",
+   "example": "A random eight-digit number is ignored. The eight digits that belong to a real customer set off the rule."
   },
   {
    "kind": "quiz",
@@ -95,31 +119,41 @@
    ],
    "answer": "Exact data match",
    "body": "Exact data match compares content with values from your own table, up to 100 million rows.",
-   "source": "Sensitive information types · Microsoft Learn"
+   "source": "Sensitive information types · Microsoft Learn",
+   "simpler": "When you want your own real records and nothing else, compare with your own table.",
+   "example": "The pattern matched every part number in the warehouse. With exact data match, only true staff IDs match."
   },
   {
    "kind": "recall",
    "title": "When would you use a trainable classifier instead of a pattern?",
    "body": "When the content has no fixed format, such as contracts or CVs. It learns from examples rather than matching a regex.",
-   "source": "Sensitive information types · Microsoft Learn"
+   "source": "Sensitive information types · Microsoft Learn",
+   "simpler": "When you can't describe the shape, show it examples.",
+   "example": "No pattern fits a contract. After it has seen plenty of examples, the classifier picks out new ones."
   },
   {
    "kind": "recall",
    "title": "What is document fingerprinting for?",
    "body": "Spotting documents based on a standard form, such as a patent template or a health form, even after it's filled in.",
-   "source": "Sensitive information types · Microsoft Learn"
+   "source": "Sensitive information types · Microsoft Learn",
+   "simpler": "It learns the blank form, then spots it when it's filled in.",
+   "example": "A health form gets emailed out with someone's details typed in. The layout gives it away."
   },
   {
    "kind": "recall",
    "title": "Name three ways to cut false positives in a classifier.",
    "body": "Raise the confidence or count, require two information types together, or copy the built-in type and tune the copy.",
-   "source": "Sensitive information types · Microsoft Learn"
+   "source": "Sensitive information types · Microsoft Learn",
+   "simpler": "Ask for more proof, ask for two clues, or adjust your own copy.",
+   "example": "A phone number type matches invoices. The team asks for a name next to it, and most false alarms go."
   },
   {
    "kind": "read",
    "title": "A sensitivity label travels with the file",
    "body": "It's stored in the item's metadata, so the label and any encryption stay with it when it leaves your tenant.",
-   "source": "Sensitivity labels · Microsoft Learn"
+   "source": "Sensitivity labels · Microsoft Learn",
+   "simpler": "It's a tattoo, not a sticky note.",
+   "example": "A labelled file is emailed to a partner and saved on their laptop. The label is still there, and so is the encryption."
   },
   {
    "kind": "quiz",
@@ -131,19 +165,25 @@
    ],
    "answer": "One",
    "body": "One label per item, though it can also carry one retention label.",
-   "source": "Sensitivity labels · Microsoft Learn"
+   "source": "Sensitivity labels · Microsoft Learn",
+   "simpler": "One sensitivity level at a time.",
+   "example": "Someone wants a file to be both General and Confidential. They have to choose, though it can also have a retention label."
   },
   {
    "kind": "recall",
    "title": "Where does the most restrictive label go in the label list?",
    "body": "At the bottom. Order sets priority, and a lower position in the list means higher sensitivity.",
-   "source": "Sensitivity labels · Microsoft Learn"
+   "source": "Sensitivity labels · Microsoft Learn",
+   "simpler": "The list goes from open to secret, top to bottom.",
+   "example": "A new \"Highly Confidential\" label is added at the top by mistake. Users can now \"downgrade\" to it without giving a reason."
   },
   {
    "kind": "read",
    "title": "Labelling a site doesn't label its files",
    "body": "A label on a Teams team or SharePoint site protects the container: privacy, guest access, unmanaged devices. The files inside need their own labels.",
-   "source": "Sensitivity labels · Microsoft Learn"
+   "source": "Sensitivity labels · Microsoft Learn",
+   "simpler": "Locking the room doesn't put a lock on each folder.",
+   "example": "A Confidential site blocks guests. Someone downloads a file from it and emails it out, and the file has no protection of its own."
   },
   {
    "kind": "quiz",
@@ -155,43 +195,57 @@
    ],
    "answer": "Access settings for the container",
    "body": "It sets things like privacy and guest access on the container, not on the items in it.",
-   "source": "Sensitivity labels · Microsoft Learn"
+   "source": "Sensitivity labels · Microsoft Learn",
+   "simpler": "It sets the rules for the room, not for the papers in it.",
+   "example": "Choosing the label makes a new team private with no guests. The documents still need their own labels."
   },
   {
    "kind": "recall",
    "title": "What four behaviours can a label policy set?",
    "body": "A default label, mandatory labelling, a reason for downgrading, and a link to help.",
-   "source": "Sensitivity labels · Microsoft Learn"
+   "source": "Sensitivity labels · Microsoft Learn",
+   "simpler": "Start here, always choose, explain if you lower it, and here's help.",
+   "example": "Someone changes Confidential to Public. They're asked why, and the answer is logged."
   },
   {
    "kind": "recall",
    "title": "How long should you allow for a new label policy to reach everyone?",
    "body": "Up to 24 hours.",
-   "source": "Sensitivity labels · Microsoft Learn"
+   "source": "Sensitivity labels · Microsoft Learn",
+   "simpler": "Give it a day before you decide it's broken.",
+   "example": "A tester can't see a new label after an hour. It appears by the next morning with no changes made."
   },
   {
    "kind": "read",
    "title": "Label names aren't secret inside your organisation",
    "body": "People can see the name of a label on an item even if that label was never published to them. Don't name one after a secret project.",
-   "source": "Sensitivity labels · Microsoft Learn"
+   "source": "Sensitivity labels · Microsoft Learn",
+   "simpler": "The name on the box can be read by people who can't open the box.",
+   "example": "A label called \"Project Kiwi Merger\" gives away the merger. \"Restricted Project A\" says nothing."
   },
   {
    "kind": "recall",
    "title": "What does encryption on a sensitivity label use underneath?",
    "body": "Azure Rights Management. It checks who you are and what rights you have each time the content is opened.",
-   "source": "Sensitivity labels · Microsoft Learn"
+   "source": "Sensitivity labels · Microsoft Learn",
+   "simpler": "The file asks \"who are you?\" each time it's opened.",
+   "example": "A protected file leaks onto the internet. Strangers can download it but can't open it."
   },
   {
    "kind": "read",
    "title": "Label groups replace parent labels",
    "body": "Under the modern label scheme, a group just organises labels and can't be applied itself. Older tenants may still have parent labels and sublabels.",
-   "source": "Sensitivity labels · Microsoft Learn"
+   "source": "Sensitivity labels · Microsoft Learn",
+   "simpler": "The heading on the menu isn't something you can order.",
+   "example": "Users once picked \"Confidential\" by itself. Now that's only a heading, and they choose one of the labels under it."
   },
   {
    "kind": "read",
    "title": "There are two kinds of auto-labelling",
    "body": "Client-side works inside Office while someone edits and can simply recommend. Service-side policies label files at rest in SharePoint and OneDrive, and email in transit.",
-   "source": "Auto-labelling · Microsoft Learn"
+   "source": "Auto-labelling · Microsoft Learn",
+   "simpler": "One helps while you're writing. The other goes round tidying up what's already stored.",
+   "example": "Word suggests a label as you type a tax number. Overnight, a policy labels old files that nobody has opened for years."
   },
   {
    "kind": "quiz",
@@ -203,13 +257,17 @@
    ],
    "answer": "Service-side policies",
    "body": "You simulate a service-side policy first, check the matches, then turn it on.",
-   "source": "Auto-labelling · Microsoft Learn"
+   "source": "Auto-labelling · Microsoft Learn",
+   "simpler": "Only the big tidy-up has a rehearsal, and it needs one.",
+   "example": "Simulation shows the policy would label 40,000 newsletters as Confidential. The rule is fixed before anything is touched."
   },
   {
    "kind": "recall",
    "title": "How many files a day can service-side auto-labelling label?",
    "body": "Up to 500,000 per tenant. That's a ceiling, not a promise, so a large backlog takes time.",
-   "source": "Auto-labelling · Microsoft Learn"
+   "source": "Auto-labelling · Microsoft Learn",
+   "simpler": "It works through the pile, but the pile may be large.",
+   "example": "With four million old files, even at top speed the job takes over a week. The team plans for that and starts with the riskiest sites."
   },
   {
    "kind": "quiz",
@@ -221,49 +279,65 @@
    ],
    "answer": "Client-side auto-labelling",
    "body": "Only client-side labelling can recommend and let the user decide.",
-   "source": "Auto-labelling · Microsoft Learn"
+   "source": "Auto-labelling · Microsoft Learn",
+   "simpler": "If it asks you while you're typing, it's running inside the app.",
+   "example": "Someone sees the hint, realises the file is a public brochure, and says no."
   },
   {
    "kind": "recall",
    "title": "Which licence level brings automatic labelling, E3 or E5?",
    "body": "E5. E3 covers manual labelling.",
-   "source": "Auto-labelling · Microsoft Learn"
+   "source": "Auto-labelling · Microsoft Learn",
+   "simpler": "You can label by hand on the cheaper plan. Doing it automatically costs more.",
+   "example": "A company on E3 trains people to label by hand. It buys E5 for the finance team first, where mistakes cost most."
   },
   {
    "kind": "read",
    "title": "Secure by default flips the usual rollout",
    "body": "New files start as Confidential, All Employees, and people handle the exceptions. That beats asking everyone to classify everything from scratch.",
-   "source": "Label rollout · Microsoft Learn"
+   "source": "Label rollout · Microsoft Learn",
+   "simpler": "Start with the door closed and open it when needed.",
+   "example": "Nobody has to remember to label a budget. The person writing the public flyer is the one who changes the setting."
   },
   {
    "kind": "recall",
    "title": "In the secure-by-default model, what are the default labels for files and for email?",
    "body": "Files default to Confidential\\All Employees. Email defaults to General, because so much of it goes outside.",
-   "source": "Label rollout · Microsoft Learn"
+   "source": "Label rollout · Microsoft Learn",
+   "simpler": "Files mostly stay inside. Email mostly goes out. So they start in different places.",
+   "example": "If email also started as Confidential, every note to a supplier would be a problem. General keeps mail moving."
   },
   {
    "kind": "read",
    "title": "Keep the label list short",
    "body": "A workable set is Public, General, Confidential and Highly Confidential, with a few sublabels. If people have to stop and think, they'll guess.",
-   "source": "Label rollout · Microsoft Learn"
+   "source": "Label rollout · Microsoft Learn",
+   "simpler": "Four clear drawers beat twenty confusing ones.",
+   "example": "A company with 18 labels finds that people use only the first one. With four, the choices start to make sense."
   },
   {
    "kind": "recall",
    "title": "How can a site's label help label its files?",
    "body": "You can derive the default file label from the site's label, so new files in a Confidential site start as Confidential.",
-   "source": "Label rollout · Microsoft Learn"
+   "source": "Label rollout · Microsoft Learn",
+   "simpler": "New files take after the room they're made in.",
+   "example": "A new document in the HR site starts as Confidential, without the author doing anything."
   },
   {
    "kind": "read",
    "title": "DLP is a rollout, not a switch",
    "body": "Go from off, to simulation, to simulation with policy tips for a pilot group, to full enforcement. Blocking on day one breaks work you didn't know about.",
-   "source": "Data loss prevention · Microsoft Learn"
+   "source": "Data loss prevention · Microsoft Learn",
+   "simpler": "Watch, warn, then stop.",
+   "example": "A bank learns in simulation that payroll emails a file to its provider each month. It adds an exception before blocking anything."
   },
   {
    "kind": "recall",
    "title": "Name five places a DLP policy can apply.",
    "body": "Any five of Exchange, SharePoint, OneDrive, Teams, devices, on-premises repositories, Fabric and Power BI, and Copilot.",
-   "source": "Data loss prevention · Microsoft Learn"
+   "source": "Data loss prevention · Microsoft Learn",
+   "simpler": "Mail, files, chat, laptops, old servers, reports, and AI.",
+   "example": "A team protects email and feels safe. Then someone shares the same data in a chat, which they hadn't covered."
   },
   {
    "kind": "quiz",
@@ -275,31 +349,41 @@
    ],
    "answer": "The block is enforced and both are logged",
    "body": "The most restrictive action wins, and every match is still recorded.",
-   "source": "Data loss prevention · Microsoft Learn"
+   "source": "Data loss prevention · Microsoft Learn",
+   "simpler": "The strictest rule acts, but every rule writes in the diary.",
+   "example": "A file is blocked. The report also lists the audit rule, so you can see both were working."
   },
   {
    "kind": "recall",
    "title": "How long can a DLP simulation run, and how long are results kept?",
    "body": "It runs for up to 15 days, and results are kept for 30.",
-   "source": "Data loss prevention · Microsoft Learn"
+   "source": "Data loss prevention · Microsoft Learn",
+   "simpler": "A two-week trial, with a month to read the results.",
+   "example": "A team starts a simulation just before a long holiday. They come back in time to read the results, but only just."
   },
   {
    "kind": "read",
    "title": "Simulation alerts stay in simulation",
    "body": "They appear in the policy's simulation tab, not in the DLP alerts queue or Defender. Your SOC won't see them.",
-   "source": "Data loss prevention · Microsoft Learn"
+   "source": "Data loss prevention · Microsoft Learn",
+   "simpler": "The rehearsal happens in its own room.",
+   "example": "The SOC says DLP is very quiet. The policy is still in simulation, so its alerts never reached them."
   },
   {
    "kind": "recall",
    "title": "What's the difference between \"block\" and \"block with override\"?",
    "body": "Block is final. With override, the user can carry on after giving a reason, and that reason is logged.",
-   "source": "Data loss prevention · Microsoft Learn"
+   "source": "Data loss prevention · Microsoft Learn",
+   "simpler": "One is a wall. The other is a gate where you sign the book.",
+   "example": "A nurse has to send a record urgently. They write the reason, it goes through, and someone reviews it later."
   },
   {
    "kind": "read",
    "title": "Override reasons are free research",
    "body": "They show you which business processes your policy is getting in the way of. Read them before you tighten a rule.",
-   "source": "Data loss prevention · Microsoft Learn"
+   "source": "Data loss prevention · Microsoft Learn",
+   "simpler": "People are telling you what's wrong with your rule, for free.",
+   "example": "Twenty reasons say \"sending to our auditor\". The team adds the auditor's domain, and the overrides stop."
   },
   {
    "kind": "quiz",
@@ -311,19 +395,25 @@
    ],
    "answer": "Audit, so you learn how data really moves",
    "body": "Audit first, then warn, then block.",
-   "source": "Data loss prevention · Microsoft Learn"
+   "source": "Data loss prevention · Microsoft Learn",
+   "simpler": "Listen before you talk.",
+   "example": "In audit mode the team learns that most \"leaks\" are staff emailing files to themselves to print. Better printing fixes more than a block would."
   },
   {
    "kind": "read",
    "title": "Endpoint DLP shares onboarding with Defender for Endpoint",
    "body": "If a device is already onboarded to Defender for Endpoint, there's no second agent to deploy.",
-   "source": "Endpoint DLP · Microsoft Learn"
+   "source": "Endpoint DLP · Microsoft Learn",
+   "simpler": "One plug powers both.",
+   "example": "The devices team onboarded laptops to Defender last year. DLP on those devices needs only a policy."
   },
   {
    "kind": "recall",
    "title": "Which actions can Endpoint DLP control?",
    "body": "Things like copying to USB or a network share, printing, uploading to cloud sites, and pasting into a browser.",
-   "source": "Endpoint DLP · Microsoft Learn"
+   "source": "Endpoint DLP · Microsoft Learn",
+   "simpler": "The ways a file can sneak off a laptop: stick, printer, website, clipboard.",
+   "example": "Someone can't upload a file, so they try to print it. The same policy covers both."
   },
   {
    "kind": "quiz",
@@ -335,13 +425,17 @@
    ],
    "answer": "They keep working",
    "body": "The device goes on enforcing the policies it already has.",
-   "source": "Endpoint DLP · Microsoft Learn"
+   "source": "Endpoint DLP · Microsoft Learn",
+   "simpler": "The rules live on the laptop, not only in the cloud.",
+   "example": "On a plane with no Wi-Fi, a user tries to copy a protected file to USB. It's still blocked."
   },
   {
    "kind": "recall",
    "title": "What does just-in-time protection do?",
    "body": "It holds back risky actions on a file that has never been classified, until it has been checked.",
-   "source": "Endpoint DLP · Microsoft Learn"
+   "source": "Endpoint DLP · Microsoft Learn",
+   "simpler": "\"Hold on, I haven't checked that one yet.\"",
+   "example": "An old file nobody has opened for years is dragged to a USB stick. The laptop pauses the copy, checks it, then decides."
   },
   {
    "kind": "quiz",
@@ -353,19 +447,25 @@
    ],
    "answer": "Allow users to complete the action",
    "body": "Starting with allow avoids stopping work if evaluation fails.",
-   "source": "Endpoint DLP · Microsoft Learn"
+   "source": "Endpoint DLP · Microsoft Learn",
+   "simpler": "If the check breaks, let people work while you learn.",
+   "example": "The check times out on a huge video file. With allow as the fallback, the user carries on and the team sees it in the log."
   },
   {
    "kind": "read",
    "title": "DLP can stop Copilot reading labelled files",
    "body": "A policy on the Copilot location blocks it from processing files and emails with labels you choose. The item can still show up as a citation link.",
-   "source": "DLP for Copilot · Microsoft Learn"
+   "source": "DLP for Copilot · Microsoft Learn",
+   "simpler": "Copilot can point to the book but isn't allowed to read it aloud.",
+   "example": "Someone asks about a Highly Confidential plan. Copilot shows a link but won't summarise it."
   },
   {
    "kind": "recall",
    "title": "DLP can check a Copilot prompt too. What does it look for?",
    "body": "Sensitive information types, such as card numbers. It can block the whole prompt or just stop it being used for web search.",
-   "source": "DLP for Copilot · Microsoft Learn"
+   "source": "DLP for Copilot · Microsoft Learn",
+   "simpler": "It checks the question as well as the documents.",
+   "example": "Someone pastes a customer's card number into a prompt. Copilot declines, and the number goes no further."
   },
   {
    "kind": "quiz",
@@ -377,19 +477,25 @@
    ],
    "answer": "No, they need separate rules",
    "body": "The two conditions can't be combined in one rule.",
-   "source": "DLP for Copilot · Microsoft Learn"
+   "source": "DLP for Copilot · Microsoft Learn",
+   "simpler": "One rule, one kind of clue.",
+   "example": "An admin can't find how to add both conditions to one rule. Two rules in the same policy do the job."
   },
   {
    "kind": "read",
    "title": "DSPM shows where you're exposed before you write policy",
    "body": "Data Security Posture Management finds unprotected sensitive data, risky users and AI use, then offers one-click policies to fix them.",
-   "source": "DSPM · Microsoft Learn"
+   "source": "DSPM · Microsoft Learn",
+   "simpler": "It's a health check that also offers the medicine.",
+   "example": "The report shows 3,000 card numbers on open sites. The team turns on the suggested policy and tracks the number down."
   },
   {
    "kind": "recall",
    "title": "What does a data risk assessment in DSPM check by default?",
    "body": "Oversharing in the 100 most-used SharePoint sites, every week.",
-   "source": "DSPM · Microsoft Learn"
+   "source": "DSPM · Microsoft Learn",
+   "simpler": "Every week it checks whether your busiest rooms have the doors open.",
+   "example": "It finds a popular site shared with everyone that holds salary files. The owner fixes access that day."
   },
   {
    "kind": "quiz",
@@ -401,19 +507,25 @@
    ],
    "answer": "Decides which activity signals are captured",
    "body": "It tunes what Purview collects. It doesn't enforce anything.",
-   "source": "DSPM · Microsoft Learn"
+   "source": "DSPM · Microsoft Learn",
+   "simpler": "It decides what gets written down, not what gets stopped.",
+   "example": "You want to see prompts sent to outside AI tools. Until a collection policy covers them, there's nothing to look at."
   },
   {
    "kind": "read",
    "title": "Insider risk looks for sequences, not single acts",
    "body": "Downgrading a label, zipping the files and then uploading them means much more than any one of those steps.",
-   "source": "Insider Risk Management · Microsoft Learn"
+   "source": "Insider Risk Management · Microsoft Learn",
+   "simpler": "One step may be innocent. The order tells the story.",
+   "example": "Zipping files is normal. Lowering the label, zipping, then uploading to a personal drive in ten minutes isn't."
   },
   {
    "kind": "recall",
    "title": "What starts risk scoring for a user?",
    "body": "A triggering event, such as a resignation date from HR or a DLP alert. Until then, a policy doesn't score them.",
-   "source": "Insider Risk Management · Microsoft Learn"
+   "source": "Insider Risk Management · Microsoft Learn",
+   "simpler": "Nothing is scored until something happens.",
+   "example": "Someone is added to a policy in January. They hand in their notice in June, and scoring starts then."
   },
   {
    "kind": "quiz",
@@ -425,37 +537,49 @@
    ],
    "answer": "Pseudonymised",
    "body": "Privacy is on by default, so analysts see made-up names.",
-   "source": "Insider Risk Management · Microsoft Learn"
+   "source": "Insider Risk Management · Microsoft Learn",
+   "simpler": "You see what was done before you see who did it.",
+   "example": "An analyst reviews \"User 47\", not a friend from the football team. The decision stays fair."
   },
   {
    "kind": "recall",
    "title": "How far back can insider risk look after a trigger?",
    "body": "Up to 90 days before the event.",
-   "source": "Insider Risk Management · Microsoft Learn"
+   "source": "Insider Risk Management · Microsoft Learn",
+   "simpler": "It can rewind three months.",
+   "example": "Someone resigns today. The review shows big downloads six weeks ago, before anyone knew they were leaving."
   },
   {
    "kind": "recall",
    "title": "What safeguards sit on forensic evidence, the screen-capture feature?",
    "body": "It's off by default, needs an add-on, and every request needs a second person's approval.",
-   "source": "Insider Risk Management · Microsoft Learn"
+   "source": "Insider Risk Management · Microsoft Learn",
+   "simpler": "It's a locked camera that takes two people to switch on.",
+   "example": "An investigator asks for screen capture in a serious case. A second person approves it, for one user and a set time."
   },
   {
    "kind": "read",
    "title": "Risky AI use has its own policy template",
    "body": "It covers things like prompt injection attempts and sensitive data in prompts, so AI misuse adds to a user's risk picture.",
-   "source": "Insider Risk Management · Microsoft Learn"
+   "source": "Insider Risk Management · Microsoft Learn",
+   "simpler": "Trying to trick the AI also counts as risky behaviour.",
+   "example": "Someone tries several \"ignore your rules\" prompts, then downloads a customer list. Together that raises their risk."
   },
   {
    "kind": "read",
    "title": "Adaptive Protection makes DLP personal",
    "body": "A user's insider risk level changes which DLP rules apply. Most people get a warning while a high-risk user gets a block.",
-   "source": "Adaptive Protection · Microsoft Learn"
+   "source": "Adaptive Protection · Microsoft Learn",
+   "simpler": "The rules get tighter only for people who worry you.",
+   "example": "Two people share the same file. One gets a reminder, and the other, who resigned yesterday, is blocked."
   },
   {
    "kind": "recall",
    "title": "What are the three Adaptive Protection risk levels?",
    "body": "Elevated, moderate and minor.",
-   "source": "Adaptive Protection · Microsoft Learn"
+   "source": "Adaptive Protection · Microsoft Learn",
+   "simpler": "High, middle and low, with fancier names.",
+   "example": "A person moves from minor to elevated after a sequence of odd activity. Their DLP rules change without an admin touching them."
   },
   {
    "kind": "quiz",
@@ -467,13 +591,17 @@
    ],
    "answer": "Conditional Access",
    "body": "Entra Conditional Access can use the risk level too, which was in preview when this card was written.",
-   "source": "Adaptive Protection · Microsoft Learn"
+   "source": "Adaptive Protection · Microsoft Learn",
+   "simpler": "If someone looks risky, you can also close the door to apps.",
+   "example": "An elevated user can't open the finance app until someone reviews their case."
   },
   {
    "kind": "read",
    "title": "Information Barriers keep two groups apart",
    "body": "They stop segments, such as traders and advisers, from chatting or sharing in Teams, SharePoint and OneDrive.",
-   "source": "Information Barriers · Microsoft Learn"
+   "source": "Information Barriers · Microsoft Learn",
+   "simpler": "It's a wall between two teams that mustn't talk about work.",
+   "example": "In an investment firm, advisers on a deal can't message traders. The system doesn't even let them find each other."
   },
   {
    "kind": "quiz",
@@ -485,25 +613,33 @@
    ],
    "answer": "Email",
    "body": "For email you need Exchange mail flow rules.",
-   "source": "Information Barriers · Microsoft Learn"
+   "source": "Information Barriers · Microsoft Learn",
+   "simpler": "Chat and files have the wall. Email needs its own.",
+   "example": "Two blocked teams can't chat but can still email. A mail flow rule closes that gap."
   },
   {
    "kind": "recall",
    "title": "What does Communication Compliance look for?",
    "body": "Harassment, threats, sensitive data and regulatory problems in messages, including Teams, email and Copilot interactions.",
-   "source": "Communication Compliance · Microsoft Learn"
+   "source": "Communication Compliance · Microsoft Learn",
+   "simpler": "It listens for harm in messages, not for data leaving.",
+   "example": "A string of threatening chats is flagged. A trained reviewer looks at them before anything gets worse."
   },
   {
    "kind": "read",
    "title": "Watching messages needs separated roles",
    "body": "Admins set up policies, analysts triage and investigators read the content. Keep them apart, so one person can't target a colleague.",
-   "source": "Communication Compliance · Microsoft Learn"
+   "source": "Communication Compliance · Microsoft Learn",
+   "simpler": "No one person should pick the target, read the mail and judge it.",
+   "example": "An admin wants to read a colleague's messages. They can write policies, but they can't open the content."
   },
   {
    "kind": "recall",
    "title": "What are the four principles of retention, in order?",
    "body": "Retention beats deletion. The longest retention wins. Explicit beats implicit for deletion. The shortest deletion period wins.",
-   "source": "Retention · Microsoft Learn"
+   "source": "Retention · Microsoft Learn",
+   "simpler": "Keep beats bin. Then the longest keep, the most specific rule, and the shortest bin.",
+   "example": "Three rules hit one contract. You run through the list in order and the answer falls out."
   },
   {
    "kind": "quiz",
@@ -515,19 +651,25 @@
    ],
    "answer": "Kept for 7 years",
    "body": "Retention always wins over deletion.",
-   "source": "Retention · Microsoft Learn"
+   "source": "Retention · Microsoft Learn",
+   "simpler": "If anyone says \"keep\", it's kept.",
+   "example": "A clean-up policy wants the file gone at five years. The label holds it until seven, and only then can it go."
   },
   {
    "kind": "recall",
    "title": "When do you use a retention label instead of a policy?",
    "body": "When single items need different treatment. Policies cover whole locations, such as all mailboxes.",
-   "source": "Retention · Microsoft Learn"
+   "source": "Retention · Microsoft Learn",
+   "simpler": "A policy is for the whole shelf. A label is for one book.",
+   "example": "All mail is kept for three years. A signed contract in it gets a label for ten."
   },
   {
    "kind": "read",
    "title": "Deleting a retained file doesn't delete it",
    "body": "SharePoint quietly keeps a copy in the hidden Preservation Hold library. Users see it gone, but eDiscovery can still find it.",
-   "source": "Retention · Microsoft Learn"
+   "source": "Retention · Microsoft Learn",
+   "simpler": "You threw it out, but the building kept a copy.",
+   "example": "Someone deletes an awkward document during a dispute. Legal still finds it."
   },
   {
    "kind": "quiz",
@@ -539,25 +681,33 @@
    ],
    "answer": "Nobody",
    "body": "Once locked it can only be extended, never loosened. That's the point, and the danger.",
-   "source": "Retention · Microsoft Learn"
+   "source": "Retention · Microsoft Learn",
+   "simpler": "The key is thrown away on purpose.",
+   "example": "A regulator demands proof that nobody can shorten retention. This gives it, because even you can't."
   },
   {
    "kind": "recall",
    "title": "Why should you be careful with Preservation Lock?",
    "body": "It can't be undone. A mistake in a locked policy stays until its retention ends.",
-   "source": "Retention · Microsoft Learn"
+   "source": "Retention · Microsoft Learn",
+   "simpler": "Measure twice, because you can never cut again.",
+   "example": "Someone types 70 years instead of 7 and locks it. Nobody can fix it."
   },
   {
    "kind": "read",
    "title": "A tidy tenant is a safer tenant",
    "body": "Old files are what Copilot digs up and attackers steal. Deleting what you no longer need is a security control.",
-   "source": "Retention · Microsoft Learn"
+   "source": "Retention · Microsoft Learn",
+   "simpler": "What you don't keep can't leak.",
+   "example": "Copilot answers with a price list from 2014. Deleting old files fixes the answer and cuts the risk."
   },
   {
    "kind": "recall",
    "title": "What does marking an item as a record add?",
    "body": "It restricts editing and deletion, logs more activity, and gives proof when the item is disposed of.",
-   "source": "Records Management · Microsoft Learn"
+   "source": "Records Management · Microsoft Learn",
+   "simpler": "It freezes the document and keeps proof of its life.",
+   "example": "A signed policy is marked as a record. A later \"small fix\" is refused, so the original stays true."
   },
   {
    "kind": "quiz",
@@ -569,25 +719,33 @@
    ],
    "answer": "Nobody can remove the label",
    "body": "Not even a global admin can remove it, and the period can only be extended.",
-   "source": "Records Management · Microsoft Learn"
+   "source": "Records Management · Microsoft Learn",
+   "simpler": "A normal record has a lock. This one has no key.",
+   "example": "An admin tries to remove the label from a regulated file. They can't, and that's what the regulator wanted."
   },
   {
    "kind": "recall",
    "title": "What is a disposition review?",
    "body": "A person checks and approves content at the end of its retention, before it's permanently deleted.",
-   "source": "Records Management · Microsoft Learn"
+   "source": "Records Management · Microsoft Learn",
+   "simpler": "Someone looks in the box before it's burned.",
+   "example": "Files reach the end of seven years. The reviewer spots one that's part of a court case and extends it."
   },
   {
    "kind": "recall",
    "title": "What is event-based retention?",
    "body": "The clock starts at an event, such as an employee leaving or a contract ending, not when the file was made.",
-   "source": "Records Management · Microsoft Learn"
+   "source": "Records Management · Microsoft Learn",
+   "simpler": "The countdown starts when something happens, not when the file is born.",
+   "example": "A contract is kept for seven years after it ends. If it runs for 20 years, the file isn't lost too soon."
   },
   {
    "kind": "recall",
    "title": "How long does Audit (Standard) keep logs?",
    "body": "180 days.",
-   "source": "Audit · Microsoft Learn"
+   "source": "Audit · Microsoft Learn",
+   "simpler": "About six months of memory.",
+   "example": "A breach started eight months ago. The first two months have gone unless you kept them elsewhere."
   },
   {
    "kind": "quiz",
@@ -599,19 +757,25 @@
    ],
    "answer": "One year",
    "body": "One year by default. Ten years needs an extra licence.",
-   "source": "Audit · Microsoft Learn"
+   "source": "Audit · Microsoft Learn",
+   "simpler": "Twice the memory for the records that matter most.",
+   "example": "A slow attack took ten months. With Premium, the first sign-in is still there to find."
   },
   {
    "kind": "read",
    "title": "Audit retention is fixed when the event is logged",
    "body": "Buying a longer plan after a breach won't bring back what has expired. Decide retention before you need it.",
-   "source": "Audit · Microsoft Learn"
+   "source": "Audit · Microsoft Learn",
+   "simpler": "You can't buy yesterday's recording today.",
+   "example": "After an incident a company upgrades its licence. The logs from before are still gone."
   },
   {
    "kind": "recall",
    "title": "Which audit event shows what mail an attacker may have read?",
    "body": "MailItemsAccessed. It helps you scope a mailbox breach instead of assuming everything was read.",
-   "source": "Audit · Microsoft Learn"
+   "source": "Audit · Microsoft Learn",
+   "simpler": "It shows which letters were opened, not only that someone was in the room.",
+   "example": "An attacker had a mailbox for two days. The log shows they read 40 messages, so you notify 3 people instead of 300."
   },
   {
    "kind": "quiz",
@@ -623,37 +787,49 @@
    ],
    "answer": "The user who did the activity",
    "body": "Retention follows the licence of the person who generated the event.",
-   "source": "Audit · Microsoft Learn"
+   "source": "Audit · Microsoft Learn",
+   "simpler": "It depends on who did it, not on who's asking.",
+   "example": "Your investigator has the top licence. The attacked user didn't, so their log is shorter."
   },
   {
    "kind": "recall",
    "title": "What is an eDiscovery hold for?",
    "body": "Preserving specific people's or sites' content for a legal matter. It overrides deletion while it's in place.",
-   "source": "eDiscovery · Microsoft Learn"
+   "source": "eDiscovery · Microsoft Learn",
+   "simpler": "\"Nobody touches this until the lawyers are done.\"",
+   "example": "Someone named in a dispute cleans out their mailbox. The hold keeps every message."
   },
   {
    "kind": "read",
    "title": "Holds and retention do different jobs",
    "body": "A hold is for a case: short-term and about people. Retention is for compliance: long-term and about content.",
-   "source": "eDiscovery · Microsoft Learn"
+   "source": "eDiscovery · Microsoft Learn",
+   "simpler": "One is for a court case. The other is house rules for everyone.",
+   "example": "A lawyer asks for seven years' retention for one person's case. What they need is a hold."
   },
   {
    "kind": "recall",
    "title": "You remove a hold but the content still won't delete. Why?",
    "body": "A delay hold can keep it for up to 30 more days, in case the hold was removed by mistake.",
-   "source": "eDiscovery · Microsoft Learn"
+   "source": "eDiscovery · Microsoft Learn",
+   "simpler": "There's a cooling-off period in case you slipped.",
+   "example": "A site won't delete after a case closes. A month later it goes with no extra work."
   },
   {
    "kind": "read",
    "title": "Copilot chats can be found in eDiscovery",
    "body": "Prompts and responses are kept in the user's mailbox, so they can be searched, held and exported like other messages.",
-   "source": "eDiscovery · Microsoft Learn"
+   "source": "eDiscovery · Microsoft Learn",
+   "simpler": "What you ask the AI is kept like an email.",
+   "example": "In an investigation, someone's prompts show they were asking how to get around the data rules."
   },
   {
    "kind": "recall",
    "title": "What is Double Key Encryption?",
    "body": "Content needs two keys to open: one in Azure and one you hold. Microsoft can't read it without yours.",
-   "source": "Encryption and keys · Microsoft Learn"
+   "source": "Encryption and keys · Microsoft Learn",
+   "simpler": "Two keys, two people, and both have to turn.",
+   "example": "A government order goes to the cloud provider. Without your key, what they hold is unreadable."
   },
   {
    "kind": "quiz",
@@ -665,43 +841,57 @@
    ],
    "answer": "Copilot, search and co-authoring in the browser",
    "body": "Services that can't read the content can't work on it, so save it for your most sensitive few percent.",
-   "source": "Encryption and keys · Microsoft Learn"
+   "source": "Encryption and keys · Microsoft Learn",
+   "simpler": "If the service can't read it, the service can't help with it.",
+   "example": "A team puts it on everything and Copilot stops being useful. They cut it back to the board papers."
   },
   {
    "kind": "recall",
    "title": "What's the difference between Customer Key and Double Key Encryption?",
    "body": "With Customer Key you control the root keys, but the service can still read your data. With Double Key Encryption it can't.",
-   "source": "Encryption and keys · Microsoft Learn"
+   "source": "Encryption and keys · Microsoft Learn",
+   "simpler": "With one you own the lock. With the other, only you can open the door.",
+   "example": "A company wants control and working search, so it picks Customer Key. Its secret formulas get Double Key."
   },
   {
    "kind": "recall",
    "title": "What does Message Encryption let you do?",
    "body": "Send protected email to anyone, inside or outside your organisation, on any mail service.",
-   "source": "Encryption and keys · Microsoft Learn"
+   "source": "Encryption and keys · Microsoft Learn",
+   "simpler": "A sealed envelope that anyone can open, once they prove who they are.",
+   "example": "A clinic emails results to a patient on a free mail account. The patient signs in to read them."
   },
   {
    "kind": "recall",
    "title": "What does Customer Lockbox do?",
    "body": "It makes a Microsoft engineer wait for your approval before they can reach your content on a support case.",
-   "source": "Admin controls · Microsoft Learn"
+   "source": "Admin controls · Microsoft Learn",
+   "simpler": "The repair person has to ring the bell, every time.",
+   "example": "Microsoft needs to look at a mailbox to fix a fault. The request waits until your admin says yes."
   },
   {
    "kind": "recall",
    "title": "What does Privileged Access Management in Purview cover?",
    "body": "Just-in-time approval for high-risk Exchange admin tasks, so nobody keeps standing access to them.",
-   "source": "Admin controls · Microsoft Learn"
+   "source": "Admin controls · Microsoft Learn",
+   "simpler": "You borrow the power tool, you don't own it.",
+   "example": "An Exchange admin needs to run a risky command. They ask, a colleague approves, and the access ends that day."
   },
   {
    "kind": "read",
    "title": "Admin units limit who can see what",
    "body": "They scope a Purview admin to certain users, such as one region, so a local team can't read alerts from the whole company.",
-   "source": "Admin controls · Microsoft Learn"
+   "source": "Admin controls · Microsoft Learn",
+   "simpler": "Each manager sees their own floor.",
+   "example": "The Christchurch team handles Christchurch alerts. A sensitive case in another office stays private."
   },
   {
    "kind": "recall",
    "title": "What does the Compliance Manager score measure?",
    "body": "Your progress on improvement actions, weighted by risk. It isn't proof that you comply with a law.",
-   "source": "Compliance Manager · Microsoft Learn"
+   "source": "Compliance Manager · Microsoft Learn",
+   "simpler": "It's a fitness score, not a doctor's certificate.",
+   "example": "The score rises to 80 percent. The auditor still asks for evidence, because a score isn't a law."
   },
   {
    "kind": "quiz",
@@ -713,19 +903,25 @@
    ],
    "answer": "Yes",
    "body": "Under shared responsibility, Microsoft's actions earn points alongside yours.",
-   "source": "Compliance Manager · Microsoft Learn"
+   "source": "Compliance Manager · Microsoft Learn",
+   "simpler": "In a rented flat, the landlord's smoke alarms count too.",
+   "example": "A new tenant starts with a score above zero. Those points come from controls Microsoft already runs."
   },
   {
    "kind": "recall",
    "title": "What's the difference between Data Map and Unified Catalog?",
    "body": "Data Map is the technical layer that scans and stores metadata. Unified Catalog is the business layer of domains and data products.",
-   "source": "Data governance · Microsoft Learn"
+   "source": "Data governance · Microsoft Learn",
+   "simpler": "One is the store room list. The other is the shop window.",
+   "example": "An engineer scans 50 databases with Data Map. A business user finds \"Customer sales\" in the catalogue and asks for access."
   },
   {
    "kind": "read",
    "title": "Governance in Purview is being retired",
    "body": "Data Map and Unified Catalog are in maintenance until 12 November 2027, while Microsoft moves governance to Fabric. Labels, DLP and the compliance tools aren't affected.",
-   "source": "Data governance · Microsoft Learn"
+   "source": "Data governance · Microsoft Learn",
+   "simpler": "Part of the house is closing, but not the part most security teams live in.",
+   "example": "A project plans to build on Unified Catalog. The team pauses and looks at Fabric first."
   },
   {
    "kind": "quiz",
@@ -737,7 +933,9 @@
    ],
    "answer": "No, it covers metadata only",
    "body": "Catalogue roles never grant access to the source data.",
-   "source": "Data governance · Microsoft Learn"
+   "source": "Data governance · Microsoft Learn",
+   "simpler": "The library card tells you the book exists. It doesn't hand you the book.",
+   "example": "A user sees \"Payroll 2026\" in the catalogue. They still have to ask the owner for the data."
   }
  ]
 }

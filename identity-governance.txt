@@ -1,0 +1,67 @@
+D Identity Governance
+
+S Why it matters · Microsoft Learn
+R The right access, for the right people, for only as long as needed | Governance answers four questions: who has access, should they, what are they doing with it, and can you prove it?
+E It's the housekeeping that stops old keys from piling up. | An auditor asks who can approve payments and why. A governed team answers in minutes, while others open a spreadsheet from last year.
+C What is privilege creep? | Access that grows as people change jobs, because the new access is added and the old is never removed.
+E Every new job adds a key, and nobody takes one back. | After four roles in ten years, one person can both raise and approve an invoice. Nobody decided that. It just built up.
+Q Which event is missed most often? | Someone joins | *Someone moves to another team | Someone leaves | Movers still work here, so nobody complains about access they no longer need.
+E New people shout if they can't get in. People who move don't shout about extra keys. | A helpdesk analyst moves to marketing and keeps password reset rights for two years. Their account is then phished.
+C What is separation of duties? | Making sure one person can't complete a risky task alone, such as creating and paying a supplier.
+E The person who writes the cheque isn't the person who signs it. | A system refuses a request for "approve payments", because the user can already create suppliers.
+
+S Privileged Identity Management · Microsoft Learn
+R Eligible beats permanent | With PIM, an admin is eligible for a role and turns it on when needed, for a set time. A stolen account is then usually an ordinary one.
+E The power tool stays in the locker until you sign it out. | An admin's session is stolen at lunch. The role isn't active, and activating it needs a passkey the attacker doesn't have.
+C What can PIM ask for when someone activates a role? | MFA, a reason, a ticket number, and approval from someone else.
+E Prove it's you, say why, and for big things get a yes. | An engineer enters a change number and activates a role for two hours. The log now explains itself.
+Q Which three things can PIM manage? | Users, devices, licences | *Entra roles, Azure resource roles, groups | Mail, files, chats | Groups are useful because one activation can open several kinds of access.
+E Directory power, cloud resource power, and group membership. | A database team activates one group. That gives them the server, the vault and the monitoring tool together.
+C What happens to eligible roles if the PIM licence expires? | Eligible assignments are removed. Permanent ones stay.
+E The sign-out desk closes, and only people with permanent keys can still get in. | A trial ends over a weekend. On Monday admins can't activate anything, and the emergency account gets its first real use.
+R Require approval for the few roles that can end you | Approval on everything becomes a rubber stamp. Keep it for the most powerful roles, with approvers who are awake and know why.
+E If everything needs a signature, nobody reads what they sign. | Forty requests a day are all approved in seconds. After a trim there are two a week, and one gets questioned.
+Q You use a group to grant an Entra role. What must that group be? | Dynamic | *Role-assignable | Mail-enabled | These groups have extra protection, so an ordinary group admin can't add themselves.
+E If a list hands out master keys, be strict about who can edit the list. | A group admin could have joined an ordinary group and gained its power. On a role-assignable group, they're refused.
+C Name a good reason to give one admin account permanent rights. | An emergency access account. It has to work when activation itself is broken.
+E The fire axe shouldn't need a booking. | The approval service is down. The break-glass account still works, because it never depended on it.
+P An engineer activates Global Administrator every morning "to be ready". | What do you do? | Shorten the time to one hour | *Find out which tasks they do and give a smaller role | Block the engineer | The habit means the role doesn't fit the job. Fix the fit first.
+E If someone borrows a truck every day to post a letter, they need a bike. | It turns out they only read sign-in logs and reset MFA methods. Two small roles cover it.
+
+S Joiners, movers, leavers · Microsoft Learn
+R HR should start the clock | Let the HR system create, change and end accounts. IT then isn't the last to hear that someone has left.
+E The people who know first should ring the bell. | A contractor finished on Friday and IT heard three weeks later. With the HR feed, the account closed that night.
+C What are Lifecycle Workflows? | Automated tasks that run when someone joins, moves or leaves, triggered by dates or changes in their details.
+E It's a checklist that runs itself on the right day. | Seven days before a start date, the manager is sent a temporary pass for the new person. Nobody had to remember.
+Q HR provisioning and Lifecycle Workflows: which one creates the account? | *HR provisioning | Lifecycle Workflows | Neither | Provisioning creates it. Workflows then run the tasks around it, such as groups and welcome messages.
+E One builds the desk. The other puts the laptop and the flowers on it. | A team waits for a workflow to create users and nothing happens. The HR connection was never set up.
+C What should happen first when someone leaves on bad terms? | Disable the account and revoke its sessions. Clean up the rest afterwards.
+E Shut the door first, and tidy the room later. | A workflow is run by hand at 2:05 pm as the meeting ends. By 2:06 the person's sessions have closed.
+Q How can a workflow do something outside Entra, such as closing a ticket? | It can't | *A custom task extension calls a Logic App | It sends a fax | The Logic App then does the outside work.
+E The checklist can phone a helper for jobs it can't do. | On someone's last day, the Logic App tells the building system to cancel their door card.
+R Leavers have more than one account | Think of admin accounts, app logins, API keys, shared mailboxes and personal devices. The main account is only the start.
+E Taking back the front door key doesn't get you the garage remote. | A leaver's normal account is closed. Their separate admin account stays open for a year, because it has a different name.
+
+S Access reviews and packages · Microsoft Learn
+C What is an access review? | A regular check where someone confirms that each person still needs their access, or removes it.
+E Every few months you ask, "Do you still need this key?" | A team owner looks at 30 names and keeps 19. The other 11 lose access automatically.
+Q Reviewers approve everything without looking. What helps most? | Longer reviews | *Smaller reviews with recommendations based on last use | More reminder emails | People decide better when the list is short and shows who hasn't signed in.
+E Nobody reads a list of 500 names carefully. | A manager gets 12 names, and four are marked "no sign-in for 90 days". They remove three and ask about one.
+C What is an access package? | A bundle of groups, apps and sites people can request together, with approval and an end date.
+E One order for the whole meal instead of ordering each ingredient. | A project package gives a contractor the site, the app and the group. All of it ends with the contract.
+R Set an end date from the start | Access that expires by itself needs no clean-up. Asking for an extension is easy, but remembering to remove access isn't.
+E Milk has a date on it for good reason. | Every contractor gets 90 days. Those who still work here extend in a minute, and the others simply fade out.
+Q What should happen if nobody answers an access review? | Keep all access | *Remove it, for sensitive access | Send it to HR | Choose this setting on purpose. For high-risk access, silence shouldn't mean yes.
+E If nobody will vouch for the key, take it back. | A reviewer is on leave and the review closes. Admin access is removed, and one person asks for it back the next day.
+
+S Azure access and machines · Microsoft Learn
+C What makes up an Azure role assignment? | Who, which role, and at what scope.
+E This person, this job, in this area. | "The app team, Contributor, on this resource group" is clear. "Everyone, Owner, on the subscription" is a future incident.
+Q Where should you assign Azure roles? | As high as possible | *At the smallest scope that works, and to groups | Always to single users | Roles flow down, so a grant at the top reaches everything beneath it.
+E Water poured at the top of the hill reaches every house. | A supplier needed one storage account but got a role on the whole subscription. They could also read the backups.
+R Owner and User Access Administrator can hand out power | Anyone with these roles can give themselves, or others, more access. Treat them as privileged and put them under PIM.
+E It's one thing to have a key. It's another to own the key-cutting machine. | A developer with Owner adds a friend "for a minute". Nobody notices until the next review.
+C What should every service account or app identity have? | A named owner, a purpose, the least access it needs, and a date to check it again.
+E Every robot needs a person who answers for it. | An app identity with strong rights has no owner. Nobody dares to delete it, so it stays, and that's exactly the problem.
+Q How do you find access that's granted but not used? | Ask everyone by email | *Compare permissions with sign-in and activity logs | Wait for an audit | If something hasn't been used for months, it's usually a safe place to start cutting.
+E Look at which keys have dust on them. | An app holds rights to write to every mailbox. The logs show it has only ever read one calendar.

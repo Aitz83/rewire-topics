@@ -1,0 +1,450 @@
+{
+ "deck": "Microsoft Entra",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Entra is a family, and Entra ID is one member",
+   "body": "Entra ID, once called Azure AD, handles sign-in. The family also covers identity governance, private and internet access, external users, workload identities and verified credentials.",
+   "source": "The big picture · Microsoft Learn",
+   "simpler": "Entra is the brand on the building. Entra ID is the front desk.",
+   "example": "A job ad asks for \"Entra experience\". One candidate has only managed users. Another has also run access reviews and secured app identities."
+  },
+  {
+   "kind": "recall",
+   "title": "What's a tenant?",
+   "body": "Your organisation's own separate instance of Entra ID, with its own users, apps and policies.",
+   "source": "The big picture · Microsoft Learn",
+   "simpler": "It's your flat in a big apartment block: same building, separate locks.",
+   "example": "Two companies merge and each has a tenant. Staff can't simply share apps until the tenants are connected or combined."
+  },
+  {
+   "kind": "quiz",
+   "title": "Is Entra ID just Active Directory in the cloud?",
+   "options": [
+    "Yes, it's the same product",
+    "Only in hybrid setups",
+    "No, it uses web protocols and has no group policy or domain controllers"
+   ],
+   "answer": "No, it uses web protocols and has no group policy or domain controllers",
+   "body": "Active Directory uses Kerberos and LDAP. Entra ID uses OAuth, OpenID Connect and SAML.",
+   "source": "The big picture · Microsoft Learn",
+   "simpler": "They do a similar job in different languages.",
+   "example": "An old app only speaks LDAP. It can't sign in to Entra ID directly, so the team keeps a domain or adds a service that translates."
+  },
+  {
+   "kind": "read",
+   "title": "Identity is the new front door",
+   "body": "People work from anywhere on any network, so who you are matters more than where you plug in. That makes Entra ID a prime target.",
+   "source": "The big picture · Microsoft Learn",
+   "simpler": "When there's no office wall, the ID check is the wall.",
+   "example": "An attacker never touches the company network. They steal one password and one MFA approval, and read email from a café."
+  },
+  {
+   "kind": "recall",
+   "title": "Entra roles and Azure roles: what's the difference?",
+   "body": "Entra roles control the directory, such as users and apps. Azure roles control resources, such as virtual machines and storage.",
+   "source": "The big picture · Microsoft Learn",
+   "simpler": "One runs the staff list. The other runs the machinery.",
+   "example": "Someone is an Owner of an Azure subscription but can't reset a password. That needs an Entra role."
+  },
+  {
+   "kind": "recall",
+   "title": "What does password hash sync send to the cloud?",
+   "body": "A hash of the password hash, not the password itself. Users then sign in directly to Entra ID.",
+   "source": "Hybrid identity · Microsoft Learn",
+   "simpler": "The cloud gets a scrambled version of something already scrambled.",
+   "example": "The on-premises servers go down in a storm. Staff keep working in Microsoft 365, because sign-in doesn't depend on them."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why turn on password hash sync even if you use another sign-in method?",
+   "options": [
+    "It allows leaked credential detection and gives you a backup",
+    "It's faster",
+    "It removes the need for MFA"
+   ],
+   "answer": "It allows leaked credential detection and gives you a backup",
+   "body": "Entra can only compare your users' passwords with leaked ones if it has the hashes.",
+   "source": "Hybrid identity · Microsoft Learn",
+   "simpler": "It's a spare tyre that also warns you about punctures.",
+   "example": "A staff member reused a password on a hacked shopping site. Entra finds the match and marks the user as high risk."
+  },
+  {
+   "kind": "recall",
+   "title": "What is pass-through authentication?",
+   "body": "Entra ID hands the password check to an agent on your own network, so Active Directory gives the answer.",
+   "source": "Hybrid identity · Microsoft Learn",
+   "simpler": "The front desk phones head office to check every visitor.",
+   "example": "The link to head office goes down and nobody can sign in, although Microsoft 365 is healthy."
+  },
+  {
+   "kind": "read",
+   "title": "Guard the sync server like a domain controller",
+   "body": "Entra Connect holds powerful rights in both worlds. Whoever controls it can affect on-premises and cloud accounts.",
+   "source": "Hybrid identity · Microsoft Learn",
+   "simpler": "It's the bridge between two islands, so put guards on it.",
+   "example": "A sync server is treated as an ordinary server and shared with other tools. An attacker gets in through one of those tools and reaches both directories."
+  },
+  {
+   "kind": "quiz",
+   "title": "Should your cloud Global Administrators be synced from Active Directory?",
+   "options": [
+    "Yes, it's simpler",
+    "No, keep them cloud-only",
+    "Only two of them"
+   ],
+   "answer": "No, keep them cloud-only",
+   "body": "If on-premises is breached, synced admin accounts give the attacker a path into the cloud.",
+   "source": "Hybrid identity · Microsoft Learn",
+   "simpler": "Don't keep the cloud keys in the building most likely to be burgled.",
+   "example": "An attacker takes over Active Directory and resets every password they can. The cloud-only admins aren't there to be reset."
+  },
+  {
+   "kind": "recall",
+   "title": "What does Entra Cloud Sync do differently from Entra Connect Sync?",
+   "body": "It uses light agents and keeps the settings in the cloud, instead of one full server.",
+   "source": "Hybrid identity · Microsoft Learn",
+   "simpler": "Several small helpers replace one heavy machine.",
+   "example": "A company buys a business with its own separate forest. A light agent there brings the new users in without joining the networks."
+  },
+  {
+   "kind": "read",
+   "title": "Not all MFA is equal",
+   "body": "Text messages and simple approvals can be phished or worn down. Passkeys, security keys and certificates resist phishing.",
+   "source": "Sign-in methods · Microsoft Learn",
+   "simpler": "A code can be read out to a scammer. A key that checks the address can't.",
+   "example": "A fake sign-in page passes the victim's code to the real site within seconds. A colleague with a passkey clicks the same link and nothing happens."
+  },
+  {
+   "kind": "recall",
+   "title": "What does number matching stop?",
+   "body": "Approving a prompt you didn't start. You have to type the number shown on the sign-in screen.",
+   "source": "Sign-in methods · Microsoft Learn",
+   "simpler": "You can't say yes by accident if you have to know the number.",
+   "example": "An attacker sends prompts at midnight. The sleepy user can't approve one, because they don't have the number."
+  },
+  {
+   "kind": "quiz",
+   "title": "What is a Temporary Access Pass for?",
+   "options": [
+    "Daily sign-in",
+    "Setting up strong methods, or recovering, for a limited time",
+    "Guest Wi-Fi"
+   ],
+   "answer": "Setting up strong methods, or recovering, for a limited time",
+   "body": "It's a time-limited code that lets someone register a passkey without ever having a password.",
+   "source": "Sign-in methods · Microsoft Learn",
+   "simpler": "It's a day pass while your real badge is printed.",
+   "example": "A new starter gets a pass that lasts an hour. They set up a passkey on day one and never learn a password."
+  },
+  {
+   "kind": "recall",
+   "title": "Device-bound or synced passkey: what's the difference?",
+   "body": "A device-bound passkey never leaves its hardware. A synced one is copied between your devices by a provider.",
+   "source": "Sign-in methods · Microsoft Learn",
+   "simpler": "One is a key you carry. The other is a key with safe copies.",
+   "example": "Admins get hardware keys that can't be copied. Other staff use synced passkeys, because a lost phone is then no drama."
+  },
+  {
+   "kind": "read",
+   "title": "Protect the moment someone registers a method",
+   "body": "If an attacker with a password can add their own phone, MFA now protects the attacker. Put conditions on registration.",
+   "source": "Sign-in methods · Microsoft Learn",
+   "simpler": "Don't let a stranger cut themselves a key while they're standing in your kitchen.",
+   "example": "A new account has no MFA yet. An attacker with the default password registers first, and the real person is locked out."
+  },
+  {
+   "kind": "quiz",
+   "title": "What's the weak point of self-service password reset?",
+   "options": [
+    "It's slow",
+    "Weak reset methods, such as only an email or SMS",
+    "It needs a licence"
+   ],
+   "answer": "Weak reset methods, such as only an email or SMS",
+   "body": "A reset is another way in, so it should be as strong as sign-in.",
+   "source": "Sign-in methods · Microsoft Learn",
+   "simpler": "A strong front door is no help if the spare key is under the mat.",
+   "example": "A scammer takes over someone's phone number. With SMS as the only reset method, they get the account as well."
+  },
+  {
+   "kind": "recall",
+   "title": "What does password protection add in Entra?",
+   "body": "It blocks common passwords and variations of words you choose, such as your company name. It can cover on-premises Active Directory too.",
+   "source": "Sign-in methods · Microsoft Learn",
+   "simpler": "It refuses the passwords everyone would guess first.",
+   "example": "Half the staff would pick the company name and the year. The banned list says no, so a password spray finds nothing."
+  },
+  {
+   "kind": "read",
+   "title": "ID Protection scores every sign-in",
+   "body": "It looks for things like leaked passwords, anonymous networks and password spray, then gives a risk level that your policies can act on.",
+   "source": "Risk and protection · Microsoft Learn",
+   "simpler": "It's a bank noticing a card payment that doesn't look like you.",
+   "example": "A sign-in arrives from an anonymising network. The user is asked for MFA, and an attacker with only the password stops there."
+  },
+  {
+   "kind": "recall",
+   "title": "Name the three reports in ID Protection.",
+   "body": "Risky users, risky sign-ins, and risk detections.",
+   "source": "Risk and protection · Microsoft Learn",
+   "simpler": "Who's in trouble, which sign-in was odd, and what exactly was noticed.",
+   "example": "An analyst starts with a risky user, opens the odd sign-in, then sees the detection: a password spray."
+  },
+  {
+   "kind": "quiz",
+   "title": "Should user risk and sign-in risk go in the same policy?",
+   "options": [
+    "No, make a separate policy for each",
+    "Yes, it's tidier",
+    "Only for admins"
+   ],
+   "answer": "No, make a separate policy for each",
+   "body": "Both conditions would have to be true, so many real attacks would slip past.",
+   "source": "Risk and protection · Microsoft Learn",
+   "simpler": "\"Hot and raining\" happens far less often than \"hot\" or \"raining\".",
+   "example": "A combined policy never fires for months. Split in two, it catches a leaked password in the first week."
+  },
+  {
+   "kind": "recall",
+   "title": "Where do risk policies belong now?",
+   "body": "In Conditional Access. The older ones inside ID Protection were due to retire on 1 October 2026.",
+   "source": "Risk and protection · Microsoft Learn",
+   "simpler": "The old switch has moved to the main control panel.",
+   "example": "An admin finds an old risk policy that nobody migrated. They build two new ones, starting in report-only."
+  },
+  {
+   "kind": "quiz",
+   "title": "A user changes their password through a risk policy. What happens to their risk?",
+   "options": [
+    "It stays until an admin clears it",
+    "It doubles",
+    "It's cleared automatically"
+   ],
+   "answer": "It's cleared automatically",
+   "body": "A secure password change deals with the user risk without help desk work.",
+   "source": "Risk and protection · Microsoft Learn",
+   "simpler": "Change the lock and the warning light goes out by itself.",
+   "example": "A leaked password is found at 7 am. The user changes it at sign-in, proves who they are with MFA, and carries on."
+  },
+  {
+   "kind": "scenario",
+   "setup": "A user is flagged for sign-ins from two countries an hour apart. They say they use a VPN.",
+   "title": "What's the best next step?",
+   "options": [
+    "Check that the addresses, device and activity fit the VPN before dismissing it",
+    "Dismiss it, VPNs do that",
+    "Delete the account"
+   ],
+   "answer": "Check that the addresses, device and activity fit the VPN before dismissing it",
+   "body": "\"It was the VPN\" is a common and often correct answer, but it's also a handy cover.",
+   "source": "Risk and protection · Microsoft Learn",
+   "simpler": "Believe them, then check.",
+   "example": "One address belongs to the VPN company. The other comes from a new device that created an inbox rule. That second sign-in was an attacker."
+  },
+  {
+   "kind": "recall",
+   "title": "App registration and enterprise application: what's the difference?",
+   "body": "The registration is the app's definition. The enterprise application is its local copy in a tenant, where you control access.",
+   "source": "Apps and consent · Microsoft Learn",
+   "simpler": "One is the recipe. The other is the dish on your table.",
+   "example": "A supplier registers its app once. Every customer gets their own enterprise application, and can switch off only theirs."
+  },
+  {
+   "kind": "quiz",
+   "title": "Delegated or application permission: which works with no user signed in?",
+   "options": [
+    "Application",
+    "Delegated",
+    "Neither"
+   ],
+   "answer": "Application",
+   "body": "Application permissions act as the app itself, often across every mailbox or file, and always need admin consent.",
+   "source": "Apps and consent · Microsoft Learn",
+   "simpler": "Delegated borrows your hands. Application has hands of its own.",
+   "example": "A tool asks for permission to read mail. As delegated, it reads one person's mail. As application, it can read everyone's."
+  },
+  {
+   "kind": "read",
+   "title": "Consent phishing doesn't need your password",
+   "body": "An attacker's app asks for access and the user clicks Accept. Resetting the password doesn't remove the app's permission.",
+   "source": "Apps and consent · Microsoft Learn",
+   "simpler": "You didn't lose your key. You signed a form letting someone in.",
+   "example": "A \"document viewer\" asks to read mail and stay signed in. The password is reset, but the app keeps reading until its consent is removed."
+  },
+  {
+   "kind": "recall",
+   "title": "What's a sensible user consent setting?",
+   "body": "Let users consent only to low-impact permissions from verified publishers, and send everything else to an admin.",
+   "source": "Apps and consent · Microsoft Learn",
+   "simpler": "Small, known things are fine. Anything bigger needs a grown-up.",
+   "example": "A user wants a calendar add-on that asks for every file. They send a request, and a reviewer suggests a safer one."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why turn on the admin consent workflow?",
+   "options": [
+    "It speeds up sign-in",
+    "It gives users admin rights",
+    "Blocked users can ask properly instead of working around you"
+   ],
+   "answer": "Blocked users can ask properly instead of working around you",
+   "body": "Named reviewers get the request, with the permissions listed.",
+   "source": "Apps and consent · Microsoft Learn",
+   "simpler": "If you lock a door, put a bell next to it.",
+   "example": "Without the workflow, people used personal accounts for a tool. With it, requests arrive and most are answered the same day."
+  },
+  {
+   "kind": "read",
+   "title": "An app's owner is as powerful as the app",
+   "body": "Owners can add a new secret and sign in as the app. Check who owns anything with strong permissions.",
+   "source": "Apps and consent · Microsoft Learn",
+   "simpler": "Whoever can cut keys for the van can drive the van.",
+   "example": "A junior developer owns an app that can write to the whole directory. Nobody meant to give them that power."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which is the best choice for an app hosted in Azure?",
+   "options": [
+    "A client secret",
+    "A managed identity",
+    "A certificate in a file"
+   ],
+   "answer": "A managed identity",
+   "body": "Azure handles the credential, so there's nothing to leak or rotate.",
+   "source": "Apps and consent · Microsoft Learn",
+   "simpler": "The best secret is one nobody has to keep.",
+   "example": "A secret in a config file is copied into a code repository. With a managed identity, there would have been nothing to copy."
+  },
+  {
+   "kind": "recall",
+   "title": "What is workload identity federation?",
+   "body": "Trusting a token from another system, such as GitHub, so your pipeline needs no stored secret.",
+   "source": "Apps and consent · Microsoft Learn",
+   "simpler": "You accept the other site's badge, but only for the exact person you named.",
+   "example": "A build pipeline gets a short-lived token for each run. No long-lived key sits in its settings."
+  },
+  {
+   "kind": "read",
+   "title": "Bind federated credentials tightly",
+   "body": "Name the exact repository and environment. A broad match lets any branch, or anyone who can open one, act as your app.",
+   "source": "Apps and consent · Microsoft Learn",
+   "simpler": "\"Anyone from that company\" is too loose. Name the person.",
+   "example": "A trust accepts any branch of a repository. A contributor makes a branch and deploys to production from it."
+  },
+  {
+   "kind": "read",
+   "title": "Aim for fewer than five Global Administrators",
+   "body": "That role can do nearly anything. Most daily tasks have a smaller role that fits.",
+   "source": "Roles and admin accounts · Microsoft Learn",
+   "simpler": "Not everyone in the kitchen needs the safe code.",
+   "example": "Eleven people hold the role \"just in case\". A review finds that nine need only user, Exchange or security roles."
+  },
+  {
+   "kind": "recall",
+   "title": "What are administrative units for?",
+   "body": "Limiting an admin role to part of the directory, such as one region or department.",
+   "source": "Roles and admin accounts · Microsoft Learn",
+   "simpler": "You're the manager of this floor, not the whole building.",
+   "example": "A school's IT person can reset passwords for their own school's staff only."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why keep admin accounts separate from everyday accounts?",
+   "options": [
+    "Email and web browsing put the account at risk",
+    "It looks tidy",
+    "It saves licences"
+   ],
+   "answer": "Email and web browsing put the account at risk",
+   "body": "The account that opens attachments shouldn't also control the directory.",
+   "source": "Roles and admin accounts · Microsoft Learn",
+   "simpler": "Don't wear the master key while you're out shopping.",
+   "example": "An admin clicks a bad link in their normal mailbox. The attacker gets a normal account, not control of the tenant."
+  },
+  {
+   "kind": "read",
+   "title": "Some roles are stronger than they sound",
+   "body": "Roles that manage apps or authentication methods can lead to full control. Protect them like Global Administrator.",
+   "source": "Roles and admin accounts · Microsoft Learn",
+   "simpler": "The person who makes the badges can make themselves any badge.",
+   "example": "An application admin adds a secret to an app that has high permissions, then signs in as the app."
+  },
+  {
+   "kind": "recall",
+   "title": "What is B2B collaboration?",
+   "body": "Inviting someone from outside as a guest. They sign in with their own organisation's account.",
+   "source": "External users and devices · Microsoft Learn",
+   "simpler": "They bring their own ID, and you decide which rooms they can enter.",
+   "example": "A partner's designer joins one project site. When they leave their own company, that sign-in stops working too."
+  },
+  {
+   "kind": "quiz",
+   "title": "What do cross-tenant access settings control?",
+   "options": [
+    "Internet speed between tenants",
+    "Licence sharing",
+    "Which organisations you work with, and whether you trust their MFA"
+   ],
+   "answer": "Which organisations you work with, and whether you trust their MFA",
+   "body": "You can set a strict default, then open up for named partners.",
+   "source": "External users and devices · Microsoft Learn",
+   "simpler": "It's the list of companies whose badges you accept.",
+   "example": "The default blocks everyone. Two named partners are allowed, and their MFA is trusted."
+  },
+  {
+   "kind": "read",
+   "title": "Guests pile up quietly",
+   "body": "Projects end but guest accounts stay. Set an expiry or a regular access review, and give each guest a sponsor.",
+   "source": "External users and devices · Microsoft Learn",
+   "simpler": "Visitors rarely hand back their passes.",
+   "example": "A review finds 400 guests, most silent for a year. Removing them closes doors nobody was watching."
+  },
+  {
+   "kind": "recall",
+   "title": "Registered, joined, hybrid joined: which one suits a new company laptop?",
+   "body": "Entra joined. Registered suits personal devices, and hybrid joined is for those that still need Active Directory.",
+   "source": "External users and devices · Microsoft Learn",
+   "simpler": "Registered is a visitor's car, joined is a company car, and hybrid is a company car with two sets of papers.",
+   "example": "A company still hybrid joins every new laptop from habit. When it tests, nothing it uses needs that any more."
+  },
+  {
+   "kind": "recall",
+   "title": "What does Entra Private Access replace?",
+   "body": "Many uses of a VPN. People reach named private apps, not the whole network.",
+   "source": "Network access and logs · Microsoft Learn",
+   "simpler": "You're walked to one room instead of being given the building.",
+   "example": "A contractor needs one finance app. With a VPN they could scan the network, but here they can see only that app."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does Entra Internet Access add?",
+   "options": [
+    "Free Wi-Fi",
+    "Faster downloads",
+    "Filtering of web traffic, with identity in the decision"
+   ],
+   "answer": "Filtering of web traffic, with identity in the decision",
+   "body": "It's a secure web gateway that can work with Conditional Access.",
+   "source": "Network access and logs · Microsoft Learn",
+   "simpler": "It's a web filter that knows who's asking.",
+   "example": "The marketing team can post on social media sites. Staff on finance machines can't."
+  },
+  {
+   "kind": "read",
+   "title": "Watch non-interactive sign-ins too",
+   "body": "Apps refresh tokens in the background, and a stolen token shows up there, not in the interactive log. Many teams never collect it.",
+   "source": "Network access and logs · Microsoft Learn",
+   "simpler": "The front door camera won't show someone using the side door.",
+   "example": "An investigation finds nothing in the normal log. The background log shows a stolen token used for days from another country."
+  },
+  {
+   "kind": "recall",
+   "title": "How long does Entra keep sign-in logs by itself with a P1 or P2 licence?",
+   "body": "30 days. Send them to Log Analytics or storage if you need them longer.",
+   "source": "Network access and logs · Microsoft Learn",
+   "simpler": "The tape loops every month unless you save it.",
+   "example": "A breach is found in week seven. The first sign-in has gone, because nobody exported the logs."
+  }
+ ]
+}

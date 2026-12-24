@@ -1,0 +1,411 @@
+{
+ "deck": "Purview: Insider Risk Management",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Most insiders aren't villains",
+   "body": "Insider risk covers careless mistakes, people under stress and accounts taken over by outsiders, as well as theft. Start from curiosity, not suspicion.",
+   "source": "The idea · Microsoft Learn",
+   "simpler": "Ask \"what happened here?\" before \"who did this?\"",
+   "example": "Someone downloads 800 files. They're moving to a new team and copying their own work. A five-minute chat closes the case."
+  },
+  {
+   "kind": "recall",
+   "title": "What does Insider Risk Management do that DLP doesn't?",
+   "body": "It looks at a person's pattern over time. DLP judges one action at a time.",
+   "source": "The idea · Microsoft Learn",
+   "simpler": "DLP is a referee calling one foul. Insider risk watches the whole season.",
+   "example": "Each of 60 small uploads is under the DLP limit. Together, over a month, they're the whole customer list."
+  },
+  {
+   "kind": "read",
+   "title": "Get HR, legal and privacy in the room first",
+   "body": "This tool watches staff, so agree on the rules before you turn it on: what's watched, who sees it, and what happens next.",
+   "source": "The idea · Microsoft Learn",
+   "simpler": "Agree on the rules of the game before the whistle blows.",
+   "example": "A security team builds it alone. The first real case stalls for weeks, because nobody had agreed who may talk to the employee."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which is the best reason to tell staff the programme exists?",
+   "options": [
+    "Openness builds trust and puts people off careless behaviour",
+    "It scares people",
+    "It's a technical requirement"
+   ],
+   "answer": "Openness builds trust and puts people off careless behaviour",
+   "body": "Secret monitoring damages trust when it comes out, and it always does. It may also break the law.",
+   "source": "The idea · Microsoft Learn",
+   "simpler": "A visible speed camera slows more cars than a hidden one.",
+   "example": "The policy is explained at induction in plain words. Risky uploads fall before a single case is opened."
+  },
+  {
+   "kind": "read",
+   "title": "Trigger first, score second",
+   "body": "Being in a policy isn't enough. Something has to happen first, such as a resignation date, before the person's activity is scored.",
+   "source": "How a policy works · Microsoft Learn",
+   "simpler": "The camera is on the wall, but it records only after something trips the sensor.",
+   "example": "A tester copies files for a week and gets no alert. No trigger had happened, so nothing was scored."
+  },
+  {
+   "kind": "recall",
+   "title": "Global indicators and policy indicators: how do they relate?",
+   "body": "Global settings decide which signals are collected at all. Each policy then picks from those to score people.",
+   "source": "How a policy works · Microsoft Learn",
+   "simpler": "First you stock the kitchen, then each recipe uses what it needs.",
+   "example": "The USB option is greyed out in a policy. It was never turned on in the global settings."
+  },
+  {
+   "kind": "quiz",
+   "title": "What triggers the \"Data theft by departing users\" template?",
+   "options": [
+    "A large download",
+    "A resignation or termination date, or the account being deleted",
+    "A failed sign-in"
+   ],
+   "answer": "A resignation or termination date, or the account being deleted",
+   "body": "The date usually comes from an HR connector.",
+   "source": "How a policy works · Microsoft Learn",
+   "simpler": "The clock starts when we know they're leaving.",
+   "example": "Someone resigns on Monday and HR updates the system. The policy now looks at what they've been doing, including in the weeks before."
+  },
+  {
+   "kind": "recall",
+   "title": "What does the HR connector bring in?",
+   "body": "Resignation and end dates, and for some policies, job level changes or performance events.",
+   "source": "How a policy works · Microsoft Learn",
+   "simpler": "HR knows things that computers don't, so let them pass a note.",
+   "example": "The feed breaks quietly in March. By May no leaver has been scored, and the policy health page has been saying so all along."
+  },
+  {
+   "kind": "quiz",
+   "title": "What's needed for the \"Data leaks\" template to use a DLP policy as its trigger?",
+   "options": [
+    "Any DLP policy",
+    "A DLP policy that raises high severity alerts",
+    "A blocked USB port"
+   ],
+   "answer": "A DLP policy that raises high severity alerts",
+   "body": "It worked with Exchange, SharePoint and OneDrive when this card was written.",
+   "source": "How a policy works · Microsoft Learn",
+   "simpler": "Only the loud alarms wake this policy up.",
+   "example": "The team links a DLP policy set to low severity. Nothing ever triggers until the severity is changed."
+  },
+  {
+   "kind": "recall",
+   "title": "What do the \"Security policy violations\" templates depend on?",
+   "body": "Defender for Endpoint, with its alerts shared to Purview. They watch for people turning off protection or installing unwanted software.",
+   "source": "How a policy works · Microsoft Learn",
+   "simpler": "They borrow Defender's eyes.",
+   "example": "Someone switches off their antivirus to install a cracked tool. Defender notices, and insider risk adds it to that person's story."
+  },
+  {
+   "kind": "read",
+   "title": "Priority user groups raise the stakes",
+   "body": "Some people can do more damage because of what they can reach. Put them in a group, and limit who can see their cases.",
+   "source": "How a policy works · Microsoft Learn",
+   "simpler": "Watch the vault staff a bit more closely than the gift shop.",
+   "example": "A group covers system admins and people on a secret merger. Only two senior investigators can open those alerts."
+  },
+  {
+   "kind": "quiz",
+   "title": "A policy reports that a trigger is happening for more than 15% of its users. What should you do?",
+   "options": [
+    "Celebrate the coverage",
+    "Add more users",
+    "Tighten the trigger"
+   ],
+   "answer": "Tighten the trigger",
+   "body": "A trigger that fits everyone tells you nothing about anyone.",
+   "source": "How a policy works · Microsoft Learn",
+   "simpler": "If every bag sets off the scanner, turn it down.",
+   "example": "The trigger was \"shares any file outside\". In a sales team, that's called Tuesday."
+  },
+  {
+   "kind": "recall",
+   "title": "Name the four stages in a risk sequence.",
+   "body": "Collection, obfuscation, exfiltration and clean-up.",
+   "source": "Spotting patterns · Microsoft Learn",
+   "simpler": "Gather it, hide it, send it, sweep up.",
+   "example": "Someone downloads plans, renames them \"holiday photos\", uploads them to a personal drive, then deletes the copies."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why does renaming a file matter in a sequence?",
+   "options": [
+    "It breaks links",
+    "It uses storage",
+    "It can be an attempt to hide what's being taken"
+   ],
+   "answer": "It can be an attempt to hide what's being taken",
+   "body": "On its own it means nothing. Between a download and an upload, it means a lot.",
+   "source": "Spotting patterns · Microsoft Learn",
+   "simpler": "One odd step is nothing. Three odd steps in a row are a dance.",
+   "example": "\"Price list 2027\" becomes \"recipe\" just before it's emailed to a home address."
+  },
+  {
+   "kind": "read",
+   "title": "Slow leaks beat simple limits",
+   "body": "Cumulative exfiltration detection compares someone's total over about 30 days with what's normal. It catches many small steps.",
+   "source": "Spotting patterns · Microsoft Learn",
+   "simpler": "A dripping tap can empty a tank.",
+   "example": "A person takes ten files a day, always under the limit. After three weeks the total stands out against everyone else in their team."
+  },
+  {
+   "kind": "recall",
+   "title": "Which peer groups can cumulative detection compare someone with?",
+   "body": "People who use the same SharePoint sites, people near them in the organisation, and people with similar jobs.",
+   "source": "Spotting patterns · Microsoft Learn",
+   "simpler": "It asks \"is this odd for someone like you?\"",
+   "example": "A designer shares huge files every day, and so do all designers. An accountant doing the same would stand out."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why keep job titles and managers up to date in Entra ID?",
+   "options": [
+    "For the phone list",
+    "Peer comparisons use them",
+    "It lowers licence costs"
+   ],
+   "answer": "Peer comparisons use them",
+   "body": "Poor directory data means poor comparisons.",
+   "source": "Spotting patterns · Microsoft Learn",
+   "simpler": "Bad labels put people in the wrong race.",
+   "example": "A new analyst has no manager or title recorded. They're compared with the wrong people and look risky for no reason."
+  },
+  {
+   "kind": "recall",
+   "title": "What's a risk score booster?",
+   "body": "Something that raises the score, such as activity that's unusual for that person or that involves a priority user group.",
+   "source": "Spotting patterns · Microsoft Learn",
+   "simpler": "The same action counts for more in some situations.",
+   "example": "Downloading 200 files is normal for a data engineer. For someone who usually opens five, it gets a boost."
+  },
+  {
+   "kind": "read",
+   "title": "Tell it what matters most",
+   "body": "Mark important sites, labels and information types as priority content. Activity that touches them then scores higher.",
+   "source": "Spotting patterns · Microsoft Learn",
+   "simpler": "Not every drawer holds the crown jewels.",
+   "example": "Design files for the next product are priority content. A download from there outranks a hundred from the lunch menu site."
+  },
+  {
+   "kind": "recall",
+   "title": "What are unallowed domains for?",
+   "body": "Marking websites your people shouldn't send work to, so activity there scores higher.",
+   "source": "Spotting patterns · Microsoft Learn",
+   "simpler": "It's a list of places where company files don't belong.",
+   "example": "Uploads to the partner portal score low. One to a personal file-sharing site scores high."
+  },
+  {
+   "kind": "recall",
+   "title": "What does the \"Risky AI usage\" template look for?",
+   "body": "People putting sensitive content into AI tools, or trying to misuse them, such as with prompt injection.",
+   "source": "Newer risks · Microsoft Learn",
+   "simpler": "It watches for someone feeding secrets to a chatbot, or trying to trick one.",
+   "example": "Someone asks Copilot again and again to reveal salary data. Together with a big download, that becomes an alert."
+  },
+  {
+   "kind": "quiz",
+   "title": "What do you need on devices for the browser signals in risky AI usage?",
+   "options": [
+    "Nothing at all",
+    "Microsoft's Purview or insider risk browser extension",
+    "A VPN"
+   ],
+   "answer": "Microsoft's Purview or insider risk browser extension",
+   "body": "There's one for Edge and one for Chrome.",
+   "source": "Newer risks · Microsoft Learn",
+   "simpler": "No extension, no eyes in the browser.",
+   "example": "The policy is live but shows no AI site visits. The extension was never rolled out to Chrome users."
+  },
+  {
+   "kind": "read",
+   "title": "Agents can be insiders too",
+   "body": "A Risky Agents template, in preview when this card was written, watches agents for risky prompts, sensitive replies and unusual activity.",
+   "source": "Newer risks · Microsoft Learn",
+   "simpler": "A robot colleague with a badge can also go off the rails.",
+   "example": "An agent that usually reads 20 files a day opens 4,000. Someone had fed it a poisoned document."
+  },
+  {
+   "kind": "recall",
+   "title": "What does Adaptive Protection do with insider risk levels?",
+   "body": "It feeds them to DLP, Conditional Access and other controls, so stricter rules apply to risky users only.",
+   "source": "Newer risks · Microsoft Learn",
+   "simpler": "Most people get the open road. The few who swerve get a slower lane.",
+   "example": "A leaver's level rises to elevated. USB copying is now blocked for them, but their colleagues only see a warning."
+  },
+  {
+   "kind": "quiz",
+   "title": "A user's risk goes down. What happens to the stricter Adaptive Protection rules?",
+   "options": [
+    "They stay for ever",
+    "They ease off when the level changes",
+    "An admin must delete them"
+   ],
+   "answer": "They ease off when the level changes",
+   "body": "The controls follow the level, in both directions.",
+   "source": "Newer risks · Microsoft Learn",
+   "simpler": "The lane opens again when you drive straight.",
+   "example": "The case is closed as harmless. A few days later the person can use the printer normally again."
+  },
+  {
+   "kind": "read",
+   "title": "Names are hidden until they're needed",
+   "body": "Analysts see a made-up name by default. That lowers bias and protects people when the alert is nothing.",
+   "source": "Privacy by design · Microsoft Learn",
+   "simpler": "Judge the actions before you know the face.",
+   "example": "An analyst dismisses an alert about \"AnonyIS8-988\". They never learn that it was the person at the next desk."
+  },
+  {
+   "kind": "recall",
+   "title": "Why separate the analyst and investigator roles?",
+   "body": "Analysts sort alerts. Investigators can go deeper, for example into file contents, so fewer people should have that role.",
+   "source": "Privacy by design · Microsoft Learn",
+   "simpler": "One person sorts the mail. Another is allowed to open it.",
+   "example": "Five analysts sort alerts. Only two investigators can read the actual files in a case."
+  },
+  {
+   "kind": "quiz",
+   "title": "Who should watch the people running the insider risk tool?",
+   "options": [
+    "Someone separate, using its audit log",
+    "Nobody, they're trusted",
+    "Only their manager"
+   ],
+   "answer": "Someone separate, using its audit log",
+   "body": "The log records what analysts and investigators do.",
+   "source": "Privacy by design · Microsoft Learn",
+   "simpler": "Guards need a guard as well.",
+   "example": "The privacy officer reviews the audit log each month. They find someone who looked up a colleague with no case open."
+  },
+  {
+   "kind": "scenario",
+   "setup": "A manager emails: \"Can you check what Sam has been doing? I just have a feeling.\"",
+   "title": "What do you do?",
+   "options": [
+    "Add Sam to a policy",
+    "Send them to the agreed HR process",
+    "Quietly look at Sam's files"
+   ],
+   "answer": "Send them to the agreed HR process",
+   "body": "The tool isn't for hunches. Using it that way harms Sam and the whole programme.",
+   "source": "Privacy by design · Microsoft Learn",
+   "simpler": "A feeling isn't a reason to open someone's mail.",
+   "example": "HR listens and finds a workload dispute. No monitoring was needed, and the programme keeps its good name."
+  },
+  {
+   "kind": "recall",
+   "title": "What are the usual steps, from policy to result?",
+   "body": "Policy, alert, triage, investigate, action.",
+   "source": "Alerts and cases · Microsoft Learn",
+   "simpler": "Something is noticed, someone decides if it matters, someone digs, someone acts.",
+   "example": "Of 40 alerts, 30 are dismissed in triage. Eight are explained by managers, and two become cases."
+  },
+  {
+   "kind": "quiz",
+   "title": "Too many alerts, and little time. Where do you start?",
+   "options": [
+    "High severity, then those with sequences or priority content",
+    "Oldest first",
+    "Alphabetically"
+   ],
+   "answer": "High severity, then those with sequences or priority content",
+   "body": "These carry the strongest mix of signals.",
+   "source": "Alerts and cases · Microsoft Learn",
+   "simpler": "Treat the worst injuries first.",
+   "example": "An analyst filters for high severity with a sequence. Four alerts are left instead of 200, and one is real."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"Fewer alerts\" in the volume setting hide?",
+   "body": "All low severity alerts and some medium ones. You might miss some real cases.",
+   "source": "Alerts and cases · Microsoft Learn",
+   "simpler": "Turning the volume down makes the music quieter too.",
+   "example": "A tired team picks it for a month to catch up, and writes down a date to turn it back."
+  },
+  {
+   "kind": "read",
+   "title": "Dismissing with a reason improves the next one",
+   "body": "Give a reason each time. The patterns show which thresholds to change or what to exclude.",
+   "source": "Alerts and cases · Microsoft Learn",
+   "simpler": "\"Not that one\" helps less than \"not that one, because…\".",
+   "example": "Twelve alerts are dismissed with \"backup software\". The team excludes that activity, and the noise stops."
+  },
+  {
+   "kind": "quiz",
+   "title": "What are detection groups for?",
+   "options": [
+    "Grouping analysts",
+    "Sorting cases by month",
+    "Making versions of an indicator for different sets of people or sites"
+   ],
+   "answer": "Making versions of an indicator for different sets of people or sites",
+   "body": "They cut false alarms where one rule doesn't fit everyone.",
+   "source": "Alerts and cases · Microsoft Learn",
+   "simpler": "Same rule, but a different size for each team.",
+   "example": "Sending files to a law firm is normal for the legal team and strange for the factory. Two versions handle it."
+  },
+  {
+   "kind": "recall",
+   "title": "Name three outcomes of a case besides a formal investigation.",
+   "body": "Send a reminder notice, give training, or close it as harmless.",
+   "source": "Alerts and cases · Microsoft Learn",
+   "simpler": "Most stories end with a quiet word, not a courtroom.",
+   "example": "Someone forwards work to their home email to print it. They get a friendly reminder and a link to the print guide."
+  },
+  {
+   "kind": "read",
+   "title": "Escalate properly when it may go legal",
+   "body": "Move the case to eDiscovery so content is preserved and handled in a way that stands up later.",
+   "source": "Alerts and cases · Microsoft Learn",
+   "simpler": "If it may go to court, stop touching things and call the people with gloves.",
+   "example": "A case looks like theft by someone joining a competitor. Legal takes over with a hold, before anything gets deleted."
+  },
+  {
+   "kind": "scenario",
+   "setup": "A leaver downloaded 300 files the week before resigning. Their manager says it was handover work.",
+   "title": "What now?",
+   "options": [
+    "Close it, the manager knows best",
+    "Check what the files were and where they went, then decide",
+    "Lock their account today"
+   ],
+   "answer": "Check what the files were and where they went, then decide",
+   "body": "The explanation may be true. The destination of the files tells you more than the count.",
+   "source": "Alerts and cases · Microsoft Learn",
+   "simpler": "Trust the story, then check that the footprints match.",
+   "example": "290 files went to the team's handover folder. Ten went to a personal drive, and those ten are the pricing models."
+  },
+  {
+   "kind": "read",
+   "title": "Run analytics before you write a policy",
+   "body": "Analytics scans activity and shows where risk may be, without scoring named people. It helps you choose the first policy.",
+   "source": "Starting out · Microsoft Learn",
+   "simpler": "Look at the weather map before you pack.",
+   "example": "The scan shows heavy sharing with personal domains. The team starts with data leaks, not with the browser template it had in mind."
+  },
+  {
+   "kind": "quiz",
+   "title": "What makes a good first policy?",
+   "options": [
+    "All templates, all staff",
+    "The strictest settings",
+    "One template, a small scope, and a clear plan for each alert"
+   ],
+   "answer": "One template, a small scope, and a clear plan for each alert",
+   "body": "Leavers are a common start, because the trigger is clear.",
+   "source": "Starting out · Microsoft Learn",
+   "simpler": "Learn to swim in the shallow end.",
+   "example": "The team starts with leavers from one division. In a month it handles nine alerts well, and then widens the scope."
+  },
+  {
+   "kind": "recall",
+   "title": "Where can you see that a policy is broken or badly set?",
+   "body": "In policy health. It flags missing connectors, no indicators, no onboarded devices and more.",
+   "source": "Starting out · Microsoft Learn",
+   "simpler": "It's the \"check engine\" light for your policies.",
+   "example": "A policy has been quiet since launch. Its health status says no devices are onboarded."
+  }
+ ]
+}

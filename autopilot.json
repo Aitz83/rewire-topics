@@ -1,0 +1,268 @@
+{
+ "deck": "Windows Autopilot",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Autopilot turns a shop laptop into a work laptop",
+   "body": "The user opens the box, connects to the internet and signs in. The device sets itself up from the cloud, with no custom image.",
+   "source": "The idea · Microsoft Learn",
+   "simpler": "The laptop goes straight from the supplier to the person, and dresses itself for work.",
+   "example": "A new starter in Dunedin gets a laptop by courier. They sign in, wait, and it's ready, though IT never touched it."
+  },
+  {
+   "kind": "recall",
+   "title": "Which two versions of Autopilot exist?",
+   "body": "Windows Autopilot, which needs devices registered first, and Autopilot device preparation, which doesn't.",
+   "source": "The idea · Microsoft Learn",
+   "simpler": "One knows your laptop before it arrives. The other gets to know it when you sign in.",
+   "example": "A company with registered stock keeps using the first. A new subsidiary with no history starts on the second."
+  },
+  {
+   "kind": "quiz",
+   "title": "Does Autopilot replace Windows with a company image?",
+   "options": [
+    "Yes, always",
+    "No, it configures the Windows that's already there",
+    "Only on desktops"
+   ],
+   "answer": "No, it configures the Windows that's already there",
+   "body": "It applies settings and apps on top of the installed Windows.",
+   "source": "The idea · Microsoft Learn",
+   "simpler": "It decorates the house instead of rebuilding it.",
+   "example": "A team retires its old imaging server. New models no longer need a fresh image with new drivers each time."
+  },
+  {
+   "kind": "recall",
+   "title": "What is a hardware hash?",
+   "body": "A fingerprint of the device's hardware, used to recognise it as yours.",
+   "source": "Registering devices · Microsoft Learn",
+   "simpler": "It's how the cloud knows this laptop belongs to you before anyone signs in.",
+   "example": "A supplier uploads the hashes with the order. When a laptop is first switched on, it shows the company's own sign-in page."
+  },
+  {
+   "kind": "quiz",
+   "title": "Who's best placed to register new laptops?",
+   "options": [
+    "The manufacturer or reseller",
+    "Each user",
+    "The help desk, by hand"
+   ],
+   "answer": "The manufacturer or reseller",
+   "body": "They can register at purchase, so nobody has to unbox the devices.",
+   "source": "Registering devices · Microsoft Learn",
+   "simpler": "Let the shop write your name on the box.",
+   "example": "An order of 200 laptops arrives already registered. The team skips two days of collecting hashes."
+  },
+  {
+   "kind": "read",
+   "title": "A new motherboard means a new fingerprint",
+   "body": "The hash comes from the hardware. After a board or TPM replacement, register the device again.",
+   "source": "Registering devices · Microsoft Learn",
+   "simpler": "If you change the fingerprint, the old record no longer matches.",
+   "example": "A repaired laptop starts up as a normal home PC. The board had been replaced, so the old registration no longer fits."
+  },
+  {
+   "kind": "recall",
+   "title": "Why shouldn't you delete the Entra object made at registration?",
+   "body": "Autopilot uses it as the device's anchor for groups and joining. Deleting it can break setup.",
+   "source": "Registering devices · Microsoft Learn",
+   "simpler": "It's a placeholder with the device's name on it. Don't throw it out for being empty.",
+   "example": "A tidy-up script removes \"unused\" device objects. The next batch of new laptops fails to set up."
+  },
+  {
+   "kind": "quiz",
+   "title": "Should you register someone's personal laptop?",
+   "options": [
+    "Yes, it's quicker",
+    "No, registered devices are treated as corporate",
+    "Only if it's new"
+   ],
+   "answer": "No, registered devices are treated as corporate",
+   "body": "Registering claims the device for the organisation.",
+   "source": "Registering devices · Microsoft Learn",
+   "simpler": "Registering is like putting the company's name on the ownership papers.",
+   "example": "A contractor's own laptop is registered by mistake. After a reset, it asks for the company sign-in at home."
+  },
+  {
+   "kind": "recall",
+   "title": "What happens in user-driven mode?",
+   "body": "The user signs in during setup, and the device joins and configures itself for them.",
+   "source": "Setup modes · Microsoft Learn",
+   "simpler": "The person does the first sign-in, and everything follows from that.",
+   "example": "A new starter signs in at the kitchen table. Their apps and settings arrive while they make a coffee."
+  },
+  {
+   "kind": "recall",
+   "title": "What is self-deploying mode for?",
+   "body": "Shared devices and kiosks, where no user signs in during setup.",
+   "source": "Setup modes · Microsoft Learn",
+   "simpler": "Plug it in and walk away.",
+   "example": "A reception screen is switched on and connected. It sets itself up with nobody typing a name."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does pre-provisioning do?",
+   "options": [
+    "Lets IT or a partner do the slow part before the user gets the device",
+    "Skips security settings",
+    "Installs Windows from USB"
+   ],
+   "answer": "Lets IT or a partner do the slow part before the user gets the device",
+   "body": "The user then finishes a much shorter setup.",
+   "source": "Setup modes · Microsoft Learn",
+   "simpler": "The kitchen does the prep, so the meal is quick to serve.",
+   "example": "A partner loads the big apps in a warehouse. The user waits a few minutes, not an hour."
+  },
+  {
+   "kind": "read",
+   "title": "Two modes need a real TPM 2.0",
+   "body": "Self-deploying and pre-provisioning prove the device's identity with its TPM. That means physical hardware, not a virtual machine.",
+   "source": "Setup modes · Microsoft Learn",
+   "simpler": "There's no person to vouch for the device, so the chip has to.",
+   "example": "An engineer tests kiosk setup in a virtual machine and it always fails. On a real laptop, it works the first time."
+  },
+  {
+   "kind": "recall",
+   "title": "A self-deployed device won't set up again after a reset. What's the usual fix?",
+   "body": "Delete its Intune device record, then try again.",
+   "source": "Setup modes · Microsoft Learn",
+   "simpler": "The old record is blocking the new one, so clear it first.",
+   "example": "A kiosk gets wiped and then fails at setup. Once the old Intune record is removed, it enrols."
+  },
+  {
+   "kind": "read",
+   "title": "The status page holds the door until the device is ready",
+   "body": "It can stop a user reaching the desktop until chosen apps and settings are in place.",
+   "source": "Enrollment Status Page · Microsoft Learn",
+   "simpler": "Nobody boards until the safety checks are done.",
+   "example": "Without it, a user starts work before the security agent is installed. With it, the desktop waits."
+  },
+  {
+   "kind": "recall",
+   "title": "What are the three phases of the Enrollment Status Page?",
+   "body": "Device preparation, device setup, and account setup.",
+   "source": "Enrollment Status Page · Microsoft Learn",
+   "simpler": "First the device proves itself, then it gets its things, then you get yours.",
+   "example": "Setup stops in the second phase. That points to a device app, not the user's account."
+  },
+  {
+   "kind": "quiz",
+   "title": "Setup takes 90 minutes. What's the first thing to look at?",
+   "options": [
+    "The user's password",
+    "The laptop's colour",
+    "How many apps block the desktop"
+   ],
+   "answer": "How many apps block the desktop",
+   "body": "Block only on what's needed for security or the first hour of work.",
+   "source": "Enrollment Status Page · Microsoft Learn",
+   "simpler": "Pack what you need for day one. The rest can follow later.",
+   "example": "Thirty apps were set as required. The team keeps five, and setup drops to a fraction of the time."
+  },
+  {
+   "kind": "recall",
+   "title": "Why avoid mixing LOB (MSI) and Win32 apps in classic Autopilot?",
+   "body": "Both can try to install at once and clash, which makes setup fail.",
+   "source": "Enrollment Status Page · Microsoft Learn",
+   "simpler": "Two builders fight over one doorway.",
+   "example": "Setups fail at random. After every app is repackaged as Win32, the failures stop."
+  },
+  {
+   "kind": "read",
+   "title": "Device preparation skips registration",
+   "body": "The newer version needs no hardware hash. The user signs in, and their group decides what the device gets.",
+   "source": "Device preparation · Microsoft Learn",
+   "simpler": "Show your work ID and you're in, with no guest list to write first.",
+   "example": "A team buys five laptops from a local shop. They're ready the same day, because nobody had to collect hashes."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which join type does device preparation support?",
+   "options": [
+    "Entra join only",
+    "Hybrid join only",
+    "Both"
+   ],
+   "answer": "Entra join only",
+   "body": "If you still need hybrid join, use classic Autopilot.",
+   "source": "Device preparation · Microsoft Learn",
+   "simpler": "The newer path is for cloud-only devices.",
+   "example": "A company with an old file server assumes it needs hybrid join. A test shows cloud-joined laptops reach the server fine, so it takes the newer path."
+  },
+  {
+   "kind": "recall",
+   "title": "Who must own the device security group in device preparation?",
+   "body": "The Intune Provisioning Client service. Without it, devices can't be added to the group during setup.",
+   "source": "Device preparation · Microsoft Learn",
+   "simpler": "The robot that adds the devices needs permission to change the list.",
+   "example": "Setup fails and the group is always empty. Its owner was a person, not the service."
+  },
+  {
+   "kind": "recall",
+   "title": "How many apps and scripts can device preparation wait for?",
+   "body": "Up to 25 essential apps and 10 scripts when this card was written.",
+   "source": "Device preparation · Microsoft Learn",
+   "simpler": "There's a limit on what can hold up the desktop, which keeps setup short.",
+   "example": "A team wants 40 apps on day one. They choose the essential ones, and let the others install later."
+  },
+  {
+   "kind": "quiz",
+   "title": "A registered device has a classic profile and its user also has a device preparation policy. Which one runs?",
+   "options": [
+    "Device preparation",
+    "The classic Autopilot profile",
+    "Both, one after the other"
+   ],
+   "answer": "The classic Autopilot profile",
+   "body": "The registered profile normally takes precedence. A device association changes that.",
+   "source": "Device preparation · Microsoft Learn",
+   "simpler": "The device was already on the first list, so the first list wins.",
+   "example": "A pilot of the newer version seems to do nothing. The test laptops were still registered for the old one."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Self-deploying mode fails with 0x800705B4 on older laptops, but newer ones work.",
+   "title": "What's the likely cause?",
+   "options": [
+    "A wrong password",
+    "A full mailbox",
+    "No working TPM 2.0"
+   ],
+   "answer": "No working TPM 2.0",
+   "body": "This timeout is common when the device can't prove itself with a TPM 2.0.",
+   "source": "When it goes wrong · Microsoft Learn",
+   "simpler": "The older machines don't have the chip this mode depends on.",
+   "example": "The team checks the models and finds they only have TPM 1.2. Those laptops go to user-driven mode."
+  },
+  {
+   "kind": "read",
+   "title": "Hybrid join adds moving parts",
+   "body": "The device has to reach a domain controller during setup, which is hard from home. Choose Entra join for new devices unless something truly needs hybrid.",
+   "source": "When it goes wrong · Microsoft Learn",
+   "simpler": "It's much easier to join one club than two at once.",
+   "example": "Home workers keep failing setup because the VPN isn't up yet. Moving them to Entra join takes the problem away."
+  },
+  {
+   "kind": "recall",
+   "title": "What does Autopilot Reset do?",
+   "body": "It removes the user's files, apps and settings, and gets the same device ready for the next person, keeping its join and management.",
+   "source": "When it goes wrong · Microsoft Learn",
+   "simpler": "It changes the sheets without rebuilding the hotel.",
+   "example": "Someone changes jobs. Their laptop is reset and handed to the next person that afternoon."
+  },
+  {
+   "kind": "quiz",
+   "title": "Does finishing the status page prove every security policy has applied?",
+   "options": [
+    "Yes, it tracks everything",
+    "Only on Windows 11",
+    "No, check compliance as well"
+   ],
+   "answer": "No, check compliance as well",
+   "body": "The page doesn't track every policy, so let compliance and Conditional Access be the real gate.",
+   "source": "When it goes wrong · Microsoft Learn",
+   "simpler": "Leaving the changing room doesn't mean your shoes are tied.",
+   "example": "A laptop reaches the desktop before encryption finishes. The compliance check keeps it out of sensitive apps until it's done."
+  }
+ ]
+}

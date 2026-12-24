@@ -1,0 +1,79 @@
+D Microsoft Purview
+
+S Data Security Investigations · Microsoft Learn
+R Investigations that read the data for you | Data Security Investigations uses AI to work through large piles of leaked files and mail, so you learn what was in them, not only how many there were.
+E After a break-in, it tells you what was in the stolen boxes, not just that ten are missing. | An attacker copied 40,000 emails. The tool finds the 200 that hold passwords or personal data, so the team knows who to tell.
+C Name three things Data Security Investigations can look for in content. | Credentials, security risks and personal data. It can also suggest steps to reduce the harm.
+E Find the keys, find the danger, find the people affected. | The review finds a database password in an old attachment. It's changed that night, before anyone uses it.
+Q AI has sorted a big data set into categories. How should you treat the result? | As complete and final | *As a prioritised view that can miss things | As legal advice | It looks at a prioritised part of the data, so don't call it a full review.
+E It's a smart first sort, not the last word. | Legal asks, "Is this every affected person?" The honest answer is that it's a strong start, and a wider search follows.
+C Where can you start a Data Security Investigation from? | From Purview, or from an incident in Defender XDR.
+E You can walk in from either door. | An analyst working on a mailbox breach opens an investigation straight from the incident, without copying names across.
+
+S On-premises scanner · Microsoft Learn
+R Old file shares can be labelled too | The information protection scanner finds, and can label, files on Windows shares and SharePoint Server. That's where a lot of forgotten data lives.
+E It's a torch for the basement. | A company tidies its cloud and forgets a 15-year-old share. The scanner finds scans of passports there.
+Q What should the scanner do on its first run? | Label everything | *Discovery only, to see what's there | Delete old files | Discovery needs only read access and changes nothing.
+E Look before you touch. | The first run lists 90,000 sensitive files. The team fixes a bad rule before letting the scanner label anything.
+C What does the scanner need to run? | A Windows server, a SQL Server database, and a service account that's synced to Entra ID.
+E A worker, a notebook, and a name badge. | The scanner can't get its policy. Its account exists only on-premises, and syncing it fixes the problem.
+
+S Encryption in practice · Microsoft Learn
+C What can't a recipient do with "Do Not Forward"? | Forward, print or copy the message. Encrypt-Only protects the message but leaves those actions open.
+E One says "for your eyes only". The other is a sealed envelope they can do what they like with. | A manager sends a restructure plan with Do Not Forward. The Forward button is greyed out for everyone who gets it.
+Q You remove someone's access to an encrypted file. Can they still open a copy? | Never | *Possibly, until their offline use licence runs out | Always | A cached licence lasts 30 days by default. Use a shorter time for sensitive labels.
+E The library cancelled your card, but the book you took home still opens. | A contractor leaves on Friday. With a 30-day licence they can read a saved file for weeks, and with zero offline access they can't.
+R Encryption doesn't stop a camera | Rights can block copying and printing in supported apps, but someone can still photograph a screen. Treat it as a strong control with limits.
+E You can lock the book to the desk, but not stop someone taking a picture. | A protected plan leaks as a phone photo. A visible watermark with the reader's name shows whose screen it was.
+C Why turn on co-authoring for encrypted files? | So people can edit protected documents together in desktop apps, and keep AutoSave.
+E Without it, a locked document lets in one writer at a time. | A finance team hates the Confidential label because it breaks teamwork. Co-authoring goes on, and the complaints stop.
+P Legal wants every file encrypted "to be safe". | What do you suggest? | Agree and turn it on | *Encrypt what's truly sensitive, and label the rest | Refuse to encrypt anything | Encryption can break search, apps and sharing with partners. Save it for data that deserves the friction.
+E Put the jewels in the safe, not the cutlery. | A pilot shows that partners can't open brochures. The team limits encryption to two labels.
+
+S Retention for AI · Microsoft Learn
+R AI prompts are records too | You can keep or delete AI prompts and replies with retention policies, just as you do with chat.
+E If you'd keep the email, think about keeping the question to the AI. | A regulator asks how a decision was made. The prompts from that week are still there, because a policy keeps them for a year.
+C Which three AI locations can retention cover separately? | Microsoft Copilot experiences, enterprise AI apps, and other AI apps.
+E Ours, the ones we bought, and the ones people found. | A company keeps Copilot prompts for a year and prompts to outside tools for 30 days. Each has its own policy.
+Q You have an old retention policy for "Teams chats and Copilot interactions". What changes on 15 January 2027? | Nothing | *It covers Teams chats only, so Copilot needs its own policy | Both are deleted | This was Microsoft's plan when this card was written, so check your policies before then.
+E The combined ticket now only covers one ride. | A team assumes Copilot is covered. After the change, only chats would be kept, so they add a Copilot policy in December.
+C What do you need before prompts to other AI apps can be kept? | A collection policy that captures them.
+E You can't keep what you never collected. | A retention policy for outside AI tools stays empty. The collection policy comes next, and content starts to appear.
+
+S Adaptive scopes · Microsoft Learn
+C What is an adaptive scope? | A group of users, sites or groups chosen by a query, such as "department is Finance". It updates itself.
+E It's a guest list that rewrites itself. | Someone moves to finance. The next day, finance's retention rules cover them, and nobody edited a list.
+Q When does a static scope still make sense? | Never | *When the list is small and doesn't change | Always for sites | Adaptive scopes shine when people move, join and leave.
+E A fixed list is fine for a fixed group. | One archive site needs a rule for ever. A query would add nothing.
+R Bad directory data makes bad scopes | An adaptive scope trusts attributes like department and country. If those are wrong, the wrong people are covered.
+E A smart list built on sloppy data is confidently wrong. | Half of finance has a blank department field. Their mail isn't kept, until HR data is cleaned up.
+
+S Labels in depth · Microsoft Learn
+R Labels work in meetings too | A label can protect a Teams meeting, for example by controlling who skips the lobby or who may record.
+E Put the sticker on the conversation, not only on the paper. | A board meeting gets a Highly Confidential label. Guests wait in the lobby, and nobody can hit record by habit.
+C What can visual markings from a label do? | Add a header, footer or watermark, so people see how sensitive it is at a glance.
+E It's a red stamp on every page. | A printed page left on a desk says "Confidential" across the top. A cleaner hands it in instead of binning it.
+Q People keep picking the wrong label. What usually helps most? | Longer training | *Fewer labels with clear names and a good default | Stricter punishments | If the choice is easy, most people make it right.
+E Don't teach people to read a bad map. Draw a better one. | Label names change from "Tier 2B" to "Confidential - Finance only". Mistakes fall within a month.
+P A partner says they can't open a Confidential file you emailed. | What do you check first? | Their printer | *Whether the label's encryption includes them | Your internet speed | If the label grants rights only to your staff, outsiders are blocked by design.
+E Check whether their name is on the list at the door. | The label allows all employees only. The team adds a sublabel for named partners instead of removing protection.
+C How does labelling help Copilot give safer answers? | It respects label rights, and what it makes can inherit the label from its sources.
+E The assistant reads the stickers too. | A summary made from a Confidential report comes out labelled Confidential, so it can't be shared by accident.
+
+S Running an investigation · Microsoft Learn
+R Know what each tool is for before you're under pressure | Audit shows actions. eDiscovery finds content. Data Security Investigations works out the impact. DLP and insider risk raise the alarm.
+E The alarm, the camera, the filing cabinet, and the damage report. | A file leaks at 4 pm. DLP shows the upload, audit shows the history, and eDiscovery finds the other copies.
+Q A user deletes emails the day an investigation starts. What saves you? | The recycle bin | *A hold placed early | Their manager's copy | Place the hold before the person learns about the case.
+E Lock the filing cabinet before you announce the audit. | The hold goes on at 9 am and the meeting is at 10. Everything deleted at 10:30 is still there.
+C Why should few people have eDiscovery rights? | They can search and export other people's mail and files. That's one of the most sensitive powers in Microsoft 365.
+E It's the key that opens everyone's diary. | A review finds that a whole help desk can run searches. The list drops from 25 people to three.
+C Why does pay-as-you-go matter for AI outside Microsoft 365? | Purview features for other AI apps, such as audit and retention, are billed by use, not by your user licences.
+E The house alarm is included. The one for the holiday home has a meter. | A team turns on capture for every AI site and gets a surprise bill. It narrows the scope to the apps that matter.
+
+S Making it work · Microsoft Learn
+R Governance fails on people, not settings | Give every label, policy and exception an owner. Agree on who decides when the business and security disagree.
+E A garden with no gardener becomes a jungle. | An exception from 2023 still lets one team bypass DLP. Nobody owns it, so nobody dares to remove it.
+Q Which order makes sense for a new Purview programme? | Block, label, discover | *Discover, label, protect, then monitor | Buy, install, forget | You can't label what you haven't found, or protect what you haven't labelled.
+E Find it, name it, guard it, watch it. | A team starts with blocking and gets angry calls. It goes back, finds where data lives, and tries again with better aim.
+C What's a good way to show progress to executives? | A few trends: sensitive files open to everyone, labelled content, risky sharing, and overrides.
+E Show them the line going down, not the list of features. | "Files open to everyone fell from 9,000 to 600" gets budget. "We deployed 14 policies" gets a nod.

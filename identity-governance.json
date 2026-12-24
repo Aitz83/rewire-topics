@@ -1,0 +1,290 @@
+{
+ "deck": "Identity Governance",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "The right access, for the right people, for only as long as needed",
+   "body": "Governance answers four questions: who has access, should they, what are they doing with it, and can you prove it?",
+   "source": "Why it matters · Microsoft Learn",
+   "simpler": "It's the housekeeping that stops old keys from piling up.",
+   "example": "An auditor asks who can approve payments and why. A governed team answers in minutes, while others open a spreadsheet from last year."
+  },
+  {
+   "kind": "recall",
+   "title": "What is privilege creep?",
+   "body": "Access that grows as people change jobs, because the new access is added and the old is never removed.",
+   "source": "Why it matters · Microsoft Learn",
+   "simpler": "Every new job adds a key, and nobody takes one back.",
+   "example": "After four roles in ten years, one person can both raise and approve an invoice. Nobody decided that. It just built up."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which event is missed most often?",
+   "options": [
+    "Someone joins",
+    "Someone moves to another team",
+    "Someone leaves"
+   ],
+   "answer": "Someone moves to another team",
+   "body": "Movers still work here, so nobody complains about access they no longer need.",
+   "source": "Why it matters · Microsoft Learn",
+   "simpler": "New people shout if they can't get in. People who move don't shout about extra keys.",
+   "example": "A helpdesk analyst moves to marketing and keeps password reset rights for two years. Their account is then phished."
+  },
+  {
+   "kind": "recall",
+   "title": "What is separation of duties?",
+   "body": "Making sure one person can't complete a risky task alone, such as creating and paying a supplier.",
+   "source": "Why it matters · Microsoft Learn",
+   "simpler": "The person who writes the cheque isn't the person who signs it.",
+   "example": "A system refuses a request for \"approve payments\", because the user can already create suppliers."
+  },
+  {
+   "kind": "read",
+   "title": "Eligible beats permanent",
+   "body": "With PIM, an admin is eligible for a role and turns it on when needed, for a set time. A stolen account is then usually an ordinary one.",
+   "source": "Privileged Identity Management · Microsoft Learn",
+   "simpler": "The power tool stays in the locker until you sign it out.",
+   "example": "An admin's session is stolen at lunch. The role isn't active, and activating it needs a passkey the attacker doesn't have."
+  },
+  {
+   "kind": "recall",
+   "title": "What can PIM ask for when someone activates a role?",
+   "body": "MFA, a reason, a ticket number, and approval from someone else.",
+   "source": "Privileged Identity Management · Microsoft Learn",
+   "simpler": "Prove it's you, say why, and for big things get a yes.",
+   "example": "An engineer enters a change number and activates a role for two hours. The log now explains itself."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which three things can PIM manage?",
+   "options": [
+    "Users, devices, licences",
+    "Mail, files, chats",
+    "Entra roles, Azure resource roles, groups"
+   ],
+   "answer": "Entra roles, Azure resource roles, groups",
+   "body": "Groups are useful because one activation can open several kinds of access.",
+   "source": "Privileged Identity Management · Microsoft Learn",
+   "simpler": "Directory power, cloud resource power, and group membership.",
+   "example": "A database team activates one group. That gives them the server, the vault and the monitoring tool together."
+  },
+  {
+   "kind": "recall",
+   "title": "What happens to eligible roles if the PIM licence expires?",
+   "body": "Eligible assignments are removed. Permanent ones stay.",
+   "source": "Privileged Identity Management · Microsoft Learn",
+   "simpler": "The sign-out desk closes, and only people with permanent keys can still get in.",
+   "example": "A trial ends over a weekend. On Monday admins can't activate anything, and the emergency account gets its first real use."
+  },
+  {
+   "kind": "read",
+   "title": "Require approval for the few roles that can end you",
+   "body": "Approval on everything becomes a rubber stamp. Keep it for the most powerful roles, with approvers who are awake and know why.",
+   "source": "Privileged Identity Management · Microsoft Learn",
+   "simpler": "If everything needs a signature, nobody reads what they sign.",
+   "example": "Forty requests a day are all approved in seconds. After a trim there are two a week, and one gets questioned."
+  },
+  {
+   "kind": "quiz",
+   "title": "You use a group to grant an Entra role. What must that group be?",
+   "options": [
+    "Dynamic",
+    "Mail-enabled",
+    "Role-assignable"
+   ],
+   "answer": "Role-assignable",
+   "body": "These groups have extra protection, so an ordinary group admin can't add themselves.",
+   "source": "Privileged Identity Management · Microsoft Learn",
+   "simpler": "If a list hands out master keys, be strict about who can edit the list.",
+   "example": "A group admin could have joined an ordinary group and gained its power. On a role-assignable group, they're refused."
+  },
+  {
+   "kind": "recall",
+   "title": "Name a good reason to give one admin account permanent rights.",
+   "body": "An emergency access account. It has to work when activation itself is broken.",
+   "source": "Privileged Identity Management · Microsoft Learn",
+   "simpler": "The fire axe shouldn't need a booking.",
+   "example": "The approval service is down. The break-glass account still works, because it never depended on it."
+  },
+  {
+   "kind": "scenario",
+   "setup": "An engineer activates Global Administrator every morning \"to be ready\".",
+   "title": "What do you do?",
+   "options": [
+    "Shorten the time to one hour",
+    "Find out which tasks they do and give a smaller role",
+    "Block the engineer"
+   ],
+   "answer": "Find out which tasks they do and give a smaller role",
+   "body": "The habit means the role doesn't fit the job. Fix the fit first.",
+   "source": "Privileged Identity Management · Microsoft Learn",
+   "simpler": "If someone borrows a truck every day to post a letter, they need a bike.",
+   "example": "It turns out they only read sign-in logs and reset MFA methods. Two small roles cover it."
+  },
+  {
+   "kind": "read",
+   "title": "HR should start the clock",
+   "body": "Let the HR system create, change and end accounts. IT then isn't the last to hear that someone has left.",
+   "source": "Joiners, movers, leavers · Microsoft Learn",
+   "simpler": "The people who know first should ring the bell.",
+   "example": "A contractor finished on Friday and IT heard three weeks later. With the HR feed, the account closed that night."
+  },
+  {
+   "kind": "recall",
+   "title": "What are Lifecycle Workflows?",
+   "body": "Automated tasks that run when someone joins, moves or leaves, triggered by dates or changes in their details.",
+   "source": "Joiners, movers, leavers · Microsoft Learn",
+   "simpler": "It's a checklist that runs itself on the right day.",
+   "example": "Seven days before a start date, the manager is sent a temporary pass for the new person. Nobody had to remember."
+  },
+  {
+   "kind": "quiz",
+   "title": "HR provisioning and Lifecycle Workflows: which one creates the account?",
+   "options": [
+    "HR provisioning",
+    "Lifecycle Workflows",
+    "Neither"
+   ],
+   "answer": "HR provisioning",
+   "body": "Provisioning creates it. Workflows then run the tasks around it, such as groups and welcome messages.",
+   "source": "Joiners, movers, leavers · Microsoft Learn",
+   "simpler": "One builds the desk. The other puts the laptop and the flowers on it.",
+   "example": "A team waits for a workflow to create users and nothing happens. The HR connection was never set up."
+  },
+  {
+   "kind": "recall",
+   "title": "What should happen first when someone leaves on bad terms?",
+   "body": "Disable the account and revoke its sessions. Clean up the rest afterwards.",
+   "source": "Joiners, movers, leavers · Microsoft Learn",
+   "simpler": "Shut the door first, and tidy the room later.",
+   "example": "A workflow is run by hand at 2:05 pm as the meeting ends. By 2:06 the person's sessions have closed."
+  },
+  {
+   "kind": "quiz",
+   "title": "How can a workflow do something outside Entra, such as closing a ticket?",
+   "options": [
+    "It can't",
+    "It sends a fax",
+    "A custom task extension calls a Logic App"
+   ],
+   "answer": "A custom task extension calls a Logic App",
+   "body": "The Logic App then does the outside work.",
+   "source": "Joiners, movers, leavers · Microsoft Learn",
+   "simpler": "The checklist can phone a helper for jobs it can't do.",
+   "example": "On someone's last day, the Logic App tells the building system to cancel their door card."
+  },
+  {
+   "kind": "read",
+   "title": "Leavers have more than one account",
+   "body": "Think of admin accounts, app logins, API keys, shared mailboxes and personal devices. The main account is only the start.",
+   "source": "Joiners, movers, leavers · Microsoft Learn",
+   "simpler": "Taking back the front door key doesn't get you the garage remote.",
+   "example": "A leaver's normal account is closed. Their separate admin account stays open for a year, because it has a different name."
+  },
+  {
+   "kind": "recall",
+   "title": "What is an access review?",
+   "body": "A regular check where someone confirms that each person still needs their access, or removes it.",
+   "source": "Access reviews and packages · Microsoft Learn",
+   "simpler": "Every few months you ask, \"Do you still need this key?\"",
+   "example": "A team owner looks at 30 names and keeps 19. The other 11 lose access automatically."
+  },
+  {
+   "kind": "quiz",
+   "title": "Reviewers approve everything without looking. What helps most?",
+   "options": [
+    "Longer reviews",
+    "Smaller reviews with recommendations based on last use",
+    "More reminder emails"
+   ],
+   "answer": "Smaller reviews with recommendations based on last use",
+   "body": "People decide better when the list is short and shows who hasn't signed in.",
+   "source": "Access reviews and packages · Microsoft Learn",
+   "simpler": "Nobody reads a list of 500 names carefully.",
+   "example": "A manager gets 12 names, and four are marked \"no sign-in for 90 days\". They remove three and ask about one."
+  },
+  {
+   "kind": "recall",
+   "title": "What is an access package?",
+   "body": "A bundle of groups, apps and sites people can request together, with approval and an end date.",
+   "source": "Access reviews and packages · Microsoft Learn",
+   "simpler": "One order for the whole meal instead of ordering each ingredient.",
+   "example": "A project package gives a contractor the site, the app and the group. All of it ends with the contract."
+  },
+  {
+   "kind": "read",
+   "title": "Set an end date from the start",
+   "body": "Access that expires by itself needs no clean-up. Asking for an extension is easy, but remembering to remove access isn't.",
+   "source": "Access reviews and packages · Microsoft Learn",
+   "simpler": "Milk has a date on it for good reason.",
+   "example": "Every contractor gets 90 days. Those who still work here extend in a minute, and the others simply fade out."
+  },
+  {
+   "kind": "quiz",
+   "title": "What should happen if nobody answers an access review?",
+   "options": [
+    "Keep all access",
+    "Remove it, for sensitive access",
+    "Send it to HR"
+   ],
+   "answer": "Remove it, for sensitive access",
+   "body": "Choose this setting on purpose. For high-risk access, silence shouldn't mean yes.",
+   "source": "Access reviews and packages · Microsoft Learn",
+   "simpler": "If nobody will vouch for the key, take it back.",
+   "example": "A reviewer is on leave and the review closes. Admin access is removed, and one person asks for it back the next day."
+  },
+  {
+   "kind": "recall",
+   "title": "What makes up an Azure role assignment?",
+   "body": "Who, which role, and at what scope.",
+   "source": "Azure access and machines · Microsoft Learn",
+   "simpler": "This person, this job, in this area.",
+   "example": "\"The app team, Contributor, on this resource group\" is clear. \"Everyone, Owner, on the subscription\" is a future incident."
+  },
+  {
+   "kind": "quiz",
+   "title": "Where should you assign Azure roles?",
+   "options": [
+    "At the smallest scope that works, and to groups",
+    "As high as possible",
+    "Always to single users"
+   ],
+   "answer": "At the smallest scope that works, and to groups",
+   "body": "Roles flow down, so a grant at the top reaches everything beneath it.",
+   "source": "Azure access and machines · Microsoft Learn",
+   "simpler": "Water poured at the top of the hill reaches every house.",
+   "example": "A supplier needed one storage account but got a role on the whole subscription. They could also read the backups."
+  },
+  {
+   "kind": "read",
+   "title": "Owner and User Access Administrator can hand out power",
+   "body": "Anyone with these roles can give themselves, or others, more access. Treat them as privileged and put them under PIM.",
+   "source": "Azure access and machines · Microsoft Learn",
+   "simpler": "It's one thing to have a key. It's another to own the key-cutting machine.",
+   "example": "A developer with Owner adds a friend \"for a minute\". Nobody notices until the next review."
+  },
+  {
+   "kind": "recall",
+   "title": "What should every service account or app identity have?",
+   "body": "A named owner, a purpose, the least access it needs, and a date to check it again.",
+   "source": "Azure access and machines · Microsoft Learn",
+   "simpler": "Every robot needs a person who answers for it.",
+   "example": "An app identity with strong rights has no owner. Nobody dares to delete it, so it stays, and that's exactly the problem."
+  },
+  {
+   "kind": "quiz",
+   "title": "How do you find access that's granted but not used?",
+   "options": [
+    "Ask everyone by email",
+    "Compare permissions with sign-in and activity logs",
+    "Wait for an audit"
+   ],
+   "answer": "Compare permissions with sign-in and activity logs",
+   "body": "If something hasn't been used for months, it's usually a safe place to start cutting.",
+   "source": "Azure access and machines · Microsoft Learn",
+   "simpler": "Look at which keys have dust on them.",
+   "example": "An app holds rights to write to every mailbox. The logs show it has only ever read one calendar."
+  }
+ ]
+}

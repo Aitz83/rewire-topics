@@ -1,0 +1,440 @@
+{
+ "deck": "Purview: Data Loss Prevention",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Write the sentence before the policy",
+   "body": "Say in one line what you're protecting, where, from whom, and what should happen. If you can't write it, you're not ready to build it.",
+   "source": "Designing a policy · Microsoft Learn",
+   "simpler": "Know what you want to say before you pick up the pen.",
+   "example": "\"Stop bank account numbers in SharePoint being shared outside the company, but let finance override with a reason.\" Every setting now follows from that line."
+  },
+  {
+   "kind": "recall",
+   "title": "Name the five choices every DLP policy needs.",
+   "body": "What to monitor, who it covers, where it applies, the conditions to match, and the action to take.",
+   "source": "Designing a policy · Microsoft Learn",
+   "simpler": "What, who, where, when, and then what.",
+   "example": "A team has the first four but never agreed on the action. The policy sits in audit for a year, because nobody will say \"block\"."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which conditions are usually the strongest starting point?",
+   "options": [
+    "Sensitivity labels combined with who it's shared with",
+    "File names",
+    "File size"
+   ],
+   "answer": "Sensitivity labels combined with who it's shared with",
+   "body": "A label says a person or rule judged it sensitive. Sharing outside is where the harm happens.",
+   "source": "Designing a policy · Microsoft Learn",
+   "simpler": "Look at what it is and where it's going, together.",
+   "example": "Confidential files move around inside the company all day. The rule fires only when one is about to leave."
+  },
+  {
+   "kind": "read",
+   "title": "One policy per purpose",
+   "body": "Group rules that serve one goal, such as customer payment data. A single giant policy is hard to test, explain or switch off.",
+   "source": "Designing a policy · Microsoft Learn",
+   "simpler": "Keep separate drawers, not one big box.",
+   "example": "A noisy rule about invoices has to be paused. It sits in the same policy as health records, so pausing it would leave both open."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"instance count\" do in a rule?",
+   "body": "Sets how many matches are needed. One card number might bring a tip, and fifty might bring a block.",
+   "source": "Designing a policy · Microsoft Learn",
+   "simpler": "One coin on the floor is nothing. A trail of fifty is a robbery.",
+   "example": "A receipt with one card number only shows a tip. A spreadsheet with 300 is stopped, and an alert goes to the team."
+  },
+  {
+   "kind": "quiz",
+   "title": "You raise the confidence level a rule needs. What usually happens?",
+   "options": [
+    "More matches",
+    "Nothing",
+    "Fewer false alarms, but some real data may be missed"
+   ],
+   "answer": "Fewer false alarms, but some real data may be missed",
+   "body": "High confidence wants more proof, such as a keyword near the number.",
+   "source": "Designing a policy · Microsoft Learn",
+   "simpler": "A stricter bouncer turns away more people, including a few who should get in.",
+   "example": "At low confidence, order numbers look like tax numbers. At high confidence they stop matching, but so does one badly formatted real list."
+  },
+  {
+   "kind": "scenario",
+   "setup": "The business wants DLP to \"block all sensitive data everywhere\" by Friday.",
+   "title": "What's your best first move?",
+   "options": [
+    "Agree on the top two or three risks and start those in simulation",
+    "Turn on every template in block mode",
+    "Say no"
+   ],
+   "answer": "Agree on the top two or three risks and start those in simulation",
+   "body": "A narrow start gets real protection sooner, and shows you what would break.",
+   "source": "Designing a policy · Microsoft Learn",
+   "simpler": "Fix the biggest leak first instead of digging up every pipe.",
+   "example": "The team chooses customer IDs and pay data. In two weeks it knows which business processes would have stopped."
+  },
+  {
+   "kind": "quiz",
+   "title": "In SharePoint, a file matches four rules. Which one is enforced?",
+   "options": [
+    "The newest",
+    "All four",
+    "The most restrictive one, and the highest priority if there's a tie"
+   ],
+   "answer": "The most restrictive one, and the highest priority if there's a tie",
+   "body": "The other matches are still recorded.",
+   "source": "Rules and priority · Microsoft Learn",
+   "simpler": "The strictest rule wins, and a tie goes to whoever is first in line.",
+   "example": "One rule warns, another blocks with override, and a third blocks outright. The user gets the outright block, and the logs show all three."
+  },
+  {
+   "kind": "recall",
+   "title": "On devices, how does Endpoint DLP combine several matching policies?",
+   "body": "It adds up the most restrictive action for each activity.",
+   "source": "Rules and priority · Microsoft Learn",
+   "simpler": "It takes the toughest answer for each thing you try to do.",
+   "example": "One policy blocks USB and another blocks printing. On a file that matches both, the user can do neither."
+  },
+  {
+   "kind": "quiz",
+   "title": "Two matching rules differ on override. One allows it and one doesn't. What happens on a device?",
+   "options": [
+    "The user can override",
+    "No override",
+    "The user chooses"
+   ],
+   "answer": "No override",
+   "body": "The stricter setting wins.",
+   "source": "Rules and priority · Microsoft Learn",
+   "simpler": "If one parent says no, it's no.",
+   "example": "A pilot policy allows override. An older one doesn't, so testers can't see the override button and think the pilot is broken."
+  },
+  {
+   "kind": "read",
+   "title": "People see only one policy tip",
+   "body": "When several rules match, the tip comes from the most restrictive rule with the highest priority. That stops a pile of messages.",
+   "source": "Rules and priority · Microsoft Learn",
+   "simpler": "One clear sign works better than five.",
+   "example": "A tester writes a friendly tip for their new rule and never sees it. A stricter rule matches the same file and shows its own."
+  },
+  {
+   "kind": "recall",
+   "title": "What does simulation do to a rule set to block?",
+   "body": "It audits instead. If you turn on policy tips in simulation, a device shows a block the user can override.",
+   "source": "Rules and priority · Microsoft Learn",
+   "simpler": "Practice mode, with an optional tap on the shoulder.",
+   "example": "A team turns on tips in simulation for 50 people. They learn how users react before anyone is really stopped."
+  },
+  {
+   "kind": "read",
+   "title": "Email leaves fast, files can be pulled back",
+   "body": "A sent email is usually gone. A shared file can have its access removed later, so email rules need to act before sending.",
+   "source": "Exchange, SharePoint and Teams · Microsoft Learn",
+   "simpler": "You can lock a cupboard again, but you can't un-post a letter.",
+   "example": "A salary file is shared by link and the link is closed in an hour. The same file sent as an attachment can't be called back."
+  },
+  {
+   "kind": "quiz",
+   "title": "In SharePoint, can one DLP rule make an exception for a single person?",
+   "options": [
+    "Yes, always",
+    "Not directly, because the policy follows the site, not the user",
+    "Only for owners"
+   ],
+   "answer": "Not directly, because the policy follows the site, not the user",
+   "body": "OneDrive policies can be scoped to users. SharePoint policies are scoped to sites.",
+   "source": "Exchange, SharePoint and Teams · Microsoft Learn",
+   "simpler": "The rule belongs to the room, not to the people in it.",
+   "example": "The finance director wants a pass. The team moves the approved work to a separate site with its own rule."
+  },
+  {
+   "kind": "recall",
+   "title": "What does DLP do with a sensitive Teams message?",
+   "body": "It can block the message, so the recipient sees a notice instead, and tell the sender why.",
+   "source": "Exchange, SharePoint and Teams · Microsoft Learn",
+   "simpler": "The note is covered up before anyone else can read it.",
+   "example": "Someone pastes a passport number into a chat with a supplier. The supplier sees only that a message was blocked."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why might a policy tip not appear, even though the policy works?",
+   "options": [
+    "Tips are random",
+    "The app or file type may not support it, for example an encrypted file",
+    "The user is on holiday"
+   ],
+   "answer": "The app or file type may not support it, for example an encrypted file",
+   "body": "Support varies by app, so test the ones your people actually use.",
+   "source": "Exchange, SharePoint and Teams · Microsoft Learn",
+   "simpler": "The alarm works, but not every room has a screen to show it.",
+   "example": "A tip shows in Outlook on the web but not in an older app. Mail is still blocked, and the help desk now knows why."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"block only people outside your organisation\" do?",
+   "body": "It keeps internal access working, while removing or stopping external access.",
+   "source": "Exchange, SharePoint and Teams · Microsoft Learn",
+   "simpler": "Family can still come in. Visitors wait outside.",
+   "example": "A file with customer IDs has been shared with a partner. Staff can carry on working in it, but the partner's link stops."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Outlook won't let someone send a message to five colleagues and one supplier, because of a DLP rule about outsiders.",
+   "title": "What should they do?",
+   "options": [
+    "Send it from a personal account",
+    "Remove the supplier, then send it",
+    "Rename the attachment"
+   ],
+   "answer": "Remove the supplier, then send it",
+   "body": "With policy tips on, an external recipient holds the whole message until they're removed.",
+   "source": "Exchange, SharePoint and Teams · Microsoft Learn",
+   "simpler": "One guest without a ticket holds up the whole group.",
+   "example": "They take the supplier off and it sends at once. The supplier later gets a version without the customer data."
+  },
+  {
+   "kind": "read",
+   "title": "User and device must both be in scope",
+   "body": "If either is left out of a policy, it doesn't apply on that machine.",
+   "source": "Endpoint DLP in depth · Microsoft Learn",
+   "simpler": "You need the right person in the right car.",
+   "example": "A pilot includes the testers but not their laptops. Nothing happens, and they spend a day looking for a fault."
+  },
+  {
+   "kind": "recall",
+   "title": "What's a restricted app group for?",
+   "body": "Giving a set of apps their own rules for copying, printing and saving protected files.",
+   "source": "Endpoint DLP in depth · Microsoft Learn",
+   "simpler": "Some tools get a shorter lead.",
+   "example": "Personal cloud sync tools are blocked from opening protected files. The PDF reader can open them but not print."
+  },
+  {
+   "kind": "quiz",
+   "title": "An app is on the restricted apps list and in a restricted app group in the same rule. Which setting applies?",
+   "options": [
+    "The list",
+    "Neither",
+    "The group"
+   ],
+   "answer": "The group",
+   "body": "The group's settings override the list's.",
+   "source": "Endpoint DLP in depth · Microsoft Learn",
+   "simpler": "The specific instruction beats the general one.",
+   "example": "Notepad is set to audit on the list and block in a group. Users are blocked, and the admin finally finds the second setting."
+  },
+  {
+   "kind": "recall",
+   "title": "What's a sensitive service domain group?",
+   "body": "A named set of websites you can give different rules, such as your partner sites or AI tools.",
+   "source": "Endpoint DLP in depth · Microsoft Learn",
+   "simpler": "It's a list of places with its own house rules.",
+   "example": "Uploads to the approved partner portal are allowed. Uploads to a group called \"AI tools\" are blocked with a message about the approved one."
+  },
+  {
+   "kind": "quiz",
+   "title": "A user overrides a block on their laptop. How long does the pass last?",
+   "options": [
+    "All day",
+    "About one minute",
+    "Until restart"
+   ],
+   "answer": "About one minute",
+   "body": "They retry the action within that time, and the override is logged.",
+   "source": "Endpoint DLP in depth · Microsoft Learn",
+   "simpler": "The gate opens, but only long enough to walk through.",
+   "example": "Someone gives a reason, answers a phone call, then tries again. It's blocked again, because the minute has gone."
+  },
+  {
+   "kind": "read",
+   "title": "File path exclusions are blind spots",
+   "body": "Files in an excluded folder aren't audited and aren't protected. Keep exclusions few, narrow and reviewed.",
+   "source": "Endpoint DLP in depth · Microsoft Learn",
+   "simpler": "It's a cupboard where the cameras never look.",
+   "example": "A noisy build folder gets excluded with its whole parent folder. Someone notices that anything put there is never checked."
+  },
+  {
+   "kind": "recall",
+   "title": "Device groups for USB, printers and network shares: why use them?",
+   "body": "They let you allow the safe ones and block the rest, such as only company encrypted drives.",
+   "source": "Endpoint DLP in depth · Microsoft Learn",
+   "simpler": "\"No USB sticks, except ours.\"",
+   "example": "The audit team needs to use drives. Their encrypted model is allowed, and any other stick is refused."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why control unallowed browsers as well as websites?",
+   "options": [
+    "They use more memory",
+    "A browser without DLP support could bypass the upload rule",
+    "They're out of date"
+   ],
+   "answer": "A browser without DLP support could bypass the upload rule",
+   "body": "Sensitive files are blocked there, and the user is pointed to a supported browser.",
+   "source": "Endpoint DLP in depth · Microsoft Learn",
+   "simpler": "Locking one door only helps if the other isn't open.",
+   "example": "Uploads are blocked in Edge. A user tries a portable browser, and it can't open the protected file."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"copy to clipboard\" control protect against?",
+   "body": "Text being copied out of a protected file and pasted somewhere the policy can't see.",
+   "source": "Endpoint DLP in depth · Microsoft Learn",
+   "simpler": "You can lock the file and still lose the words.",
+   "example": "Someone can't upload a contract, so they try to copy the text into a personal email. That's blocked too."
+  },
+  {
+   "kind": "read",
+   "title": "People leak data into AI by pasting",
+   "body": "Most shadow AI leaks aren't file uploads. Someone pastes a paragraph to get help. Control paste and typed text, not only files.",
+   "source": "AI and the browser · Microsoft Learn",
+   "simpler": "It isn't stealing. It's asking a stranger for help with a private letter.",
+   "example": "An analyst pastes customer complaints into a free chatbot to summarise them. The names and account numbers go too."
+  },
+  {
+   "kind": "recall",
+   "title": "What can Edge for Business do about unmanaged AI apps?",
+   "body": "Check text and uploads inside the browser, and block sensitive content before it's sent.",
+   "source": "AI and the browser · Microsoft Learn",
+   "simpler": "The check happens before you press send, not after.",
+   "example": "Someone types a card number into a public chatbot on a work laptop. The browser stops the prompt and shows a message."
+  },
+  {
+   "kind": "quiz",
+   "title": "What should come along with a block on public AI tools?",
+   "options": [
+    "A warning letter",
+    "An approved AI tool people can use instead",
+    "A slower network"
+   ],
+   "answer": "An approved AI tool people can use instead",
+   "body": "Without a good alternative, people find a way round.",
+   "source": "AI and the browser · Microsoft Learn",
+   "simpler": "If you close the shortcut, open a proper road.",
+   "example": "The block message links to the company's Copilot. Use of the public tool falls, and nobody has to be told off."
+  },
+  {
+   "kind": "read",
+   "title": "DLP for Copilot follows the person asking",
+   "body": "A Copilot policy is scoped by who sends the prompt, not by who owns the file.",
+   "source": "AI and the browser · Microsoft Learn",
+   "simpler": "The rule sticks to the reader, not to the book.",
+   "example": "A policy covers the finance team. A person in finance asks about an HR file and the finance rule applies, whoever owns the file."
+  },
+  {
+   "kind": "recall",
+   "title": "What is network data security in Purview?",
+   "body": "DLP checks on traffic as it crosses the network, through partners such as a secure web gateway.",
+   "source": "AI and the browser · Microsoft Learn",
+   "simpler": "It's a checkpoint on the road, for cars that never pass your gate.",
+   "example": "An app that isn't a browser sends data to a cloud service. Device rules don't see it, but the network check does."
+  },
+  {
+   "kind": "read",
+   "title": "An alert nobody reads is a cost, not a control",
+   "body": "Set alerts for things someone will act on. Let everything else go to reports.",
+   "source": "Alerts and investigation · Microsoft Learn",
+   "simpler": "If every car sets off the alarm, people stop looking out of the window.",
+   "example": "A rule raises 900 alerts a week. After a threshold is set, there are 12, and each one gets read."
+  },
+  {
+   "kind": "recall",
+   "title": "Single-event or aggregate alerts: when does each fit?",
+   "body": "Single for rare, serious events. Aggregate for a pattern, such as ten matches in an hour.",
+   "source": "Alerts and investigation · Microsoft Learn",
+   "simpler": "Shout about one fire. Count the dripping taps.",
+   "example": "One file of health records leaving raises an alert at once. Small card number matches raise one only when they pile up."
+  },
+  {
+   "kind": "quiz",
+   "title": "Where does Microsoft recommend you investigate DLP alerts?",
+   "options": [
+    "The Defender portal",
+    "Outlook",
+    "The Intune portal"
+   ],
+   "answer": "The Defender portal",
+   "body": "It joins DLP alerts with other signals. When this card was written, it kept them for six months, against 30 days in Purview.",
+   "source": "Alerts and investigation · Microsoft Learn",
+   "simpler": "See the leak next to everything else that happened that day.",
+   "example": "A DLP alert looks like a mistake. In Defender it sits beside a risky sign-in, and the case changes completely."
+  },
+  {
+   "kind": "recall",
+   "title": "DLP alerts vanished from the Defender queue in late 2026. What should you check?",
+   "body": "The built-in alert tuning rule that turns DLP signals into behaviours. You can disable it in the Defender XDR settings.",
+   "source": "Alerts and investigation · Microsoft Learn",
+   "simpler": "The bell still rings, but someone moved it to another room.",
+   "example": "A team enjoys a quiet week, then gets suspicious. A new default rule was hiding the alerts, and they turn it off."
+  },
+  {
+   "kind": "read",
+   "title": "Collect evidence, but think about where it goes",
+   "body": "DLP can copy the matched file to your own storage for investigators. That store now holds your most sensitive data, so lock it down.",
+   "source": "Alerts and investigation · Microsoft Learn",
+   "simpler": "A box of evidence is also a box of secrets.",
+   "example": "The storage account is open to all of IT. The team limits it to three investigators and sets a deletion date."
+  },
+  {
+   "kind": "scenario",
+   "setup": "A user has overridden the same rule 30 times this month, with the reason \"work\".",
+   "title": "What's the best next step?",
+   "options": [
+    "Ask what they're trying to do, then fix the process or the rule",
+    "Remove their laptop",
+    "Turn off overrides for everyone"
+   ],
+   "answer": "Ask what they're trying to do, then fix the process or the rule",
+   "body": "Repeated overrides usually mean a real job has no approved way to get done.",
+   "source": "Alerts and investigation · Microsoft Learn",
+   "simpler": "If people keep climbing the fence, maybe it needs a gate.",
+   "example": "They send tax forms to an outside accountant each week. The team sets up a secure shared site, and the overrides stop."
+  },
+  {
+   "kind": "quiz",
+   "title": "What's a good sign that a DLP programme is working?",
+   "options": [
+    "Fewer risky events and fewer false alarms over time",
+    "Zero alerts",
+    "More policies each month"
+   ],
+   "answer": "Fewer risky events and fewer false alarms over time",
+   "body": "Zero alerts may just mean that nothing is being watched.",
+   "source": "Alerts and investigation · Microsoft Learn",
+   "simpler": "A quiet smoke alarm is good only if it has a battery.",
+   "example": "Overrides fall by half after one process is fixed. That's a better story for management than \"we have 40 policies\"."
+  },
+  {
+   "kind": "recall",
+   "title": "What are administrative units good for in DLP?",
+   "body": "Letting regional admins manage policies and see alerts for their own people only.",
+   "source": "Running it day to day · Microsoft Learn",
+   "simpler": "Each branch looks after its own shop.",
+   "example": "The Australian team handles Australian alerts. They can't see the details of cases in other countries."
+  },
+  {
+   "kind": "read",
+   "title": "Rehearse with fake data",
+   "body": "Use made-up card and ID numbers that pass the format checks. Never test with real customer records.",
+   "source": "Running it day to day · Microsoft Learn",
+   "simpler": "Practise with toy money.",
+   "example": "A tester uses published test card numbers and sees the block. Nothing real was at risk, even if the rule had failed."
+  },
+  {
+   "kind": "quiz",
+   "title": "A policy change isn't working on a laptop yet. What's the likely reason?",
+   "options": [
+    "The policy hasn't reached the device yet",
+    "DLP is broken",
+    "The user is an admin"
+   ],
+   "answer": "The policy hasn't reached the device yet",
+   "body": "Changes take time to sync, so check the device's policy sync status before you edit again.",
+   "source": "Running it day to day · Microsoft Learn",
+   "simpler": "The letter is in the post.",
+   "example": "Someone changes the rule four times in an hour, making things worse. The first version was fine, and just hadn't arrived."
+  }
+ ]
+}

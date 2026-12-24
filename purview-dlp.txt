@@ -1,0 +1,99 @@
+D Purview: Data Loss Prevention
+
+S Designing a policy · Microsoft Learn
+R Write the sentence before the policy | Say in one line what you're protecting, where, from whom, and what should happen. If you can't write it, you're not ready to build it.
+E Know what you want to say before you pick up the pen. | "Stop bank account numbers in SharePoint being shared outside the company, but let finance override with a reason." Every setting now follows from that line.
+C Name the five choices every DLP policy needs. | What to monitor, who it covers, where it applies, the conditions to match, and the action to take.
+E What, who, where, when, and then what. | A team has the first four but never agreed on the action. The policy sits in audit for a year, because nobody will say "block".
+Q Which conditions are usually the strongest starting point? | File names | *Sensitivity labels combined with who it's shared with | File size | A label says a person or rule judged it sensitive. Sharing outside is where the harm happens.
+E Look at what it is and where it's going, together. | Confidential files move around inside the company all day. The rule fires only when one is about to leave.
+R One policy per purpose | Group rules that serve one goal, such as customer payment data. A single giant policy is hard to test, explain or switch off.
+E Keep separate drawers, not one big box. | A noisy rule about invoices has to be paused. It sits in the same policy as health records, so pausing it would leave both open.
+C What does "instance count" do in a rule? | Sets how many matches are needed. One card number might bring a tip, and fifty might bring a block.
+E One coin on the floor is nothing. A trail of fifty is a robbery. | A receipt with one card number only shows a tip. A spreadsheet with 300 is stopped, and an alert goes to the team.
+Q You raise the confidence level a rule needs. What usually happens? | More matches | *Fewer false alarms, but some real data may be missed | Nothing | High confidence wants more proof, such as a keyword near the number.
+E A stricter bouncer turns away more people, including a few who should get in. | At low confidence, order numbers look like tax numbers. At high confidence they stop matching, but so does one badly formatted real list.
+P The business wants DLP to "block all sensitive data everywhere" by Friday. | What's your best first move? | Turn on every template in block mode | *Agree on the top two or three risks and start those in simulation | Say no | A narrow start gets real protection sooner, and shows you what would break.
+E Fix the biggest leak first instead of digging up every pipe. | The team chooses customer IDs and pay data. In two weeks it knows which business processes would have stopped.
+
+S Rules and priority · Microsoft Learn
+Q In SharePoint, a file matches four rules. Which one is enforced? | The newest | All four | *The most restrictive one, and the highest priority if there's a tie | The other matches are still recorded.
+E The strictest rule wins, and a tie goes to whoever is first in line. | One rule warns, another blocks with override, and a third blocks outright. The user gets the outright block, and the logs show all three.
+C On devices, how does Endpoint DLP combine several matching policies? | It adds up the most restrictive action for each activity.
+E It takes the toughest answer for each thing you try to do. | One policy blocks USB and another blocks printing. On a file that matches both, the user can do neither.
+Q Two matching rules differ on override. One allows it and one doesn't. What happens on a device? | The user can override | *No override | The user chooses | The stricter setting wins.
+E If one parent says no, it's no. | A pilot policy allows override. An older one doesn't, so testers can't see the override button and think the pilot is broken.
+R People see only one policy tip | When several rules match, the tip comes from the most restrictive rule with the highest priority. That stops a pile of messages.
+E One clear sign works better than five. | A tester writes a friendly tip for their new rule and never sees it. A stricter rule matches the same file and shows its own.
+C What does simulation do to a rule set to block? | It audits instead. If you turn on policy tips in simulation, a device shows a block the user can override.
+E Practice mode, with an optional tap on the shoulder. | A team turns on tips in simulation for 50 people. They learn how users react before anyone is really stopped.
+
+S Exchange, SharePoint and Teams · Microsoft Learn
+R Email leaves fast, files can be pulled back | A sent email is usually gone. A shared file can have its access removed later, so email rules need to act before sending.
+E You can lock a cupboard again, but you can't un-post a letter. | A salary file is shared by link and the link is closed in an hour. The same file sent as an attachment can't be called back.
+Q In SharePoint, can one DLP rule make an exception for a single person? | Yes, always | *Not directly, because the policy follows the site, not the user | Only for owners | OneDrive policies can be scoped to users. SharePoint policies are scoped to sites.
+E The rule belongs to the room, not to the people in it. | The finance director wants a pass. The team moves the approved work to a separate site with its own rule.
+C What does DLP do with a sensitive Teams message? | It can block the message, so the recipient sees a notice instead, and tell the sender why.
+E The note is covered up before anyone else can read it. | Someone pastes a passport number into a chat with a supplier. The supplier sees only that a message was blocked.
+Q Why might a policy tip not appear, even though the policy works? | Tips are random | *The app or file type may not support it, for example an encrypted file | The user is on holiday | Support varies by app, so test the ones your people actually use.
+E The alarm works, but not every room has a screen to show it. | A tip shows in Outlook on the web but not in an older app. Mail is still blocked, and the help desk now knows why.
+C What does "block only people outside your organisation" do? | It keeps internal access working, while removing or stopping external access.
+E Family can still come in. Visitors wait outside. | A file with customer IDs has been shared with a partner. Staff can carry on working in it, but the partner's link stops.
+P Outlook won't let someone send a message to five colleagues and one supplier, because of a DLP rule about outsiders. | What should they do? | Send it from a personal account | *Remove the supplier, then send it | Rename the attachment | With policy tips on, an external recipient holds the whole message until they're removed.
+E One guest without a ticket holds up the whole group. | They take the supplier off and it sends at once. The supplier later gets a version without the customer data.
+
+S Endpoint DLP in depth · Microsoft Learn
+R User and device must both be in scope | If either is left out of a policy, it doesn't apply on that machine.
+E You need the right person in the right car. | A pilot includes the testers but not their laptops. Nothing happens, and they spend a day looking for a fault.
+C What's a restricted app group for? | Giving a set of apps their own rules for copying, printing and saving protected files.
+E Some tools get a shorter lead. | Personal cloud sync tools are blocked from opening protected files. The PDF reader can open them but not print.
+Q An app is on the restricted apps list and in a restricted app group in the same rule. Which setting applies? | The list | *The group | Neither | The group's settings override the list's.
+E The specific instruction beats the general one. | Notepad is set to audit on the list and block in a group. Users are blocked, and the admin finally finds the second setting.
+C What's a sensitive service domain group? | A named set of websites you can give different rules, such as your partner sites or AI tools.
+E It's a list of places with its own house rules. | Uploads to the approved partner portal are allowed. Uploads to a group called "AI tools" are blocked with a message about the approved one.
+Q A user overrides a block on their laptop. How long does the pass last? | All day | *About one minute | Until restart | They retry the action within that time, and the override is logged.
+E The gate opens, but only long enough to walk through. | Someone gives a reason, answers a phone call, then tries again. It's blocked again, because the minute has gone.
+R File path exclusions are blind spots | Files in an excluded folder aren't audited and aren't protected. Keep exclusions few, narrow and reviewed.
+E It's a cupboard where the cameras never look. | A noisy build folder gets excluded with its whole parent folder. Someone notices that anything put there is never checked.
+C Device groups for USB, printers and network shares: why use them? | They let you allow the safe ones and block the rest, such as only company encrypted drives.
+E "No USB sticks, except ours." | The audit team needs to use drives. Their encrypted model is allowed, and any other stick is refused.
+Q Why control unallowed browsers as well as websites? | They use more memory | *A browser without DLP support could bypass the upload rule | They're out of date | Sensitive files are blocked there, and the user is pointed to a supported browser.
+E Locking one door only helps if the other isn't open. | Uploads are blocked in Edge. A user tries a portable browser, and it can't open the protected file.
+C What does "copy to clipboard" control protect against? | Text being copied out of a protected file and pasted somewhere the policy can't see.
+E You can lock the file and still lose the words. | Someone can't upload a contract, so they try to copy the text into a personal email. That's blocked too.
+
+S AI and the browser · Microsoft Learn
+R People leak data into AI by pasting | Most shadow AI leaks aren't file uploads. Someone pastes a paragraph to get help. Control paste and typed text, not only files.
+E It isn't stealing. It's asking a stranger for help with a private letter. | An analyst pastes customer complaints into a free chatbot to summarise them. The names and account numbers go too.
+C What can Edge for Business do about unmanaged AI apps? | Check text and uploads inside the browser, and block sensitive content before it's sent.
+E The check happens before you press send, not after. | Someone types a card number into a public chatbot on a work laptop. The browser stops the prompt and shows a message.
+Q What should come along with a block on public AI tools? | A warning letter | *An approved AI tool people can use instead | A slower network | Without a good alternative, people find a way round.
+E If you close the shortcut, open a proper road. | The block message links to the company's Copilot. Use of the public tool falls, and nobody has to be told off.
+R DLP for Copilot follows the person asking | A Copilot policy is scoped by who sends the prompt, not by who owns the file.
+E The rule sticks to the reader, not to the book. | A policy covers the finance team. A person in finance asks about an HR file and the finance rule applies, whoever owns the file.
+C What is network data security in Purview? | DLP checks on traffic as it crosses the network, through partners such as a secure web gateway.
+E It's a checkpoint on the road, for cars that never pass your gate. | An app that isn't a browser sends data to a cloud service. Device rules don't see it, but the network check does.
+
+S Alerts and investigation · Microsoft Learn
+R An alert nobody reads is a cost, not a control | Set alerts for things someone will act on. Let everything else go to reports.
+E If every car sets off the alarm, people stop looking out of the window. | A rule raises 900 alerts a week. After a threshold is set, there are 12, and each one gets read.
+C Single-event or aggregate alerts: when does each fit? | Single for rare, serious events. Aggregate for a pattern, such as ten matches in an hour.
+E Shout about one fire. Count the dripping taps. | One file of health records leaving raises an alert at once. Small card number matches raise one only when they pile up.
+Q Where does Microsoft recommend you investigate DLP alerts? | Outlook | *The Defender portal | The Intune portal | It joins DLP alerts with other signals. When this card was written, it kept them for six months, against 30 days in Purview.
+E See the leak next to everything else that happened that day. | A DLP alert looks like a mistake. In Defender it sits beside a risky sign-in, and the case changes completely.
+C DLP alerts vanished from the Defender queue in late 2026. What should you check? | The built-in alert tuning rule that turns DLP signals into behaviours. You can disable it in the Defender XDR settings.
+E The bell still rings, but someone moved it to another room. | A team enjoys a quiet week, then gets suspicious. A new default rule was hiding the alerts, and they turn it off.
+R Collect evidence, but think about where it goes | DLP can copy the matched file to your own storage for investigators. That store now holds your most sensitive data, so lock it down.
+E A box of evidence is also a box of secrets. | The storage account is open to all of IT. The team limits it to three investigators and sets a deletion date.
+P A user has overridden the same rule 30 times this month, with the reason "work". | What's the best next step? | Remove their laptop | *Ask what they're trying to do, then fix the process or the rule | Turn off overrides for everyone | Repeated overrides usually mean a real job has no approved way to get done.
+E If people keep climbing the fence, maybe it needs a gate. | They send tax forms to an outside accountant each week. The team sets up a secure shared site, and the overrides stop.
+Q What's a good sign that a DLP programme is working? | Zero alerts | *Fewer risky events and fewer false alarms over time | More policies each month | Zero alerts may just mean that nothing is being watched.
+E A quiet smoke alarm is good only if it has a battery. | Overrides fall by half after one process is fixed. That's a better story for management than "we have 40 policies".
+
+S Running it day to day · Microsoft Learn
+C What are administrative units good for in DLP? | Letting regional admins manage policies and see alerts for their own people only.
+E Each branch looks after its own shop. | The Australian team handles Australian alerts. They can't see the details of cases in other countries.
+R Rehearse with fake data | Use made-up card and ID numbers that pass the format checks. Never test with real customer records.
+E Practise with toy money. | A tester uses published test card numbers and sees the block. Nothing real was at risk, even if the rule had failed.
+Q A policy change isn't working on a laptop yet. What's the likely reason? | DLP is broken | *The policy hasn't reached the device yet | The user is an admin | Changes take time to sync, so check the device's policy sync status before you edit again.
+E The letter is in the post. | Someone changes the rule four times in an hour, making things worse. The first version was fine, and just hadn't arrived.
