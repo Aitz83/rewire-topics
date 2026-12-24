@@ -1,0 +1,25 @@
+D Staying safe online
+G Everyday
+S Passwords · Own Your Online (NCSC NZ)
+R Long beats complicated | Four or more random words make a strong password that you can still remember. Leave out family names, birthdays and addresses.
+Q Which is the strongest password? | Aroha1987! | *Four random words joined together | P@ssw0rd | Length and randomness matter most. Names, dates and swapped letters are the first things attackers try.
+C Why use a different password for every account? | If one site leaks your password, attackers try it everywhere else. A different one keeps the damage to one account.
+C What does a password manager do? | It creates and stores a strong password for each account, so you only have to remember one.
+S Two-step sign-in · Own Your Online (NCSC NZ)
+C What is two-factor authentication? | A second check when you sign in, such as a code on your phone. A stolen password isn't enough on its own.
+Q Which second step is best if you have the choice? | A text message | *An authenticator app or security key | A security question | Texts are less secure, but any second step is much better than none.
+R Protect your email first | Whoever controls your email can reset your other passwords. Turn on the second step there, then for banking and social media.
+S Spotting scams · Own Your Online (NCSC NZ)
+C A text from your bank has a link to log in. What do you do? | Don't tap it. Open the bank's app yourself, or call the number on its official website.
+Q A friend messages asking for money urgently. What's the best first move? | Send a small amount | Reply to the same message to check | *Call them on a number you already have | Their account may be taken over, so a reply could go to the scammer.
+R Hang up, then call back | If a caller makes you unsure, end the call. Look up the organisation's official number and ring that instead.
+C Someone calls and wants to control your computer to fix it. What do you do? | Refuse and hang up. If you already let them in, take it offline, restart it and call your bank.
+S Looking after devices · Own Your Online (NCSC NZ)
+R Updates are security fixes | They close holes that attackers already know about. Turn on automatic updates for your phone, computer and apps.
+C Why delete apps you no longer use? | Each one is another way in, and old apps may have stopped getting fixes.
+S When it goes wrong · Own Your Online (NCSC NZ)
+Q You just sent money to a scammer. Who do you contact first? | *Your bank | The scammer | The social media site | The bank may be able to stop or reverse it, and speed matters.
+C Someone has your card details. What do you do? | Block the card straight away, often in your bank's app, then tell the bank.
+C Someone got into one of your accounts. What do you do? | Change the password, turn on two-factor authentication and sign out any device you don't know.
+C Your password was in a data leak. What do you change? | That password, and every other account where you used the same one.
+C Where do you report a scam or cyber incident in New Zealand? | To the National Cyber Security Centre at ncsc.govt.nz. If someone is in danger, call 111.

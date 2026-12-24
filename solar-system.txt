@@ -1,0 +1,26 @@
+D The solar system
+G Everyday
+S Sun and Earth · NASA
+R Sunlight is about eight minutes old | Light takes 8.35 minutes to cover the 150 million km from the Sun to Earth. You see the Sun as it was, not as it is.
+Q How much wider is the Sun than Earth? | 10 times | *About 100 times | 1,000 times | The Sun is about 1.4 million km across. Earth is about 12,756 km.
+C Why do we have leap years? | Earth takes about 365.25 days to go around the Sun. The extra quarter adds up to a day every four years.
+C Why do we have seasons? | Earth is tilted by 23.4 degrees, so each half leans towards the Sun for part of the year.
+S The Moon · NASA
+C Why do we always see the same side of the Moon? | It turns once in the same time it takes to go around Earth, about 27 days.
+Q How strong is gravity on the Moon? | Half of Earth's | *One-sixth of Earth's | There is none | Someone who weighs 60 kg on scales here would read about 10 kg there.
+R The Moon swings between extremes | It reaches about 127°C in full sun and drops to about -173°C in the dark, because it has almost no air to hold heat.
+S Rocky planets · NASA
+Q Which planet is the hottest? | Mercury | *Venus | Mars | Venus is about 467°C. Its thick air traps heat, so it beats Mercury, which is closer to the Sun.
+R A day on Venus is longer than its year | It takes 243 Earth days to spin once, but only 225 to go around the Sun. It also spins backwards compared with Earth.
+C How long is a year on Mercury? | 88 Earth days. It's the smallest planet and the closest to the Sun.
+C How long is a day on Mars? | 24.6 hours, only a little longer than ours. A Martian year is 687 Earth days.
+R Mars has a volcano as wide as a US state | The base of Olympus Mons covers about the same area as Arizona. It's the largest volcano in the solar system.
+S Giant planets · NASA
+Q Which planet has the shortest day? | Earth | *Jupiter | Neptune | Jupiter spins once in 9.9 hours, even though it's about 11 times wider than Earth.
+R Jupiter's red spot is a giant storm | The Great Red Spot is bigger than Earth and has been raging for well over a century.
+C What's unusual about Saturn's density? | On average it's less dense than water, because it's mostly hydrogen and helium.
+Q What is odd about Uranus? | It has no moons | *It spins on its side | It's the hottest planet | It's tilted by almost 98 degrees, so each pole gets about 21 years of winter.
+R Neptune has the wildest winds | They blow at more than 1,900 km an hour. Neptune takes about 165 Earth years to go around the Sun.
+S Pluto · NASA
+C When did Pluto stop being called a planet? | In 2006, when astronomers put it in a new group called dwarf planets.
+R Pluto has a moon half its own size | Charon is the largest of Pluto's five known moons. Sunlight takes about 5.5 hours to reach them.

@@ -1,0 +1,29 @@
+D Money basics
+G Everyday
+S Saving · Sorted, 2026
+R Start with a small emergency fund | Sorted suggests a $1,000 starter fund, then building up to three to six months of expenses. It keeps a surprise bill from turning into debt.
+Q Where should an emergency fund live? | *A savings account you can reach quickly | Shares | The account you spend from | It needs to be easy to get to and steady in value, but separate from everyday spending.
+C What is compound interest? | Earning interest on your savings and on the interest they've already earned. The longer you leave it, the faster it grows.
+R $100 at 10% becomes $259 in ten years | Without compounding it would be $200. The extra $59 is interest earned on interest.
+C What is the rule of 72? | Divide 72 by the interest rate to estimate how many years your money takes to double. At 6%, that's about 12 years.
+Q Roughly how long does money take to double at 8%? | 5 years | *9 years | 20 years | 72 divided by 8 is 9.
+S Budgeting · Sorted, 2026
+R A budget is three sums | Add up your income after tax. Add up what you spend and save. Take one from the other to see if you have money left or a gap.
+C How much history should you look at before writing a budget? | About three months of transactions. One month can hide bills that don't come up every time.
+C What is the 50-30-20 rule? | About half of your income for needs, 30% for wants and 20% for savings or debt. It's a starting point and won't suit everyone.
+S Debt · Sorted, 2026
+C What is the avalanche method? | Pay the minimum on every debt, then put anything extra on the one with the highest interest rate.
+C What is the snowball method? | Pay the minimum on every debt, then put anything extra on the smallest one. Quick wins help you keep going.
+Q Which method usually costs less in interest? | *Avalanche | Snowball | They cost the same | It clears the most expensive debt first. The snowball can still be better if it keeps you motivated.
+R Debt compounds too | The same maths that grows savings also grows what you owe. That's why high-interest cards get expensive so quickly.
+R Combining debts only helps if you stop borrowing | One loan at a lower rate can save money. If you then fill the empty credit card again, you end up owing more.
+S Investing · Sorted, 2026
+C What does diversifying mean? | Spreading money across many investments, so one going badly doesn't sink the lot.
+C What is a managed or index fund? | A pool of money from many investors, spread over many investments. You own a small slice of all of it.
+Q What does taking more investment risk get you? | A guaranteed higher return | *A chance of a higher return | Lower fees | Higher risk can mean higher returns, but nothing is guaranteed and you can lose money.
+R Small fees add up | Funds charge a yearly fee. Sorted says the difference between funds can reach tens of thousands of dollars over many years.
+S KiwiSaver · Inland Revenue and Sorted, 2026
+C How much of your pay goes into KiwiSaver if you don't choose a rate? | 3.5% before tax, since April 2026. You can choose 4%, 6%, 8% or 10% instead.
+R The government adds up to $260.72 a year | It pays 25 cents for each dollar you put in. You need to be 16 to 65 and earn $180,000 or less.
+Q How much must you put in between July and June to get the full government amount? | $260.72 | $521.43 | *$1,042.86 | At 25 cents per dollar, $1,042.86 earns the full $260.72.
+C When can you usually take your KiwiSaver out? | At 65. You may get it earlier for a first home after three years, or for serious hardship, serious illness or moving overseas for good.

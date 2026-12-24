@@ -6,7 +6,8 @@
    "version": "1f8b03f2",
    "files": [
     "artex.json"
-   ]
+   ],
+   "group": "Security"
   },
   {
    "name": "Defender for Cloud",
@@ -14,7 +15,8 @@
    "version": "3089a3f7",
    "files": [
     "defender-for-cloud.json"
-   ]
+   ],
+   "group": "Security"
   },
   {
    "name": "Large language models",
@@ -22,7 +24,8 @@
    "version": "338c63e8",
    "files": [
     "llms.json"
-   ]
+   ],
+   "group": "Security"
   },
   {
    "name": "Microsoft Defender",
@@ -30,7 +33,8 @@
    "version": "26fd0580",
    "files": [
     "defender.json"
-   ]
+   ],
+   "group": "Security"
   },
   {
    "name": "Microsoft Purview",
@@ -38,7 +42,8 @@
    "version": "82f4e616",
    "files": [
     "purview.json"
-   ]
+   ],
+   "group": "Security"
   },
   {
    "name": "Microsoft Sentinel",
@@ -46,7 +51,17 @@
    "version": "5f3d6742",
    "files": [
     "sentinel.json"
-   ]
+   ],
+   "group": "Security"
+  },
+  {
+   "name": "Money basics",
+   "cards": 22,
+   "version": "a4717739",
+   "files": [
+    "money-basics.json"
+   ],
+   "group": "Everyday"
   },
   {
    "name": "Post-quantum cryptography",
@@ -54,7 +69,8 @@
    "version": "eb7cff5c",
    "files": [
     "pqc.json"
-   ]
+   ],
+   "group": "Security"
   },
   {
    "name": "Securing Copilot and AI",
@@ -62,7 +78,26 @@
    "version": "576468b5",
    "files": [
     "securing-ai.json"
-   ]
+   ],
+   "group": "Security"
+  },
+  {
+   "name": "Staying safe online",
+   "cards": 18,
+   "version": "485ea52e",
+   "files": [
+    "online-safety.json"
+   ],
+   "group": "Everyday"
+  },
+  {
+   "name": "The solar system",
+   "cards": 19,
+   "version": "1d1af29e",
+   "files": [
+    "solar-system.json"
+   ],
+   "group": "Everyday"
   },
   {
    "name": "Zscaler",
@@ -71,7 +106,8 @@
    "files": [
     "zscaler-ai.json",
     "zscaler-platform.json"
-   ]
+   ],
+   "group": "Security"
   }
  ]
 }
