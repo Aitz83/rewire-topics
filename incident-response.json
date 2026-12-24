@@ -1,0 +1,297 @@
+{
+ "deck": "Incident Response",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Incident response is now part of everyday risk management",
+   "body": "NIST's 2025 update, SP 800-61 Revision 3, maps incident response to the Cybersecurity Framework 2.0 instead of treating it as a separate job.",
+   "source": "Getting ready · NIST SP 800-61r3",
+   "simpler": "Fire safety is the building design and the drills, not just the fire truck.",
+   "example": "A company links its response plan to its asset list and backups, so a real incident starts with facts instead of guesses."
+  },
+  {
+   "kind": "quiz",
+   "title": "In SP 800-61r3, which CSF functions are the response itself?",
+   "options": [
+    "Govern, Identify, Protect",
+    "Detect, Respond, Recover",
+    "Identify, Detect, Govern"
+   ],
+   "answer": "Detect, Respond, Recover",
+   "body": "Govern, Identify and Protect are the preparation that makes the response possible.",
+   "source": "Getting ready · NIST SP 800-61r3",
+   "simpler": "Three get you ready. Three get you through it.",
+   "example": "Knowing which servers matter is Identify. Spotting the break-in and shutting it down are Detect and Respond."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between an event and an incident?",
+   "body": "An event is anything that happens on a system. An incident is one that harms, or threatens to harm, your security.",
+   "source": "Getting ready · NIST SP 800-61r3",
+   "simpler": "A knock at the door is an event. Someone climbing through the window is an incident.",
+   "example": "A failed sign-in is an event. Two hundred failures and then a success from a new country is probably an incident."
+  },
+  {
+   "kind": "recall",
+   "title": "What should be agreed before an incident?",
+   "body": "Who's in charge, who can shut systems down, who to call, how to talk if email is down, and what counts as serious.",
+   "source": "Getting ready · NIST SP 800-61r3",
+   "simpler": "Decide who holds the fire hose before there's smoke.",
+   "example": "At 2 am the on-call analyst can isolate a server at once, because the plan says so."
+  },
+  {
+   "kind": "read",
+   "title": "Plan a way to talk that the attacker can't read",
+   "body": "If the attacker has your email, they can read your response plan. Set up a separate channel in advance.",
+   "source": "Getting ready · NIST SP 800-61r3",
+   "simpler": "Don't plan the surprise party in the group chat with the guest of honour.",
+   "example": "A team moves to a separate, pre-arranged messaging space. The attacker, sitting in a mailbox, sees nothing."
+  },
+  {
+   "kind": "recall",
+   "title": "What's a tabletop exercise?",
+   "body": "A talk-through of a made-up incident with the people who'd really be involved, to find gaps cheaply.",
+   "source": "Getting ready · NIST SP 800-61r3",
+   "simpler": "It's a rehearsal without costumes.",
+   "example": "Twenty minutes in, the team finds that nobody knows who may pay for outside help on a Sunday."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which gap does a tabletop exercise find best?",
+   "options": [
+    "Slow malware scanning",
+    "Weak passwords",
+    "Unclear decisions and missing contacts"
+   ],
+   "answer": "Unclear decisions and missing contacts",
+   "body": "Technical tests find technical holes. Talking it through finds the people and process ones.",
+   "source": "Getting ready · NIST SP 800-61r3",
+   "simpler": "Rehearsals show who forgot their lines.",
+   "example": "Both legal and communications thought the other would tell customers."
+  },
+  {
+   "kind": "read",
+   "title": "Write a timeline from the first minute",
+   "body": "Note what you saw, what you did, who did it and when, in one time zone. You'll need it later, and memory won't hold it.",
+   "source": "First hours · NIST SP 800-61r3",
+   "simpler": "Keep a ship's log while the storm is on.",
+   "example": "Weeks later the insurer asks when the server was isolated. The log says 02:14 UTC, by whom and why."
+  },
+  {
+   "kind": "recall",
+   "title": "What does triage decide?",
+   "body": "Is it real, how bad is it, how far has it spread, and who needs to know now.",
+   "source": "First hours · NIST SP 800-61r3",
+   "simpler": "It's the nurse at the emergency desk.",
+   "example": "Two alerts arrive together. One is a test machine, the other a finance director's mailbox. Triage puts the mailbox first."
+  },
+  {
+   "kind": "quiz",
+   "title": "You find malware on one laptop. What should you find out before wiping it?",
+   "options": [
+    "How it got there and where else it is",
+    "The laptop's age",
+    "Who bought it"
+   ],
+   "answer": "How it got there and where else it is",
+   "body": "Wipe first and you lose the evidence, and you may leave the attacker on other machines.",
+   "source": "First hours · NIST SP 800-61r3",
+   "simpler": "Don't mop the floor until you've found the leak.",
+   "example": "The laptop's logs show the attacker had already used its saved credentials to reach a file server."
+  },
+  {
+   "kind": "recall",
+   "title": "What is containment?",
+   "body": "Stopping the harm from spreading while you work out the full picture. It isn't the same as fixing it.",
+   "source": "First hours · NIST SP 800-61r3",
+   "simpler": "Close the doors to hold the fire in one room.",
+   "example": "Isolating a device in Defender for Endpoint cuts it off from the network but keeps the security tools connected."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why might you wait a little before kicking an attacker out?",
+   "options": [
+    "To save money",
+    "To find every way in first, so they can't come back through another",
+    "To let them finish"
+   ],
+   "answer": "To find every way in first, so they can't come back through another",
+   "body": "It's a real trade-off. If they're destroying data right now, act at once.",
+   "source": "First hours · NIST SP 800-61r3",
+   "simpler": "Block all the rabbit holes, not just one.",
+   "example": "A team resets one account. The attacker returns an hour later through an app registration nobody had looked for."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the order of volatility?",
+   "body": "Collect what vanishes fastest first: memory, then running processes and connections, then disk, then backups.",
+   "source": "First hours · NIST SP 800-61r3",
+   "simpler": "Photograph the footprints before the tide comes in.",
+   "example": "Turning off a server to be safe also wipes the encryption key that was sitting in its memory."
+  },
+  {
+   "kind": "recall",
+   "title": "What does chain of custody prove?",
+   "body": "Who had the evidence, when, and that it wasn't changed.",
+   "source": "First hours · NIST SP 800-61r3",
+   "simpler": "It's a signed delivery slip for every hand it passed through.",
+   "example": "A disk image gets a hash and a sign-off sheet, so a court can trust it's the same copy a year later."
+  },
+  {
+   "kind": "quiz",
+   "title": "You switch off a compromised server straight away. What's the main cost?",
+   "options": [
+    "Higher power use",
+    "You lose what was in memory",
+    "Licences expire"
+   ],
+   "answer": "You lose what was in memory",
+   "body": "Isolate it from the network instead when you can. Memory may hold keys, malware and connections.",
+   "source": "First hours · NIST SP 800-61r3",
+   "simpler": "Shutting the book loses your place.",
+   "example": "The malware only ever lived in memory. After the reboot there's nothing left to study."
+  },
+  {
+   "kind": "read",
+   "title": "For a stolen account, resetting the password isn't enough",
+   "body": "Also revoke sessions, check MFA methods, inbox rules, app consents and new devices.",
+   "source": "Common incidents · Microsoft Learn and NCSC",
+   "simpler": "Changing the lock doesn't help if they already copied a window key.",
+   "example": "The password was reset on Monday. On Tuesday mail was still leaving through a forwarding rule the attacker had made."
+  },
+  {
+   "kind": "recall",
+   "title": "What are the signs of business email compromise?",
+   "body": "Odd inbox rules, sign-ins from new places, changed bank details, and pressure to pay quickly and quietly.",
+   "source": "Common incidents · Microsoft Learn and NCSC",
+   "simpler": "It's a con artist using a real person's letterhead.",
+   "example": "A supplier's real mailbox sends a \"new bank account\" notice. A phone call to a known number stops the payment."
+  },
+  {
+   "kind": "quiz",
+   "title": "A supplier emails new bank details. What's the best check?",
+   "options": [
+    "Call a number you already had",
+    "Reply and ask them to confirm",
+    "Check the logo"
+   ],
+   "answer": "Call a number you already had",
+   "body": "If their mailbox is taken over, the attacker will happily confirm by reply.",
+   "source": "Common incidents · Microsoft Learn and NCSC",
+   "simpler": "Don't ask the possible impostor if they're an impostor.",
+   "example": "The accounts clerk rings the number on last year's contract. The supplier has no idea what they're talking about."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Ransomware is spreading through file servers right now.",
+   "title": "What do you do first?",
+   "options": [
+    "Start restoring from backup",
+    "Contact the attackers to negotiate",
+    "Isolate affected systems and protect the backups"
+   ],
+   "answer": "Isolate affected systems and protect the backups",
+   "body": "Restoring into a network the attacker still controls just gives them more to encrypt.",
+   "source": "Common incidents · Microsoft Learn and NCSC",
+   "simpler": "Turn off the tap before you mop.",
+   "example": "The team cuts links between sites and takes the backup server off the network. Two of five sites stay clean."
+  },
+  {
+   "kind": "recall",
+   "title": "Why do ransomware crews go after backups first?",
+   "body": "If you can restore, you don't need to pay. So keep a copy they can't change or delete.",
+   "source": "Common incidents · Microsoft Learn and NCSC",
+   "simpler": "They cut the phone line before the burglary.",
+   "example": "The backup admin account was an ordinary domain account. The attackers deleted 90 days of backups before encrypting anything."
+  },
+  {
+   "kind": "quiz",
+   "title": "What should you check before restoring after ransomware?",
+   "options": [
+    "That the backup is clean and the way in is closed",
+    "That the backup is the newest",
+    "That staff have changed desktops"
+   ],
+   "answer": "That the backup is clean and the way in is closed",
+   "body": "Attackers may have been inside for weeks, so the newest backup may hold their tools.",
+   "source": "Common incidents · Microsoft Learn and NCSC",
+   "simpler": "Don't refill the bath with the plug still out.",
+   "example": "The team restores to a separate network, scans it, patches the VPN they came in through, then reconnects."
+  },
+  {
+   "kind": "scenario",
+   "setup": "An employee says they approved an MFA prompt they didn't start, ten minutes ago.",
+   "title": "What's your first move?",
+   "options": [
+    "Tell them to be careful next time",
+    "Revoke their sessions, reset credentials and look at what that sign-in touched",
+    "Wait to see if an alert fires"
+   ],
+   "answer": "Revoke their sessions, reset credentials and look at what that sign-in touched",
+   "body": "They told you quickly. Thank them, because that habit is worth more than any tool.",
+   "source": "Common incidents · Microsoft Learn and NCSC",
+   "simpler": "Someone just handed a stranger the keys. Change the lock, then see what's missing.",
+   "example": "The logs show one mailbox search and no downloads. The whole thing is closed within an hour."
+  },
+  {
+   "kind": "recall",
+   "title": "When must a New Zealand organisation report a privacy breach?",
+   "body": "When it has caused, or might cause, serious harm. Tell the Privacy Commissioner and the people affected as soon as you practically can.",
+   "source": "New Zealand duties and after · Privacy Commissioner and NCSC",
+   "simpler": "If it could really hurt someone, you have to say so.",
+   "example": "A lost list of lunch orders isn't notifiable. A leaked list of patients and their addresses very likely is."
+  },
+  {
+   "kind": "quiz",
+   "title": "What timing does the Privacy Commissioner expect for a notifiable breach?",
+   "options": [
+    "Ideally within 72 hours of knowing about it",
+    "Within 30 days",
+    "Only when the investigation ends"
+   ],
+   "answer": "Ideally within 72 hours of knowing about it",
+   "body": "You can report before you know everything and add to it later.",
+   "source": "New Zealand duties and after · Privacy Commissioner and NCSC",
+   "simpler": "Call it in early and fill in the blanks as you go.",
+   "example": "A team reports on day two with \"about 400 people, still checking\", then updates the number on day five."
+  },
+  {
+   "kind": "recall",
+   "title": "Who can New Zealand organisations tell about a cyber incident?",
+   "body": "The National Cyber Security Centre (NCSC), which now includes what used to be CERT NZ. The police handle crimes.",
+   "source": "New Zealand duties and after · Privacy Commissioner and NCSC",
+   "simpler": "There's a national desk for this. You don't have to face it alone.",
+   "example": "A small firm reports a phishing campaign, gets advice, and other firms get warned about the same senders."
+  },
+  {
+   "kind": "read",
+   "title": "Run the review without blame",
+   "body": "Ask how the system let it happen, not who slipped up. People who fear punishment hide the next one.",
+   "source": "New Zealand duties and after · Privacy Commissioner and NCSC",
+   "simpler": "Fix the slippery floor instead of telling off the person who fell.",
+   "example": "The review finds that the fake page looked identical and nothing blocked it. The fix is phishing-resistant sign-in, not a lecture."
+  },
+  {
+   "kind": "recall",
+   "title": "What makes a good action from a post-incident review?",
+   "body": "One owner, one date and a way to check that it worked. Keep the list short.",
+   "source": "New Zealand duties and after · Privacy Commissioner and NCSC",
+   "simpler": "\"Be more careful\" isn't an action.",
+   "example": "\"Remove standing admin rights from 14 accounts by 30 June, checked by an access review\" is one."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which measure best shows that your response is improving?",
+   "options": [
+    "Number of alerts",
+    "Number of tools",
+    "Time from first sign to containment"
+   ],
+   "answer": "Time from first sign to containment",
+   "body": "Less time inside means less harm. Track it over several incidents, not just one.",
+   "source": "New Zealand duties and after · Privacy Commissioner and NCSC",
+   "simpler": "How fast you put the fire out matters more than how many alarms you own.",
+   "example": "Containment took nine hours in March and two in October, after the on-call analyst was allowed to isolate devices."
+  }
+ ]
+}

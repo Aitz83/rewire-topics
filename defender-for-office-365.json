@@ -1,0 +1,279 @@
+{
+ "deck": "Defender for Office 365",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Every cloud mailbox starts with basic filtering",
+   "body": "Spam, malware and known phishing are filtered for everyone. Defender for Office 365 adds protection against new and targeted attacks.",
+   "source": "Plans and layers · Microsoft Learn",
+   "simpler": "Everyone gets a front gate. This adds guards who open suspicious parcels.",
+   "example": "A brand-new malicious file has no known signature. Basic filtering lets it by, but Safe Attachments opens it in a sandbox and sees it misbehave."
+  },
+  {
+   "kind": "recall",
+   "title": "What does Plan 1 add?",
+   "body": "Safe Links, Safe Attachments, impersonation protection and Real-time detections.",
+   "source": "Plans and layers · Microsoft Learn",
+   "simpler": "Plan 1 is about stopping things.",
+   "example": "A link looks fine at 9 am and turns bad at noon. Safe Links checks again when someone clicks."
+  },
+  {
+   "kind": "recall",
+   "title": "What does Plan 2 add on top of Plan 1?",
+   "body": "Threat Explorer, automated investigation and response, attack simulation training, campaign views and advanced hunting.",
+   "source": "Plans and layers · Microsoft Learn",
+   "simpler": "Plan 2 is about finding, fixing and practising.",
+   "example": "One phishing email is reported. Plan 2 finds the other 140 copies and suggests removing them all."
+  },
+  {
+   "kind": "quiz",
+   "title": "Since July 2026, which plan comes with Microsoft 365 E3?",
+   "options": [
+    "Plan 1",
+    "None",
+    "Plan 2"
+   ],
+   "answer": "Plan 1",
+   "body": "E5 includes Plan 2. Many E3 customers now own Plan 1 without having set it up.",
+   "source": "Plans and layers · Microsoft Learn",
+   "simpler": "You may already have the better lock sitting in its box.",
+   "example": "An E3 company was about to buy a link scanner. It turned on Safe Links instead."
+  },
+  {
+   "kind": "quiz",
+   "title": "How can you tell from the portal which plan you have?",
+   "options": [
+    "The colour of the header",
+    "Explorer means Plan 2, and Real-time detections means Plan 1",
+    "Only Microsoft can tell you"
+   ],
+   "answer": "Explorer means Plan 2, and Real-time detections means Plan 1",
+   "body": "They sit in the same place in the menu under Email and collaboration.",
+   "source": "Plans and layers · Microsoft Learn",
+   "simpler": "The name on the menu gives it away.",
+   "example": "An analyst follows a guide that says \"open Explorer\" and can't find it. The tenant has Plan 1."
+  },
+  {
+   "kind": "recall",
+   "title": "What are preset security policies?",
+   "body": "Ready-made Standard and Strict settings that Microsoft keeps up to date. You choose who gets which.",
+   "source": "Policies · Microsoft Learn",
+   "simpler": "Choose medium or hot instead of mixing your own spices.",
+   "example": "Most staff get Standard. Executives and finance get Strict. Nobody has to tune forty settings."
+  },
+  {
+   "kind": "quiz",
+   "title": "A user is in both Strict and a custom policy. Which applies?",
+   "options": [
+    "The custom policy",
+    "Both are merged",
+    "Strict"
+   ],
+   "answer": "Strict",
+   "body": "The order is Strict, Standard, evaluation, custom, then built-in and default. The first match wins.",
+   "source": "Policies · Microsoft Learn",
+   "simpler": "The strictest boss gets the last word.",
+   "example": "An admin's custom change does nothing for one executive, who is also in the Strict preset."
+  },
+  {
+   "kind": "recall",
+   "title": "What does impersonation protection look for?",
+   "body": "Senders made to look like your key people or domains, such as a display name or a domain one letter off.",
+   "source": "Policies · Microsoft Learn",
+   "simpler": "It spots someone wearing your boss's name badge.",
+   "example": "An email from \"the chief executive\" comes from a free mail account. It's quarantined because that name is on the protected list."
+  },
+  {
+   "kind": "recall",
+   "title": "How do SPF, DKIM and DMARC divide the work?",
+   "body": "SPF lists who may send for your domain. DKIM signs the message. DMARC says what to do when they fail and sends you reports.",
+   "source": "Policies · Microsoft Learn",
+   "simpler": "A guest list, a wax seal, and instructions for the guard.",
+   "example": "A company sets DMARC to reject. Fake invoices using its exact domain stop reaching its customers."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why not go straight to DMARC reject?",
+   "options": [
+    "You might block your own newsletters and invoices",
+    "It costs more",
+    "It turns off SPF"
+   ],
+   "answer": "You might block your own newsletters and invoices",
+   "body": "Start with none, read the reports, fix your real senders, then move to quarantine and reject.",
+   "source": "Policies · Microsoft Learn",
+   "simpler": "Find out who has a key before you change the locks.",
+   "example": "Reports show the payroll provider sends as the company. It gets set up properly before the policy tightens."
+  },
+  {
+   "kind": "quiz",
+   "title": "Someone adds a partner's domain to the allowed senders list. What's the risk?",
+   "options": [
+    "Email gets slower",
+    "The partner gets access to your mail",
+    "Attackers who fake or take over that domain skip much of the filtering"
+   ],
+   "answer": "Attackers who fake or take over that domain skip much of the filtering",
+   "body": "Microsoft advises against it. Submit the wrongly blocked email instead.",
+   "source": "Policies · Microsoft Learn",
+   "simpler": "You told the guard never to check anyone in that jacket.",
+   "example": "The partner is hacked. Its phishing emails land straight in your inboxes."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which mail is quarantined even if the sender is on an anti-spam allow list?",
+   "options": [
+    "Bulk mail",
+    "Newsletters",
+    "Malware and high confidence phishing"
+   ],
+   "answer": "Malware and high confidence phishing",
+   "body": "Microsoft calls this secure by default. Those allow lists don't override it.",
+   "source": "Policies · Microsoft Learn",
+   "simpler": "Some things don't get in, whoever vouches for them.",
+   "example": "An admin allows a sender, but its infected attachment is still held. That's by design."
+  },
+  {
+   "kind": "recall",
+   "title": "What is zero-hour auto purge (ZAP)?",
+   "body": "It removes messages that were already delivered once they turn out to be bad.",
+   "source": "Links, files and Teams · Microsoft Learn",
+   "simpler": "It's a product recall for email.",
+   "example": "A phishing email arrives at 8:00. At 8:20 Microsoft learns the link is bad, and the message leaves every inbox."
+  },
+  {
+   "kind": "quiz",
+   "title": "Does ZAP for phishing also remove messages people have read?",
+   "options": [
+    "No, only unread ones",
+    "Yes, read or unread",
+    "Only if they clicked"
+   ],
+   "answer": "Yes, read or unread",
+   "body": "For spam, it acts only on unread messages.",
+   "source": "Links, files and Teams · Microsoft Learn",
+   "simpler": "The recall covers opened boxes too.",
+   "example": "Someone swears an email has vanished after they read it. ZAP moved it to quarantine."
+  },
+  {
+   "kind": "recall",
+   "title": "Does Defender for Office 365 protect Teams?",
+   "body": "Yes. Safe Links checks links on click and Safe Attachments checks files. Users can report messages, and ZAP can remove them.",
+   "source": "Links, files and Teams · Microsoft Learn",
+   "simpler": "Attackers moved to chat, so the guards did too.",
+   "example": "A fake IT helper messages staff from an outside tenant. The link is blocked when someone clicks it."
+  },
+  {
+   "kind": "recall",
+   "title": "How can a QR code get past a link filter?",
+   "body": "The link is inside a picture, and people scan it with a phone that may have no protection. Modern filters now read the image too.",
+   "source": "Links, files and Teams · Microsoft Learn",
+   "simpler": "It's a bad link wearing a costume.",
+   "example": "A poster-style email says \"scan to update your MFA\". The victim's own phone opens the fake page."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which attack often has no link and no attachment?",
+   "options": [
+    "Ransomware email",
+    "Business email compromise",
+    "Drive-by download"
+   ],
+   "answer": "Business email compromise",
+   "body": "It's just words: \"Are you free? I need a payment made.\" Impersonation and behaviour checks matter more here.",
+   "source": "Links, files and Teams · Microsoft Learn",
+   "simpler": "There's no bomb in the parcel, only a clever letter.",
+   "example": "The \"director\" asks for gift cards. Nothing to scan, but the sender's address is new and the tone is urgent."
+  },
+  {
+   "kind": "recall",
+   "title": "What does Threat Explorer let you do?",
+   "body": "Search recent email by sender, subject, link or verdict, see who got it and who clicked, and remove it.",
+   "source": "Investigate and respond · Microsoft Learn",
+   "simpler": "It's a search engine for every message that came through the door.",
+   "example": "You find one bad link, search for it, and see 63 people got it and four clicked. Those four come first."
+  },
+  {
+   "kind": "recall",
+   "title": "What does automated investigation and response (AIR) do?",
+   "body": "It follows playbooks when an alert fires, gathers evidence, and suggests fixes for you to approve.",
+   "source": "Investigate and respond · Microsoft Learn",
+   "simpler": "A junior analyst does the legwork and brings you a form to sign.",
+   "example": "A user reports phishing. AIR finds similar mail and offers to delete it. You approve it from the Action center."
+  },
+  {
+   "kind": "quiz",
+   "title": "Where do you send an email the filter got wrong?",
+   "options": [
+    "The Junk folder",
+    "Submissions in the Defender portal",
+    "A support ticket"
+   ],
+   "answer": "Submissions in the Defender portal",
+   "body": "It tells Microsoft and gives you a verdict. It can also create a temporary allow or block.",
+   "source": "Investigate and respond · Microsoft Learn",
+   "simpler": "Return the faulty item to the maker, not to the shelf.",
+   "example": "A real invoice was quarantined. The admin submits it as clean, and a short-lived allow entry is made."
+  },
+  {
+   "kind": "recall",
+   "title": "What is the user-reported settings page for?",
+   "body": "It decides where the Report button sends messages: to Microsoft, to your own mailbox, or both.",
+   "source": "Investigate and respond · Microsoft Learn",
+   "simpler": "Choose which desk the lost-property box is delivered to.",
+   "example": "Reports were going only to Microsoft. The team adds its own mailbox and starts spotting campaigns an hour sooner."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which result from a phishing simulation matters most?",
+   "options": [
+    "How many people reported it, and how fast",
+    "Who clicked",
+    "How many opened it"
+   ],
+   "answer": "How many people reported it, and how fast",
+   "body": "Someone will always click. A quick report lets you protect everyone else.",
+   "source": "Investigate and respond · Microsoft Learn",
+   "simpler": "You want smoke alarms, not people who never burn toast.",
+   "example": "The click rate stays at 6%, but the first report now comes in two minutes instead of forty."
+  },
+  {
+   "kind": "recall",
+   "title": "What are priority accounts?",
+   "body": "People you tag, such as executives, so their alerts stand out. Plan 2 adds extra protection tuned to them.",
+   "source": "Investigate and respond · Microsoft Learn",
+   "simpler": "Put a brighter label on the parcels thieves want most.",
+   "example": "The queue has 80 alerts. Filtering by the priority tag brings the chief financial officer's to the top."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Four people clicked a phishing link before it was blocked.",
+   "title": "What do you do about them?",
+   "options": [
+    "Send them a reminder about phishing",
+    "Only delete the email",
+    "Check their sign-ins, revoke sessions, reset passwords and look for new inbox rules"
+   ],
+   "answer": "Check their sign-ins, revoke sessions, reset passwords and look for new inbox rules",
+   "body": "Deleting the email doesn't undo a stolen session.",
+   "source": "Investigate and respond · Microsoft Learn",
+   "simpler": "Removing the bait doesn't unhook the fish.",
+   "example": "Two of the four entered passwords. One already has a new forwarding rule to an outside address."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Finance says real supplier emails keep going to quarantine.",
+   "title": "What's the best fix?",
+   "options": [
+    "Turn off anti-phishing for finance",
+    "Allow the supplier's domain everywhere",
+    "Submit the emails, find out why they fail, and get the supplier to fix its email authentication"
+   ],
+   "answer": "Submit the emails, find out why they fail, and get the supplier to fix its email authentication",
+   "body": "It fixes the cause without giving attackers a gap.",
+   "source": "Investigate and respond · Microsoft Learn",
+   "simpler": "Mend the supplier's badge, don't sack the guard.",
+   "example": "The supplier's new invoicing tool wasn't in its SPF record. One DNS change on their side solves it."
+  }
+ ]
+}

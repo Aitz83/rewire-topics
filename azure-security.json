@@ -1,0 +1,341 @@
+{
+ "deck": "Azure Network and Platform Security",
+ "cards": [
+  {
+   "kind": "recall",
+   "title": "What does a network security group (NSG) do?",
+   "body": "It allows or denies traffic to a subnet or network card by address, port and protocol. Lower priority numbers are checked first.",
+   "source": "Network basics · Microsoft Learn",
+   "simpler": "It's a doorman with a numbered list, who stops at the first match.",
+   "example": "Rule 100 allows port 443. Rule 200 denies everything. Web traffic gets in, and nothing else does."
+  },
+  {
+   "kind": "quiz",
+   "title": "Rule 100 denies port 22 and rule 300 allows it. What happens to SSH?",
+   "options": [
+    "Allowed, since allow wins",
+    "It asks an admin",
+    "Denied, since the lower number is read first"
+   ],
+   "answer": "Denied, since the lower number is read first",
+   "body": "Processing stops at the first match, whichever way it goes.",
+   "source": "Network basics · Microsoft Learn",
+   "simpler": "First match wins, not best match.",
+   "example": "An admin adds an allow rule at 300 and can't work out why SSH still fails. The deny at 100 got there first."
+  },
+  {
+   "kind": "recall",
+   "title": "What's an application security group?",
+   "body": "A label for groups of virtual machines, so rules can say \"web servers to database servers\" instead of listing addresses.",
+   "source": "Network basics · Microsoft Learn",
+   "simpler": "Write \"the kitchen team\", not everyone's name.",
+   "example": "A new web server joins the group and gets the right rules straight away, with no change to the rule list."
+  },
+  {
+   "kind": "recall",
+   "title": "What is a service tag?",
+   "body": "A Microsoft-kept name for a set of address ranges, such as Storage or AzureMonitor, that you can use in rules.",
+   "source": "Network basics · Microsoft Learn",
+   "simpler": "It's a contact group someone else keeps up to date.",
+   "example": "A rule allows traffic to the AzureMonitor tag. When Microsoft adds addresses, the rule doesn't need touching."
+  },
+  {
+   "kind": "quiz",
+   "title": "Can two virtual machines in the same virtual network talk by default?",
+   "options": [
+    "Yes, until you add rules to stop it",
+    "No, everything's blocked",
+    "Only in the same subnet"
+   ],
+   "answer": "Yes, until you add rules to stop it",
+   "body": "Default rules allow traffic inside the virtual network. Add your own rules to split it up.",
+   "source": "Network basics · Microsoft Learn",
+   "simpler": "Inside the house, the bedroom doors start unlocked.",
+   "example": "One web server is broken into. With only default rules, the attacker can try the database directly."
+  },
+  {
+   "kind": "read",
+   "title": "New virtual networks no longer get free internet access",
+   "body": "With API versions after 31 March 2026, new virtual networks use private subnets by default. Give them an explicit way out, such as NAT Gateway.",
+   "source": "Network basics · Microsoft Learn",
+   "simpler": "The back gate used to be open. Now you have to build one.",
+   "example": "A new template deploys fine but Windows Update fails. The subnet needs a NAT gateway or a firewall route."
+  },
+  {
+   "kind": "quiz",
+   "title": "What happened to outbound access on existing virtual networks?",
+   "options": [
+    "It was switched off",
+    "They were moved to NAT Gateway",
+    "Nothing changed, but moving to an explicit method is still advised"
+   ],
+   "answer": "Nothing changed, but moving to an explicit method is still advised",
+   "body": "The default address belongs to Microsoft and can change without notice, so don't rely on it.",
+   "source": "Network basics · Microsoft Learn",
+   "simpler": "The old gate still works, but someone else holds the key.",
+   "example": "A partner allows your servers' address through its firewall. One day the default address changes and the feed stops."
+  },
+  {
+   "kind": "recall",
+   "title": "What replaces NSG flow logs?",
+   "body": "Virtual network flow logs. You can't create new NSG flow logs, and the old ones retire on 30 September 2027.",
+   "source": "Network basics · Microsoft Learn",
+   "simpler": "Record at the front gate, not at every inside door.",
+   "example": "A team turns on one flow log for the whole virtual network and drops thirty separate ones."
+  },
+  {
+   "kind": "recall",
+   "title": "What does Azure Firewall add over an NSG?",
+   "body": "Central rules, website names as well as addresses, threat intelligence and logs in one place. Use both together.",
+   "source": "Firewalls and web protection · Microsoft Learn",
+   "simpler": "NSGs are room locks. The firewall is the security desk in the lobby.",
+   "example": "An NSG can't say \"allow updates.example.com only\". A firewall application rule can."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which Azure Firewall tier has intrusion prevention and TLS inspection?",
+   "options": [
+    "Premium",
+    "Basic",
+    "Standard"
+   ],
+   "answer": "Premium",
+   "body": "Standard can block known-bad addresses, but only Premium opens encrypted traffic and matches attack signatures.",
+   "source": "Firewalls and web protection · Microsoft Learn",
+   "simpler": "Premium opens the parcels. The others read the labels.",
+   "example": "A payments platform needs outbound encrypted traffic checked, so it chooses Premium."
+  },
+  {
+   "kind": "recall",
+   "title": "How do you make traffic go through the firewall?",
+   "body": "A route table on each workload subnet, sending 0.0.0.0/0 to the firewall's private address.",
+   "source": "Firewalls and web protection · Microsoft Learn",
+   "simpler": "Put up a detour sign, or drivers keep using the old road.",
+   "example": "The firewall logs look oddly quiet. One subnet never got the route and was skipping it."
+  },
+  {
+   "kind": "recall",
+   "title": "What is hub and spoke?",
+   "body": "Shared things like firewalls and gateways sit in a central hub network. Each workload has its own spoke connected to it.",
+   "source": "Firewalls and web protection · Microsoft Learn",
+   "simpler": "Think of an airport hub: flights connect through the middle.",
+   "example": "A new app gets its own spoke. It uses the hub's firewall on day one and can't reach other apps directly."
+  },
+  {
+   "kind": "quiz",
+   "title": "Spoke A and spoke B are both peered to the hub. Can they reach each other?",
+   "options": [
+    "Yes, automatically",
+    "Only over the internet",
+    "Not unless you route it through the hub"
+   ],
+   "answer": "Not unless you route it through the hub",
+   "body": "Peering doesn't pass through. That's useful, because the firewall gets to decide.",
+   "source": "Firewalls and web protection · Microsoft Learn",
+   "simpler": "Two friends of yours don't automatically know each other.",
+   "example": "A route sends spoke traffic to the hub firewall, which allows just the one port that's needed."
+  },
+  {
+   "kind": "recall",
+   "title": "What does a web application firewall (WAF) stop?",
+   "body": "Attacks inside web requests, such as SQL injection and cross-site scripting. It runs on Application Gateway or Front Door.",
+   "source": "Firewalls and web protection · Microsoft Learn",
+   "simpler": "A normal firewall checks the envelope. A WAF reads the letter.",
+   "example": "A search box gets a request with database commands in it. The WAF blocks it before the app sees it."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why start a WAF in detection mode?",
+   "options": [
+    "It's cheaper",
+    "Prevention mode isn't secure",
+    "To see false alarms before it blocks real users"
+   ],
+   "answer": "To see false alarms before it blocks real users",
+   "body": "Tune the rules against real traffic, then switch to prevention. Don't forget the second step.",
+   "source": "Firewalls and web protection · Microsoft Learn",
+   "simpler": "Try the new guard on quiet shifts before giving them the keys.",
+   "example": "In week one it flags a normal checkout form. The team excludes that field, then turns on blocking."
+  },
+  {
+   "kind": "recall",
+   "title": "What does DDoS Network Protection give you that DDoS IP Protection doesn't?",
+   "body": "Rapid Response experts, cost protection and a WAF discount. The core attack blocking is the same.",
+   "source": "Firewalls and web protection · Microsoft Learn",
+   "simpler": "Same shield, but one comes with a phone number and insurance.",
+   "example": "A firm with three public addresses picks IP Protection. One with sixty picks Network Protection."
+  },
+  {
+   "kind": "recall",
+   "title": "What does a private endpoint do?",
+   "body": "It gives a service like Storage or SQL a private address inside your virtual network.",
+   "source": "Private access and secrets · Microsoft Learn",
+   "simpler": "The shop gets a door straight into your building.",
+   "example": "An app reads its database at 10.1.2.5. The public address can then be switched off."
+  },
+  {
+   "kind": "quiz",
+   "title": "You added a private endpoint to a storage account. Is it off the internet now?",
+   "options": [
+    "Yes, always",
+    "No, you must also turn off public network access",
+    "Only after 24 hours"
+   ],
+   "answer": "No, you must also turn off public network access",
+   "body": "The private door doesn't lock the public one. That's a separate setting.",
+   "source": "Private access and secrets · Microsoft Learn",
+   "simpler": "Adding a side door doesn't close the front.",
+   "example": "A review finds a \"private\" storage account still answering from anywhere, because nobody changed the setting."
+  },
+  {
+   "kind": "recall",
+   "title": "Why does DNS matter so much with private endpoints?",
+   "body": "The service's normal name has to resolve to the private address. If DNS is wrong, traffic goes to the public one or fails.",
+   "source": "Private access and secrets · Microsoft Learn",
+   "simpler": "The new door is no use if the map still shows the old one.",
+   "example": "The app times out after the change. The private DNS zone wasn't linked to that virtual network."
+  },
+  {
+   "kind": "quiz",
+   "title": "How does a service endpoint differ from a private endpoint?",
+   "options": [
+    "A service endpoint still uses the service's public address",
+    "They're the same",
+    "A service endpoint costs more"
+   ],
+   "answer": "A service endpoint still uses the service's public address",
+   "body": "It lets the service trust your subnet, but doesn't give it a private address in your network.",
+   "source": "Private access and secrets · Microsoft Learn",
+   "simpler": "One's a trusted road to the public door. The other's your own private door.",
+   "example": "On-premises servers need the database privately. Only the private endpoint works for them."
+  },
+  {
+   "kind": "recall",
+   "title": "What does Azure Bastion do?",
+   "body": "It lets you reach virtual machines by RDP or SSH without giving them public addresses.",
+   "source": "Private access and secrets · Microsoft Learn",
+   "simpler": "You meet visitors at reception instead of handing out your home address.",
+   "example": "A scan of the company's public addresses used to find eleven open RDP ports. Now it finds none."
+  },
+  {
+   "kind": "recall",
+   "title": "What belongs in Azure Key Vault?",
+   "body": "Secrets, keys and certificates. Apps fetch them when they run, so they're never in code or config files.",
+   "source": "Private access and secrets · Microsoft Learn",
+   "simpler": "It's a safe with a visitor log.",
+   "example": "A developer shares some code publicly. The password isn't in it, just the name of a vault."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which access model does Key Vault now use by default for new vaults?",
+   "options": [
+    "Access policies",
+    "Shared keys",
+    "Azure role-based access control"
+   ],
+   "answer": "Azure role-based access control",
+   "body": "It's the default from API version 2026-02-01. Existing vaults keep the model they have.",
+   "source": "Private access and secrets · Microsoft Learn",
+   "simpler": "New safes come with the building's own key-card system.",
+   "example": "An old template expects access policies. The team sets the model explicitly so nothing breaks."
+  },
+  {
+   "kind": "recall",
+   "title": "What do soft delete and purge protection do in Key Vault?",
+   "body": "Soft delete keeps deleted items for a while. Purge protection stops anyone erasing them early.",
+   "source": "Private access and secrets · Microsoft Learn",
+   "simpler": "It's a recycle bin with a time lock.",
+   "example": "An attacker deletes the encryption keys. Purge protection means they can be brought back."
+  },
+  {
+   "kind": "read",
+   "title": "A managed identity beats a stored password",
+   "body": "Azure gives the resource its own identity and looks after the credential, so there's nothing for you to leak or rotate.",
+   "source": "Private access and secrets · Microsoft Learn",
+   "simpler": "The app wears a staff badge instead of carrying a key.",
+   "example": "A function reads from storage with its own identity. The connection string is deleted from the settings for good."
+  },
+  {
+   "kind": "quiz",
+   "title": "When is a user-assigned managed identity the better choice?",
+   "options": [
+    "When several resources need the same access",
+    "When you want it deleted with the resource",
+    "When you need a password"
+   ],
+   "answer": "When several resources need the same access",
+   "body": "A system-assigned one belongs to a single resource and goes when it goes.",
+   "source": "Private access and secrets · Microsoft Learn",
+   "simpler": "One's a personal badge. The other's a team badge.",
+   "example": "Ten identical web apps share one user-assigned identity, so there's one set of permissions to check."
+  },
+  {
+   "kind": "recall",
+   "title": "What does Azure Policy do that roles don't?",
+   "body": "Roles decide who may act. Policy decides what the result may look like, whoever does it.",
+   "source": "Governance and platform · Microsoft Learn",
+   "simpler": "Roles say who can build. Policy is the building code.",
+   "example": "Even an Owner can't create a storage account open to the internet, because a deny policy stops it."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want to know how many resources break a new rule before enforcing it. Which effect?",
+   "options": [
+    "Deny",
+    "Audit",
+    "Modify"
+   ],
+   "answer": "Audit",
+   "body": "Audit reports without blocking. Move to deny once you've fixed what it finds.",
+   "source": "Governance and platform · Microsoft Learn",
+   "simpler": "Count the speeding cars before you put up the barrier.",
+   "example": "Audit finds 212 storage accounts with public access. The team fixes them, then turns on deny."
+  },
+  {
+   "kind": "recall",
+   "title": "What are management groups for?",
+   "body": "They sit above subscriptions, so one policy or role can cover many at once.",
+   "source": "Governance and platform · Microsoft Learn",
+   "simpler": "Set the rule for the whole street, not house by house.",
+   "example": "A \"no public databases\" policy at the top covers a subscription created next year too."
+  },
+  {
+   "kind": "recall",
+   "title": "What's an Azure landing zone?",
+   "body": "A ready-made environment with networking, identity, policy and logging in place, so teams start in a safe spot.",
+   "source": "Governance and platform · Microsoft Learn",
+   "simpler": "It's a section with power, water and rules already connected.",
+   "example": "A new project gets a subscription in a day, with logs and policies there before the first resource."
+  },
+  {
+   "kind": "scenario",
+   "setup": "A team wants port 3389 open to the internet \"just for today\".",
+   "title": "What do you offer?",
+   "options": [
+    "Open it with a strong password",
+    "Say no and leave it there",
+    "Azure Bastion or just-in-time access from their address"
+   ],
+   "answer": "Azure Bastion or just-in-time access from their address",
+   "body": "Open RDP is found and attacked quickly. Give them a safe way that's just as quick.",
+   "source": "Governance and platform · Microsoft Learn",
+   "simpler": "Lend them a pass, not the front door.",
+   "example": "Just-in-time access opens the port for one address for two hours, then closes it."
+  },
+  {
+   "kind": "scenario",
+   "setup": "An app in a private subnet needs one outside payment service and nothing else.",
+   "title": "What's the tightest sensible design?",
+   "options": [
+    "Route it through Azure Firewall and allow just that name",
+    "Give the server a public address",
+    "A NAT gateway with no other rules"
+   ],
+   "answer": "Route it through Azure Firewall and allow just that name",
+   "body": "NAT gives a way out to everywhere. The firewall lets you name the one place it may go.",
+   "source": "Governance and platform · Microsoft Learn",
+   "simpler": "Give them a taxi to one address, not the car keys.",
+   "example": "Malware on the server later tries to call home. The firewall refuses and logs it."
+  }
+ ]
+}

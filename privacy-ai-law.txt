@@ -1,0 +1,67 @@
+D Privacy and AI Law
+
+S New Zealand privacy · Privacy Commissioner
+R New Zealand privacy law is built on principles | The Privacy Act 2020 has 13 information privacy principles, plus 3A. They cover information from collection to disposal. This is general learning, not legal advice.
+E They're road rules for people's information. | A gym asks for a passport number to sell a day pass. The first question is whether it needs it at all.
+C What does principle 1 ask? | Only collect personal information you need for a lawful purpose linked to what you do.
+E Don't pack things you won't use on the trip. | A newsletter form asks for a birth date. No one can say why, so the field goes.
+C What does principle 3A require? | If you get someone's information from another source, take reasonable steps to tell them. It started on 1 May 2026.
+E If you heard about me from someone else, let me know. | A recruiter gets a candidate's details from a contact. They now tell the candidate who they are and why they have them.
+Q When should you tell someone under principle 3A? | Within a year | *As soon as reasonably practicable after collecting it | Only if they ask | You can skip it if they already know, but you need evidence, not a guess.
+E Tell them soon, not when it suits you. | An insurer gets a repair report about a customer and includes a short notice in its next message.
+Q Which of these can be an exception to principle 3A? | It costs a bit of money | *The information is already publicly available | The person might complain | Cost or inconvenience on its own isn't enough. Others include serious threats and harm to the purpose of collection.
+E You needn't announce what's already on the noticeboard. | A firm takes a director's name from a public register. Buying a private contact list is a different matter.
+C What does principle 5 cover? | Keeping personal information safe with reasonable safeguards against loss, misuse and unauthorised access.
+E If you hold it, guard it. | A clinic encrypts its laptops. One is stolen from a car, and the patient notes stay unreadable.
+C What does principle 12 cover? | Sending personal information outside New Zealand. The receiver generally needs comparable protections, or the person must agree after being told.
+E Check the locks at the other house before you send the box. | A company wants an overseas call centre. It checks the country's law and adds contract terms first.
+Q When is a privacy breach notifiable? | Always | *When it has caused, or might cause, serious harm | Only when hackers are involved | An email sent to the wrong person can count. How sensitive it is and who has it both matter.
+E It's about the harm, not how clever the attack was. | A spreadsheet of counselling notes goes to the wrong address. No hacker, but it's very likely notifiable.
+C What does the Biometric Processing Privacy Code cover? | Using technology to recognise or sort people by things like their face, fingerprint or voice. It began on 3 November 2025.
+E Your face is a password you can't change, so it gets extra rules. | A shop wants cameras that recognise banned customers. It must show the need and weigh the harm before starting.
+Q What must come before collecting biometrics under the code? | A press release | *Showing it's necessary and proportionate, with safeguards in place | Buying insurance | People must also be told clearly, including whether there's another option.
+E Prove you need the big hammer before you swing it. | A gym wants fingerprint entry. A swipe card does the job, so the fingerprint is hard to justify.
+
+S Privacy ideas that travel · GDPR and Privacy Commissioner
+C What is a privacy impact assessment? | A structured look at how a project uses personal information, what could go wrong, and how to reduce it. Do it early.
+E Check the ground before you pour the concrete. | An assessment finds a new app would keep locations forever. The team sets it to 30 days before launch.
+Q When is the best time for a privacy impact assessment? | After launch | *While the design can still change | When a complaint comes in | Late assessments tend to describe problems instead of fixing them.
+E Taste the soup while you can still add salt. | The supplier isn't signed yet, so the team can still ask for data to stay in one region.
+C What's the difference between a controller and a processor under GDPR? | A controller decides why and how personal data is used. A processor handles it on their behalf.
+E One orders the meal. The other cooks it. | A shop picks a payroll service. The shop is the controller and the payroll service is the processor.
+Q Can GDPR apply to a New Zealand business? | Never | *Yes, if it offers goods or services to people in the EU or monitors them there | Only with an EU office | Being far away doesn't matter. Who you're aiming at does.
+E Sell into their market, and you follow their rules. | An online store prices in euros and ships to Germany. It should take GDPR seriously.
+Q How long does GDPR give a controller to tell the regulator about a breach? | 24 hours | *72 hours after becoming aware, where feasible | 30 days | It isn't needed if the breach is unlikely to put people at risk.
+E Three days, and the clock starts when you know. | A firm finds out on Friday evening. Waiting for a full report the next Friday would be too late.
+C What's the difference between anonymised and pseudonymised data? | Pseudonymised data can be linked back with extra information, so it's still personal data. Properly anonymised data can't.
+E A nickname versus no name at all. | A list swaps names for numbers, but a key file exists. It's still personal data.
+
+S The EU AI Act · European Union
+C How does the EU AI Act sort AI? | By risk. Some uses are banned, high-risk ones have strict duties, some must be open about being AI, and most have few rules.
+E The more harm it could do, the more rules it gets. | A spam filter is barely touched. A system that ranks job applicants is high risk.
+Q When do the main high-risk duties now start? | August 2026 | *2 December 2027 for the listed uses | They were cancelled | A 2026 change, Regulation (EU) 2026/1744, moved them. AI built into regulated products has until 2 August 2028.
+E The exam was postponed, not dropped. | A company with a hiring tool uses the extra time to fix its records and testing, not to stop work.
+C What does Article 50 of the AI Act deal with? | Openness: telling people they're dealing with AI, and marking AI-made content. It started applying in August 2026.
+E Wear a name badge that says "I'm a machine". | A support chatbot opens with "I'm an AI assistant", and a person can take over.
+Q Which kind of system did the 2026 change add to the banned list? | Chatbots | *AI that makes non-consensual intimate images or child abuse material | Spam filters | It covers tools without reasonable safeguards against it too. The ban applied from 2 December 2026.
+E Some uses are simply off the table. | An image app must be able to show real safeguards against this, not just a line in its terms.
+Q What does the Act now ask about AI literacy? | Every worker must pass a test | *Providers and deployers must support staff in building it | Nothing | You don't have to guarantee a set level, but you should have measures that fit the job.
+E Teach people to use the machine. You needn't grade them. | Recruiters who use a ranking tool get an hour on how it can be wrong and when to overrule it.
+C What's the difference between a provider and a deployer? | A provider develops an AI system or puts it on the market. A deployer uses it in their work. Their duties differ.
+E One makes the car. The other drives it. | A vendor sells a hiring tool, and your HR team uses it. The vendor is the provider and you're the deployer.
+Q Can a deployer turn into a provider? | No | *Yes, for example by putting its own name on a high-risk system or changing it substantially | Only by buying the vendor | With the new role come the heavier duties, so check before you rebrand.
+E Put your badge on the car and you answer for the brakes. | A firm relabels a vendor's scoring tool as its own product. It has just taken on much more.
+
+S Putting it to work · Privacy and AI governance
+R There's no single AI law in New Zealand | Existing laws still apply to AI, including the Privacy Act, consumer law and human rights law.
+E A new tool doesn't mean the old rules stop. | An AI system turns people down unfairly because of age. "The computer did it" isn't a defence.
+C What does ISO/IEC 42001 give you? | A management system for AI: roles, risk checks, controls and steady improvement. You can be certified against it.
+E It's ISO 27001's younger sibling, for AI. | A supplier shows its certificate. You still ask what the certificate covers.
+C What are the four functions of the NIST AI Risk Management Framework? | Govern, map, measure and manage.
+E Set the rules, understand the use, test it, then act on what you find. | Mapping shows a chatbot also gets health questions. That changes what the team measures.
+P Staff want to paste customer emails into a free AI tool. | What's your best answer? | Ban all AI | *Give them an approved tool with the right contract, and explain what not to paste elsewhere | Let them, if they delete names | Free tools may keep or learn from what's pasted. A safe option beats a ban people ignore.
+E Offer a safe path across the river, not just a "no swimming" sign. | The approved tool doesn't train on their data. Use of the free one drops within weeks.
+P A supplier says its AI is "fully compliant". | What do you ask for? | A signature | *Which laws, for which use, with what evidence, and who does which duties | Nothing more | Compliance depends on the use. The same model can be low risk in one job and high risk in another.
+E Ask "compliant with what, doing what?" | It turns out the claim covers a writing helper, not the staff scoring you plan to do with it.
+P An AI tool suggests turning down a loan. A person clicks "agree" on every one. | What's wrong? | Nothing, there's a human | *The human isn't really deciding | The tool is too slow | Real oversight needs time, information and the power to disagree. Track how often people overrule it.
+E A rubber stamp isn't a second opinion. | In 2,000 cases, staff overruled it twice. The bank adds the reasons to the screen and samples decisions.

@@ -1,0 +1,363 @@
+{
+ "deck": "Exam: CISSP",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "CISSP is wide, and it thinks like a manager",
+   "body": "It covers eight domains. These cards are original practice based on the public outline, not real exam questions.",
+   "source": "About the exam · ISC2",
+   "simpler": "It's a mile wide, and it wants the adviser's answer, not the technician's.",
+   "example": "Two answers fix the server. The better one checks the policy, the risk and the people first."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which outline applies if you sit the exam in May 2027?",
+   "options": [
+    "The 2024 outline",
+    "The new outline, in force from 15 April 2027",
+    "Either one"
+   ],
+   "answer": "The new outline, in force from 15 April 2027",
+   "body": "Still eight domains, but weights and topics shift. Check your study guide matches your date.",
+   "source": "About the exam · ISC2",
+   "simpler": "Study for the exam you'll sit, not the one before.",
+   "example": "Someone booked for June has a 2024 book. They add the new topics: AI, post-quantum cryptography and supply chain."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the format under the current outline?",
+   "body": "An adaptive test of 100 to 150 questions in up to three hours. You need 700 out of 1,000.",
+   "source": "About the exam · ISC2",
+   "simpler": "The test changes as you go, and it stops when it's sure.",
+   "example": "It ends at question 103. That alone doesn't mean a pass or a fail."
+  },
+  {
+   "kind": "quiz",
+   "title": "Can you go back to change an answer in the adaptive exam?",
+   "options": [
+    "Yes, at the end",
+    "Only once",
+    "No, answers are final"
+   ],
+   "answer": "No, answers are final",
+   "body": "So decide, move on, and keep about a minute and a bit for each question.",
+   "source": "About the exam · ISC2",
+   "simpler": "It's a one-way street.",
+   "example": "A hard question eats six minutes. That time comes straight out of the ones that follow."
+  },
+  {
+   "kind": "recall",
+   "title": "What experience do you need for CISSP?",
+   "body": "Five years of paid work in at least two of the domains. A degree or an approved credential can cover one year.",
+   "source": "About the exam · ISC2",
+   "simpler": "Passing the test is half of it. The other half is time served.",
+   "example": "Someone with three years passes and becomes an Associate of ISC2 while they earn the rest."
+  },
+  {
+   "kind": "quiz",
+   "title": "What comes first in the ISC2 code of ethics?",
+   "options": [
+    "Your employer",
+    "The profession",
+    "Society, the common good and public trust"
+   ],
+   "answer": "Society, the common good and public trust",
+   "body": "The order of the canons matters: society, then honour, then your principals, then the profession.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "simpler": "People first, boss third.",
+   "example": "An employer asks you to hide a flaw that endangers the public. The order tells you which duty wins."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between due care and due diligence?",
+   "body": "Due diligence is finding out and checking. Due care is doing what a sensible person would do about it.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "simpler": "Look before you buy, then look after it.",
+   "example": "Checking a vendor's security is diligence. Fixing the hole you found is care."
+  },
+  {
+   "kind": "quiz",
+   "title": "An asset is worth $200,000. A flood would destroy half, once every 10 years. What's the annual loss expectancy?",
+   "options": [
+    "$100,000",
+    "$10,000",
+    "$20,000"
+   ],
+   "answer": "$10,000",
+   "body": "Single loss is 200,000 × 0.5 = 100,000. Multiply by 0.1 a year.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "simpler": "Spread the bad day across the years.",
+   "example": "A flood barrier costs $25,000 a year. On these numbers alone, it isn't worth it."
+  },
+  {
+   "kind": "recall",
+   "title": "What are the four ways to treat a risk?",
+   "body": "Avoid it, reduce it, transfer it or accept it.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "simpler": "Don't go, wear a helmet, buy insurance, or take the chance.",
+   "example": "A firm drops a risky feature, patches another, insures a third and signs off a fourth."
+  },
+  {
+   "kind": "quiz",
+   "title": "Does buying cyber insurance remove your responsibility for a breach?",
+   "options": [
+    "Yes",
+    "No, it moves some of the cost, not the accountability",
+    "Only for small breaches"
+   ],
+   "answer": "No, it moves some of the cost, not the accountability",
+   "body": "Customers and regulators will still look to you.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "simpler": "Car insurance doesn't drive for you.",
+   "example": "The insurer pays for the investigation. The company still has to face its customers."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between a data owner and a data custodian?",
+   "body": "The owner decides how it's classified and who gets it. The custodian looks after it day to day.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "simpler": "One decides who can read the diary. The other keeps it locked up.",
+   "example": "The head of HR sets access to pay data. IT runs the backups."
+  },
+  {
+   "kind": "quiz",
+   "title": "A drive held secret data and will be reused outside the company. What's best?",
+   "options": [
+    "Delete the files",
+    "Purge it, for example by cryptographic erase",
+    "Quick format"
+   ],
+   "answer": "Purge it, for example by cryptographic erase",
+   "body": "Deleting only removes the pointers. Purging makes recovery infeasible, even in a lab.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "simpler": "Tearing out the contents page doesn't remove the chapters.",
+   "example": "A buyer of second-hand drives runs a free tool. The purged ones give up nothing."
+  },
+  {
+   "kind": "recall",
+   "title": "What does the Bell-LaPadula model protect?",
+   "body": "Confidentiality: no reading up, and no writing down.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "simpler": "Don't peek above your level, and don't let secrets drip below it.",
+   "example": "A user cleared for Secret can't read Top Secret, or copy Secret text into a public file."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which model is about integrity, with \"no read down, no write up\"?",
+   "options": [
+    "Bell-LaPadula",
+    "Brewer-Nash",
+    "Biba"
+   ],
+   "answer": "Biba",
+   "body": "It stops trusted data being spoiled by less trusted data.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "simpler": "Don't let muddy water into the clean tank.",
+   "example": "A safety system won't take readings from an unverified sensor."
+  },
+  {
+   "kind": "recall",
+   "title": "When do you use symmetric and when asymmetric encryption?",
+   "body": "Symmetric is fast, for bulk data. Asymmetric is slower, for swapping keys and signing. Most systems use both.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "simpler": "Use the slow, careful courier to deliver the key, then the fast truck for the goods.",
+   "example": "A website uses key exchange to agree a secret, then AES for the pages."
+  },
+  {
+   "kind": "quiz",
+   "title": "You sign a message with your private key. What does that prove?",
+   "options": [
+    "It came from you and wasn't changed",
+    "Only the receiver can read it",
+    "It was sent today"
+   ],
+   "answer": "It came from you and wasn't changed",
+   "body": "Anyone with your public key can check it. For secrecy, encrypt with the receiver's public key.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "simpler": "A wax seal shows who sent it, but doesn't hide the letter.",
+   "example": "A contract is altered after signing. The check fails, and everyone can see it."
+  },
+  {
+   "kind": "quiz",
+   "title": "At which OSI layer do routers mainly work?",
+   "options": [
+    "Layer 3",
+    "Layer 2",
+    "Layer 7"
+   ],
+   "answer": "Layer 3",
+   "body": "Layer 2 is switches and MAC addresses. Layer 3 is IP. Layer 7 is applications.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "simpler": "Layer 2 is the street. Layer 3 is the postal system between towns.",
+   "example": "A fault stops traffic between two sites, but each site works inside. Look at layer 3."
+  },
+  {
+   "kind": "recall",
+   "title": "What does fail-safe mean, compared with fail-secure?",
+   "body": "Fail-safe protects people, so doors unlock. Fail-secure protects assets, so doors stay locked.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "simpler": "If the power goes, do we save the people or the vault?",
+   "example": "Fire exits fail safe. A server cage may fail secure, as long as people inside can get out."
+  },
+  {
+   "kind": "quiz",
+   "title": "What should always come first in a physical security question?",
+   "options": [
+    "Data",
+    "Human life",
+    "Buildings"
+   ],
+   "answer": "Human life",
+   "body": "If an option protects people, it beats one that protects equipment.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "simpler": "People can't be restored from a backup.",
+   "example": "A gas system that puts out fires could suffocate staff. Evacuation comes before release."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which access control model lets the owner of a file decide who gets in?",
+   "options": [
+    "Mandatory",
+    "Role-based",
+    "Discretionary"
+   ],
+   "answer": "Discretionary",
+   "body": "Mandatory uses labels and clearances set by the system. Role-based follows your job.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "Your house, your guest list.",
+   "example": "Someone shares their own folder with a colleague. That's discretionary access."
+  },
+  {
+   "kind": "recall",
+   "title": "In biometrics, what's the crossover error rate?",
+   "body": "The point where false accepts and false rejects are equal. Lower is better when you compare systems.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "It's where letting in strangers and locking out friends balance.",
+   "example": "System A crosses at 2% and system B at 5%. A is the more accurate one."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which biometric error is worse for a high-security door?",
+   "options": [
+    "False acceptance",
+    "False rejection",
+    "They're equal"
+   ],
+   "answer": "False acceptance",
+   "body": "Type 2 lets the wrong person in. Type 1 only annoys the right one.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "Turning a friend away is awkward. Letting a burglar in is a disaster.",
+   "example": "The vault's reader is set to be strict, and staff sometimes have to try twice."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between a vulnerability scan and a penetration test?",
+   "body": "A scan lists possible weaknesses. A penetration test tries to use them, with permission and rules.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "One checks which windows are unlocked. The other climbs in.",
+   "example": "The scan finds 300 items. The test shows three of them together reach the payroll database."
+  },
+  {
+   "kind": "quiz",
+   "title": "What must you have before a penetration test begins?",
+   "options": [
+    "Written permission and an agreed scope",
+    "A new firewall",
+    "A list of passwords"
+   ],
+   "answer": "Written permission and an agreed scope",
+   "body": "Without them, it may be a crime, and nobody knows when to stop.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "Get the note from the owner before you pick the lock.",
+   "example": "The testers find a partner's system on the network. It's out of scope, so they stop and ask."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between RTO and RPO?",
+   "body": "RTO is how long you can be down. RPO is how much data, measured in time, you can lose.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "How long until the shop opens, and how many sales slips are gone?",
+   "example": "Backups run each night. A crash at 5 pm loses a day's work, so a one-hour RPO isn't being met."
+  },
+  {
+   "kind": "quiz",
+   "title": "You have a four-hour RTO and need the cheapest recovery site that can meet it. Which is likely?",
+   "options": [
+    "Cold site",
+    "Hot site",
+    "Warm site"
+   ],
+   "answer": "Warm site",
+   "body": "A cold site takes days or weeks. A hot site is quicker but costs far more.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "An empty room, a half-set table, or dinner already served.",
+   "example": "The warm site has equipment and links ready. Staff restore the latest data and start up."
+  },
+  {
+   "kind": "recall",
+   "title": "Where is it cheapest to fix a security flaw?",
+   "body": "At the requirements or design stage. It costs more with every step after that.",
+   "source": "Secure software and mindset · Domain 8",
+   "simpler": "Move the wall while it's still a pencil line.",
+   "example": "Adding a role check in design takes an hour. After launch, it takes a patch, tests and an apology."
+  },
+  {
+   "kind": "quiz",
+   "title": "What's the best defence against SQL injection?",
+   "options": [
+    "Parameterised queries",
+    "Hiding error messages",
+    "A longer password"
+   ],
+   "answer": "Parameterised queries",
+   "body": "They keep the data apart from the command. Checking input helps as a second layer.",
+   "source": "Secure software and mindset · Domain 8",
+   "simpler": "Never let a customer write on your instruction sheet.",
+   "example": "Someone types code in the name box. The database treats it as a very odd name."
+  },
+  {
+   "kind": "quiz",
+   "title": "A developer wants to push a fix straight to production during an outage. What does good practice ask for?",
+   "options": [
+    "An emergency change process: quick approval, a record and a review afterwards",
+    "Never allow it",
+    "Do it and say nothing"
+   ],
+   "answer": "An emergency change process: quick approval, a record and a review afterwards",
+   "body": "Emergencies need a faster process, not none.",
+   "source": "Secure software and mindset · Domain 8",
+   "simpler": "Ambulances may speed, but they still follow rules.",
+   "example": "The on-call manager approves by phone, the change is logged, and it's reviewed on Monday."
+  },
+  {
+   "kind": "scenario",
+   "setup": "You find that a colleague has been reading customer records out of curiosity.",
+   "title": "What would CISSP expect you to do first?",
+   "options": [
+    "Confront them yourself",
+    "Follow the incident and reporting process",
+    "Delete their account"
+   ],
+   "answer": "Follow the incident and reporting process",
+   "body": "It protects the evidence, the customers and the colleague's right to a fair process.",
+   "source": "Secure software and mindset · Domain 8",
+   "simpler": "Call the referee instead of starting a fight.",
+   "example": "HR and security act on the logs. The customers affected are identified and told."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Two answers both look right. One is a technical fix and the other is \"assess the risk\".",
+   "title": "Which way should you lean?",
+   "options": [
+    "Always technical",
+    "Always the longest",
+    "Usually the step that comes first, unless harm is happening right now"
+   ],
+   "answer": "Usually the step that comes first, unless harm is happening right now",
+   "body": "CISSP rewards the right order: understand, decide, then act. Live danger comes first.",
+   "source": "Secure software and mindset · Domain 8",
+   "simpler": "Measure twice, cut once, unless something's on fire.",
+   "example": "\"What should you do FIRST about a new cloud service?\" Work out the risk before you choose the control."
+  }
+ ]
+}

@@ -21,6 +21,16 @@
    "explained": 45
   },
   {
+   "name": "Azure Network and Platform Security",
+   "cards": 32,
+   "version": "cb56f66f",
+   "files": [
+    "azure-security.json"
+   ],
+   "group": "Security",
+   "explained": 32
+  },
+  {
    "name": "Conditional Access",
    "cards": 50,
    "version": "ec1130b9",
@@ -41,6 +51,26 @@
    "explained": 81
   },
   {
+   "name": "Defender for Cloud Apps",
+   "cards": 23,
+   "version": "ac5d48c0",
+   "files": [
+    "defender-for-cloud-apps.json"
+   ],
+   "group": "Security",
+   "explained": 23
+  },
+  {
+   "name": "Defender for Office 365",
+   "cards": 25,
+   "version": "010b9ef0",
+   "files": [
+    "defender-for-office-365.json"
+   ],
+   "group": "Security",
+   "explained": 25
+  },
+  {
    "name": "Detection Engineering and KQL",
    "cards": 33,
    "version": "dc13e654",
@@ -51,11 +81,61 @@
    "explained": 33
   },
   {
+   "name": "Exam: CISSP",
+   "cards": 31,
+   "version": "89f207ae",
+   "files": [
+    "exam-cissp.json"
+   ],
+   "group": "Security",
+   "explained": 31
+  },
+  {
+   "name": "Exam: SC-100",
+   "cards": 26,
+   "version": "326e1f0e",
+   "files": [
+    "exam-sc-100.json"
+   ],
+   "group": "Security",
+   "explained": 26
+  },
+  {
+   "name": "Exam: SC-300",
+   "cards": 27,
+   "version": "4596fad3",
+   "files": [
+    "exam-sc-300.json"
+   ],
+   "group": "Security",
+   "explained": 27
+  },
+  {
+   "name": "Exam: SC-401",
+   "cards": 27,
+   "version": "e9d4b0af",
+   "files": [
+    "exam-sc-401.json"
+   ],
+   "group": "Security",
+   "explained": 27
+  },
+  {
    "name": "Identity Governance",
    "cards": 28,
    "version": "0418c985",
    "files": [
     "identity-governance.json"
+   ],
+   "group": "Security",
+   "explained": 28
+  },
+  {
+   "name": "Incident Response",
+   "cards": 28,
+   "version": "eb1fb215",
+   "files": [
+    "incident-response.json"
    ],
    "group": "Security",
    "explained": 28
@@ -152,6 +232,16 @@
    "explained": 34
   },
   {
+   "name": "Privacy and AI Law",
+   "cards": 29,
+   "version": "f05f1b61",
+   "files": [
+    "privacy-ai-law.json"
+   ],
+   "group": "Security",
+   "explained": 29
+  },
+  {
    "name": "Purview: Data Loss Prevention",
    "cards": 42,
    "version": "1c151326",
@@ -181,6 +271,26 @@
    ],
    "group": "Security",
    "explained": 123
+  },
+  {
+   "name": "Security Architecture",
+   "cards": 27,
+   "version": "3e7c8e16",
+   "files": [
+    "security-architecture.json"
+   ],
+   "group": "Security",
+   "explained": 27
+  },
+  {
+   "name": "Security Copilot",
+   "cards": 23,
+   "version": "f1eeda9b",
+   "files": [
+    "security-copilot.json"
+   ],
+   "group": "Security",
+   "explained": 23
   },
   {
    "name": "Security Frameworks and NZISM",

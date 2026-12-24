@@ -1,0 +1,311 @@
+{
+ "deck": "Exam: SC-100",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "SC-100 tests design choices, not button clicks",
+   "body": "It leads to Microsoft Certified: Cybersecurity Architect Expert. These cards are original practice based on the public outline, not real exam questions.",
+   "source": "About the exam · Microsoft Learn study guide",
+   "simpler": "It asks what you'd build and why, not where the menu is.",
+   "example": "You get a company's needs and limits, then pick the design that fits. Several answers would work, but one fits best."
+  },
+  {
+   "kind": "recall",
+   "title": "What are the four skill areas in SC-100?",
+   "body": "Best practices and priorities (20–25%), security operations, identity and compliance (25–30%), infrastructure (25–30%), and applications and data (20–25%).",
+   "source": "About the exam · Microsoft Learn study guide",
+   "simpler": "No single area can carry you.",
+   "example": "Someone strong in identity but new to infrastructure should spend their next month on infrastructure."
+  },
+  {
+   "kind": "quiz",
+   "title": "What score do you need to pass?",
+   "options": [
+    "700 out of 1,000",
+    "500",
+    "850"
+   ],
+   "answer": "700 out of 1,000",
+   "body": "It's a scaled score, so it doesn't mean 70% of the questions.",
+   "source": "About the exam · Microsoft Learn study guide",
+   "simpler": "The mark is adjusted for how hard the questions were.",
+   "example": "Don't count right answers as you go. Just give each question its fair share of time."
+  },
+  {
+   "kind": "recall",
+   "title": "How do you keep the certification?",
+   "body": "Renew it every year with a free online assessment on Microsoft Learn.",
+   "source": "About the exam · Microsoft Learn study guide",
+   "simpler": "It's a yearly check-up, not a full exam again.",
+   "example": "Set a reminder for when the renewal window opens, six months before it expires."
+  },
+  {
+   "kind": "read",
+   "title": "Read the requirement twice, then the options",
+   "body": "Words like \"minimise cost\", \"least privilege\" or \"without agents\" usually decide between two good answers.",
+   "source": "About the exam · Microsoft Learn study guide",
+   "simpler": "The small print picks the winner.",
+   "example": "Two designs both protect the servers. One needs an agent, and the question says you can't install any."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which should you protect first in Microsoft's ransomware guidance?",
+   "options": [
+    "Email signatures",
+    "Printer networks",
+    "Backups and privileged access"
+   ],
+   "answer": "Backups and privileged access",
+   "body": "Being able to recover and stopping attackers gaining control cut the damage the most.",
+   "source": "Best practices and priorities · SC-100 outline",
+   "simpler": "Save the lifeboats and the captain's keys first.",
+   "example": "A company makes its backups undeletable and moves admins to separate accounts before buying any new tool."
+  },
+  {
+   "kind": "recall",
+   "title": "What does the Cloud Adoption Framework help with, compared with the Well-Architected Framework?",
+   "body": "Cloud Adoption is about moving and running the whole organisation. Well-Architected is about making one workload good.",
+   "source": "Best practices and priorities · SC-100 outline",
+   "simpler": "One plans the town. The other inspects a house.",
+   "example": "Landing zones come from Cloud Adoption. A review of a single web app uses Well-Architected."
+  },
+  {
+   "kind": "quiz",
+   "title": "You need a rapid, repeatable way to give new teams a safe Azure starting point. What fits?",
+   "options": [
+    "A penetration test",
+    "Azure landing zones",
+    "A shared subscription"
+   ],
+   "answer": "Azure landing zones",
+   "body": "They bring policy, identity, network and logging from the start.",
+   "source": "Best practices and priorities · SC-100 outline",
+   "simpler": "Hand over a house with the smoke alarms already in.",
+   "example": "Each new project gets a subscription where public databases are already blocked."
+  },
+  {
+   "kind": "recall",
+   "title": "What does shifting security left mean in DevSecOps?",
+   "body": "Finding problems earlier: in design, code and the pipeline, instead of in production.",
+   "source": "Best practices and priorities · SC-100 outline",
+   "simpler": "Fix the drawing, not the finished building.",
+   "example": "A scan finds a password in a code change and stops it before it's merged."
+  },
+  {
+   "kind": "scenario",
+   "setup": "A company wants to adopt zero trust but has money for only one project this year.",
+   "title": "What do you recommend starting with?",
+   "options": [
+    "Strong identity: phishing-resistant MFA, Conditional Access and fewer standing admins",
+    "Rebuild the network into small segments",
+    "Buy a new SIEM"
+   ],
+   "answer": "Strong identity: phishing-resistant MFA, Conditional Access and fewer standing admins",
+   "body": "Most attacks involve identity, and it covers every app at once.",
+   "source": "Best practices and priorities · SC-100 outline",
+   "simpler": "Fix the lock everyone uses first.",
+   "example": "Within a quarter all staff use strong sign-in. Network work goes into next year's budget with a clearer case."
+  },
+  {
+   "kind": "quiz",
+   "title": "You need one view of alerts across Microsoft 365, Azure, firewalls and another cloud. Which design?",
+   "options": [
+    "Defender XDR with Microsoft Sentinel",
+    "Defender for Endpoint alone",
+    "Azure Monitor workbooks alone"
+   ],
+   "answer": "Defender XDR with Microsoft Sentinel",
+   "body": "XDR covers the Microsoft products deeply. Sentinel brings in everything else.",
+   "source": "Operations, identity and compliance · SC-100 outline",
+   "simpler": "One knows the house well. The other listens to the whole street.",
+   "example": "A firewall log in Sentinel and an endpoint alert in XDR come together as one incident."
+  },
+  {
+   "kind": "recall",
+   "title": "What are the three planes in Microsoft's enterprise access model?",
+   "body": "The control plane, the management plane, and the data/workload plane, with user and app access going to them.",
+   "source": "Operations, identity and compliance · SC-100 outline",
+   "simpler": "Who sets the rules, who runs the machines, and where the work is.",
+   "example": "A domain controller admin works in the control plane, so they use a separate account and device."
+  },
+  {
+   "kind": "quiz",
+   "title": "Admins manage Entra ID from the same laptop they use for email. What should you design?",
+   "options": [
+    "Privileged access workstations",
+    "A longer password",
+    "A second browser"
+   ],
+   "answer": "Privileged access workstations",
+   "body": "One phishing email shouldn't be able to reach your most powerful accounts.",
+   "source": "Operations, identity and compliance · SC-100 outline",
+   "simpler": "Don't open the post with the vault keys in your hand.",
+   "example": "Admin roles only work from hardened devices, enforced by Conditional Access."
+  },
+  {
+   "kind": "quiz",
+   "title": "Partners need access to three apps for a six-month project. What's the best fit?",
+   "options": [
+    "Create normal staff accounts",
+    "An access package with an end date and reviews",
+    "Share one guest account"
+   ],
+   "answer": "An access package with an end date and reviews",
+   "body": "Entitlement management handles the request, approval, expiry and clean-up.",
+   "source": "Operations, identity and compliance · SC-100 outline",
+   "simpler": "A visitor pass that turns itself off.",
+   "example": "The project ends in June. Access goes away by itself, and nobody has to remember."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"protected actions\" add to Conditional Access?",
+   "body": "It asks for stronger checks when an admin does something specific and risky, such as deleting a policy.",
+   "source": "Operations, identity and compliance · SC-100 outline",
+   "simpler": "Ask for ID again before opening the safe.",
+   "example": "An admin is signed in already, but changing a Conditional Access policy asks for a security key."
+  },
+  {
+   "kind": "quiz",
+   "title": "How do you enforce a rule that all storage must refuse public access, everywhere in Azure?",
+   "options": [
+    "An email to all teams",
+    "Azure Policy at management group level",
+    "A role assignment"
+   ],
+   "answer": "Azure Policy at management group level",
+   "body": "Policy blocks or fixes it, and reports on compliance.",
+   "source": "Operations, identity and compliance · SC-100 outline",
+   "simpler": "Put it in the building code, not on a poster.",
+   "example": "A new subscription picks up the rule on its first day."
+  },
+  {
+   "kind": "quiz",
+   "title": "You need Defender for Cloud to protect servers in your own data centre and AWS. What connects them?",
+   "options": [
+    "Azure Arc",
+    "A VPN",
+    "ExpressRoute"
+   ],
+   "answer": "Azure Arc",
+   "body": "Arc makes outside servers show up as Azure resources, so plans and policies apply to them.",
+   "source": "Infrastructure · SC-100 outline",
+   "simpler": "It gives outside machines an Azure name badge.",
+   "example": "A server in Wellington gets the same recommendations as one in Azure."
+  },
+  {
+   "kind": "recall",
+   "title": "What does Defender External Attack Surface Management find?",
+   "body": "Internet-facing things that belong to you, including ones you didn't know about.",
+   "source": "Infrastructure · SC-100 outline",
+   "simpler": "It looks at your house from the street, as a burglar would.",
+   "example": "It finds a forgotten marketing site running software nobody has patched for four years."
+  },
+  {
+   "kind": "quiz",
+   "title": "Factory control systems can't have software installed on them. How do you monitor them?",
+   "options": [
+    "Defender for Endpoint",
+    "Defender for IoT with network sensors",
+    "Intune"
+   ],
+   "answer": "Defender for IoT with network sensors",
+   "body": "It listens to a copy of the network traffic, so it doesn't touch the machines.",
+   "source": "Infrastructure · SC-100 outline",
+   "simpler": "Listen at the wall instead of opening the machine.",
+   "example": "It spots a controller receiving commands from an office PC that never spoke to it before."
+  },
+  {
+   "kind": "quiz",
+   "title": "Every Windows PC has the same local admin password. What do you design in?",
+   "options": [
+    "Windows LAPS",
+    "Delete all local accounts by hand",
+    "A longer shared password"
+   ],
+   "answer": "Windows LAPS",
+   "body": "It gives each PC its own password, changes it regularly and stores it safely.",
+   "source": "Infrastructure · SC-100 outline",
+   "simpler": "Stop using one key for every house on the street.",
+   "example": "An attacker gets one laptop's local password. It doesn't work on any other."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want to replace a VPN with access to single private apps, checked by Conditional Access. What fits?",
+   "options": [
+    "ExpressRoute",
+    "Azure Bastion",
+    "Entra Private Access"
+   ],
+   "answer": "Entra Private Access",
+   "body": "It gives access per app, not to the whole network. Internet Access does the same job for web traffic.",
+   "source": "Infrastructure · SC-100 outline",
+   "simpler": "A key to one room instead of the whole building.",
+   "example": "A contractor reaches the job system and nothing else, even though both run on the same network."
+  },
+  {
+   "kind": "recall",
+   "title": "When should you threat model an app?",
+   "body": "During design, and again when the design changes in a way that matters.",
+   "source": "Applications and data · SC-100 outline",
+   "simpler": "Check the map before you leave, and again if the road changes.",
+   "example": "Adding file upload brings a new trust boundary, so the team spends an hour on what could go wrong."
+  },
+  {
+   "kind": "quiz",
+   "title": "An app running outside Azure on GitHub needs to deploy to Azure without a stored secret. What do you use?",
+   "options": [
+    "Workload identity federation",
+    "A client secret in a file",
+    "A shared admin account"
+   ],
+   "answer": "Workload identity federation",
+   "body": "Azure trusts short-lived tokens from GitHub, so there's no secret to leak.",
+   "source": "Applications and data · SC-100 outline",
+   "simpler": "Show a fresh ID each time instead of carrying a key.",
+   "example": "The repository is made public by mistake. It holds no credential to steal."
+  },
+  {
+   "kind": "quiz",
+   "title": "Partners call your APIs directly. You need limits, sign-in checks and logging in one place. What do you put in front?",
+   "options": [
+    "A load balancer",
+    "Azure API Management",
+    "A bigger server"
+   ],
+   "answer": "Azure API Management",
+   "body": "It can check tokens, limit rates and hide the back end.",
+   "source": "Applications and data · SC-100 outline",
+   "simpler": "Put a front desk ahead of the offices.",
+   "example": "One partner's faulty loop sends 10,000 calls a minute. The limit holds, and others don't notice."
+  },
+  {
+   "kind": "quiz",
+   "title": "You must stop even database administrators from reading card numbers in Azure SQL. What fits best?",
+   "options": [
+    "Transparent Data Encryption",
+    "A firewall rule",
+    "Always Encrypted"
+   ],
+   "answer": "Always Encrypted",
+   "body": "Transparent encryption protects the files, but admins still see the data. Always Encrypted keeps the keys with the client.",
+   "source": "Applications and data · SC-100 outline",
+   "simpler": "Hand them a locked box to store, and keep the key.",
+   "example": "An admin runs a query and sees only scrambled text. The payment app sees the number."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Leaders want Microsoft 365 Copilot next month. SharePoint has years of overshared sites.",
+   "title": "What do you recommend?",
+   "options": [
+    "Cancel Copilot",
+    "Fix oversharing first, add labels and DLP, and pilot with a small group",
+    "Turn it on for everyone and watch"
+   ],
+   "answer": "Fix oversharing first, add labels and DLP, and pilot with a small group",
+   "body": "Copilot respects permissions, so bad permissions become easy to find.",
+   "source": "Applications and data · SC-100 outline",
+   "simpler": "Tidy the cupboards before you hire a very fast finder.",
+   "example": "The pilot shows a salary file anyone could open. It's fixed before 3,000 people get Copilot."
+  }
+ ]
+}

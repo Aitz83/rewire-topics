@@ -1,0 +1,324 @@
+{
+ "deck": "Privacy and AI Law",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "New Zealand privacy law is built on principles",
+   "body": "The Privacy Act 2020 has 13 information privacy principles, plus 3A. They cover information from collection to disposal. This is general learning, not legal advice.",
+   "source": "New Zealand privacy · Privacy Commissioner",
+   "simpler": "They're road rules for people's information.",
+   "example": "A gym asks for a passport number to sell a day pass. The first question is whether it needs it at all."
+  },
+  {
+   "kind": "recall",
+   "title": "What does principle 1 ask?",
+   "body": "Only collect personal information you need for a lawful purpose linked to what you do.",
+   "source": "New Zealand privacy · Privacy Commissioner",
+   "simpler": "Don't pack things you won't use on the trip.",
+   "example": "A newsletter form asks for a birth date. No one can say why, so the field goes."
+  },
+  {
+   "kind": "recall",
+   "title": "What does principle 3A require?",
+   "body": "If you get someone's information from another source, take reasonable steps to tell them. It started on 1 May 2026.",
+   "source": "New Zealand privacy · Privacy Commissioner",
+   "simpler": "If you heard about me from someone else, let me know.",
+   "example": "A recruiter gets a candidate's details from a contact. They now tell the candidate who they are and why they have them."
+  },
+  {
+   "kind": "quiz",
+   "title": "When should you tell someone under principle 3A?",
+   "options": [
+    "Within a year",
+    "As soon as reasonably practicable after collecting it",
+    "Only if they ask"
+   ],
+   "answer": "As soon as reasonably practicable after collecting it",
+   "body": "You can skip it if they already know, but you need evidence, not a guess.",
+   "source": "New Zealand privacy · Privacy Commissioner",
+   "simpler": "Tell them soon, not when it suits you.",
+   "example": "An insurer gets a repair report about a customer and includes a short notice in its next message."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which of these can be an exception to principle 3A?",
+   "options": [
+    "The information is already publicly available",
+    "It costs a bit of money",
+    "The person might complain"
+   ],
+   "answer": "The information is already publicly available",
+   "body": "Cost or inconvenience on its own isn't enough. Others include serious threats and harm to the purpose of collection.",
+   "source": "New Zealand privacy · Privacy Commissioner",
+   "simpler": "You needn't announce what's already on the noticeboard.",
+   "example": "A firm takes a director's name from a public register. Buying a private contact list is a different matter."
+  },
+  {
+   "kind": "recall",
+   "title": "What does principle 5 cover?",
+   "body": "Keeping personal information safe with reasonable safeguards against loss, misuse and unauthorised access.",
+   "source": "New Zealand privacy · Privacy Commissioner",
+   "simpler": "If you hold it, guard it.",
+   "example": "A clinic encrypts its laptops. One is stolen from a car, and the patient notes stay unreadable."
+  },
+  {
+   "kind": "recall",
+   "title": "What does principle 12 cover?",
+   "body": "Sending personal information outside New Zealand. The receiver generally needs comparable protections, or the person must agree after being told.",
+   "source": "New Zealand privacy · Privacy Commissioner",
+   "simpler": "Check the locks at the other house before you send the box.",
+   "example": "A company wants an overseas call centre. It checks the country's law and adds contract terms first."
+  },
+  {
+   "kind": "quiz",
+   "title": "When is a privacy breach notifiable?",
+   "options": [
+    "When it has caused, or might cause, serious harm",
+    "Always",
+    "Only when hackers are involved"
+   ],
+   "answer": "When it has caused, or might cause, serious harm",
+   "body": "An email sent to the wrong person can count. How sensitive it is and who has it both matter.",
+   "source": "New Zealand privacy · Privacy Commissioner",
+   "simpler": "It's about the harm, not how clever the attack was.",
+   "example": "A spreadsheet of counselling notes goes to the wrong address. No hacker, but it's very likely notifiable."
+  },
+  {
+   "kind": "recall",
+   "title": "What does the Biometric Processing Privacy Code cover?",
+   "body": "Using technology to recognise or sort people by things like their face, fingerprint or voice. It began on 3 November 2025.",
+   "source": "New Zealand privacy · Privacy Commissioner",
+   "simpler": "Your face is a password you can't change, so it gets extra rules.",
+   "example": "A shop wants cameras that recognise banned customers. It must show the need and weigh the harm before starting."
+  },
+  {
+   "kind": "quiz",
+   "title": "What must come before collecting biometrics under the code?",
+   "options": [
+    "A press release",
+    "Showing it's necessary and proportionate, with safeguards in place",
+    "Buying insurance"
+   ],
+   "answer": "Showing it's necessary and proportionate, with safeguards in place",
+   "body": "People must also be told clearly, including whether there's another option.",
+   "source": "New Zealand privacy · Privacy Commissioner",
+   "simpler": "Prove you need the big hammer before you swing it.",
+   "example": "A gym wants fingerprint entry. A swipe card does the job, so the fingerprint is hard to justify."
+  },
+  {
+   "kind": "recall",
+   "title": "What is a privacy impact assessment?",
+   "body": "A structured look at how a project uses personal information, what could go wrong, and how to reduce it. Do it early.",
+   "source": "Privacy ideas that travel · GDPR and Privacy Commissioner",
+   "simpler": "Check the ground before you pour the concrete.",
+   "example": "An assessment finds a new app would keep locations forever. The team sets it to 30 days before launch."
+  },
+  {
+   "kind": "quiz",
+   "title": "When is the best time for a privacy impact assessment?",
+   "options": [
+    "After launch",
+    "When a complaint comes in",
+    "While the design can still change"
+   ],
+   "answer": "While the design can still change",
+   "body": "Late assessments tend to describe problems instead of fixing them.",
+   "source": "Privacy ideas that travel · GDPR and Privacy Commissioner",
+   "simpler": "Taste the soup while you can still add salt.",
+   "example": "The supplier isn't signed yet, so the team can still ask for data to stay in one region."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between a controller and a processor under GDPR?",
+   "body": "A controller decides why and how personal data is used. A processor handles it on their behalf.",
+   "source": "Privacy ideas that travel · GDPR and Privacy Commissioner",
+   "simpler": "One orders the meal. The other cooks it.",
+   "example": "A shop picks a payroll service. The shop is the controller and the payroll service is the processor."
+  },
+  {
+   "kind": "quiz",
+   "title": "Can GDPR apply to a New Zealand business?",
+   "options": [
+    "Never",
+    "Only with an EU office",
+    "Yes, if it offers goods or services to people in the EU or monitors them there"
+   ],
+   "answer": "Yes, if it offers goods or services to people in the EU or monitors them there",
+   "body": "Being far away doesn't matter. Who you're aiming at does.",
+   "source": "Privacy ideas that travel · GDPR and Privacy Commissioner",
+   "simpler": "Sell into their market, and you follow their rules.",
+   "example": "An online store prices in euros and ships to Germany. It should take GDPR seriously."
+  },
+  {
+   "kind": "quiz",
+   "title": "How long does GDPR give a controller to tell the regulator about a breach?",
+   "options": [
+    "24 hours",
+    "30 days",
+    "72 hours after becoming aware, where feasible"
+   ],
+   "answer": "72 hours after becoming aware, where feasible",
+   "body": "It isn't needed if the breach is unlikely to put people at risk.",
+   "source": "Privacy ideas that travel · GDPR and Privacy Commissioner",
+   "simpler": "Three days, and the clock starts when you know.",
+   "example": "A firm finds out on Friday evening. Waiting for a full report the next Friday would be too late."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between anonymised and pseudonymised data?",
+   "body": "Pseudonymised data can be linked back with extra information, so it's still personal data. Properly anonymised data can't.",
+   "source": "Privacy ideas that travel · GDPR and Privacy Commissioner",
+   "simpler": "A nickname versus no name at all.",
+   "example": "A list swaps names for numbers, but a key file exists. It's still personal data."
+  },
+  {
+   "kind": "recall",
+   "title": "How does the EU AI Act sort AI?",
+   "body": "By risk. Some uses are banned, high-risk ones have strict duties, some must be open about being AI, and most have few rules.",
+   "source": "The EU AI Act · European Union",
+   "simpler": "The more harm it could do, the more rules it gets.",
+   "example": "A spam filter is barely touched. A system that ranks job applicants is high risk."
+  },
+  {
+   "kind": "quiz",
+   "title": "When do the main high-risk duties now start?",
+   "options": [
+    "2 December 2027 for the listed uses",
+    "August 2026",
+    "They were cancelled"
+   ],
+   "answer": "2 December 2027 for the listed uses",
+   "body": "A 2026 change, Regulation (EU) 2026/1744, moved them. AI built into regulated products has until 2 August 2028.",
+   "source": "The EU AI Act · European Union",
+   "simpler": "The exam was postponed, not dropped.",
+   "example": "A company with a hiring tool uses the extra time to fix its records and testing, not to stop work."
+  },
+  {
+   "kind": "recall",
+   "title": "What does Article 50 of the AI Act deal with?",
+   "body": "Openness: telling people they're dealing with AI, and marking AI-made content. It started applying in August 2026.",
+   "source": "The EU AI Act · European Union",
+   "simpler": "Wear a name badge that says \"I'm a machine\".",
+   "example": "A support chatbot opens with \"I'm an AI assistant\", and a person can take over."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which kind of system did the 2026 change add to the banned list?",
+   "options": [
+    "Chatbots",
+    "Spam filters",
+    "AI that makes non-consensual intimate images or child abuse material"
+   ],
+   "answer": "AI that makes non-consensual intimate images or child abuse material",
+   "body": "It covers tools without reasonable safeguards against it too. The ban applied from 2 December 2026.",
+   "source": "The EU AI Act · European Union",
+   "simpler": "Some uses are simply off the table.",
+   "example": "An image app must be able to show real safeguards against this, not just a line in its terms."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does the Act now ask about AI literacy?",
+   "options": [
+    "Every worker must pass a test",
+    "Providers and deployers must support staff in building it",
+    "Nothing"
+   ],
+   "answer": "Providers and deployers must support staff in building it",
+   "body": "You don't have to guarantee a set level, but you should have measures that fit the job.",
+   "source": "The EU AI Act · European Union",
+   "simpler": "Teach people to use the machine. You needn't grade them.",
+   "example": "Recruiters who use a ranking tool get an hour on how it can be wrong and when to overrule it."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between a provider and a deployer?",
+   "body": "A provider develops an AI system or puts it on the market. A deployer uses it in their work. Their duties differ.",
+   "source": "The EU AI Act · European Union",
+   "simpler": "One makes the car. The other drives it.",
+   "example": "A vendor sells a hiring tool, and your HR team uses it. The vendor is the provider and you're the deployer."
+  },
+  {
+   "kind": "quiz",
+   "title": "Can a deployer turn into a provider?",
+   "options": [
+    "Yes, for example by putting its own name on a high-risk system or changing it substantially",
+    "No",
+    "Only by buying the vendor"
+   ],
+   "answer": "Yes, for example by putting its own name on a high-risk system or changing it substantially",
+   "body": "With the new role come the heavier duties, so check before you rebrand.",
+   "source": "The EU AI Act · European Union",
+   "simpler": "Put your badge on the car and you answer for the brakes.",
+   "example": "A firm relabels a vendor's scoring tool as its own product. It has just taken on much more."
+  },
+  {
+   "kind": "read",
+   "title": "There's no single AI law in New Zealand",
+   "body": "Existing laws still apply to AI, including the Privacy Act, consumer law and human rights law.",
+   "source": "Putting it to work · Privacy and AI governance",
+   "simpler": "A new tool doesn't mean the old rules stop.",
+   "example": "An AI system turns people down unfairly because of age. \"The computer did it\" isn't a defence."
+  },
+  {
+   "kind": "recall",
+   "title": "What does ISO/IEC 42001 give you?",
+   "body": "A management system for AI: roles, risk checks, controls and steady improvement. You can be certified against it.",
+   "source": "Putting it to work · Privacy and AI governance",
+   "simpler": "It's ISO 27001's younger sibling, for AI.",
+   "example": "A supplier shows its certificate. You still ask what the certificate covers."
+  },
+  {
+   "kind": "recall",
+   "title": "What are the four functions of the NIST AI Risk Management Framework?",
+   "body": "Govern, map, measure and manage.",
+   "source": "Putting it to work · Privacy and AI governance",
+   "simpler": "Set the rules, understand the use, test it, then act on what you find.",
+   "example": "Mapping shows a chatbot also gets health questions. That changes what the team measures."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Staff want to paste customer emails into a free AI tool.",
+   "title": "What's your best answer?",
+   "options": [
+    "Ban all AI",
+    "Give them an approved tool with the right contract, and explain what not to paste elsewhere",
+    "Let them, if they delete names"
+   ],
+   "answer": "Give them an approved tool with the right contract, and explain what not to paste elsewhere",
+   "body": "Free tools may keep or learn from what's pasted. A safe option beats a ban people ignore.",
+   "source": "Putting it to work · Privacy and AI governance",
+   "simpler": "Offer a safe path across the river, not just a \"no swimming\" sign.",
+   "example": "The approved tool doesn't train on their data. Use of the free one drops within weeks."
+  },
+  {
+   "kind": "scenario",
+   "setup": "A supplier says its AI is \"fully compliant\".",
+   "title": "What do you ask for?",
+   "options": [
+    "A signature",
+    "Nothing more",
+    "Which laws, for which use, with what evidence, and who does which duties"
+   ],
+   "answer": "Which laws, for which use, with what evidence, and who does which duties",
+   "body": "Compliance depends on the use. The same model can be low risk in one job and high risk in another.",
+   "source": "Putting it to work · Privacy and AI governance",
+   "simpler": "Ask \"compliant with what, doing what?\"",
+   "example": "It turns out the claim covers a writing helper, not the staff scoring you plan to do with it."
+  },
+  {
+   "kind": "scenario",
+   "setup": "An AI tool suggests turning down a loan. A person clicks \"agree\" on every one.",
+   "title": "What's wrong?",
+   "options": [
+    "Nothing, there's a human",
+    "The human isn't really deciding",
+    "The tool is too slow"
+   ],
+   "answer": "The human isn't really deciding",
+   "body": "Real oversight needs time, information and the power to disagree. Track how often people overrule it.",
+   "source": "Putting it to work · Privacy and AI governance",
+   "simpler": "A rubber stamp isn't a second opinion.",
+   "example": "In 2,000 cases, staff overruled it twice. The bank adds the reasons to the screen and samples decisions."
+  }
+ ]
+}

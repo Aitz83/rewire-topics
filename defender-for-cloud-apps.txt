@@ -1,0 +1,57 @@
+D Defender for Cloud Apps
+
+S What it does · Microsoft Learn
+C What kind of product is Defender for Cloud Apps? | A cloud access security broker (CASB) that has grown into wider SaaS security. It sees which apps are used and what happens in them.
+E It's a security camera and a guard for apps you don't host. | A company runs 30 known apps. Discovery shows staff use 640.
+C What are its four main jobs? | Find shadow IT, protect data, spot threats inside apps, and check that apps are set up safely.
+E See it, guard it, watch it, tidy it. | The same portal shows a risky file-sharing site, a strange mass download and a weak Salesforce setting.
+Q Which two ways can it see into an app you've approved? | Email and phone | *App connectors and Conditional Access app control | Agents and scanners | Connectors use the app's own API after the fact. App control sits in the live browser session.
+E One reads the diary. The other stands in the room. | A connector shows that a file was shared yesterday. App control stops the next download as it happens.
+Q How is it different from Defender for Cloud? | It's the older name | *This one guards SaaS apps, and Defender for Cloud guards cloud infrastructure | It's only for Azure | The names are close, but one looks at apps like Box, and the other at servers, storage and code.
+E Apps you rent versus buildings you run. | A risky Dropbox share belongs here. An exposed virtual machine belongs in Defender for Cloud.
+
+S Finding shadow IT · Microsoft Learn
+C Where does cloud discovery get its data? | From firewall and proxy logs, or straight from devices running Defender for Endpoint.
+E Look at the phone bill to see who's being called. | Laptops at home never touch the office firewall, but Defender for Endpoint still reports which apps they use.
+C What is the cloud app catalogue? | A list of tens of thousands of apps, each scored out of 10 for risk, using things like security, compliance and legal terms.
+E It's a food safety grade for apps. | A free PDF converter scores 3: no encryption at rest and no word on who owns uploads.
+Q What does marking an app "unsanctioned" do with Defender for Endpoint connected? | Only adds a label | *It can block the app on managed devices | Deletes user accounts | Without that link, or a firewall script, it's only a tag.
+E The label becomes a lock when the doorman can read it. | A team tags a file-sharing site as unsanctioned. Soon, company laptops show a block page.
+Q You find 200 people using an unapproved AI notes app. What's a good first step? | Block it today | *Find out what they need it for, then offer a safe option | Ignore it | Blocking alone pushes people to the next app, often on personal devices.
+E Close one path and they'll walk across the grass. | They want meeting summaries. The company turns on an approved tool, then blocks the old one a month later.
+C How can cloud discovery help with AI use? | The catalogue has a generative AI category, so you can see which AI apps people use, how much, and by whom.
+E It counts the chatbots you didn't know you had. | Upload figures show one team sending gigabytes to an AI site. That's the first conversation to have.
+
+S Live control · Microsoft Learn
+C What does Conditional Access app control do? | It sends a browser session through Defender for Cloud Apps, so you can watch it or block certain actions while it happens.
+E You can come in, but a guard walks beside you. | A contractor on a home PC can read a document but not download it.
+Q What's the difference between an access policy and a session policy? | None | *Access decides on getting in, and session controls what you do inside | Access is for admins | You can let people in and still stop copying, printing or downloads.
+E The door, and then the rules of the room. | Access policy: no desktop app from unmanaged devices. Session policy: no downloads in the browser.
+C What does ".mcas.ms" at the end of an address mean? | The session is going through the Defender for Cloud Apps proxy. Edge for Business can apply the control inside the browser instead.
+E It's the guard's name badge in the address bar. | A user reports a "strange web address". It's the company's own protection working.
+Q Why also block native apps when you use session policies? | They're slow | *Session controls work on browser sessions, so a desktop or mobile app could go around them | They cost more | Microsoft advises an access policy that blocks native clients where needed.
+E Don't guard the front door and leave the garage open. | Downloads are blocked in the browser, but the sync app still copies every file. An access policy closes that.
+P Staff want to open company files from their own computers. | What's the most balanced design? | Block all personal devices | Allow everything with MFA | *Allow browser access, but block downloads on unmanaged devices | People can still work, and files don't end up on machines you can't wipe.
+E Read it in the library, but don't take it home. | A manager checks a report on a home laptop. The download button gives a polite block message.
+
+S Threats and OAuth apps · Microsoft Learn
+C What does an anomaly detection policy do? | It learns normal behaviour and warns about odd things, such as mass downloads or impossible travel.
+E It notices when the regular customer acts strangely. | Someone who opens ten files a day downloads 3,000 at midnight. An alert fires with no rule written.
+Q "Impossible travel" fires for a user. What's a common harmless reason? | A new phone | *A VPN that makes them look like they're elsewhere | A changed password | Check the address, the device and what they did next before you act.
+E They didn't fly. Their internet did. | One sign-in is from Auckland and the next from Frankfurt. Frankfurt is the company's own VPN exit.
+C What is app governance for? | Watching OAuth apps that have permission to your Microsoft 365 data: what they can reach, and whether they act oddly.
+E It audits the helpers you gave keys to. | An app with full mailbox rights hasn't been used in 90 days. App governance flags it, and the team removes it.
+Q Why doesn't a password reset stop a malicious OAuth app? | Resets take a day | *The app has its own permission and tokens, separate from the password | The app knows the new password | Revoke the consent and disable the app as well.
+E You changed your front door lock, but the cleaner still has their own key. | A fake "PDF viewer" keeps reading mail after the reset. Removing its consent stops it.
+P An unknown app with permission to read all mailboxes was approved by one user yesterday. | What do you do? | Email the user and wait | *Disable the app, revoke its consent, then check what it read | Reset the user's password only | Cut off access first. After that, tighten who can approve apps.
+E Take back the key, then check what's missing. | The app read 900 messages in an hour. User consent is then limited to verified publishers with low-risk permissions.
+C What does SaaS security posture management check? | The settings of connected apps, such as whether MFA is required, with steps to fix the gaps.
+E It checks that the app's own doors are shut. | It finds that admins in a connected app can skip MFA. That shows up in Secure Score too.
+
+S Changes to plan for · Microsoft Learn
+R File policies here are ending | File policies for SharePoint and OneDrive retire on 6 January 2027, and for other apps on 30 April 2027. Microsoft Purview takes over that job.
+E The document guard is moving to another building. | A company relies on one policy that finds public files with card numbers. It must be rebuilt in Purview before the date.
+Q Will your file policies move to Purview by themselves? | Yes, on the day | *No, plan to recreate them | Only with E3 | Microsoft has a migration guide with the gaps listed, so check each action has a match.
+E Nobody's packing your boxes for you. | A team lists its nine policies, finds two are unused, and rebuilds seven as Purview DLP or auto-labelling.
+Q Which parts of Defender for Cloud Apps stay after file policies retire? | None | *Discovery, app governance, posture and threat detection | Only discovery | The product is focusing on SaaS threats while Purview handles data protection.
+E It's giving up filing to focus on guarding. | The OAuth and mass-download alerts keep working in January as if nothing happened.

@@ -1,0 +1,290 @@
+{
+ "deck": "Security Architecture",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Architecture is the decisions that are hard to change later",
+   "body": "Picking a firewall rule is configuration. Deciding where trust begins and ends is architecture. Spend your effort on the second kind.",
+   "source": "The architect's job · Security architecture",
+   "simpler": "Paint is easy to change. Where the walls go isn't.",
+   "example": "A team can swap its log viewer in a week. Moving from one shared admin network to separate zones takes a year."
+  },
+  {
+   "kind": "recall",
+   "title": "What does a security architect hand over?",
+   "body": "Principles, reference designs, patterns, decisions with their reasons, and a view of the risk that's left.",
+   "source": "The architect's job · Security architecture",
+   "simpler": "They draw the plans and explain them. Others lay the bricks.",
+   "example": "A project gets a one-page pattern for public web apps, so it doesn't have to invent its own login and logging."
+  },
+  {
+   "kind": "quiz",
+   "title": "A project asks \"is this secure?\" What's the best first question back?",
+   "options": [
+    "What are you protecting, and from whom?",
+    "Which product are you using?",
+    "Has it had a penetration test?"
+   ],
+   "answer": "What are you protecting, and from whom?",
+   "body": "Without knowing the asset and the threat, no control can be called enough.",
+   "source": "The architect's job · Security architecture",
+   "simpler": "You can't choose a lock until you know what's in the room.",
+   "example": "A lunch menu site and a payroll system get the same question. The answers lead to very different designs."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between a policy, a standard and a pattern?",
+   "body": "A policy says what must be true. A standard gives the measurable rule. A pattern shows a proven way to build it.",
+   "source": "The architect's job · Security architecture",
+   "simpler": "Policy: drive safely. Standard: 50 km/h. Pattern: a roundabout design that works.",
+   "example": "Policy says protect data in transit. The standard says TLS 1.2 or later. The pattern shows a gateway that handles it."
+  },
+  {
+   "kind": "read",
+   "title": "Every control needs an owner",
+   "body": "A design with a control nobody runs is a design without that control. Name who runs it, who watches it and who pays.",
+   "source": "The architect's job · Security architecture",
+   "simpler": "An alarm with no one listening is just noise.",
+   "example": "A design includes file monitoring. Two years on, alerts still go to a mailbox belonging to someone who left."
+  },
+  {
+   "kind": "quiz",
+   "title": "A design meets every standard but the business can't use it. What is it?",
+   "options": [
+    "A good design",
+    "A failed design",
+    "A training problem"
+   ],
+   "answer": "A failed design",
+   "body": "People work around controls that stop them doing their job, so the real security ends up worse.",
+   "source": "The architect's job · Security architecture",
+   "simpler": "A door so heavy that everyone props it open isn't secure.",
+   "example": "File sharing is locked down so hard that staff send customer lists from personal email instead."
+  },
+  {
+   "kind": "recall",
+   "title": "What are the three zero trust principles Microsoft uses?",
+   "body": "Verify explicitly, use least privilege access, and assume breach.",
+   "source": "Principles that last · NIST and Microsoft Learn",
+   "simpler": "Check everyone, give them only what they need, and plan as if someone's already in.",
+   "example": "A finance app checks the user and device each time, shows only their region, and logs everything in case an account is stolen."
+  },
+  {
+   "kind": "read",
+   "title": "Defence in depth means different layers, not more of the same",
+   "body": "Two firewalls from one vendor fail the same way. A firewall, strong sign-in and good logging fail in different ways.",
+   "source": "Principles that last · NIST and Microsoft Learn",
+   "simpler": "A raincoat and an umbrella beat two umbrellas.",
+   "example": "A bug lets attackers past the VPN. Phishing-resistant MFA on each app still stops them reading anything."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"secure by default\" ask of a design?",
+   "body": "The safe choice happens when nobody does anything. Opening things up takes a deliberate step.",
+   "source": "Principles that last · NIST and Microsoft Learn",
+   "simpler": "The door locks itself, and you need a key to leave it open.",
+   "example": "New storage accounts are private at creation. A team that wants public access has to ask, and that leaves a record."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does \"blast radius\" describe?",
+   "options": [
+    "How loud an attack is",
+    "How much is harmed if one part is taken over",
+    "How long recovery takes"
+   ],
+   "answer": "How much is harmed if one part is taken over",
+   "body": "Smaller zones, separate identities and limited rights all shrink it.",
+   "source": "Principles that last · NIST and Microsoft Learn",
+   "simpler": "Watertight doors keep one hole from sinking the ship.",
+   "example": "One stolen deployment key can reach a single test subscription, not all forty, because each has its own identity."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does NIST SP 800-207 describe?",
+   "options": [
+    "Password rules",
+    "Zero trust architecture",
+    "Cloud pricing"
+   ],
+   "answer": "Zero trust architecture",
+   "body": "It splits the decision (policy engine and administrator) from the place it's enforced (policy enforcement point).",
+   "source": "Principles that last · NIST and Microsoft Learn",
+   "simpler": "One part decides, another part holds the door.",
+   "example": "Conditional Access weighs up the sign-in, and the app gateway lets the session through or drops it."
+  },
+  {
+   "kind": "recall",
+   "title": "In zero trust terms, what's a policy enforcement point?",
+   "body": "The spot in the path that lets a request through, limits it or stops it, based on a decision made elsewhere.",
+   "source": "Principles that last · NIST and Microsoft Learn",
+   "simpler": "It's the bouncer. The guest list is written in the office.",
+   "example": "A user's laptop falls out of compliance. The decision changes, and the access proxy closes the session."
+  },
+  {
+   "kind": "read",
+   "title": "Separation of duties is an architecture choice",
+   "body": "Build it so one person or one account can't both make a risky change and approve it.",
+   "source": "Principles that last · NIST and Microsoft Learn",
+   "simpler": "The person who writes the cheque shouldn't be the only one who signs it.",
+   "example": "A pipeline won't deploy to production until someone other than the author approves the change."
+  },
+  {
+   "kind": "recall",
+   "title": "What is SABSA known for?",
+   "body": "It's a business-led security architecture framework: every control should trace back to a business need.",
+   "source": "Frameworks and maps · SABSA, TOGAF and Microsoft Learn",
+   "simpler": "Start with why the business cares, then work down to the bolts.",
+   "example": "A bank wants to be \"trusted for payments\". SABSA turns that into attributes like accurate and available, then into controls."
+  },
+  {
+   "kind": "recall",
+   "title": "What are SABSA business attributes?",
+   "body": "Plain words for what the business needs, such as available, private or auditable, that you can then measure.",
+   "source": "Frameworks and maps · SABSA, TOGAF and Microsoft Learn",
+   "simpler": "They turn \"we need security\" into something you can score.",
+   "example": "\"Recoverable\" becomes a target: payroll back within four hours, tested twice a year."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does TOGAF's Architecture Development Method give you?",
+   "options": [
+    "A list of security controls",
+    "A repeatable cycle for moving from vision to change",
+    "A cloud design tool"
+   ],
+   "answer": "A repeatable cycle for moving from vision to change",
+   "body": "TOGAF covers the whole enterprise. Security runs through every phase instead of being bolted on at the end.",
+   "source": "Frameworks and maps · SABSA, TOGAF and Microsoft Learn",
+   "simpler": "It's a recipe for changing a big organisation, one lap at a time.",
+   "example": "A merger uses the cycle to agree the target state, find the gaps, then plan the moves in order."
+  },
+  {
+   "kind": "recall",
+   "title": "What are the Microsoft Cybersecurity Reference Architectures for?",
+   "body": "Diagrams and slides showing how Microsoft and other security capabilities fit together. They're a starting map, not a finished design.",
+   "source": "Frameworks and maps · SABSA, TOGAF and Microsoft Learn",
+   "simpler": "It's a city map. You still have to choose your own route.",
+   "example": "An architect uses them in a workshop to spot that nobody owns the operational technology network."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which is best for finding gaps in your ability to detect attacker behaviour?",
+   "options": [
+    "TOGAF",
+    "ISO 9001",
+    "MITRE ATT&CK"
+   ],
+   "answer": "MITRE ATT&CK",
+   "body": "ATT&CK lists real attacker techniques, so you can mark which ones you'd see or stop.",
+   "source": "Frameworks and maps · SABSA, TOGAF and Microsoft Learn",
+   "simpler": "It's a list of burglar tricks to test your house against.",
+   "example": "A team maps its alerts to ATT&CK and finds nothing at all covering lateral movement."
+  },
+  {
+   "kind": "quiz",
+   "title": "Your cloud team wants ready-made security guidance mapped to CIS and NIST controls. What helps?",
+   "options": [
+    "Microsoft cloud security benchmark",
+    "SABSA",
+    "STRIDE"
+   ],
+   "answer": "Microsoft cloud security benchmark",
+   "body": "It gives recommendations for cloud services and maps them to common frameworks. Defender for Cloud can check against it.",
+   "source": "Frameworks and maps · SABSA, TOGAF and Microsoft Learn",
+   "simpler": "It's a checklist already translated into the languages auditors speak.",
+   "example": "An audit asks for NIST evidence. The team starts from the benchmark's mapping instead of a blank sheet."
+  },
+  {
+   "kind": "recall",
+   "title": "What goes in an architecture decision record (ADR)?",
+   "body": "The context, the decision, the options you rejected, and the consequences. Keep it to about a page.",
+   "source": "Reviews and decisions · Security architecture",
+   "simpler": "It's a note to the future person asking \"why on earth did they do that?\"",
+   "example": "Three years later a new architect finds the ADR, sees the old limit has gone, and changes the design with confidence."
+  },
+  {
+   "kind": "recall",
+   "title": "What four questions sit behind any threat model?",
+   "body": "What are we building? What can go wrong? What will we do about it? Did we do a good job?",
+   "source": "Reviews and decisions · Security architecture",
+   "simpler": "It's planning a trip: where, what could go wrong, what to pack, how did it go.",
+   "example": "Asking \"what can go wrong?\" of a file upload finds a path where one customer can fetch another's files."
+  },
+  {
+   "kind": "read",
+   "title": "Draw the trust boundaries first",
+   "body": "Mark every place data crosses from one level of trust to another. Most of your real findings sit on those lines.",
+   "source": "Reviews and decisions · Security architecture",
+   "simpler": "Look hardest where the road crosses the border.",
+   "example": "A diagram shows a supplier's server writing straight into the core database. Nobody had noticed the arrow."
+  },
+  {
+   "kind": "scenario",
+   "setup": "You join a project two weeks before launch. The design has a shared admin account and no logging.",
+   "title": "What do you do first?",
+   "options": [
+    "Block the launch until the whole design is redone",
+    "Sign it off, since it's too late to change",
+    "Rank the risks, fix the worst before launch and agree dates and an owner for the rest"
+   ],
+   "answer": "Rank the risks, fix the worst before launch and agree dates and an owner for the rest",
+   "body": "Clear ranking lets the business make a real choice. Blocking everything or nothing takes the choice away.",
+   "source": "Reviews and decisions · Security architecture",
+   "simpler": "Stop the bleeding first, then book the surgery.",
+   "example": "Named admin accounts and basic logs go in before launch. Network changes get an owner and a date next month."
+  },
+  {
+   "kind": "scenario",
+   "setup": "A team wants an exception: their old system can't use MFA.",
+   "title": "What's the best answer?",
+   "options": [
+    "Refuse, since standards are standards",
+    "Approve it with no end date",
+    "Approve it for a set time with other controls, an owner and a review date"
+   ],
+   "answer": "Approve it for a set time with other controls, an owner and a review date",
+   "body": "Exceptions happen. What hurts is the exception nobody remembers.",
+   "source": "Reviews and decisions · Security architecture",
+   "simpler": "A temporary pass should have an expiry date on it.",
+   "example": "The old system goes behind an access gateway that does ask for MFA, and the exception ends in June."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Two products both meet the need. One's slightly better, and the other is already owned and understood by the team.",
+   "title": "Which do you lean towards?",
+   "options": [
+    "Always the better one",
+    "Buy both to be safe",
+    "The one the team can run well, unless the gap matters for a real threat"
+   ],
+   "answer": "The one the team can run well, unless the gap matters for a real threat",
+   "body": "A tool that's run well beats a better one that's run badly. Write the reasoning down.",
+   "source": "Reviews and decisions · Security architecture",
+   "simpler": "The best camera is the one you know how to use.",
+   "example": "The new tool finds 3% more threats in a lab. Six months later its alerts still aren't connected to anything."
+  },
+  {
+   "kind": "recall",
+   "title": "What is residual risk?",
+   "body": "The risk left after your controls. Someone with the authority to do so should accept it, in writing.",
+   "source": "Reviews and decisions · Security architecture",
+   "simpler": "It's the rain that still gets in after you fix the roof.",
+   "example": "Backups are good, but a full restore takes two days. The operations director signs that off as acceptable."
+  },
+  {
+   "kind": "quiz",
+   "title": "Who should accept a serious leftover risk?",
+   "options": [
+    "The security architect",
+    "The business owner of the system",
+    "The vendor"
+   ],
+   "answer": "The business owner of the system",
+   "body": "Architects explain risk. The person who'd live with the harm should own the choice.",
+   "source": "Reviews and decisions · Security architecture",
+   "simpler": "The surveyor reports on the house. The buyer decides.",
+   "example": "An architect says the old portal could leak records. The service owner decides to fund the replacement."
+  }
+ ]
+}

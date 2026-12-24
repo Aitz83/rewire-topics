@@ -1,0 +1,59 @@
+D Defender for Office 365
+
+S Plans and layers · Microsoft Learn
+R Every cloud mailbox starts with basic filtering | Spam, malware and known phishing are filtered for everyone. Defender for Office 365 adds protection against new and targeted attacks.
+E Everyone gets a front gate. This adds guards who open suspicious parcels. | A brand-new malicious file has no known signature. Basic filtering lets it by, but Safe Attachments opens it in a sandbox and sees it misbehave.
+C What does Plan 1 add? | Safe Links, Safe Attachments, impersonation protection and Real-time detections.
+E Plan 1 is about stopping things. | A link looks fine at 9 am and turns bad at noon. Safe Links checks again when someone clicks.
+C What does Plan 2 add on top of Plan 1? | Threat Explorer, automated investigation and response, attack simulation training, campaign views and advanced hunting.
+E Plan 2 is about finding, fixing and practising. | One phishing email is reported. Plan 2 finds the other 140 copies and suggests removing them all.
+Q Since July 2026, which plan comes with Microsoft 365 E3? | None | *Plan 1 | Plan 2 | E5 includes Plan 2. Many E3 customers now own Plan 1 without having set it up.
+E You may already have the better lock sitting in its box. | An E3 company was about to buy a link scanner. It turned on Safe Links instead.
+Q How can you tell from the portal which plan you have? | The colour of the header | *Explorer means Plan 2, and Real-time detections means Plan 1 | Only Microsoft can tell you | They sit in the same place in the menu under Email and collaboration.
+E The name on the menu gives it away. | An analyst follows a guide that says "open Explorer" and can't find it. The tenant has Plan 1.
+
+S Policies · Microsoft Learn
+C What are preset security policies? | Ready-made Standard and Strict settings that Microsoft keeps up to date. You choose who gets which.
+E Choose medium or hot instead of mixing your own spices. | Most staff get Standard. Executives and finance get Strict. Nobody has to tune forty settings.
+Q A user is in both Strict and a custom policy. Which applies? | The custom policy | *Strict | Both are merged | The order is Strict, Standard, evaluation, custom, then built-in and default. The first match wins.
+E The strictest boss gets the last word. | An admin's custom change does nothing for one executive, who is also in the Strict preset.
+C What does impersonation protection look for? | Senders made to look like your key people or domains, such as a display name or a domain one letter off.
+E It spots someone wearing your boss's name badge. | An email from "the chief executive" comes from a free mail account. It's quarantined because that name is on the protected list.
+C How do SPF, DKIM and DMARC divide the work? | SPF lists who may send for your domain. DKIM signs the message. DMARC says what to do when they fail and sends you reports.
+E A guest list, a wax seal, and instructions for the guard. | A company sets DMARC to reject. Fake invoices using its exact domain stop reaching its customers.
+Q Why not go straight to DMARC reject? | It costs more | *You might block your own newsletters and invoices | It turns off SPF | Start with none, read the reports, fix your real senders, then move to quarantine and reject.
+E Find out who has a key before you change the locks. | Reports show the payroll provider sends as the company. It gets set up properly before the policy tightens.
+Q Someone adds a partner's domain to the allowed senders list. What's the risk? | Email gets slower | *Attackers who fake or take over that domain skip much of the filtering | The partner gets access to your mail | Microsoft advises against it. Submit the wrongly blocked email instead.
+E You told the guard never to check anyone in that jacket. | The partner is hacked. Its phishing emails land straight in your inboxes.
+Q Which mail is quarantined even if the sender is on an anti-spam allow list? | Bulk mail | Newsletters | *Malware and high confidence phishing | Microsoft calls this secure by default. Those allow lists don't override it.
+E Some things don't get in, whoever vouches for them. | An admin allows a sender, but its infected attachment is still held. That's by design.
+
+S Links, files and Teams · Microsoft Learn
+C What is zero-hour auto purge (ZAP)? | It removes messages that were already delivered once they turn out to be bad.
+E It's a product recall for email. | A phishing email arrives at 8:00. At 8:20 Microsoft learns the link is bad, and the message leaves every inbox.
+Q Does ZAP for phishing also remove messages people have read? | No, only unread ones | *Yes, read or unread | Only if they clicked | For spam, it acts only on unread messages.
+E The recall covers opened boxes too. | Someone swears an email has vanished after they read it. ZAP moved it to quarantine.
+C Does Defender for Office 365 protect Teams? | Yes. Safe Links checks links on click and Safe Attachments checks files. Users can report messages, and ZAP can remove them.
+E Attackers moved to chat, so the guards did too. | A fake IT helper messages staff from an outside tenant. The link is blocked when someone clicks it.
+C How can a QR code get past a link filter? | The link is inside a picture, and people scan it with a phone that may have no protection. Modern filters now read the image too.
+E It's a bad link wearing a costume. | A poster-style email says "scan to update your MFA". The victim's own phone opens the fake page.
+Q Which attack often has no link and no attachment? | Ransomware email | *Business email compromise | Drive-by download | It's just words: "Are you free? I need a payment made." Impersonation and behaviour checks matter more here.
+E There's no bomb in the parcel, only a clever letter. | The "director" asks for gift cards. Nothing to scan, but the sender's address is new and the tone is urgent.
+
+S Investigate and respond · Microsoft Learn
+C What does Threat Explorer let you do? | Search recent email by sender, subject, link or verdict, see who got it and who clicked, and remove it.
+E It's a search engine for every message that came through the door. | You find one bad link, search for it, and see 63 people got it and four clicked. Those four come first.
+C What does automated investigation and response (AIR) do? | It follows playbooks when an alert fires, gathers evidence, and suggests fixes for you to approve.
+E A junior analyst does the legwork and brings you a form to sign. | A user reports phishing. AIR finds similar mail and offers to delete it. You approve it from the Action center.
+Q Where do you send an email the filter got wrong? | The Junk folder | *Submissions in the Defender portal | A support ticket | It tells Microsoft and gives you a verdict. It can also create a temporary allow or block.
+E Return the faulty item to the maker, not to the shelf. | A real invoice was quarantined. The admin submits it as clean, and a short-lived allow entry is made.
+C What is the user-reported settings page for? | It decides where the Report button sends messages: to Microsoft, to your own mailbox, or both.
+E Choose which desk the lost-property box is delivered to. | Reports were going only to Microsoft. The team adds its own mailbox and starts spotting campaigns an hour sooner.
+Q Which result from a phishing simulation matters most? | Who clicked | *How many people reported it, and how fast | How many opened it | Someone will always click. A quick report lets you protect everyone else.
+E You want smoke alarms, not people who never burn toast. | The click rate stays at 6%, but the first report now comes in two minutes instead of forty.
+C What are priority accounts? | People you tag, such as executives, so their alerts stand out. Plan 2 adds extra protection tuned to them.
+E Put a brighter label on the parcels thieves want most. | The queue has 80 alerts. Filtering by the priority tag brings the chief financial officer's to the top.
+P Four people clicked a phishing link before it was blocked. | What do you do about them? | Send them a reminder about phishing | *Check their sign-ins, revoke sessions, reset passwords and look for new inbox rules | Only delete the email | Deleting the email doesn't undo a stolen session.
+E Removing the bait doesn't unhook the fish. | Two of the four entered passwords. One already has a new forwarding rule to an outside address.
+P Finance says real supplier emails keep going to quarantine. | What's the best fix? | Turn off anti-phishing for finance | Allow the supplier's domain everywhere | *Submit the emails, find out why they fail, and get the supplier to fix its email authentication | It fixes the cause without giving attackers a gap.
+E Mend the supplier's badge, don't sack the guard. | The supplier's new invoicing tool wasn't in its SPF record. One DNS change on their side solves it.

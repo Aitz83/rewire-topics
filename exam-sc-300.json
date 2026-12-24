@@ -1,0 +1,324 @@
+{
+ "deck": "Exam: SC-300",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "SC-300 is the hands-on Entra exam",
+   "body": "It leads to Identity and Access Administrator Associate. These cards are original practice based on the public outline, not real exam questions.",
+   "source": "About the exam · Microsoft Learn study guide",
+   "simpler": "SC-100 asks what to design. SC-300 asks how to run it.",
+   "example": "You may need to know which setting, which role and which licence, so spend time in a test tenant."
+  },
+  {
+   "kind": "recall",
+   "title": "What are the four skill areas in SC-300?",
+   "body": "User identities (20–25%), authentication and access (25–30%), workload identities (20–25%), and identity governance (20–25%).",
+   "source": "About the exam · Microsoft Learn study guide",
+   "simpler": "They're almost even, so there's no safe one to skip.",
+   "example": "Many people know users and MFA well, and lose marks on apps and governance."
+  },
+  {
+   "kind": "read",
+   "title": "Learn the \"least privileged role\" for common jobs",
+   "body": "Many questions ask for the smallest role that gets the job done. Global Administrator is rarely the answer.",
+   "source": "About the exam · Microsoft Learn study guide",
+   "simpler": "Pick the smallest key that opens the door.",
+   "example": "To reset an ordinary user's password, Helpdesk Administrator is enough. You don't need Global Administrator."
+  },
+  {
+   "kind": "quiz",
+   "title": "A regional help desk should reset passwords only for its own office. What do you use?",
+   "options": [
+    "A security group owner",
+    "An administrative unit with a scoped role",
+    "A second tenant"
+   ],
+   "answer": "An administrative unit with a scoped role",
+   "body": "The role applies only to the people inside that unit.",
+   "source": "User identities · SC-300 outline",
+   "simpler": "Give them the keys to one floor.",
+   "example": "The Dunedin help desk can reset Dunedin staff, and gets an error for anyone in Auckland."
+  },
+  {
+   "kind": "recall",
+   "title": "What are custom security attributes for?",
+   "body": "Your own labelled facts on users and apps, with tight control over who can read or change them.",
+   "source": "User identities · SC-300 outline",
+   "simpler": "Private stickers that only some people can see.",
+   "example": "Apps are tagged \"Project = Tui\". A Conditional Access rule then covers every app with that tag."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why can't your Global Administrator see custom security attributes?",
+   "options": [
+    "They need a separate attribute role",
+    "It's a fault",
+    "Attributes need a day to appear"
+   ],
+   "answer": "They need a separate attribute role",
+   "body": "Even Global Administrators don't get this by default. They must assign the role first.",
+   "source": "User identities · SC-300 outline",
+   "simpler": "The boss has a key to the building, but not to this drawer.",
+   "example": "An admin is given Attribute Assignment Reader, and the values appear."
+  },
+  {
+   "kind": "quiz",
+   "title": "Two companies in one group need users from tenant A to show up automatically in tenant B. What fits?",
+   "options": [
+    "Password hash sync",
+    "A shared mailbox",
+    "Cross-tenant synchronisation"
+   ],
+   "answer": "Cross-tenant synchronisation",
+   "body": "It creates and removes B2B users in the other tenant as people come and go.",
+   "source": "User identities · SC-300 outline",
+   "simpler": "A guest list that updates itself.",
+   "example": "Someone leaves company A. Their account in company B goes too, with no ticket raised."
+  },
+  {
+   "kind": "quiz",
+   "title": "A firm must keep sign-in working if its on-premises servers fail, with the least equipment. Which method?",
+   "options": [
+    "Password hash synchronisation",
+    "AD FS",
+    "Pass-through authentication"
+   ],
+   "answer": "Password hash synchronisation",
+   "body": "The check happens in the cloud, so it doesn't depend on your own servers.",
+   "source": "User identities · SC-300 outline",
+   "simpler": "Keep a copy of the key at the office you're visiting.",
+   "example": "The data centre loses power for a day. Staff keep using Teams."
+  },
+  {
+   "kind": "recall",
+   "title": "What does staged rollout help with?",
+   "body": "Moving groups of users from federated sign-in, such as AD FS, to cloud sign-in bit by bit.",
+   "source": "User identities · SC-300 outline",
+   "simpler": "Cross the bridge a few at a time.",
+   "example": "Fifty IT staff move first. A problem with one old app turns up before 4,000 people are affected."
+  },
+  {
+   "kind": "recall",
+   "title": "What is a Temporary Access Pass?",
+   "body": "A time-limited code that lets someone sign in to set up passwordless methods, or get back in after losing one.",
+   "source": "Authentication and access · SC-300 outline",
+   "simpler": "It's a day pass to go and collect your real badge.",
+   "example": "A new starter uses the pass once on their first morning and registers a passkey. They never have a password."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which of these counts as phishing-resistant?",
+   "options": [
+    "FIDO2 passkey",
+    "Text message code",
+    "Authenticator push with number matching"
+   ],
+   "answer": "FIDO2 passkey",
+   "body": "A passkey only works for the real site. Codes and approvals can be passed on by a fake page.",
+   "source": "Authentication and access · SC-300 outline",
+   "simpler": "The key simply doesn't fit the fake door.",
+   "example": "A user is fooled by a perfect copy of the sign-in page. The passkey won't respond, because the address is wrong."
+  },
+  {
+   "kind": "quiz",
+   "title": "You need stronger sign-in only for one sensitive SharePoint site. What do you use?",
+   "options": [
+    "A new tenant",
+    "Security defaults",
+    "An authentication context"
+   ],
+   "answer": "An authentication context",
+   "body": "Tag the site with the context and point a Conditional Access policy at it.",
+   "source": "Authentication and access · SC-300 outline",
+   "simpler": "Ask for a second key at one door inside the building.",
+   "example": "Staff open most sites as usual. The merger site asks for a security key."
+  },
+  {
+   "kind": "quiz",
+   "title": "What's the safest way to introduce a new Conditional Access policy?",
+   "options": [
+    "Report-only mode first, and exclude emergency accounts",
+    "Turn it on at midnight",
+    "Apply it to admins only, for good"
+   ],
+   "answer": "Report-only mode first, and exclude emergency accounts",
+   "body": "You see who it would block before it blocks them.",
+   "source": "Authentication and access · SC-300 outline",
+   "simpler": "Try the fence with string before you put in the posts.",
+   "example": "Report-only shows a warehouse scanner would have been locked out. It's fixed before the switch."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between user risk and sign-in risk?",
+   "body": "User risk: the account may be compromised. Sign-in risk: this one sign-in may not be the real person.",
+   "source": "Authentication and access · SC-300 outline",
+   "simpler": "Is the key stolen? Or is this person odd?",
+   "example": "Leaked credentials raise user risk, so ask for a password change. A strange location raises sign-in risk, so ask for MFA."
+  },
+  {
+   "kind": "quiz",
+   "title": "How do you stop staff choosing passwords that include the company name?",
+   "options": [
+    "Shorter expiry",
+    "A custom banned password list",
+    "A longer lockout"
+   ],
+   "answer": "A custom banned password list",
+   "body": "It also catches simple swaps such as zero for \"o\". An agent extends it to on-premises Active Directory.",
+   "source": "Authentication and access · SC-300 outline",
+   "simpler": "Ban the guess everybody makes.",
+   "example": "\"Harakeke2026!\" is refused because \"harakeke\" is on the list."
+  },
+  {
+   "kind": "quiz",
+   "title": "Your policy requires a compliant device. A user's phone isn't enrolled. What happens?",
+   "options": [
+    "They're blocked until the device is enrolled and compliant",
+    "They get in with a warning",
+    "MFA is asked for instead"
+   ],
+   "answer": "They're blocked until the device is enrolled and compliant",
+   "body": "Unless you choose \"require one of\", each required control has to be met.",
+   "source": "Authentication and access · SC-300 outline",
+   "simpler": "No badge, no entry, however nicely they ask.",
+   "example": "The user is shown how to enrol, does it in ten minutes, and gets in."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between an app registration and an enterprise application?",
+   "body": "The registration is the app's definition. The enterprise application (service principal) is its copy in your tenant, where you control access.",
+   "source": "Workload identities · SC-300 outline",
+   "simpler": "The recipe, and the dish on your table.",
+   "example": "A vendor's app is registered in their tenant. You assign users to its enterprise application in yours."
+  },
+  {
+   "kind": "quiz",
+   "title": "An Azure virtual machine must read a Key Vault secret without stored credentials. What do you use?",
+   "options": [
+    "A client secret",
+    "A managed identity",
+    "A user account"
+   ],
+   "answer": "A managed identity",
+   "body": "Azure looks after the credential. You only grant the access.",
+   "source": "Workload identities · SC-300 outline",
+   "simpler": "The machine has its own badge.",
+   "example": "The script asks Azure for a token and reads the secret. There's no password in it anywhere."
+  },
+  {
+   "kind": "quiz",
+   "title": "What's the difference between delegated and application permissions?",
+   "options": [
+    "No difference",
+    "Application is weaker",
+    "Delegated acts as a signed-in user, and application acts as itself"
+   ],
+   "answer": "Delegated acts as a signed-in user, and application acts as itself",
+   "body": "An app with application permissions can reach data for everyone, so it needs admin consent.",
+   "source": "Workload identities · SC-300 outline",
+   "simpler": "One borrows your hand. The other has its own.",
+   "example": "Delegated Mail.Read reads your mailbox. Application Mail.Read can read every mailbox."
+  },
+  {
+   "kind": "recall",
+   "title": "What does Application Proxy do?",
+   "body": "It publishes an on-premises web app to outside users through Entra sign-in, with no inbound firewall ports opened.",
+   "source": "Workload identities · SC-300 outline",
+   "simpler": "The app phones out, so nobody has to knock on your door.",
+   "example": "An old expenses site now needs MFA and works from home, with no VPN."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Users keep approving risky apps from pop-ups.",
+   "title": "What do you set up?",
+   "options": [
+    "Block all apps for good",
+    "Limit user consent to verified publishers with low-risk permissions, plus an admin consent request process",
+    "Send a warning email"
+   ],
+   "answer": "Limit user consent to verified publishers with low-risk permissions, plus an admin consent request process",
+   "body": "People can still ask for what they need, and somebody checks it.",
+   "source": "Workload identities · SC-300 outline",
+   "simpler": "Let people order from the menu, and ask the chef for anything else.",
+   "example": "A user wants a calendar tool. The request goes to an admin, who sees it asks for all mail and says no."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want users to be given different rights inside your own app through Entra. What do you create?",
+   "options": [
+    "Conditional Access policies",
+    "Administrative units",
+    "App roles"
+   ],
+   "answer": "App roles",
+   "body": "Assign users or groups to them, and the app reads the role in the token.",
+   "source": "Workload identities · SC-300 outline",
+   "simpler": "The badge says \"editor\", and the app knows what editors can do.",
+   "example": "Finance staff get the Approver role. The app shows them the Approve button."
+  },
+  {
+   "kind": "recall",
+   "title": "What's in an access package?",
+   "body": "A bundle of groups, apps and sites, with rules for who can ask, who approves and when it ends.",
+   "source": "Identity governance · SC-300 outline",
+   "simpler": "It's a welcome pack with an expiry date.",
+   "example": "A new project member asks once and gets the Team, the app and the site. All three go after 90 days."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does \"eligible\" mean in Privileged Identity Management?",
+   "options": [
+    "They have the role now",
+    "They're waiting for a licence",
+    "They can turn the role on when needed"
+   ],
+   "answer": "They can turn the role on when needed",
+   "body": "Activation can ask for MFA, a reason and approval, and it runs out by itself.",
+   "source": "Identity governance · SC-300 outline",
+   "simpler": "They're allowed to borrow the key, but it isn't in their pocket.",
+   "example": "An admin activates Exchange Administrator for two hours to fix one thing, and the reason is logged."
+  },
+  {
+   "kind": "quiz",
+   "title": "What do you do about reviewers who never answer an access review?",
+   "options": [
+    "Set what happens by default, such as removing access or using recommendations",
+    "Nothing can be done",
+    "Extend the review for ever"
+   ],
+   "answer": "Set what happens by default, such as removing access or using recommendations",
+   "body": "Without a default, silence keeps access in place.",
+   "source": "Identity governance · SC-300 outline",
+   "simpler": "Decide in advance what no answer means.",
+   "example": "A manager ignores the review. Forty unused guests are removed anyway, as set."
+  },
+  {
+   "kind": "quiz",
+   "title": "What should you do with emergency access accounts?",
+   "options": [
+    "Put them in PIM and forget them",
+    "Keep two cloud-only ones, exclude them from risky policies, and alert on every use",
+    "Share the password in Teams"
+   ],
+   "answer": "Keep two cloud-only ones, exclude them from risky policies, and alert on every use",
+   "body": "Give them phishing-resistant sign-in and test them regularly.",
+   "source": "Identity governance · SC-300 outline",
+   "simpler": "It's a fire axe behind glass: ready, checked, and noisy when used.",
+   "example": "A bad policy locks out every admin. An emergency account fixes it in ten minutes, and the alert reaches the whole team."
+  },
+  {
+   "kind": "quiz",
+   "title": "Sign-in logs must be kept for two years. What do you set up?",
+   "options": [
+    "Nothing, that's the default",
+    "Diagnostic settings that send logs to Log Analytics or storage",
+    "A monthly screenshot"
+   ],
+   "answer": "Diagnostic settings that send logs to Log Analytics or storage",
+   "body": "Entra keeps sign-in logs for 30 days with a P1 or P2 licence.",
+   "source": "Identity governance · SC-300 outline",
+   "simpler": "Move the tapes to your own shelf before they're wiped.",
+   "example": "An investigation needs a sign-in from last year. It's there because the logs went to storage."
+  }
+ ]
+}
