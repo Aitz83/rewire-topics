@@ -1,0 +1,428 @@
+{
+ "deck": "Exam: SC-300",
+ "cards": [
+  {
+   "kind": "quiz",
+   "title": "You need a group whose members change by themselves when someone's department changes. What do you create?",
+   "options": [
+    "An assigned group",
+    "A dynamic membership group",
+    "A distribution list"
+   ],
+   "answer": "A dynamic membership group",
+   "body": "A rule on user attributes adds and removes people. It needs Entra ID P1.",
+   "source": "User identities · SC-300 outline",
+   "simpler": "A guest list that updates itself.",
+   "example": "Someone moves from Sales to Finance, and by the afternoon they've lost one set of apps and gained the other."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which tool syncs on-premises AD with light agents and suits several disconnected forests?",
+   "options": [
+    "Entra Cloud Sync",
+    "AD FS",
+    "Password writeback"
+   ],
+   "answer": "Entra Cloud Sync",
+   "body": "Its settings live in the cloud, and only small agents run on site.",
+   "source": "User identities · SC-300 outline",
+   "simpler": "Several small messengers instead of one big server.",
+   "example": "A company buys a firm with its own separate forest and syncs it without joining the networks."
+  },
+  {
+   "kind": "quiz",
+   "title": "Password hash sync sends what to the cloud?",
+   "options": [
+    "A further-processed hash of the hash",
+    "The password",
+    "The original on-premises hash"
+   ],
+   "answer": "A further-processed hash of the hash",
+   "body": "The password itself never leaves, and the original hash isn't sent as it is.",
+   "source": "User identities · SC-300 outline",
+   "simpler": "A fingerprint of a fingerprint.",
+   "example": "Someone who copied the cloud value couldn't use it to sign in on site."
+  },
+  {
+   "kind": "quiz",
+   "title": "Users should be able to reset a forgotten password in the cloud and have it work on site too. What do you need?",
+   "options": [
+    "Staged rollout",
+    "Seamless SSO",
+    "Self-service password reset with password writeback"
+   ],
+   "answer": "Self-service password reset with password writeback",
+   "body": "Writeback carries the new password to on-premises AD.",
+   "source": "User identities · SC-300 outline",
+   "simpler": "Change it in one place, and the other place hears about it.",
+   "example": "Someone resets at 10 pm from their phone and signs in to their office PC in the morning."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want only certain partner domains to be invited as guests. Where do you set this?",
+   "options": [
+    "Conditional Access",
+    "Security defaults",
+    "External collaboration settings"
+   ],
+   "answer": "External collaboration settings",
+   "body": "They hold the allow or deny list and say who can invite.",
+   "source": "User identities · SC-300 outline",
+   "simpler": "Decide which companies get visitor badges at all.",
+   "example": "An invitation to a personal email address is refused, but one to an approved partner goes through."
+  },
+  {
+   "kind": "quiz",
+   "title": "Do you want to trust MFA already done in a partner's tenant? Which settings do that?",
+   "options": [
+    "Named locations",
+    "Cross-tenant access settings",
+    "Authentication methods policy"
+   ],
+   "answer": "Cross-tenant access settings",
+   "body": "Inbound trust can accept their MFA and device claims, so guests aren't asked twice.",
+   "source": "User identities · SC-300 outline",
+   "simpler": "Accept the check done at the other front desk.",
+   "example": "A partner's staff open your site without registering for MFA a second time."
+  },
+  {
+   "kind": "quiz",
+   "title": "You're adding 400 users from a spreadsheet. What's the simplest built-in way?",
+   "options": [
+    "Bulk create with the CSV template",
+    "Create them one by one",
+    "Entra Connect"
+   ],
+   "answer": "Bulk create with the CSV template",
+   "body": "The admin centre has a template to fill in and upload.",
+   "source": "User identities · SC-300 outline",
+   "simpler": "Fill in the form once for everyone.",
+   "example": "New term starts Monday. The school uploads one file on Friday."
+  },
+  {
+   "kind": "scenario",
+   "setup": "A regional manager should manage users only in the Wellington office, and nothing else.",
+   "title": "What do you set up?",
+   "options": [
+    "Make them User Administrator",
+    "An administrative unit with a role limited to it",
+    "Give them a shared admin account"
+   ],
+   "answer": "An administrative unit with a role limited to it",
+   "body": "The unit sets where the role applies.",
+   "source": "User identities · SC-300 outline",
+   "simpler": "The key only fits the doors on one floor.",
+   "example": "They can reset a password in Wellington, but the same button fails for someone in Auckland."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which control lets you require a specific kind of MFA, such as phishing-resistant, in a policy?",
+   "options": [
+    "Authentication strength",
+    "Security defaults",
+    "Named locations"
+   ],
+   "answer": "Authentication strength",
+   "body": "A grant control can ask for a strength, not just \"MFA\".",
+   "source": "Authentication and access · SC-300 outline",
+   "simpler": "Not just any ID. A passport.",
+   "example": "Reading email accepts an app prompt. Opening the finance system needs a security key."
+  },
+  {
+   "kind": "quiz",
+   "title": "Security defaults are on, and you want to start using Conditional Access. What must you do?",
+   "options": [
+    "Nothing",
+    "Buy a second tenant",
+    "Turn security defaults off, and have policies ready to replace them"
+   ],
+   "answer": "Turn security defaults off, and have policies ready to replace them",
+   "body": "They can't be used together, so plan for no gap.",
+   "source": "Authentication and access · SC-300 outline",
+   "simpler": "Don't take down the old fence until the new one is up.",
+   "example": "Policies are ready in report-only mode. They go live in the same hour the defaults go off."
+  },
+  {
+   "kind": "quiz",
+   "title": "Two Conditional Access policies apply. One needs MFA, and the other needs a compliant device. What must the user meet?",
+   "options": [
+    "Either one",
+    "Both",
+    "The newer one"
+   ],
+   "answer": "Both",
+   "body": "Every policy that applies must be satisfied, and a block always wins.",
+   "source": "Authentication and access · SC-300 outline",
+   "simpler": "Every bouncer has to say yes.",
+   "example": "Someone passes MFA on a home PC and is still stopped, because the second policy wants a managed device."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want people on unmanaged devices to read files in the browser but not download them. Which control?",
+   "options": [
+    "Block access",
+    "Session control with app-enforced restrictions or Defender for Cloud Apps",
+    "Sign-in frequency"
+   ],
+   "answer": "Session control with app-enforced restrictions or Defender for Cloud Apps",
+   "body": "Session controls limit what happens after sign-in.",
+   "source": "Authentication and access · SC-300 outline",
+   "simpler": "You can look, but you can't take it home.",
+   "example": "On a hotel PC, a report opens in the browser and the download button is missing."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which sign-ins should you block outright because they can't do MFA?",
+   "options": [
+    "Browser sign-ins",
+    "Legacy authentication",
+    "Mobile apps"
+   ],
+   "answer": "Legacy authentication",
+   "body": "Old protocols such as basic auth for IMAP skip modern checks.",
+   "source": "Authentication and access · SC-300 outline",
+   "simpler": "Brick up the old back door nobody guards.",
+   "example": "Password-spray attempts fall sharply the day after the policy goes live."
+  },
+  {
+   "kind": "quiz",
+   "title": "A user reports an MFA prompt they didn't start. What should that raise?",
+   "options": [
+    "Their user risk, so a policy can make them reset the password",
+    "Nothing",
+    "A device wipe"
+   ],
+   "answer": "Their user risk, so a policy can make them reset the password",
+   "body": "Reporting suspicious activity can mark them as high risk.",
+   "source": "Authentication and access · SC-300 outline",
+   "simpler": "The person noticed first, so let that count.",
+   "example": "They tap \"No, it's not me\". Their next sign-in makes them change the password."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does Continuous Access Evaluation add?",
+   "options": [
+    "Longer sessions",
+    "Near real-time cut-off when something critical changes",
+    "Weekly reports"
+   ],
+   "answer": "Near real-time cut-off when something critical changes",
+   "body": "Disabling a user or resetting a password no longer waits for the token to run out.",
+   "source": "Authentication and access · SC-300 outline",
+   "simpler": "The ticket can be cancelled mid-journey.",
+   "example": "An account is disabled at 3:00 pm, and Outlook stops working within minutes instead of an hour."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which feature gives access to private apps without a full VPN, app by app?",
+   "options": [
+    "Entra Domain Services",
+    "Entra Private Access",
+    "Seamless SSO"
+   ],
+   "answer": "Entra Private Access",
+   "body": "It's part of Global Secure Access, and Conditional Access applies to it.",
+   "source": "Authentication and access · SC-300 outline",
+   "simpler": "A key to one room, not to the whole building.",
+   "example": "A contractor reaches the timesheet server and can't even see the others."
+  },
+  {
+   "kind": "scenario",
+   "setup": "You turn on a policy and lock out every admin, including yourself.",
+   "title": "What should have saved you?",
+   "options": [
+    "A second policy",
+    "Emergency access accounts left out of the policy",
+    "A longer grace period"
+   ],
+   "answer": "Emergency access accounts left out of the policy",
+   "body": "Break-glass accounts exist for this. Test them often, and alert on any use.",
+   "source": "Authentication and access · SC-300 outline",
+   "simpler": "The spare key you hoped never to need.",
+   "example": "The team opens the safe, signs in with the emergency account and fixes the policy in ten minutes."
+  },
+  {
+   "kind": "quiz",
+   "title": "Two web apps should share one identity that outlives either app. Which kind?",
+   "options": [
+    "User-assigned managed identity",
+    "System-assigned managed identity",
+    "A shared user account"
+   ],
+   "answer": "User-assigned managed identity",
+   "body": "It's a resource of its own that you can attach to several others.",
+   "source": "Workload identities · SC-300 outline",
+   "simpler": "A pool car, not a personal one.",
+   "example": "One app is deleted and rebuilt. The identity and its permissions are still there."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which permission type needs an admin's consent and lets an app act with no user signed in?",
+   "options": [
+    "Delegated",
+    "Application",
+    "Guest"
+   ],
+   "answer": "Application",
+   "body": "The app acts as itself, often across the whole tenant.",
+   "source": "Workload identities · SC-300 outline",
+   "simpler": "It has its own staff card and works through the night.",
+   "example": "A backup app reads every mailbox at 2 am, when nobody is signed in."
+  },
+  {
+   "kind": "quiz",
+   "title": "A SaaS app should create and remove accounts when people join or leave. What do you set up?",
+   "options": [
+    "Automatic provisioning, usually with SCIM",
+    "A shared login",
+    "A weekly export"
+   ],
+   "answer": "Automatic provisioning, usually with SCIM",
+   "body": "Entra creates, updates and disables the accounts for you.",
+   "source": "Workload identities · SC-300 outline",
+   "simpler": "HR tells Entra, and Entra tells the app.",
+   "example": "On someone's last day, their account in the CRM is switched off with no ticket."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want to see which third-party apps have risky permissions to your data. Where do you look?",
+   "options": [
+    "App governance in Defender for Cloud Apps",
+    "Azure Policy",
+    "Password protection"
+   ],
+   "answer": "App governance in Defender for Cloud Apps",
+   "body": "It shows what OAuth apps can do and flags unusual behaviour.",
+   "source": "Workload identities · SC-300 outline",
+   "simpler": "Find out who holds spare keys you'd forgotten about.",
+   "example": "A calendar add-on nobody uses still has the right to read all files."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which is the safest credential for an app that can't use a managed identity?",
+   "options": [
+    "A secret that lasts two years",
+    "A user's password",
+    "A certificate, or federation with no secret"
+   ],
+   "answer": "A certificate, or federation with no secret",
+   "body": "Secrets get pasted into places. Federation removes them.",
+   "source": "Workload identities · SC-300 outline",
+   "simpler": "Fewer keys to lose.",
+   "example": "A GitHub workflow signs in with a token that lasts minutes, and there's nothing to store."
+  },
+  {
+   "kind": "quiz",
+   "title": "Can Conditional Access apply to a service principal?",
+   "options": [
+    "Yes, for single-tenant ones, with Workload ID Premium",
+    "No, only to people",
+    "Yes, for every Microsoft app"
+   ],
+   "answer": "Yes, for single-tenant ones, with Workload ID Premium",
+   "body": "You can block sign-ins from outside known locations.",
+   "source": "Workload identities · SC-300 outline",
+   "simpler": "Even robots can be told to stay on site.",
+   "example": "A stolen app secret is tried from abroad and refused."
+  },
+  {
+   "kind": "scenario",
+   "setup": "An app owner has left. The app still has a working secret and rights to read all mail.",
+   "title": "What do you do?",
+   "options": [
+    "Leave it, since it isn't broken",
+    "Find out if it's needed, cut its rights, change the credential and give it a new owner",
+    "Delete every app without an owner today"
+   ],
+   "answer": "Find out if it's needed, cut its rights, change the credential and give it a new owner",
+   "body": "It could be vital or forgotten, so check before you cut.",
+   "source": "Workload identities · SC-300 outline",
+   "simpler": "Find out who feeds the dog before you rehome it.",
+   "example": "It turns out to run invoicing. It keeps one mailbox instead of 900."
+  },
+  {
+   "kind": "quiz",
+   "title": "Managers should confirm every quarter that guests still need access. What do you set up?",
+   "options": [
+    "A calendar reminder",
+    "A recurring access review",
+    "A dynamic group"
+   ],
+   "answer": "A recurring access review",
+   "body": "It asks the reviewers, records answers and can remove access by itself.",
+   "source": "Identity governance · SC-300 outline",
+   "simpler": "Ask regularly \"do they still need the key?\"",
+   "example": "Forty guests from an old project lose access without anyone chasing them."
+  },
+  {
+   "kind": "quiz",
+   "title": "Someone's access package ends, and nobody extends it. What happens?",
+   "options": [
+    "Access is removed by itself",
+    "Access stays",
+    "An admin has to remove it"
+   ],
+   "answer": "Access is removed by itself",
+   "body": "Expiry is part of the policy, so nothing lingers.",
+   "source": "Identity governance · SC-300 outline",
+   "simpler": "A parking ticket that runs out.",
+   "example": "The auditor's access ends on the last day of the audit."
+  },
+  {
+   "kind": "quiz",
+   "title": "The same person could both create and approve payments through two access packages. What prevents it?",
+   "options": [
+    "A naming rule",
+    "Sign-in frequency",
+    "Separation of duties, with incompatible packages"
+   ],
+   "answer": "Separation of duties, with incompatible packages",
+   "body": "Entitlement management can refuse a request that clashes with one they already have.",
+   "source": "Identity governance · SC-300 outline",
+   "simpler": "The person who writes the cheque doesn't sign it.",
+   "example": "A request for \"Payment approver\" is refused, because they already hold \"Payment creator\"."
+  },
+  {
+   "kind": "quiz",
+   "title": "What can lifecycle workflows do on someone's first day?",
+   "options": [
+    "Order a laptop",
+    "Send a Temporary Access Pass and add them to groups",
+    "Write their contract"
+   ],
+   "answer": "Send a Temporary Access Pass and add them to groups",
+   "body": "Tasks run by themselves around the joining, moving and leaving dates.",
+   "source": "Identity governance · SC-300 outline",
+   "simpler": "The welcome pack makes itself.",
+   "example": "At 8 am the manager gets a pass for the new starter, who sets up a passkey straight away."
+  },
+  {
+   "kind": "quiz",
+   "title": "PIM can alert you to what kind of problem?",
+   "options": [
+    "Slow sign-ins",
+    "Full mailboxes",
+    "Roles given out outside PIM, or too many global admins"
+   ],
+   "answer": "Roles given out outside PIM, or too many global admins",
+   "body": "The alerts show where standing access has crept back.",
+   "source": "Identity governance · SC-300 outline",
+   "simpler": "It tells you when someone props the door open.",
+   "example": "An alert shows a permanent admin that someone added during a weekend outage."
+  },
+  {
+   "kind": "quiz",
+   "title": "You must show who turned on an admin role last month, and why. Where's that?",
+   "options": [
+    "The sign-in logs",
+    "PIM audit history",
+    "Secure Score"
+   ],
+   "answer": "PIM audit history",
+   "body": "It records who, when, how long and the reason they gave.",
+   "source": "Identity governance · SC-300 outline",
+   "simpler": "The key cabinet's sign-out book.",
+   "example": "An auditor asks about 14 May. The entry shows two hours, a ticket number and the approver."
+  }
+ ]
+}

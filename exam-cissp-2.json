@@ -1,0 +1,526 @@
+{
+ "deck": "Exam: CISSP",
+ "cards": [
+  {
+   "kind": "quiz",
+   "title": "Who is ultimately accountable for security in an organisation?",
+   "options": [
+    "The CISO",
+    "Senior management",
+    "The security team"
+   ],
+   "answer": "Senior management",
+   "body": "Tasks can be handed down, but accountability can't.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "simpler": "The captain answers for the ship.",
+   "example": "After a breach, the board asks the chief executive to explain, not the firewall admin."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which document is mandatory and says what must be done, but not step by step?",
+   "options": [
+    "A guideline",
+    "A policy",
+    "A procedure"
+   ],
+   "answer": "A policy",
+   "body": "Policies set direction, standards give specifics, procedures give the steps, and guidelines advise.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "simpler": "The rule, not the recipe.",
+   "example": "\"All laptops must be encrypted\" is the policy. The clicks to do it are the procedure."
+  },
+  {
+   "kind": "quiz",
+   "title": "A laptop costs $2,000. You lose five a year. What's the annual loss expectancy?",
+   "options": [
+    "$10,000",
+    "$2,000",
+    "$400"
+   ],
+   "answer": "$10,000",
+   "body": "Single loss ($2,000) times how often it happens in a year (five).",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "simpler": "Cost of one, times how many.",
+   "example": "A $3,000 tracking service that halves the losses would save $5,000 a year, so it pays for itself."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does a business impact analysis tell you?",
+   "options": [
+    "Which processes matter most, and how long each can be down",
+    "Which firewall to buy",
+    "Who attacked you"
+   ],
+   "answer": "Which processes matter most, and how long each can be down",
+   "body": "Recovery targets come from it.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "simpler": "Ask what hurts first, and how soon.",
+   "example": "Orders can stop for two hours before customers leave. The newsletter can stop for a month."
+  },
+  {
+   "kind": "quiz",
+   "title": "After treating a risk, some is left over. What's it called?",
+   "options": [
+    "Residual risk",
+    "Inherent risk",
+    "Total risk"
+   ],
+   "answer": "Residual risk",
+   "body": "Management has to accept it, or ask for more to be done.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "simpler": "What's still there after you've done your best.",
+   "example": "MFA cuts account theft sharply. The small chance that's left is written down and signed off."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which role decides how data is classified?",
+   "options": [
+    "The data owner",
+    "The custodian",
+    "The user"
+   ],
+   "answer": "The data owner",
+   "body": "The owner is usually a business leader, and the custodian carries out their decisions.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "simpler": "The person who owns the diary decides who can read it.",
+   "example": "The head of HR says salary data is confidential. IT sets up the controls."
+  },
+  {
+   "kind": "quiz",
+   "title": "In privacy law, who decides why and how personal data is used?",
+   "options": [
+    "The processor",
+    "The data subject",
+    "The controller"
+   ],
+   "answer": "The controller",
+   "body": "A processor acts on the controller's instructions.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "simpler": "One gives the orders. The other does the work.",
+   "example": "A shop is the controller. The company that sends its email newsletter is the processor."
+  },
+  {
+   "kind": "quiz",
+   "title": "What's the best way to be sure data on an encrypted drive can never be read again?",
+   "options": [
+    "Rename the files",
+    "Empty the recycle bin",
+    "Destroy the encryption keys"
+   ],
+   "answer": "Destroy the encryption keys",
+   "body": "Cryptographic erase leaves only scrambled data, if the encryption was strong and always on.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "simpler": "Throw away the only key to a safe nobody can crack.",
+   "example": "A cloud provider retires your disk. You've deleted the key, so what's left is noise."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why have staff take a mandatory two-week holiday in sensitive roles?",
+   "options": [
+    "It's cheaper",
+    "Someone else does the job, so fraud can come to light",
+    "It reduces email"
+   ],
+   "answer": "Someone else does the job, so fraud can come to light",
+   "body": "It's a detective control as much as a kindness.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "simpler": "Tricks that need daily care fall apart when you're away.",
+   "example": "A stand-in finds invoices from a company that doesn't exist."
+  },
+  {
+   "kind": "scenario",
+   "setup": "The business wants to launch a product that carries a risk outside its agreed appetite.",
+   "title": "What should the security manager do?",
+   "options": [
+    "Block the launch",
+    "Explain the risk and options so senior management can decide",
+    "Launch it and hope"
+   ],
+   "answer": "Explain the risk and options so senior management can decide",
+   "body": "Security advises. The business owns the risk.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "simpler": "Be the adviser, not the police.",
+   "example": "The manager offers three options with costs. Leaders choose to delay one feature by a month."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which model stops an adviser seeing data from two competing clients?",
+   "options": [
+    "Brewer-Nash (Chinese Wall)",
+    "Bell-LaPadula",
+    "Biba"
+   ],
+   "answer": "Brewer-Nash (Chinese Wall)",
+   "body": "Access changes with what you've already seen.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "simpler": "Once you've seen one side's cards, you can't look at the other's.",
+   "example": "A consultant opens Bank A's files, and Bank B's disappear from their list."
+  },
+  {
+   "kind": "quiz",
+   "title": "Clark-Wilson protects integrity mainly through what?",
+   "options": [
+    "Labels",
+    "Controlled programs and separation of duties",
+    "Encryption"
+   ],
+   "answer": "Controlled programs and separation of duties",
+   "body": "Users can't change data directly, only through approved transactions.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "simpler": "Use the till. Don't reach into the drawer.",
+   "example": "A clerk can enter a payment only through the app, and someone else approves it."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which part of a system checks every access request and can't be bypassed?",
+   "options": [
+    "The TPM",
+    "The hypervisor",
+    "The reference monitor"
+   ],
+   "answer": "The reference monitor",
+   "body": "The security kernel is what puts the idea into practice.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "simpler": "The one guard who sees everyone, every time.",
+   "example": "A program asks for a file. Nothing reaches the disk until the check says yes."
+  },
+  {
+   "kind": "quiz",
+   "title": "What gives you forward secrecy in TLS?",
+   "options": [
+    "Fresh, temporary keys for each session",
+    "A longer certificate",
+    "Reusing the same key"
+   ],
+   "answer": "Fresh, temporary keys for each session",
+   "body": "Stealing the server's private key later won't open old recordings.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "simpler": "Burn the key after each conversation.",
+   "example": "An attacker records traffic for a year, then steals the server key. The recordings stay unreadable."
+  },
+  {
+   "kind": "quiz",
+   "title": "Two different files give the same hash. What's that called?",
+   "options": [
+    "A collision",
+    "A salt",
+    "A nonce"
+   ],
+   "answer": "A collision",
+   "body": "It's why MD5 and SHA-1 are no longer trusted for signatures.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "simpler": "Two people with the same fingerprint.",
+   "example": "Someone makes a harmful file that matches the hash of a safe one, and the check passes."
+  },
+  {
+   "kind": "quiz",
+   "title": "How many keys do 10 people need to talk privately in pairs using only symmetric encryption?",
+   "options": [
+    "10",
+    "20",
+    "45"
+   ],
+   "answer": "45",
+   "body": "n(n−1)/2, so 10 × 9 ÷ 2.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "simpler": "Every pair needs its own secret.",
+   "example": "With 100 people it's 4,950 keys. That's why public keys took over the job of sharing them."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which attack sends fake replies so that traffic for one address goes to the attacker's machine on a local network?",
+   "options": [
+    "Smurf attack",
+    "SQL injection",
+    "ARP poisoning"
+   ],
+   "answer": "ARP poisoning",
+   "body": "It links the attacker's MAC address to someone else's IP address.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "simpler": "Changing the name on the letterbox.",
+   "example": "A laptop in a meeting room starts receiving traffic meant for the router."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which fire suppression is best where water would ruin equipment and people work nearby?",
+   "options": [
+    "A clean agent gas that's safe for people",
+    "Wet pipe sprinklers",
+    "Carbon dioxide"
+   ],
+   "answer": "A clean agent gas that's safe for people",
+   "body": "Carbon dioxide can kill people in a closed room.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "simpler": "Put out the fire without drowning the servers or the staff.",
+   "example": "The alarm sounds, gas is released, and everyone can still walk out."
+  },
+  {
+   "kind": "quiz",
+   "title": "Where does a stateful firewall improve on a simple packet filter?",
+   "options": [
+    "It reads minds",
+    "It remembers connections and lets matching replies back in",
+    "It encrypts traffic"
+   ],
+   "answer": "It remembers connections and lets matching replies back in",
+   "body": "It judges a packet by the conversation it belongs to.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "simpler": "It remembers who you were talking to.",
+   "example": "A reply gets in because someone inside asked. The same packet with no request is dropped."
+  },
+  {
+   "kind": "scenario",
+   "setup": "You must connect two offices over the internet so that everything between them is encrypted.",
+   "title": "What do you choose?",
+   "options": [
+    "Remote desktop",
+    "A site-to-site IPsec VPN in tunnel mode",
+    "Transport mode between the gateways"
+   ],
+   "answer": "A site-to-site IPsec VPN in tunnel mode",
+   "body": "Tunnel mode wraps the whole original packet, so inside addresses are hidden too.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "simpler": "Put the letter, envelope and all, into another envelope.",
+   "example": "Someone watching the line sees two gateways talking and nothing else."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which pair is true two-factor authentication?",
+   "options": [
+    "Password and PIN",
+    "Smart card and PIN",
+    "Fingerprint and face"
+   ],
+   "answer": "Smart card and PIN",
+   "body": "It needs two different kinds: something you know, have or are.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "Two of the same kind only counts once.",
+   "example": "Someone steals the card. Without the PIN, it's a piece of plastic."
+  },
+  {
+   "kind": "quiz",
+   "title": "In Kerberos, what gives a user their first ticket?",
+   "options": [
+    "The file server",
+    "The authentication service in the key distribution centre",
+    "DNS"
+   ],
+   "answer": "The authentication service in the key distribution centre",
+   "body": "The ticket-granting ticket is then swapped for service tickets.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "Get the wristband at the gate, then use it for the rides.",
+   "example": "You sign in once in the morning, and the printer, mail and files all just work."
+  },
+  {
+   "kind": "quiz",
+   "title": "SAML is mainly used for what?",
+   "options": [
+    "Encrypting disks",
+    "Scanning ports",
+    "Single sign-on between organisations in a browser"
+   ],
+   "answer": "Single sign-on between organisations in a browser",
+   "body": "The identity provider sends a signed statement to the service.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "A signed note from someone the shop trusts.",
+   "example": "You open the HR website and it never asks for a password, because your company vouched for you."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which model gives access based on attributes such as department, time and location?",
+   "options": [
+    "RBAC",
+    "ABAC",
+    "MAC"
+   ],
+   "answer": "ABAC",
+   "body": "Rules combine facts about the user, the resource and the situation.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "Not just who you are, but where, when and on what.",
+   "example": "A nurse can open records on shift, on a hospital device, and not from home."
+  },
+  {
+   "kind": "quiz",
+   "title": "What's the main sign of privilege creep?",
+   "options": [
+    "People keep old access as they change jobs",
+    "Slow logins",
+    "Too many password resets"
+   ],
+   "answer": "People keep old access as they change jobs",
+   "body": "Regular reviews and a good process for movers fix it.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "Collecting keys and never handing any back.",
+   "example": "Someone has been in four teams in nine years and can still approve payments from the first."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which test gives the testers full knowledge, including source code?",
+   "options": [
+    "Black box",
+    "Red team",
+    "White box"
+   ],
+   "answer": "White box",
+   "body": "It finds more in less time, but it's less like a real attack.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "Hand over the blueprints before the break-in test.",
+   "example": "The testers spot a flaw in one line that they'd never have found from outside."
+  },
+  {
+   "kind": "quiz",
+   "title": "A SOC 2 Type II report tells you what that Type I doesn't?",
+   "options": [
+    "The price",
+    "That there are no flaws",
+    "That controls worked over a period of time"
+   ],
+   "answer": "That controls worked over a period of time",
+   "body": "Type I only looks at the design on one day.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "A video, not a photo.",
+   "example": "A supplier's Type I looks fine. The Type II shows access reviews were skipped for four months."
+  },
+  {
+   "kind": "quiz",
+   "title": "What's the right order for collecting evidence?",
+   "options": [
+    "Disk, then memory",
+    "Memory, then disk, then backups",
+    "Backups first"
+   ],
+   "answer": "Memory, then disk, then backups",
+   "body": "Take what disappears soonest first.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "Photograph the footprints before it rains.",
+   "example": "The memory holds an encryption key that would've been gone after a restart."
+  },
+  {
+   "kind": "quiz",
+   "title": "What shows that evidence hasn't been swapped or changed on its way to court?",
+   "options": [
+    "A strong password",
+    "The incident ticket",
+    "The chain of custody"
+   ],
+   "answer": "The chain of custody",
+   "body": "It lists everyone who held it, when and why.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "A parcel that's signed for at every stop.",
+   "example": "One missing signature on a Tuesday, and the drive is thrown out of the case."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which backup takes longest to restore after a week of daily changes?",
+   "options": [
+    "A full backup",
+    "Differential",
+    "Incremental"
+   ],
+   "answer": "Incremental",
+   "body": "You need the last full backup and every increment since.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "More pieces to put back together, in order.",
+   "example": "On Friday you need Sunday's full backup and five more sets. A differential would need two."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which recovery test runs the backup site while the main one keeps going?",
+   "options": [
+    "Parallel test",
+    "Tabletop",
+    "Full interruption"
+   ],
+   "answer": "Parallel test",
+   "body": "It proves recovery works without putting the business at risk.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "Start the spare engine without stopping the first.",
+   "example": "The recovery site handles copies of today's orders. Nobody outside notices."
+  },
+  {
+   "kind": "scenario",
+   "setup": "An incident has just been confirmed. Managers want systems back immediately.",
+   "title": "What comes first?",
+   "options": [
+    "Rebuild the server",
+    "Write the lessons learned",
+    "Contain it, so it can't spread"
+   ],
+   "answer": "Contain it, so it can't spread",
+   "body": "Bringing systems back too early can put the attacker back too.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "simpler": "Stop the leak before you mop the floor.",
+   "example": "Two servers are isolated within minutes. The rebuild starts once the way in is known."
+  },
+  {
+   "kind": "quiz",
+   "title": "When should security requirements be gathered for new software?",
+   "options": [
+    "During testing",
+    "After release",
+    "At the start, with the other requirements"
+   ],
+   "answer": "At the start, with the other requirements",
+   "body": "Late fixes cost far more, and some can't be made at all.",
+   "source": "Secure software and mindset · Domain 8",
+   "simpler": "Decide where the doors go before pouring the concrete.",
+   "example": "\"Every payment is logged\" goes in the first document, so the design has room for it."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which testing runs the program and sends it odd input to see if it breaks?",
+   "options": [
+    "Fuzzing",
+    "Static analysis",
+    "Code review"
+   ],
+   "answer": "Fuzzing",
+   "body": "It's a kind of dynamic test and is good at finding crashes.",
+   "source": "Secure software and mindset · Domain 8",
+   "simpler": "Mash the keys and see what falls over.",
+   "example": "A photo with a silly size crashes the app. An attacker could have used that."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does a software bill of materials give you?",
+   "options": [
+    "The price of the software",
+    "A list of users",
+    "A list of the components inside it"
+   ],
+   "answer": "A list of the components inside it",
+   "body": "When a library turns out to have a flaw, you know where you use it.",
+   "source": "Secure software and mindset · Domain 8",
+   "simpler": "The ingredients label.",
+   "example": "News breaks about a logging library. In ten minutes you know which six apps contain it."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which attack makes a signed-in user's browser send a request they didn't intend?",
+   "options": [
+    "CSRF",
+    "XSS",
+    "Buffer overflow"
+   ],
+   "answer": "CSRF",
+   "body": "Anti-forgery tokens and SameSite cookies are the usual defence.",
+   "source": "Secure software and mindset · Domain 8",
+   "simpler": "Someone else moves your hand while you hold the pen.",
+   "example": "You're signed in to your bank. Another page quietly submits a transfer form."
+  },
+  {
+   "kind": "quiz",
+   "title": "At the lowest maturity level in CMMI, how does work get done?",
+   "options": [
+    "It's measured and improving",
+    "It's the same everywhere",
+    "By individual effort, and it's unpredictable"
+   ],
+   "answer": "By individual effort, and it's unpredictable",
+   "body": "Success depends on people being heroes.",
+   "source": "Secure software and mindset · Domain 8",
+   "simpler": "It works when Sam's here.",
+   "example": "A release goes well in May and badly in June, and nobody can say why."
+  }
+ ]
+}

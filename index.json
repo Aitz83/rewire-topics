@@ -82,43 +82,47 @@
   },
   {
    "name": "Exam: CISSP",
-   "cards": 31,
-   "version": "89f207ae",
+   "cards": 68,
+   "version": "3fe6d8bc",
    "files": [
+    "exam-cissp-2.json",
     "exam-cissp.json"
    ],
    "group": "Security",
-   "explained": 31
+   "explained": 68
   },
   {
    "name": "Exam: SC-100",
-   "cards": 26,
-   "version": "326e1f0e",
+   "cards": 55,
+   "version": "0fdfa5e9",
    "files": [
+    "exam-sc-100-2.json",
     "exam-sc-100.json"
    ],
    "group": "Security",
-   "explained": 26
+   "explained": 55
   },
   {
    "name": "Exam: SC-300",
-   "cards": 27,
-   "version": "4596fad3",
+   "cards": 57,
+   "version": "80569dd0",
    "files": [
+    "exam-sc-300-2.json",
     "exam-sc-300.json"
    ],
    "group": "Security",
-   "explained": 27
+   "explained": 57
   },
   {
    "name": "Exam: SC-401",
-   "cards": 27,
-   "version": "e9d4b0af",
+   "cards": 56,
+   "version": "ab955a8d",
    "files": [
+    "exam-sc-401-2.json",
     "exam-sc-401.json"
    ],
    "group": "Security",
-   "explained": 27
+   "explained": 56
   },
   {
    "name": "Identity Governance",
@@ -303,6 +307,16 @@
    "explained": 30
   },
   {
+   "name": "Security news",
+   "cards": 18,
+   "version": "dc56ddec",
+   "files": [
+    "news.json"
+   ],
+   "group": "News",
+   "explained": 18
+  },
+  {
    "name": "Staying safe online",
    "cards": 18,
    "version": "0b13c250",
@@ -353,5 +367,9 @@
    "group": "Security",
    "explained": 135
   }
- ]
+ ],
+ "incidents": {
+  "version": "b6f20ad1",
+  "count": 6
+ }
 }

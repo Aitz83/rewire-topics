@@ -1,0 +1,27 @@
+T The long goodbye
+I Someone is leaving for a competitor. Files are moving.
+N start | Wednesday, 4:30 pm | An insider risk alert says a person who resigned last week has downloaded 2,300 files, five times their normal amount. What do you do first?
+O Confront them at their desk | proof | 25 | They say it was routine, and by evening their personal laptop has been wiped.
+O Follow the plan: tell HR and legal, and review the activity quietly | proof | 0 | Legal agrees what you may look at. Names stay hidden until there's enough reason to see them.
+O Read through their mailbox to see what they're up to | proof | 30 | You had no approval for that. Anything you found may be useless now, and you've got a privacy problem of your own.
+N proof | Thursday, 9:15 am | The files include customer lists and pricing. Some went to a USB stick, and some to a personal cloud account. How do you protect the evidence?
+O Put their mailbox and files on legal hold, and save the logs | access | 0 | Nothing can be quietly deleted now. The audit log shows each file, time and place.
+O Take screenshots of the alert | access | 15 | Screenshots are easy to argue with. The person deletes a folder that afternoon, and it's gone.
+O Copy the files to your own laptop for safety | access | 25 | Now customer data is in one more place it shouldn't be, and it's hard to prove nothing was changed.
+N access | Thursday, 11:00 am | They have six working days left. HR asks what to do about their access. What do you suggest?
+O Leave it, so they don't get suspicious | talk | 25 | Another 900 files go on Friday night.
+O Cut everything off right now, without telling HR's lawyer | talk | 15 | It stops the copying. It also starts an argument about how they were treated, which you could have avoided.
+O Agree with HR to end access to sensitive systems today, before a planned talk | talk | 0 | Access to customer and pricing systems ends at noon. The talk is at quarter past.
+N talk | Thursday, 12:15 pm | In the meeting they say it's all their own work, so they can take it. What should happen?
+O Let it go to keep things friendly | after | 20 | The pricing turns up in a competitor's offer two months later.
+O HR and legal lead, and ask for the files back and a signed statement that no copies remain | after | 0 | They hand over the USB stick and delete the cloud copy while legal watches. They sign.
+O Threaten to call the police on the spot | after | 20 | The meeting ends. All contact now goes through their lawyer.
+N after | The next week | How do you make this less likely next time?
+O Block USB and cloud storage for everyone, everywhere | end | 15 | The design team can't send files to the printers. Within a week there's a list of 60 exceptions.
+O Connect HR's leaving dates to insider risk, with stricter DLP when risk rises | end | 0 | When someone resigns, the checks tighten by themselves for that person only.
+X 10 | A clean finish | The files came back, the person was treated fairly, and the evidence would stand up if it were ever needed.
+X 45 | Loose ends | Some of the files are out there. You think you know which ones.
+X 100 | Two problems now | The customer list is with a competitor, and you're answering questions about how you investigated.
+H HR and legal go first. How you look matters as much as what you find.
+H Keep evidence with holds and logs, not with your own copies.
+H A resignation date is one of the most useful signals there is.

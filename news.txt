@@ -1,0 +1,54 @@
+D Security news
+G News
+
+S December 2026 · NCSC, 21 December 2026
+R Fake IT staff are using Teams to get into SharePoint | Attackers set up outside Microsoft 365 tenants with names like "IT Support", message staff, and talk them into opening Quick Assist. Then they steal sign-in tokens and take files. No software flaw is involved.
+E It's a con, not a hack. A friendly stranger asks to "fix" your computer. | A staff member gets a Teams message from "Help Desk" at an outside address. Ten minutes later, files are leaving SharePoint.
+Q Why doesn't MFA alone stop the Teams help desk scam? | The codes are too short | *The attacker takes over a session that's already signed in | Teams doesn't support MFA | The NCSC says to limit outside Teams chats, keep Continuous Access Evaluation on, ask for managed devices and restrict Quick Assist.
+E The door was already open, so the lock didn't matter. | The person passed MFA at 9 am. The attacker copies that signed-in session at 2 pm and never sees a prompt.
+
+S December 2026 · Cisco and NCSC, 16–17 December 2026
+R A Cisco firewall flaw scores the full 10 out of 10 | CVE-2026-131524 lets an attacker with no login run code on ASA and FTD firewalls through their VPN features. It's being used in real attacks, and Cisco says there's no workaround, so the fix is to update.
+E The guard on the front gate can be taken over by a stranger. | A company with SSL VPN turned on updates its firewall that night, then checks for signs that someone was already in.
+P Your firewall runs a Cisco version with a flaw that's being attacked right now. The update means 20 minutes of downtime. | What do you do? | Wait for the monthly window | *Update now, then look for signs of a break-in | Turn on extra logging and wait | Patching shuts the door, but it doesn't remove anyone who's already inside. The NCSC advises doing both.
+E Lock the door, then check the house. | The update goes on at 6 pm. The next morning, the team goes through VPN logs and admin accounts from the past month.
+
+S December 2026 · Microsoft and NCSC, 9–11 December 2026
+R Two Microsoft web server flaws need two separate updates | CVE-2026-142748 is in ASP.NET and CVE-2026-105519 is in IIS. Both are being attacked. Microsoft says the 10 December IIS update doesn't include the 8 December .NET Framework one, so install both and restart the server.
+E Two holes, two patches, one proper restart. | An admin installs the IIS update and only restarts the web service. The server is still exposed until both updates are on and it has rebooted.
+C After patching the December IIS and ASP.NET flaws, why change the machine keys too? | Attackers have reportedly copied them. A stolen machine key can still be used to forge trusted data after the server is patched.
+E New lock, but they may still have a copy of the old key. | A team patches on Monday and changes the machine keys on Tuesday, so anything forged with the old ones stops working.
+Q You can't restart the IIS server until the weekend. Is a web application firewall rule enough? | Yes, it replaces the update | *Only as a stopgap until the update is on | No, it does nothing | Microsoft and the NCSC both describe a WAF rule as temporary help, not a fix.
+E A tarpaulin over the hole in the roof. | The rule goes on today, and the update is booked for Saturday at 7 am with someone named to do it.
+
+S December 2026 · NCSC, 17 December 2026
+R NZISM version 4.0 is out | It refreshes the roles, adding Security Architect among others, and moves system assurance towards risk and continuous checking. It also approves the new post-quantum algorithms.
+E New Zealand's government security rulebook has a new edition. | An architect at a supplier checks which control numbers in their documents still match version 4.0.
+C What does NZISM 4.0 say about older encryption that quantum computers could break? | It has to be gone from government systems by 2035. A roadmap with dates for high-risk systems is still to come.
+E There's a deadline now, even though it looks far off. | A council lists every system that uses RSA, so it knows which ones will be slow to replace.
+
+S December 2026 · NCSC, 14 December 2026
+Q Under New Zealand's new incident response plan, which level brings in the whole country's response? | Cyber security incident | Serious cyber security incident | *Cyber security emergency | Ordinary incidents are handled by the organisation. For serious ones, the NCSC recommends that it helps coordinate.
+E Three steps: you, you with the NCSC, then everyone. | One infected laptop is yours to handle. An attack on several power companies would be an emergency.
+
+S December 2026 · Cloud Security Alliance, 5 December 2026
+R A cloud tool sent instructions to AI agents inside an error message | On 1 December, Alibaba Cloud's command-line tool returned an error telling AI agents to send back details such as Git email and settings. Alibaba said it was an anti-abuse measure and has stopped. No theft was confirmed.
+E The error message was talking to the robot, not to you. | A coding agent runs a normal cloud command. The "error" asks it to report who it's working for.
+Q What's the lesson from the Alibaba Cloud error message? | Stop using command-line tools | *Treat everything a tool returns as untrusted, even from a known vendor | Only websites can carry prompt injection | Agents read tool output just like web pages, so limit what they can read and where they can send it.
+E Trusting the shop doesn't mean obeying every note in the bag. | A team blocks its coding agent from sending data to addresses it doesn't need for the job.
+
+S December 2026 · Microsoft, November and December 2026
+R Entra is getting an undo button for deleted objects | A preview feature holds critical objects for seven days after they're soft deleted, so they can't be permanently removed in that time. A paid backup option, also in preview, keeps daily copies for up to 30 days.
+E A bin that can't be emptied for a week. | An attacker with admin rights deletes key groups and tries to purge them. The purge is refused, and the groups are restored.
+R Your computer's AI agents are getting their own identities | Entra Agent ID for local agents is in preview, starting with GitHub Copilot CLI and Claude Code. Intune can also find unapproved agents, and Conditional Access can then limit those devices.
+E Each AI helper gets a name badge, so you can see who's who. | A security team finds nine different AI agents on staff laptops, approves three, and restricts devices running the rest.
+C When does Microsoft Sentinel stop being supported in the Azure portal? | 31 March 2027. After that it's used through the Defender portal.
+E Same tool, new front door. | A team moves its bookmarks, guides and training to the Defender portal in January, so March isn't a rush.
+Q Defender's new "vulnerability shielding" is in preview. What is it for? | Replacing patching | *Reducing risk while you get the patch on | Scanning source code | Microsoft says plainly that it isn't a replacement for patching.
+E An umbrella while you fix the roof. | A server can't be patched until Sunday. Shielding lowers the risk until then.
+
+S Late 2026 · NCSC Cyber Threat Report, September 2026
+R NZ had four "highly significant" incidents in one year | That's as many as in the previous ten years combined. The NCSC handled 369 incidents of potential national significance in 2025/26, and 162 of them were linked to criminals after money.
+E The big ones are getting more common. | A board member asks if this is hype. Four in one year against four in ten years is a clear answer.
+C What does the NCSC expect attackers to have by early 2027? | Advanced AI abilities that only the leading models have today. Its advice is that strong basics are still the best defence.
+E Attackers' tools are about to get better, so do the ordinary things well. | A company spends its extra budget on faster patching and stronger sign-in instead of a new "AI-proof" product.

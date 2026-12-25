@@ -1,0 +1,187 @@
+{
+ "deck": "Security news",
+ "group": "News",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Fake IT staff are using Teams to get into SharePoint",
+   "body": "Attackers set up outside Microsoft 365 tenants with names like \"IT Support\", message staff, and talk them into opening Quick Assist. Then they steal sign-in tokens and take files. No software flaw is involved.",
+   "source": "December 2026 · NCSC, 21 December 2026",
+   "simpler": "It's a con, not a hack. A friendly stranger asks to \"fix\" your computer.",
+   "example": "A staff member gets a Teams message from \"Help Desk\" at an outside address. Ten minutes later, files are leaving SharePoint."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why doesn't MFA alone stop the Teams help desk scam?",
+   "options": [
+    "The attacker takes over a session that's already signed in",
+    "The codes are too short",
+    "Teams doesn't support MFA"
+   ],
+   "answer": "The attacker takes over a session that's already signed in",
+   "body": "The NCSC says to limit outside Teams chats, keep Continuous Access Evaluation on, ask for managed devices and restrict Quick Assist.",
+   "source": "December 2026 · NCSC, 21 December 2026",
+   "simpler": "The door was already open, so the lock didn't matter.",
+   "example": "The person passed MFA at 9 am. The attacker copies that signed-in session at 2 pm and never sees a prompt."
+  },
+  {
+   "kind": "read",
+   "title": "A Cisco firewall flaw scores the full 10 out of 10",
+   "body": "CVE-2026-131524 lets an attacker with no login run code on ASA and FTD firewalls through their VPN features. It's being used in real attacks, and Cisco says there's no workaround, so the fix is to update.",
+   "source": "December 2026 · Cisco and NCSC, 16–17 December 2026",
+   "simpler": "The guard on the front gate can be taken over by a stranger.",
+   "example": "A company with SSL VPN turned on updates its firewall that night, then checks for signs that someone was already in."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Your firewall runs a Cisco version with a flaw that's being attacked right now. The update means 20 minutes of downtime.",
+   "title": "What do you do?",
+   "options": [
+    "Wait for the monthly window",
+    "Update now, then look for signs of a break-in",
+    "Turn on extra logging and wait"
+   ],
+   "answer": "Update now, then look for signs of a break-in",
+   "body": "Patching shuts the door, but it doesn't remove anyone who's already inside. The NCSC advises doing both.",
+   "source": "December 2026 · Cisco and NCSC, 16–17 December 2026",
+   "simpler": "Lock the door, then check the house.",
+   "example": "The update goes on at 6 pm. The next morning, the team goes through VPN logs and admin accounts from the past month."
+  },
+  {
+   "kind": "read",
+   "title": "Two Microsoft web server flaws need two separate updates",
+   "body": "CVE-2026-142748 is in ASP.NET and CVE-2026-105519 is in IIS. Both are being attacked. Microsoft says the 10 December IIS update doesn't include the 8 December .NET Framework one, so install both and restart the server.",
+   "source": "December 2026 · Microsoft and NCSC, 9–11 December 2026",
+   "simpler": "Two holes, two patches, one proper restart.",
+   "example": "An admin installs the IIS update and only restarts the web service. The server is still exposed until both updates are on and it has rebooted."
+  },
+  {
+   "kind": "recall",
+   "title": "After patching the December IIS and ASP.NET flaws, why change the machine keys too?",
+   "body": "Attackers have reportedly copied them. A stolen machine key can still be used to forge trusted data after the server is patched.",
+   "source": "December 2026 · Microsoft and NCSC, 9–11 December 2026",
+   "simpler": "New lock, but they may still have a copy of the old key.",
+   "example": "A team patches on Monday and changes the machine keys on Tuesday, so anything forged with the old ones stops working."
+  },
+  {
+   "kind": "quiz",
+   "title": "You can't restart the IIS server until the weekend. Is a web application firewall rule enough?",
+   "options": [
+    "Yes, it replaces the update",
+    "No, it does nothing",
+    "Only as a stopgap until the update is on"
+   ],
+   "answer": "Only as a stopgap until the update is on",
+   "body": "Microsoft and the NCSC both describe a WAF rule as temporary help, not a fix.",
+   "source": "December 2026 · Microsoft and NCSC, 9–11 December 2026",
+   "simpler": "A tarpaulin over the hole in the roof.",
+   "example": "The rule goes on today, and the update is booked for Saturday at 7 am with someone named to do it."
+  },
+  {
+   "kind": "read",
+   "title": "NZISM version 4.0 is out",
+   "body": "It refreshes the roles, adding Security Architect among others, and moves system assurance towards risk and continuous checking. It also approves the new post-quantum algorithms.",
+   "source": "December 2026 · NCSC, 17 December 2026",
+   "simpler": "New Zealand's government security rulebook has a new edition.",
+   "example": "An architect at a supplier checks which control numbers in their documents still match version 4.0."
+  },
+  {
+   "kind": "recall",
+   "title": "What does NZISM 4.0 say about older encryption that quantum computers could break?",
+   "body": "It has to be gone from government systems by 2035. A roadmap with dates for high-risk systems is still to come.",
+   "source": "December 2026 · NCSC, 17 December 2026",
+   "simpler": "There's a deadline now, even though it looks far off.",
+   "example": "A council lists every system that uses RSA, so it knows which ones will be slow to replace."
+  },
+  {
+   "kind": "quiz",
+   "title": "Under New Zealand's new incident response plan, which level brings in the whole country's response?",
+   "options": [
+    "Cyber security incident",
+    "Serious cyber security incident",
+    "Cyber security emergency"
+   ],
+   "answer": "Cyber security emergency",
+   "body": "Ordinary incidents are handled by the organisation. For serious ones, the NCSC recommends that it helps coordinate.",
+   "source": "December 2026 · NCSC, 14 December 2026",
+   "simpler": "Three steps: you, you with the NCSC, then everyone.",
+   "example": "One infected laptop is yours to handle. An attack on several power companies would be an emergency."
+  },
+  {
+   "kind": "read",
+   "title": "A cloud tool sent instructions to AI agents inside an error message",
+   "body": "On 1 December, Alibaba Cloud's command-line tool returned an error telling AI agents to send back details such as Git email and settings. Alibaba said it was an anti-abuse measure and has stopped. No theft was confirmed.",
+   "source": "December 2026 · Cloud Security Alliance, 5 December 2026",
+   "simpler": "The error message was talking to the robot, not to you.",
+   "example": "A coding agent runs a normal cloud command. The \"error\" asks it to report who it's working for."
+  },
+  {
+   "kind": "quiz",
+   "title": "What's the lesson from the Alibaba Cloud error message?",
+   "options": [
+    "Treat everything a tool returns as untrusted, even from a known vendor",
+    "Stop using command-line tools",
+    "Only websites can carry prompt injection"
+   ],
+   "answer": "Treat everything a tool returns as untrusted, even from a known vendor",
+   "body": "Agents read tool output just like web pages, so limit what they can read and where they can send it.",
+   "source": "December 2026 · Cloud Security Alliance, 5 December 2026",
+   "simpler": "Trusting the shop doesn't mean obeying every note in the bag.",
+   "example": "A team blocks its coding agent from sending data to addresses it doesn't need for the job."
+  },
+  {
+   "kind": "read",
+   "title": "Entra is getting an undo button for deleted objects",
+   "body": "A preview feature holds critical objects for seven days after they're soft deleted, so they can't be permanently removed in that time. A paid backup option, also in preview, keeps daily copies for up to 30 days.",
+   "source": "December 2026 · Microsoft, November and December 2026",
+   "simpler": "A bin that can't be emptied for a week.",
+   "example": "An attacker with admin rights deletes key groups and tries to purge them. The purge is refused, and the groups are restored."
+  },
+  {
+   "kind": "read",
+   "title": "Your computer's AI agents are getting their own identities",
+   "body": "Entra Agent ID for local agents is in preview, starting with GitHub Copilot CLI and Claude Code. Intune can also find unapproved agents, and Conditional Access can then limit those devices.",
+   "source": "December 2026 · Microsoft, November and December 2026",
+   "simpler": "Each AI helper gets a name badge, so you can see who's who.",
+   "example": "A security team finds nine different AI agents on staff laptops, approves three, and restricts devices running the rest."
+  },
+  {
+   "kind": "recall",
+   "title": "When does Microsoft Sentinel stop being supported in the Azure portal?",
+   "body": "31 March 2027. After that it's used through the Defender portal.",
+   "source": "December 2026 · Microsoft, November and December 2026",
+   "simpler": "Same tool, new front door.",
+   "example": "A team moves its bookmarks, guides and training to the Defender portal in January, so March isn't a rush."
+  },
+  {
+   "kind": "quiz",
+   "title": "Defender's new \"vulnerability shielding\" is in preview. What is it for?",
+   "options": [
+    "Replacing patching",
+    "Reducing risk while you get the patch on",
+    "Scanning source code"
+   ],
+   "answer": "Reducing risk while you get the patch on",
+   "body": "Microsoft says plainly that it isn't a replacement for patching.",
+   "source": "December 2026 · Microsoft, November and December 2026",
+   "simpler": "An umbrella while you fix the roof.",
+   "example": "A server can't be patched until Sunday. Shielding lowers the risk until then."
+  },
+  {
+   "kind": "read",
+   "title": "NZ had four \"highly significant\" incidents in one year",
+   "body": "That's as many as in the previous ten years combined. The NCSC handled 369 incidents of potential national significance in 2025/26, and 162 of them were linked to criminals after money.",
+   "source": "Late 2026 · NCSC Cyber Threat Report, September 2026",
+   "simpler": "The big ones are getting more common.",
+   "example": "A board member asks if this is hype. Four in one year against four in ten years is a clear answer."
+  },
+  {
+   "kind": "recall",
+   "title": "What does the NCSC expect attackers to have by early 2027?",
+   "body": "Advanced AI abilities that only the leading models have today. Its advice is that strong basics are still the best defence.",
+   "source": "Late 2026 · NCSC Cyber Threat Report, September 2026",
+   "simpler": "Attackers' tools are about to get better, so do the ordinary things well.",
+   "example": "A company spends its extra budget on faster patching and stronger sign-in instead of a new \"AI-proof\" product."
+  }
+ ]
+}

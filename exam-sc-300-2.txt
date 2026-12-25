@@ -1,0 +1,69 @@
+D Exam: SC-300
+
+S User identities · SC-300 outline
+Q You need a group whose members change by themselves when someone's department changes. What do you create? | An assigned group | *A dynamic membership group | A distribution list | A rule on user attributes adds and removes people. It needs Entra ID P1.
+E A guest list that updates itself. | Someone moves from Sales to Finance, and by the afternoon they've lost one set of apps and gained the other.
+Q Which tool syncs on-premises AD with light agents and suits several disconnected forests? | AD FS | *Entra Cloud Sync | Password writeback | Its settings live in the cloud, and only small agents run on site.
+E Several small messengers instead of one big server. | A company buys a firm with its own separate forest and syncs it without joining the networks.
+Q Password hash sync sends what to the cloud? | The password | The original on-premises hash | *A further-processed hash of the hash | The password itself never leaves, and the original hash isn't sent as it is.
+E A fingerprint of a fingerprint. | Someone who copied the cloud value couldn't use it to sign in on site.
+Q Users should be able to reset a forgotten password in the cloud and have it work on site too. What do you need? | Staged rollout | *Self-service password reset with password writeback | Seamless SSO | Writeback carries the new password to on-premises AD.
+E Change it in one place, and the other place hears about it. | Someone resets at 10 pm from their phone and signs in to their office PC in the morning.
+Q You want only certain partner domains to be invited as guests. Where do you set this? | Conditional Access | *External collaboration settings | Security defaults | They hold the allow or deny list and say who can invite.
+E Decide which companies get visitor badges at all. | An invitation to a personal email address is refused, but one to an approved partner goes through.
+Q Do you want to trust MFA already done in a partner's tenant? Which settings do that? | Named locations | *Cross-tenant access settings | Authentication methods policy | Inbound trust can accept their MFA and device claims, so guests aren't asked twice.
+E Accept the check done at the other front desk. | A partner's staff open your site without registering for MFA a second time.
+Q You're adding 400 users from a spreadsheet. What's the simplest built-in way? | Create them one by one | *Bulk create with the CSV template | Entra Connect | The admin centre has a template to fill in and upload.
+E Fill in the form once for everyone. | New term starts Monday. The school uploads one file on Friday.
+P A regional manager should manage users only in the Wellington office, and nothing else. | What do you set up? | Make them User Administrator | *An administrative unit with a role limited to it | Give them a shared admin account | The unit sets where the role applies.
+E The key only fits the doors on one floor. | They can reset a password in Wellington, but the same button fails for someone in Auckland.
+
+S Authentication and access · SC-300 outline
+Q Which control lets you require a specific kind of MFA, such as phishing-resistant, in a policy? | Security defaults | *Authentication strength | Named locations | A grant control can ask for a strength, not just "MFA".
+E Not just any ID. A passport. | Reading email accepts an app prompt. Opening the finance system needs a security key.
+Q Security defaults are on, and you want to start using Conditional Access. What must you do? | Nothing | *Turn security defaults off, and have policies ready to replace them | Buy a second tenant | They can't be used together, so plan for no gap.
+E Don't take down the old fence until the new one is up. | Policies are ready in report-only mode. They go live in the same hour the defaults go off.
+Q Two Conditional Access policies apply. One needs MFA, and the other needs a compliant device. What must the user meet? | Either one | The newer one | *Both | Every policy that applies must be satisfied, and a block always wins.
+E Every bouncer has to say yes. | Someone passes MFA on a home PC and is still stopped, because the second policy wants a managed device.
+Q You want people on unmanaged devices to read files in the browser but not download them. Which control? | Block access | *Session control with app-enforced restrictions or Defender for Cloud Apps | Sign-in frequency | Session controls limit what happens after sign-in.
+E You can look, but you can't take it home. | On a hotel PC, a report opens in the browser and the download button is missing.
+Q Which sign-ins should you block outright because they can't do MFA? | Browser sign-ins | *Legacy authentication | Mobile apps | Old protocols such as basic auth for IMAP skip modern checks.
+E Brick up the old back door nobody guards. | Password-spray attempts fall sharply the day after the policy goes live.
+Q A user reports an MFA prompt they didn't start. What should that raise? | Nothing | A device wipe | *Their user risk, so a policy can make them reset the password | Reporting suspicious activity can mark them as high risk.
+E The person noticed first, so let that count. | They tap "No, it's not me". Their next sign-in makes them change the password.
+Q What does Continuous Access Evaluation add? | Longer sessions | *Near real-time cut-off when something critical changes | Weekly reports | Disabling a user or resetting a password no longer waits for the token to run out.
+E The ticket can be cancelled mid-journey. | An account is disabled at 3:00 pm, and Outlook stops working within minutes instead of an hour.
+Q Which feature gives access to private apps without a full VPN, app by app? | Entra Domain Services | *Entra Private Access | Seamless SSO | It's part of Global Secure Access, and Conditional Access applies to it.
+E A key to one room, not to the whole building. | A contractor reaches the timesheet server and can't even see the others.
+P You turn on a policy and lock out every admin, including yourself. | What should have saved you? | A second policy | *Emergency access accounts left out of the policy | A longer grace period | Break-glass accounts exist for this. Test them often, and alert on any use.
+E The spare key you hoped never to need. | The team opens the safe, signs in with the emergency account and fixes the policy in ten minutes.
+
+S Workload identities · SC-300 outline
+Q Two web apps should share one identity that outlives either app. Which kind? | System-assigned managed identity | *User-assigned managed identity | A shared user account | It's a resource of its own that you can attach to several others.
+E A pool car, not a personal one. | One app is deleted and rebuilt. The identity and its permissions are still there.
+Q Which permission type needs an admin's consent and lets an app act with no user signed in? | Delegated | *Application | Guest | The app acts as itself, often across the whole tenant.
+E It has its own staff card and works through the night. | A backup app reads every mailbox at 2 am, when nobody is signed in.
+Q A SaaS app should create and remove accounts when people join or leave. What do you set up? | A shared login | *Automatic provisioning, usually with SCIM | A weekly export | Entra creates, updates and disables the accounts for you.
+E HR tells Entra, and Entra tells the app. | On someone's last day, their account in the CRM is switched off with no ticket.
+Q You want to see which third-party apps have risky permissions to your data. Where do you look? | Azure Policy | *App governance in Defender for Cloud Apps | Password protection | It shows what OAuth apps can do and flags unusual behaviour.
+E Find out who holds spare keys you'd forgotten about. | A calendar add-on nobody uses still has the right to read all files.
+Q Which is the safest credential for an app that can't use a managed identity? | A secret that lasts two years | *A certificate, or federation with no secret | A user's password | Secrets get pasted into places. Federation removes them.
+E Fewer keys to lose. | A GitHub workflow signs in with a token that lasts minutes, and there's nothing to store.
+Q Can Conditional Access apply to a service principal? | No, only to people | *Yes, for single-tenant ones, with Workload ID Premium | Yes, for every Microsoft app | You can block sign-ins from outside known locations.
+E Even robots can be told to stay on site. | A stolen app secret is tried from abroad and refused.
+P An app owner has left. The app still has a working secret and rights to read all mail. | What do you do? | Leave it, since it isn't broken | *Find out if it's needed, cut its rights, change the credential and give it a new owner | Delete every app without an owner today | It could be vital or forgotten, so check before you cut.
+E Find out who feeds the dog before you rehome it. | It turns out to run invoicing. It keeps one mailbox instead of 900.
+
+S Identity governance · SC-300 outline
+Q Managers should confirm every quarter that guests still need access. What do you set up? | A calendar reminder | *A recurring access review | A dynamic group | It asks the reviewers, records answers and can remove access by itself.
+E Ask regularly "do they still need the key?" | Forty guests from an old project lose access without anyone chasing them.
+Q Someone's access package ends, and nobody extends it. What happens? | Access stays | *Access is removed by itself | An admin has to remove it | Expiry is part of the policy, so nothing lingers.
+E A parking ticket that runs out. | The auditor's access ends on the last day of the audit.
+Q The same person could both create and approve payments through two access packages. What prevents it? | A naming rule | *Separation of duties, with incompatible packages | Sign-in frequency | Entitlement management can refuse a request that clashes with one they already have.
+E The person who writes the cheque doesn't sign it. | A request for "Payment approver" is refused, because they already hold "Payment creator".
+Q What can lifecycle workflows do on someone's first day? | Order a laptop | *Send a Temporary Access Pass and add them to groups | Write their contract | Tasks run by themselves around the joining, moving and leaving dates.
+E The welcome pack makes itself. | At 8 am the manager gets a pass for the new starter, who sets up a passkey straight away.
+Q PIM can alert you to what kind of problem? | Slow sign-ins | *Roles given out outside PIM, or too many global admins | Full mailboxes | The alerts show where standing access has crept back.
+E It tells you when someone props the door open. | An alert shows a permanent admin that someone added during a weekend outage.
+Q You must show who turned on an admin role last month, and why. Where's that? | The sign-in logs | *PIM audit history | Secure Score | It records who, when, how long and the reason they gave.
+E The key cabinet's sign-out book. | An auditor asks about 14 May. The entry shows two hours, a ticket number and the approver.
