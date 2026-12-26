@@ -1,0 +1,86 @@
+T ssrf | Server-side request forgery | Cloud and code | T1552.005
+I The picture that wasn't
+P Your site lets people add a profile picture from a web address. This morning the server fetched one from inside your own cloud.
+A The attacker gets your server to fetch an address for them. From inside, it can reach things the internet can't, such as the cloud's own store of keys.
+C Web log | POST /avatar, url=http://169.254.169.254/latest/meta-data/iam/ | That address only exists inside a cloud server. It hands out details about it, including its keys.
+C The reply | 200 OK. The "picture" was 900 bytes of text with an access key in it. | The server fetched its own key and gave it to a stranger.
+C Cloud log | 09:47. The web server's role listed 700 storage buckets, from an address outside the cloud. | That role should only ever be used by the server. Outside use means the key was copied.
+C What the role can do | Read every bucket in the account. | It only needed one, for pictures. That's what turned a small fault into a big one.
+L Leaked cloud key | Nobody published this key. The server was tricked into fetching it.
+L SQL injection | The database wasn't involved. The trick was in a web address.
+L Web shell | No file was left behind. They used a feature you built.
+K Find something that fetches | Pictures, previews, webhooks.
+K Point it inward | At an address only the server can see.
+K Get the key | It comes back as a "picture".
+K *Use it from outside | 700 buckets, listed in seconds.
+K Copy the data | Whichever bucket looks best.
+D *Cancel the role's current sessions | The copied key stops working right away.
+D *Switch the picture-by-address feature off | Until it's fixed, anyone can get the next key.
+D *Cut the role down to the one bucket it needs | The same trick would then get pictures of cats.
+D Change the cloud admin's password | Their password was never part of this.
+D Block the visitor who sent it and everyone else in their country | The key is already in their pocket.
+D Move the website to a new server and shut the old one down | It has the same code, the same role and the same fault.
+S Requests to 169.254.169.254 from a website
+S A server's role used from outside the cloud
+S A feature that fetches any address it's given
+F Require version 2 of the metadata service, which this trick can't easily use
+F Only let servers fetch from a list of allowed places
+E In 2019 this kind of trick was used on Capital One. Details of about 100 million people in the US were taken.
+
+T cloudkey | Leaked cloud key and cryptomining | Cloud and code | T1496.001
+I The $38,000 weekend
+P Your cloud bill is usually $900 a month. On Monday there's a warning that it's at $38,000. Nobody worked over the weekend.
+A Someone finds a cloud key in public code and uses it to start the biggest computers on offer. They mine cryptocurrency, and you pay.
+C Bill | 96 GPU machines in 11 regions. Your company uses one region, Sydney. | Using every region at once avoids the limit in each one. It also keeps the machines off your usual screen.
+C Cloud log | Friday 18:22. Key AKIA...7Q created 96 machines. The key belongs to "deploy-test". | One key did everything. "Test" keys are often forgotten and rarely limited.
+C Code history | Friday 18:17. A developer made a repository public. A 2024 change has the key in it. | It took five minutes. Bots read public code all day looking for exactly this.
+C Machine traffic | Steady connections to pool.minexmr.example. | That's a mining pool. They want your computers, not your data, this time.
+L Server-side request forgery | No server was tricked. The key was sitting in public code.
+L Ransomware, just before it locks | Nothing was deleted. Miners want everything to keep running.
+L Data theft by an insider | The developer made a mistake. The key was used by a stranger.
+K Find a key | A bot spots it in minutes.
+K Test it | What is this allowed to do?
+K *Start machines | The biggest, in every region.
+K Mine | You pay about a hundred times what they earn.
+K Leave a way back | A new user, for when you notice.
+D *Turn off the key | It's the one thing they need.
+D *Delete the machines in every region, not just Sydney | They're charging you by the minute.
+D *Look for users and keys made since Friday | That's how they come back next weekend.
+D Delete the line with the key from the code | The history still has it, and so do the bots.
+D Make the repository private again, but leave the key so nothing breaks | It was copied within five minutes.
+D Set a spending limit for next month | It's a good idea, but the meter is still running.
+S Machines in regions you never use
+S A sudden jump in spending
+S A forgotten key doing something new
+F Scan code for keys before it's saved, not after
+F Use short-lived sign-ins instead of keys that last forever
+E In 2018 researchers found an admin page at Tesla with no password. Strangers had used it to mine cryptocurrency on Tesla's cloud account.
+
+T depconfusion | Dependency confusion | Cloud and code | T1195.001
+I Version 99
+P A build passed all its tests. But your build server has just looked up a strange name on the internet, and nobody changed the code.
+A Your code uses a private package. The attacker publishes one with the same name in public, with a higher version number, and your tools fetch that one instead.
+C Build log | Fetched acme-billing-utils 99.0.1 from registry.npmjs.org. Yesterday: 2.4.0 from your own registry. | That name is yours and private. It shouldn't come from the public site, and the jump to 99 is on purpose.
+C The package | Published yesterday by a new account. It runs a script when it's installed. | An install script runs before any test does. That's all they needed.
+C What the script did | Read the build server's settings, then looked up a long name on an outside domain. | It sent your secrets out inside a name lookup, which few people watch.
+C Where they got the name | Your website's JavaScript lists "acme-billing-utils". | Private names leak all the time. The name isn't the secret. Where you fetch it from is the problem.
+L Typosquatting | Nobody mistyped anything. The name was exactly right.
+L A hijacked package | Your own package wasn't touched. This is another one with the same name.
+L Leaked cloud key | The way in was a package. Keys may be what they took.
+K Learn a private name | From your website's own code.
+K Publish it in public | With version 99.
+K *Let your tools fetch it | Highest version wins.
+K Take the build's secrets | Keys, tokens and passwords.
+K Go through the front door | With a real deployment key.
+D *Stop all builds | Each one runs the script again.
+D *Replace every secret the build server could read | Treat all of them as copied.
+D *Only fetch your own names from your own registry | The public copy is never looked at again.
+D Publish your own version 100 | They publish 101, and you've joined a race.
+D Delete the package from the developer's laptop | The build server fetched it, and will fetch it again.
+D Run the tests again to see if they fail | They passed the first time. The script ran before them.
+S A private package coming from a public site
+S A version number that jumps, such as 2 to 99
+S A build server looking up names it never has before
+F Give your packages a scope that only you can publish to
+F Lock versions and check their fingerprints
+E In 2021 the researcher Alex Birsan got harmless code running inside more than 35 companies this way, including Apple and Microsoft.

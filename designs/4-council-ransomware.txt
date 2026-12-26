@@ -1,0 +1,33 @@
+T Before the next one
+I A council that got lucky once, and five people in IT.
+P A district council nearly lost everything to ransomware last year. It has 600 staff and five people in IT, who use one powerful account each for everything. The backups are on the same network as everything else.
+B 13
+C levels | Separate admin accounts by level | 4 | One account for servers, one for laptops and one for email. Admins will grumble about switching.
+C ondemand | Admin rights only when needed | 2 | Rights are requested, given for an hour and recorded. The five wait a minute when they need them.
+C backup | A backup copy nobody can change | 3 | One copy is kept apart, with its own accounts, and can't be deleted early.
+C practise | Practise restoring twice a year | 1 | Two days a year spent bringing systems back for real.
+C detect | Attack detection on every computer | 2 | Spots attacks and can cut a computer off. It's only as quick as whoever is watching.
+C nights | A service that watches day and night | 2 | Another company answers alerts at any hour. They need permission to act.
+C mfa | MFA for everyone, passkeys for admins | 2 | Front desk staff share computers, so they'll need security keys.
+C patch | Fix internet-facing systems in days | 1 | Means some short outages in the evening.
+C local | A different local password on each computer | 1 | Each computer's built-in admin password is unique and changes by itself.
+C insurance | Cyber insurance | 2 | Pays for experts and lost income afterwards. The insurer will want proof of your controls.
+C antivirus | A second antivirus | 1 | Runs beside the first one. Computers get a little slower.
+N Payments and water systems are back within two days of a disaster | It took nineteen days. People queued to pay their rates in cash. | backup+practise | -
+N Five people can run it without working nights | Alerts came at 2 am, and nobody saw them until eight. | nights | -
+N Auditors can see that admin rights are controlled | The auditors asked who had used admin rights last month. The answer was everyone, all the time. | levels, ondemand | -
+A The way in | A web server hasn't been updated since winter. A robot finds it on a Tuesday. | patch | detect | It was fixed last week. The robot moves on to somebody else. | They get in, but the detection tool cuts the server off soon after. | They're in, and they're patient. They look around for eleven days.
+A The reused password | A staff member's password was leaked by a shopping site. It's also their work password. | mfa | nights | The password is right, but it isn't enough. | The odd sign-in is spotted overnight, and the account is locked by morning. | It opens their email, their files and the remote desktop.
+A One password, 400 computers | Every computer was set up with the same built-in admin password. They've just read it from the first one. | local | detect, levels | It opens one computer, and no others. | They move to a few more before they're noticed or run into a wall. | They now have every computer in the building.
+A Waiting for an admin | They sit quietly on a laptop and wait for someone powerful to sign in to it. | levels | ondemand, detect | Powerful accounts can't sign in to laptops at all. They wait a long time. | They catch an account, but its rights ran out or the alarm went off. It's close. | An admin signs in to fix a printer. That's the whole council, for the price of a paper jam.
+A The backups first | Before they lock anything, they look for the backups and delete them. | backup | - | They delete what they can see. The copy they can't touch is still there. | - | The backups were on the same network, with the same accounts. They're gone in a minute.
+A Friday, 11 pm | They start locking files, at a time when they expect nobody is looking. | detect+nights | detect | Someone is looking. The computers are cut off within six minutes, and three are lost. | The tool blocks some of it by itself. The rest runs until somebody wakes up. | By Saturday morning every screen in the building shows the same message.
+Q - | The mayor | Would insurance be simpler than all this? | Yes, it would, because the insurer takes on the risk and brings its own team of experts when something happens | *It pays for the clean-up, but it can't bring the water system back | No, because insurers never pay out for ransomware any more | Insurance moves some of the cost, not the consequences. Most insurers want to see these controls first anyway.
+Q - | The IT manager | If you could keep only one thing from your design, what would it be? | The MFA, because stolen passwords are how nearly every attack on a council starts these days | *A backup they can't delete and we know we can restore | Staff training, because people are the weakest link in every organisation | Everything else lowers the chance of a disaster. This is what gets you out of one.
+Q nights | A councillor | Why are we paying strangers to watch our computers? | Because it's best practice, and most other councils of our size are doing the same thing now | *Attacks start at night, and we have five people who need sleep | Because our own team doesn't have the skills to understand the alerts | Ransomware is often started at night or on a holiday weekend. A small team can't cover that alone.
+Q !nights | A councillor | What happens if this starts on a Friday night? | Our tools would stop it by themselves, because they're set to block anything that looks suspicious | *Nobody would see it until Saturday at best, and that's the biggest gap here | The attacker would have to get past everything else first, so it's very unlikely | Tools slow things down. Without someone to act, a weekend is a very long time.
+M ondemand, backup, practise, mfa, patch, detect, nights
+W A small team can't stop everything, so this design assumes someone gets in. Quick fixes and MFA close the easy doors. Detection only earns its place with someone awake to act on it, so those two go together. The separate backup, practised, is what decides if this is a bad day or a bad year. Rights on demand are a cheaper start than fully separate accounts, and those come next, with unique local passwords.
+H Attackers go for the backups first. Keep one copy they can't reach with any account they might steal.
+H A backup you've never restored is a hope, not a plan.
+H Detection without someone to act on it is a very good recording of your worst day.

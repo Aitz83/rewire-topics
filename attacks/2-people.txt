@@ -1,0 +1,115 @@
+T helpdesk | Help desk impersonation | People | T1566.004
+I The new phone
+P The finance director says they can't sign in this morning. Your help desk says that's odd, because they fixed it for the director last night.
+A The attacker rings the help desk as a member of staff who has lost their phone. The help desk resets the password and MFA, and hands over the account.
+C Help desk ticket | 19:42. "New phone, can't sign in, flight in an hour." Checked: full name, staff number, manager. Reset password and MFA. | All three checks can be found on LinkedIn or in an old email. They prove nothing about who's calling.
+C Call record | From a hidden number. 6 minutes. The caller asked twice for it to be done "before boarding". | Rushing people is the oldest trick there is. It makes a careful person skip a step.
+C Sign-in log | 19:51. The director's account signs in from a new phone and a new place. MFA passed. | It passed because the attacker set it up, nine minutes after the call.
+C The real director | At home all evening. No flight, and no call to anyone. | One call to a number you already hold settles it.
+L MFA fatigue | The director had no prompts. MFA was moved to another phone by your own staff.
+L SIM swapping | The phone company did nothing. The change was made at your help desk.
+L Password spraying | No password was guessed. One was given out.
+K Study the staff | Names, jobs and managers from LinkedIn.
+K Ring the help desk | A story with a deadline.
+K *Take the account | A new password and a new phone, both theirs.
+K Reach further | The director can open payments and shared drives.
+K Steal or lock | Data goes first, then ransomware.
+D *Block the account and end its sessions | They're locked out while you work out what they touched.
+D *Remove the MFA phone that was added last night | Otherwise the attacker's phone still opens the account.
+D *Check every reset the help desk has done this week | If it worked once, they've rung more than once.
+D Email the director a link to choose a new password | The attacker is reading that mailbox.
+D Ring back the caller to confirm who they are | The number was hidden, and they'd say yes.
+D Add a fourth question to the help desk's checks | Any fact can be looked up. The method is the problem.
+S A password and MFA reset together, then a sign-in from a new place
+S A caller in a hurry with every answer ready
+S The real person says they can't sign in
+F Ring back on the number you hold, or ask their manager on video
+F For admins and executives, reset in person only
+E In 2023 attackers are reported to have rung the help desk at MGM Resorts, posing as an employee. The attack cost the company about US$100 million.
+
+T bec | Business email compromise | People | T1657
+I New bank details, same supplier
+P A builder you've paid for years emails new bank details in the middle of a real conversation. You pay $184,000. On Thursday they ask where their money is.
+A The attacker reads or copies a real email conversation, then sends new bank details at the right moment. There's often no malware at all.
+C The email | The reply is in the same conversation, with the right invoice, project name and signature. | This wasn't guessed. Somebody has been reading the mail on one side or the other.
+C The sender's address | Usually: accounts@hartbuild.example. This one: accounts@hartbuiid.example. | An "l" has become an "i". The attacker bought a name that looks the same at a glance.
+C Mailbox rules on your side | Your accounts mailbox forwards anything with "invoice" to an outside address. Added 5 weeks ago. | The leak is yours. They've been reading along for five weeks, waiting for a big one.
+C The new account | Opened last month at a different bank, in the name of a person, not a company. | The name doesn't match the supplier. A check on the name would have caught it.
+L Consent phishing | No app was approved. The mail left through a forwarding rule.
+L Invoice mistake by the supplier | They sent nothing. The message came from a lookalike address.
+L Malware that steals cookies | Nothing ran on a computer. The trick is the message itself.
+K Get into a mailbox | Often with a password from an old breach.
+K Read along | Five weeks of invoices, names and habits.
+K Buy a lookalike name | One letter different.
+K *Swap the bank details | In a real conversation, on the right day.
+K Move the money | It's gone through three accounts in days.
+D *Ring your bank now and ask them to recall it | Hours matter. Banks can sometimes freeze money that hasn't moved on.
+D *Delete the forwarding rule and end that mailbox's sessions | You stop them reading how you respond.
+D *Ring the supplier on a number from an old contract | You confirm the real details without going near the emails.
+D Reply to the email and ask if the details are right | You'd be asking the attacker, who'll say yes.
+D Block the lookalike address and carry on | The money is still moving, and they still read your mail.
+D Wait for the supplier to look into it on their side before you act | The rule is in your mailbox, and the clock is running.
+S A change of bank details by email, however normal it looks
+S A forwarding rule nobody remembers making
+S A sender's address that's one letter out
+F Ring a known number before changing any bank details
+F Block automatic forwarding outside the company
+E Between 2013 and 2015 a man in Lithuania posed as a hardware supplier and was paid more than US$100 million by Google and Facebook.
+
+T clickfix | ClickFix | People | T1204.004
+I Prove you're not a robot
+P A nurse says a website asked them to prove they're human by pressing three keys. They did. Nothing happened, so they carried on working.
+A A fake check or error message tells you to paste a command into Windows. You run the malware yourself, so there's no attachment to block.
+C What the page said | "Press Windows + R. Press Ctrl + V. Press Enter to verify." | No real check ever asks for this. It opens a box that runs commands and pastes one in.
+C The computer's log | 13:20. explorer.exe started powershell.exe with a hidden window and an address to download from. | The Run box starts programs through explorer. A hidden PowerShell window from there is a strong sign.
+C Run history | mshta https://verify-human.example/a # I am not a robot, ID 7731 | The harmless words are at the end so they fill the small box. The command is off to the left.
+C Network log | 13:21. File downloaded. 13:22. Browser password file read. 13:22. 2 MB sent out. | It was over in two minutes. Saved passwords and cookies have probably gone.
+L Drive-by download | The browser wasn't broken into. A person ran the command.
+L Malicious attachment | There was no email and no file to open.
+L Tech support scam | Nobody rang or asked for money. A web page did the talking.
+K Break into a website | Or buy an advert that leads to a fake one.
+K Show a fake check | It copies a command to the clipboard.
+K *Get the person to run it | Three keys, and it's done.
+K Take the passwords | The browser's saved passwords and cookies go first.
+K Sell the access | A ransomware group may be the buyer.
+D *Take the computer off the network | Whatever else it was told to download won't arrive.
+D *End the nurse's sessions and change passwords from another computer | What was copied stops working.
+D *Block the site and search for the same command elsewhere | Other people see the same page on the same day.
+D Close the browser tab and clear the history | The browser isn't where it's running.
+D Ask the nurse not to visit that site again | It was probably an ordinary site that had been broken into.
+D Run a quick scan and give the computer back | This often runs in memory only, and the passwords have already gone.
+S A page that asks you to press Windows + R and paste
+S PowerShell or mshta started by explorer.exe
+S The browser's password file read minutes later
+F Turn off the Run box for people who don't need it
+F Block PowerShell and mshta for everyday accounts
+E In August 2025 Microsoft said ClickFix campaigns were aiming at thousands of devices around the world every day.
+
+T insider | Data theft by an insider | People | T1567.002
+I Two weeks' notice
+P An alert says a sales manager uploaded a lot of files to a personal cloud account. They resigned on Monday. Their manager says they're a lovely person.
+A Someone with real access takes data they shouldn't. Nothing is broken into, so the only sign is behaviour that doesn't fit the job.
+C Files opened | Usually 30 a day. Tuesday: 2,140, in folders for every region, not just their own. | The number matters less than the change. They're opening things they've never needed.
+C Uploads | Tuesday 19:05. 3.8 GB to a personal Google Drive, from the work laptop. | Work files going to a personal account, after hours, is a clear break in the rules.
+C Sign-ins | All normal. Their laptop, their home, MFA passed each time. | This rules out a stolen account. The person is really there.
+C File names | Before the upload, "Customer pricing 2027" was renamed "Holiday photos". | An honest mistake doesn't come with a disguise. This shows they knew.
+L Session cookie theft | The laptop, the place and the hours all match the real person.
+L Accidental sharing | One wrong file is an accident. Thousands, with new names, isn't.
+L Ransomware preparation | Nothing was locked, no tools were run and no backups were touched.
+K Decide to leave | A new job at a competitor.
+K Gather | Files from every region in one evening.
+K Disguise | New names for the worst ones.
+K *Take it out | To a personal cloud account.
+K Use it | The price list turns up at the new job.
+D *Bring in HR and legal before you act | It keeps the case fair and the evidence usable.
+D *Save the logs and a copy of the laptop | You'll need them, and nobody should be able to change them.
+D *Cut their access to what they need for the handover | The leak stops while the facts are checked.
+D Email them to ask what they were doing | They'd have an evening to delete everything.
+D Delete their account straight away | You may lose the very evidence you need.
+D Leave it, because they'll be gone in ten days and it's only a price list | That's ten more days of access, and the data has already left.
+S A sudden jump in files opened, outside someone's own area
+S Uploads to a personal account after hours
+S Files renamed just before they leave
+F Watch more closely from the day someone resigns
+F Block uploads of labelled files to personal accounts
+E In 2023 Tesla said two former employees had passed personal details of more than 75,000 people to a newspaper.

@@ -1,0 +1,115 @@
+T kerberoast | Kerberoasting | Computers | T1558.003
+I One user, ninety tickets
+P An ordinary account in reception asked for access to 90 different services in a minute. It never used any of them.
+A Any user in a Windows domain can ask for a service ticket. Part of it is locked with the service account's password, so an attacker can take it away and guess that password offline.
+C Domain controller log | 14:02. Event 4769 ×90 from one user. Services: SQL, backup, reports, print. | Event 4769 is a request for a service ticket. People ask for a few a day, not 90 in a minute.
+C Ticket type | Encryption 0x17 (RC4) on all 90. The domain normally uses AES. | RC4 is old and quick to crack. Asking for it on purpose is a strong sign.
+C Service accounts | svc-backup. Password last changed 2016. Member of Domain Admins. | An old password that a person chose can be guessed in hours, and this one opens everything.
+C What came next | No failed sign-ins. No connections to any of the 90 services. | The guessing happens on the attacker's own computer. You won't see it, or be warned when it works.
+L Password spraying | There were no failed sign-ins. Nothing was tried against your systems.
+L Pass the hash | No stolen hash was used to sign in. They're collecting tickets to crack later.
+L A broken program | A fault would ask for one service again and again, not 90 different ones once each.
+K Land on a computer | An ordinary account in reception.
+K List the services | Any user can look these up.
+K *Collect tickets | 90 of them, in the weakest form.
+K Crack them offline | Hours or days, out of your sight.
+K Come back as a service | With whatever rights it has.
+D *Give svc-backup a long random password now | The ticket they took is locked with the old one, so cracking it gains nothing.
+D *Take svc-backup out of Domain Admins | A backup account doesn't need to own the domain.
+D *Isolate the reception computer and find out how they got in | Roasting is step three. Steps one and two are still open.
+D Turn on account lockout for service accounts | Guessing happens offline, where no lockout applies.
+D Wait and see if any of the 90 services are used | By then the password has been cracked.
+D Restart the domain controllers to cancel the tickets | The attacker has copies, and restarting changes nothing about them.
+S One user asking for many service tickets in a minute
+S RC4 tickets in a domain that uses AES
+S Service accounts with old passwords and big rights
+F Use managed service accounts, which change their own long passwords
+F Turn off RC4 after checking what still needs it
+E In 2025 a US senator wrote that the 2024 attack on the hospital group Ascension used Kerberoasting to reach its most powerful accounts.
+
+T pth | Pass the hash | Computers | T1550.002
+I The admin who never typed
+P The same admin account signed in to 14 laptops in five minutes, all from one laptop in the warehouse. The admin is on leave.
+A Windows keeps a scrambled copy of your password, called a hash. For some sign-ins the hash is enough, so a stolen one works just like the password.
+C Sign-in log | Event 4624 ×14. Type 3, NTLM. Account: LAPTOP\Administrator. | Type 3 is a sign-in over the network. NTLM is the older method, and it accepts a hash.
+C The account | A local admin account with the same password on every laptop. | One stolen hash opens all of them. That's what makes this spread.
+C The warehouse laptop | 10:12. An unknown program read the memory of lsass.exe. | That's where Windows keeps sign-in secrets. Security tools read it, and so do thieves.
+C Failed sign-ins | None. | Nobody was guessing. They had something that worked the first time.
+L Kerberoasting | That collects service tickets to crack. Here a hash was used straight away.
+L Password spraying | Spraying leaves failures behind. There were none.
+L An admin working from home | They're on leave, and nobody signs in to 14 laptops in five minutes by hand.
+K Get onto one laptop | A bad download in the warehouse.
+K Become its admin | Through an old, unpatched fault.
+K Read the memory | The local admin's hash is there.
+K *Use it everywhere | The same password means the same hash.
+K Find a bigger one | On one of the 14, a domain admin has signed in.
+D *Isolate the warehouse laptop and the 14 it reached | They can't hop again from any of them.
+D *Change the local admin password on every laptop | The stolen hash stops working everywhere.
+D *Check if a domain admin signed in to any of the 14 | If so, their hash may have gone too, and this just got bigger.
+D Sign the admin out and ask them to choose a new password | It's the laptops' own account, not theirs.
+D Block the program by name on the warehouse laptop | It has done its job, and the file can be renamed.
+D Make every password at least 16 characters long | A hash works whatever the length of the password.
+S One local admin account on many computers in minutes
+S NTLM network sign-ins between ordinary laptops
+S A strange program reading lsass.exe
+F Use Windows LAPS, so every laptop has a different admin password
+F Stop laptops signing in to each other
+E In 2017 NotPetya took credentials from memory on one computer and used them on the next. It spread through whole companies in minutes.
+
+T ransom | Ransomware, just before it locks | Computers | T1490
+I Quiet on a Saturday
+P It's Saturday, 1 am. Nothing is broken and nobody has called. But three alerts have come from your file servers in ten minutes.
+A Before ransomware locks files, attackers switch off your ways to recover: backups, saved copies and security tools. These minutes are the last chance to stop it.
+C Server alert | 00:51. vssadmin delete shadows /all /quiet, on 3 servers. | This deletes the copies Windows keeps for undoing changes. Almost nobody runs it for a good reason.
+C Backup server | 00:55. Admin signed in. 12 backup jobs disabled. | They're taking away your way back before they lock anything.
+C Security tools | 00:58. Protection turned off on 40 computers by a new group policy. | One policy can change every computer. They already have a very powerful account.
+C Network log | Thursday. 210 GB sent to a file-sharing service. | They took a copy two days ago. Expect a threat to publish it, even if you can restore.
+L Data theft by an insider | Staff who take files don't delete backups or turn off protection.
+L A failed update | Updates don't delete shadow copies and disable backup jobs at 1 am.
+L Cryptomining | Miners want your computers working, not wiped.
+K Get in | A remote access account with no MFA.
+K Take over | A domain admin's password, on day four.
+K Copy the data | 210 GB on Thursday.
+K *Remove the way back | Backups, copies and protection.
+K Lock everything | Usually within the hour.
+D *Disable the admin account that's being used | It's the hand doing all of this.
+D *Cut the backup server off from the network | You save the one thing that gets you home.
+D *Isolate the servers and undo the group policy | What's ready to run can't spread or start.
+D Restart the three file servers so the changes are undone | Some ransomware starts at the next restart, and you lose what's in memory.
+D Start a full virus scan on every computer | It takes hours. You have minutes, and protection is off.
+D Email everyone to change their passwords | It's 1 am, and they may be reading your mail.
+S Shadow copies deleted on more than one machine
+S Backup jobs disabled out of hours
+S Protection turned off by a policy nobody approved
+F Keep one backup copy that nobody can change or delete
+F Ask for MFA on every way in from outside
+E In 2024 attackers got into Change Healthcare through a remote access page with no MFA. Nine days later they locked it, and pharmacies across the US couldn't bill.
+
+T webshell | Web shell | Computers | T1505.003
+I The page nobody made
+P Your website works perfectly. But the web server has just run "whoami", a command that asks a computer which account it's using.
+A A web shell is a small page left on your server that runs commands sent to it. It looks like part of the site, and it survives when the first hole is patched.
+C Process log | w3wp.exe started cmd.exe, which ran whoami, then ipconfig. | w3wp is the web server. A website shows pages. It has no reason to open a command window.
+C New files | /images/help.aspx. 3 KB. Created 04:12. Nobody deployed anything. | A page that runs code, inside a pictures folder, that no one put there.
+C Web log | POST /images/help.aspx, 60 times, all from one address. No other visitor has ever opened it. | A page with one visitor is a private door.
+C The day before | 04:09. An upload form accepted a file called photo.aspx. | That's how it got in. The form didn't check what kind of file it was given.
+L SQL injection | The database wasn't touched. A file was uploaded and then opened.
+L Command and control beaconing | The server isn't calling out. Somebody is calling in to a page.
+L Ransomware, just before it locks | Nothing has been deleted or turned off. They're still looking around.
+K Find a hole | An upload form that takes anything.
+K Leave a page | It runs whatever it's sent.
+K *Look around | Who am I, and what can I reach?
+K Move inward | From the web server to the database behind it.
+K Stay | A second shell, in case you find the first.
+D *Take the server off the network and keep a copy | They lose their door, and you keep the evidence.
+D *Fix the upload form so it refuses code | Otherwise there'll be another one tomorrow.
+D *Search for other new files and accounts | People who leave one door usually leave two.
+D Delete help.aspx, check the site still works and close the ticket | The hole that let it in is still there.
+D Block the one address in the web log | They'll use another. The page is still open to everyone.
+D Restart the web server to clear it out | It's a file on the disk, so it comes straight back.
+S The web server starting a command window
+S A new page in a folder for pictures or uploads
+S A page that only one address ever visits
+F Don't let upload folders run code
+F Alert when the web server starts cmd or PowerShell
+E In 2021 web shells were left on thousands of Exchange servers. The FBI got a court's permission to remove them from US machines whose owners hadn't noticed.

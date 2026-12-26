@@ -1,0 +1,33 @@
+T The bank wants proof
+I A start-up, 30 developers and one very big customer.
+P A payments start-up runs everything in one cloud subscription. All 30 developers are admins, and tests use real customer data. A bank will sign a contract if the start-up passes its security review in three months.
+B 11
+C posture | Find risky settings and attack paths | 2 | Checks your cloud all the time and shows which mistakes join up into a way in. Someone has to fix them.
+C guardrails | Rules that block risky settings | 2 | Public storage and open ports are refused when someone tries to create them.
+C split | Separate test from live | 3 | Test and live get their own subscriptions, and tests use made-up data. It takes a few weeks of moving things.
+C keyless | Identities instead of stored keys | 2 | Apps sign in as themselves, so there are no keys to leak. Some code has to change.
+C scan | Block secrets in code | 1 | Stops a push that contains a key or password.
+C ondemand | Admin rights only when needed | 2 | Developers ask, get an hour and it's recorded.
+C runtime | Threat detection while it runs | 3 | Watches servers, containers and storage for attacks as they happen.
+C second | A second person checks each change | 1 | Changes go through the pipeline, and someone else approves them.
+C freeze | Stop releases until the review | 1 | Nothing changes for three months, so there's nothing new to go wrong.
+C pentest | A penetration test | 2 | Experts attack it for a week and write a report. It's true on the day they finish.
+C logs | Logs that can't be changed | 1 | Kept for a year, in a place developers can't edit.
+N Developers can release every day | The best two developers left. Customers noticed that nothing had been fixed since spring. | - | freeze
+N The bank can see that checks happen all the time, not once a year | The bank asked how they'd know it was still secure next month. There was a long pause. | posture | -
+N Real customer data is never used in tests | The bank's reviewer opened the test system and found their own address in it. | split | -
+A The key in the code | A developer pushes a cloud key to a public repository at 1 am. Robots look for these all day. | scan, keyless | ondemand, runtime | The key never leaves the building, or there was no key to push. | The key works, but it can't do much or it's spotted quickly. | It's found in four minutes. Your next bill has five digits before the decimal point.
+A Public for ten minutes | Someone makes a storage folder public to test something, then goes to lunch. | guardrails | posture | It's refused, with a message that explains why. They find a better way. | It's flagged and fixed that afternoon. It was open for three hours. | It stays public for seven months.
+A A developer's laptop | An attacker steals a signed-in session from a developer's laptop. | ondemand | split, runtime | The developer has no admin rights right now, so the attacker doesn't either. | They have a way in, but there's a wall or an alarm. | All 30 developers are admins, so the attacker is too.
+A Three small mistakes | An old test server is open to the internet. It can read a secret, and that secret opens the live database. | split, posture | keyless | The path was broken before anyone walked along it. | There's no secret to read, but the test server can still see more than it should. | No single mistake looked serious. Together they were the front door.
+A The uninvited guest | A flaw in a library lets an attacker run their own program inside one of your containers. | runtime | posture, guardrails | The strange program is noticed as it starts, and the container is replaced. | They get in, but the container can't reach much. You find it at the next check. | It runs for five weeks, quietly copying what passes through.
+A Covering their tracks | Before leaving, the attacker deletes the activity logs. | logs | ondemand | They can't. You know what they did, minute by minute. | It takes them longer to get the rights, and part of the story survives. | You know something happened. You'll never know what.
+Q - | The bank's reviewer | How do we know it's secure today, and not just on the day of your report? | We'll send you a new penetration test report every year, from a well-known company | *It's checked all the time, and we can show you what was found and how fast we fixed it | Our cloud provider holds all the main security certificates, and we run entirely on their platform | A report is a photo. Banks want to see the habit: found, fixed and how long it took.
+Q - | The founder | Isn't security the cloud provider's job? | Yes, mostly. That's what we pay them for, and they have thousands of security people | *They secure the cloud itself. Our settings, identities and data are up to us | Only if we buy their most expensive support plan, which covers security incidents as well | This is shared responsibility. Most cloud breaches come from the customer's side of the line.
+Q ondemand | The lead developer | You're taking away our admin rights. Don't you trust us? | It's only until the bank signs, and then you'll all get them back | *I trust you. I don't trust a stolen laptop that says it's you | The bank insists on it, so there's nothing I can do about it | Standing rights are a prize for whoever steals the account. Rights that last an hour are hardly worth stealing.
+Q !ondemand | The bank's reviewer | All 30 developers are still admins. How do you justify that? | They're all experienced people who have worked together for years, and they passed background checks | We're small and we move fast, and taking rights away would slow down every release we make | *I can't. It's the biggest gap left, and it's next on the plan with a date | A reviewer will respect a known gap with a date. They won't respect a reason why it isn't one.
+M posture, guardrails, split, scan, ondemand, logs
+W The bank needs proof of a habit, and constant checks give you that. Guardrails stop the simple mistakes before they exist, which leaves fewer to fix. Splitting test from live breaks most attack paths and gets real data out of tests. Rights on demand mean a stolen laptop isn't a disaster. Threat detection while it runs is the gap, so it comes next. A penetration test is worth doing later, once there's something good to test.
+H Stop mistakes at the moment they're made. It's cheaper than finding them later.
+H Small mistakes matter when they join up. Fix the path, not the longest list.
+H Reviewers want evidence that you find and fix things, more than a claim that there's nothing to find.

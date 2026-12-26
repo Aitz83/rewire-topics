@@ -1,0 +1,172 @@
+T spray | Password spraying | Accounts | T1110.003
+I Four hundred failed sign-ins
+P Overnight, sign-ins failed for 400 staff. Nobody was locked out, and nobody has complained. The night team marked it as low priority.
+A The attacker tries one or two common passwords against many accounts. Each account sees too few tries to lock, so it stays quiet.
+C Sign-in log | 02:10 to 04:55. 400 accounts, 1 failed try each. Reason: wrong password. | Many accounts with one try each is the opposite of guessing hard at one person. It dodges the lockout limit.
+C Source addresses | 212 addresses in 31 countries. No address was used more than twice. | The attacker is renting home connections, so blocking by address won't keep up.
+C App used | All 400 tries used IMAP, an old way to read email. | Old mail protocols can't ask for a second step. That's why they were picked.
+C One line that differs | 04:31. m.tane, IMAP, sign-in succeeded. | One of the 400 had the password being tried. This is the one that matters.
+L Credential stuffing | That uses leaked pairs of names and passwords, so each account gets its own password. Here it was the same one for everybody.
+L Brute force | That means many guesses at one account, which would have locked it.
+L MFA fatigue | Nobody was sent a prompt. The old mail protocol skips that step.
+K List the staff | Names come from LinkedIn and turn into email addresses.
+K Try a common password | One guess each, slowly, from rented connections.
+K *Get one match | One account opens, with no second step.
+K Read and reach | They read mail and look for a way to more access.
+D *Reset m.tane's password and end their sessions | This shuts the one door that opened.
+D *Block old mail protocols for everyone | The way around the second step is gone, so a guessed password isn't enough.
+D *Search for other successes from the same sources | Sprays run for weeks. Last night's match may not be the first.
+D Lock all 400 accounts until the morning | You stop 400 people working, and 399 of them were never opened.
+D Block the 212 addresses one at a time | Tomorrow there will be 212 new ones.
+D Make the lockout stricter for everybody | One try per account never reaches any lockout limit.
+S Many accounts fail once or twice in a short time
+S Old protocols such as IMAP or POP in the sign-in log
+S One success among hundreds of failures
+F Block old protocols and ask everyone for MFA
+F Ban common passwords, including your company name and the season
+E In late 2023 a Russian state group sprayed its way into an old Microsoft test account that had no MFA, then read senior leaders' email.
+
+T fatigue | MFA fatigue | Accounts | T1621
+I The phone that wouldn't stop
+P A project manager rings at 11:40 pm. Their phone keeps asking them to approve a sign-in. They approved one to make it stop.
+A The attacker already has the password. They send prompt after prompt until the person taps approve, from tiredness or by mistake.
+C Sign-in log | 23:02 to 23:36. Password correct. 41 prompts sent, 40 denied or ignored, 1 approved. | The password was right every time. So it was stolen before tonight, and the prompts are the only thing left in the way.
+C Message on their phone | "Hi, it's IT. We're fixing your account. Please approve the next request and the alerts will stop." | Real IT staff never need you to approve a prompt you didn't start.
+C Where it came from | All 41 sign-ins came from one address in another country. The manager is at home in Napier. | The person and the sign-in are in different places, so somebody else is signing in.
+C After the approval | 23:38. A new phone was added to the account for MFA. | The attacker can now approve their own prompts. A new password alone won't remove them.
+L Password spraying | That's a few tries against many accounts. This is one account whose password is already known.
+L Adversary-in-the-middle phishing | There's no fake page or link here. The person was worn down by real prompts.
+L SIM swapping | The phone kept working, and the prompts came through an app, not by text.
+K Get the password | Bought, phished or reused from another breach.
+K Send prompts | Dozens of them, late at night.
+K Pose as IT | A friendly message says to approve one.
+K *Add their own phone | Now they can get in whenever they like.
+K Move on | They look for shared files and admin tools.
+D *End every session and reset the password | The approved session dies and the stolen password stops working.
+D *Remove the phone that was added at 23:38 | Without this, the attacker approves their own next sign-in.
+D *Ask for a matching number on every prompt | The person must type a number from the sign-in screen, so a tired tap does nothing.
+D Tell the manager to keep pressing deny from now on | They already did, 40 times. It only takes one.
+D Switch MFA off for them so the phone goes quiet | The attacker has the password. This hands them the account.
+D Block the address and close the ticket for the night | They're already in, and they'll change address in a minute.
+S Many prompts in a short time, with the right password each time
+S A new MFA method added just after an approval
+S Messages from "IT" asking someone to approve
+F Use passkeys, or at least number matching
+F Limit prompts, and alert on repeated denials
+E In 2022 an attacker sent an Uber contractor prompts for over an hour, then posed as Uber IT on WhatsApp. The contractor approved one.
+
+T aitm | Adversary-in-the-middle phishing | Accounts | T1557
+I The sign-in that worked twice
+P Someone in payroll opened a shared file link, signed in and approved the prompt as usual. Two minutes later their account was active in another country.
+A A fake site sits between the person and the real sign-in page and passes everything along. It keeps the session cookie that comes back, so MFA doesn't stop it.
+C The link they clicked | login.contoso-files.example. The page looked exactly like the real one, with the company logo. | The look proves nothing, because the fake site shows you the real page. Only the address gives it away.
+C Sign-in log | 09:14. Password correct, MFA approved. Address 198.51.100.7, a hosting company. | The sign-in came from a rented server, not the person's laptop. That server is the one in the middle.
+C Session activity | 09:16. The same session is used from a second address and a different browser. No new sign-in. | A session that jumps between browsers has been copied. Nobody typed a password the second time.
+C Mailbox changes | 09:22. New rule: move anything with "payroll" or "bank" to RSS Feeds. | A rule that hides mail is how an attacker keeps the owner from noticing.
+L MFA fatigue | There was one prompt, and the person expected it, because they really were signing in.
+L Device code phishing | They never typed a short code. They used a normal sign-in form on a fake address.
+L Malware that steals cookies | Nothing ran on the laptop. The cookie was taken on its way through the fake site.
+K Send the link | A shared file from a real supplier's hacked account.
+K Pass the sign-in through | The password and the prompt both go to the real site.
+K Keep the cookie | The session comes back through the attacker's server.
+K *Hide and wait | A mail rule hides the replies.
+K Change where money goes | A request to update bank details.
+D *End all of the user's sessions | The copied cookie stops working. This is the move that matters most.
+D *Delete the new mail rule and look for others | The owner can see their own mail again, and so can you.
+D *Block the fake address and find who else opened it | One link is rarely sent to one person.
+D Reset the password and leave it there | The attacker holds a session, not just a password, and it may outlive the change.
+D Ask them to approve prompts more carefully | The prompt was for their own sign-in. There was nothing odd about it.
+D Scan the laptop, and give it back this afternoon if it's clean | Nothing ever ran on the laptop, so there's nothing to find.
+S A sign-in from a hosting company's address
+S One session seen from two places or two browsers
+S A new inbox rule minutes after a sign-in
+F Use passkeys, which won't work on a fake address
+F Only allow sign-ins from devices you manage
+E In 2022 Microsoft described one campaign like this that had aimed at more than 10,000 organisations since the September before.
+
+T cookie | Session cookie theft | Accounts | T1539
+I Signed in without signing in
+P An engineer's account is downloading code repositories at 3 am. There's no new sign-in, no password prompt and no MFA request anywhere in the log.
+A Malware on a computer copies the browser's cookies. A cookie proves you've already signed in, so whoever holds it skips the password and MFA.
+C Sign-in log | Last sign-in: Monday 08:50, from the engineer's laptop, with MFA. Nothing since. | The activity is real but no sign-in goes with it. Somebody is using a session that already existed.
+C Session details | Same session number. Monday: Windows laptop, Hamilton. Tonight: Linux, a hosting company. | A session doesn't change its operating system. It has been copied to another machine.
+C The laptop | Sunday 21:12. A free video converter was run. It read the browser's Cookies and Login Data files. | Only the browser should open those files. This is what password-stealing malware does first.
+C Network log | Sunday 21:13. 4 MB uploaded to an unknown site, then nothing more. | It took what it wanted in a minute. Many of these don't stay, so a clean scan now proves little.
+L Adversary-in-the-middle phishing | There was no fake sign-in page. The cookie was read straight from the laptop's disk.
+L Password spraying | No password was tried. The log would be full of failures.
+L Consent phishing | No app was given permission. The attacker is using the engineer's own session.
+K Bait a download | A free tool with something extra inside.
+K Copy the browser | Cookies and saved passwords leave in a minute.
+K Sell or use it | Stolen sessions are traded the same day.
+K *Use the session | Straight into code and cloud, with no sign-in.
+K Look for secrets | Keys left in code open the next door.
+D *End every session the engineer has | The copied cookie is now worthless.
+D *Take the laptop off the network and rebuild it | You can't trust it, even if a scan finds nothing.
+D *Change all passwords saved in that browser, from another device | They were copied along with the cookies.
+D Turn on MFA for the engineer | It was already on. The cookie shows that step as done.
+D Clear the cookies on the laptop | That removes your copy. The attacker still has theirs.
+D Block sign-ins from the hosting company tonight | There was no sign-in to block, and they'll move.
+S Activity with no matching sign-in
+S One session on two operating systems
+S A strange program reading the browser's cookie files
+F Tie sessions to the device, and sign admins out often
+F Only let approved software run
+E In December 2022 malware on a CircleCI engineer's laptop stole a session cookie that had already passed MFA. Every customer was told to replace their secrets.
+
+T devicecode | Device code phishing | Accounts | T1528
+I Enter this code to join
+P A policy adviser got a chat message from someone at a partner organisation, with a meeting link and a nine-letter code to type in. The meeting never started.
+A Some devices, such as TVs, sign in with a short code typed on another screen. The attacker starts that sign-in, then gets you to finish it for them.
+C The message | "Join here: microsoft.com/devicelogin. Your meeting code is FQ7K-R2WPD." | The address is real, which is why it works. But meetings don't use this page. It signs in a device.
+C Sign-in log | 10:06. Success, MFA passed. Method: device code. App: Microsoft Authentication Broker. | "Device code" is the clue. Office staff almost never sign in this way.
+C Where the device is | The code was requested from a hosting company overseas. It was typed in on the adviser's laptop in Wellington. | The person and the device being signed in are far apart. The attacker is holding that device.
+C Later that day | 10:31. New device registered. 10:40. Mail searched for "password" and "credentials". | They used the access to register a device, so they can keep coming back.
+L Adversary-in-the-middle phishing | The adviser used Microsoft's real page. No fake site was in the way.
+L Consent phishing | They weren't asked to approve an app's permissions. They typed a code.
+L MFA fatigue | There was one prompt, not a flood, and it came from their own typing.
+K Make contact | A friendly chat from a "partner".
+K Ask for a code | The attacker starts a sign-in and gets a code from Microsoft.
+K Pass it on | The victim types the code and approves.
+K *Take the tokens | The attacker's device is signed in as the victim.
+K Read and spread | They search mail, then message colleagues as the victim.
+D *End the adviser's sessions | The access the attacker was given stops being renewed.
+D *Remove the device registered at 10:31 | It would let them back in after everything else is fixed.
+D *Block device code sign-ins, except where they're needed | Meeting rooms may need it. Nearly nobody else does.
+D Block the sign-in page on the web filter | It's a real Microsoft page, and the code can be typed from any phone.
+D Report the meeting link as a fake site and ask for it to be taken down | It isn't fake, so there's nothing to take down.
+D Wait 15 minutes for the code to run out | The code has done its job. The access it gave lasts far longer.
+S The words "device code" in a sign-in log for an office worker
+S A code in a message, with a link to a real sign-in page
+S A new device just after that sign-in
+F Block device code sign-ins with Conditional Access
+F Teach one rule: never type in a code somebody sent you
+E In February 2025 Microsoft warned about Storm-2372, a group using fake Teams invitations and device codes against governments and companies since August 2024.
+
+T consent | Consent phishing | Accounts | T1528
+I The helpful PDF app
+P A marketing lead's mailbox is being read every hour, day and night. You've reset the password twice. It hasn't stopped.
+A The attacker makes an app and asks people to give it permission. Once someone says yes, the app reads their data directly, with no password.
+C Sign-in log | No strange sign-ins. Every one is the marketing lead, on their own laptop, with MFA. | The account itself is clean. Something else has been given access.
+C Mailbox log | Read hourly by "PDF Reader Pro", using its own permission, not the person's sign-in. | An app is reading the mail. That's why the new passwords made no difference.
+C App permissions | Read your mail. Read all files you can open. Keep access when you're not there. Approved 12 days ago. | "Keep access when you're not there" lets it carry on for months without the person.
+C About the app | Maker: not verified. Created 14 days ago. Approved by 3 people here. | A new app from an unknown maker, asking to read mail, is the classic pattern. And two more people said yes.
+L Session cookie theft | The mail is read by an app with its own permission, not by a copied session.
+L Adversary-in-the-middle phishing | Nothing was stolen at sign-in. The person clicked Accept on a real Microsoft page.
+L Business email compromise | Nobody has posed as anyone or asked for money. Data is just being read.
+K Make an app | It has a dull, useful name.
+K Send the link | "Open this document in PDF Reader Pro."
+K Get a yes | The person accepts the permissions.
+K *Read quietly | Mail and files leave every hour.
+K Use what they find | Quotes, contracts and passwords in old email.
+D *Remove the app's permissions for all three people | This is the actual door, and it's now shut.
+D *Disable the app across the whole organisation | Nobody can say yes to it again.
+D *Only let staff approve apps from verified makers | The next app like this goes to an admin first.
+D Reset the marketing lead's password a third time | The app doesn't use a password, so it won't notice.
+D Uninstall the PDF app from the laptop | It isn't on the laptop. It runs on the attacker's server.
+D Ask them to sign out everywhere each evening | The app has permission to work while they're away.
+S Data being read when nobody has signed in
+S A new app with a dull name and wide permissions
+S A password reset that changes nothing
+F Send app requests to an admin for approval
+F Review which apps can read mail and files each quarter
+E In May 2017 a fake "Google Docs" app asked people for access to their email and contacts. It spread by itself until Google shut it down that afternoon.

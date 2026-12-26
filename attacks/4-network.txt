@@ -1,0 +1,114 @@
+T beacon | Command and control beaconing | Network and web | T1071.001
+I Every sixty seconds
+P A laptop in the design team visits the same website once a minute. It's been doing that for nine days, including at night.
+A Malware on a computer calls home on a timer to ask for orders. Each call is tiny and looks like normal browsing. The rhythm gives it away.
+C Proxy log | GET cdn-metrics.example/p, every 60 seconds, give or take 6. 12,900 times. | People don't browse on a timer. The small variation is there to make it harder to spot.
+C Size of each call | About 300 bytes each way. On day 6, one reply was 1.4 MB. | Small calls mean "anything for me?" The big reply was the answer: a new tool.
+C The website | Registered 3 weeks ago. No home page. Seen by 1 computer here. | Real services are older and used by more than one person.
+C The laptop | The calls come from rundll32.exe, with no browser open. | A Windows helper that's talking to the internet by itself is a bad sign.
+L DNS tunnelling | The data goes over normal web requests, not hidden in name lookups.
+L A software update check | Updates check a few times a day, from a known company, and not from rundll32.
+L Denial of service | One small request a minute won't hurt anyone's website.
+K Get onto the laptop | A document with something inside.
+K Settle in | It starts again after every restart.
+K *Call home | Once a minute, for orders.
+K Get new tools | 1.4 MB on day six.
+K Move | To the next computer, or the next buyer.
+D *Isolate the laptop from everything except your tools | It can't take orders, and you can still look at it.
+D *Block the website for the whole company | If another computer has the same thing, it goes quiet too.
+D *Search every computer for the same pattern | One was noticed. That doesn't mean there's only one.
+D Close rundll32 on the laptop | It starts again in a minute, and Windows needs that program.
+D Block the address the website uses today | They can move the name to a new address in minutes.
+D Keep watching for another week to learn more | They got a new tool on day six. You may not have a week.
+S The same small request at a steady rhythm, day and night
+S A new website that only one computer visits
+S A Windows helper program making web requests
+F Send web traffic through a proxy that blocks new, unknown sites
+F Look for steady rhythms, not just known bad names
+E The SolarWinds malware in 2020 waited up to two weeks before its first call, and dressed its traffic up as the product's own.
+
+T dnstunnel | DNS tunnelling | Network and web | T1071.004
+I Very long names
+P The payments network can't reach the internet at all. Even so, one of its servers is sending something out.
+A Nearly every network lets computers look up names. An attacker hides data inside those lookups, and the answers carry orders back.
+C DNS log | 4f2a9c81be07d3...a1.x9.telemetry-sync.example. 41,000 lookups in a day. | Real names are short and repeat. These are long, random and never the same twice. The data is in the name.
+C Kind of lookup | Mostly TXT. The server's usual lookups are type A. | TXT answers can hold plain text, so they carry more. Servers rarely need them.
+C Firewall log | No web traffic from this server. All blocked, as designed. | The firewall did its job. Lookups go through your own DNS server, which passes them on.
+C How much | About 6 MB in a day. | It's slow, but card numbers are small. That's enough for a great many of them.
+L Command and control beaconing | That usually means web requests. Here the web is blocked, and names are the only way out.
+L A broken setting | A fault would repeat the same lookup, not make 41,000 different ones.
+L Denial of service | Your DNS server isn't struggling. The lookups are spread out to stay quiet.
+K Reach the payments network | Through a supplier's remote access.
+K Collect | Card numbers from memory.
+K Find a way out | Everything's blocked except names.
+K *Send it in pieces | A few letters in each lookup.
+K Put it together | On the attacker's own DNS server.
+D *Block that domain on your DNS server | Every lookup dies there, from every computer.
+D *Isolate the server | The collecting stops as well as the sending.
+D *Only answer names the payments network needs | The next tunnel has nowhere to go.
+D Block web traffic from the server | It's already blocked. That's why they used names.
+D Clear the DNS cache | Every lookup is new, so nothing useful is stored there.
+D Leave it, as 6 MB a day is too small to matter | That's room for hundreds of thousands of card numbers.
+S Long, random names that never repeat
+S A jump in TXT lookups
+S Lookups to one domain that nobody knows
+F Send all lookups through a DNS service that filters
+F Give closed networks a short list of allowed names
+E A group known as OilRig has used DNS tunnelling for years, in attacks on organisations in the Middle East.
+
+T ddos | Denial of service | Network and web | T1499
+I Everyone at once
+P Your ticket site is down ten minutes before a big concert goes on sale. The team is thrilled: "It's just popular!"
+A The attacker sends more requests than your site can handle, so real people can't get in. Nothing is broken into. It's sometimes cover for something else.
+C Web log | 90,000 requests a second. 96% are for /search with random letters. | Fans open the concert's page. Random searches make the database work hard and can't be answered from memory.
+C Visitors | 40,000 addresses in 70 countries. The concert is in Dunedin. | A real rush would come mostly from New Zealand.
+C Browser details | Nearly all say Chrome 58, from 2017. None load a picture or a style sheet. | Real browsers fetch everything on a page. These only fetch the part that hurts.
+C An email | 08:15. "Pay 2 bitcoin or it happens again on Friday." | That settles why. Paying marks you as someone who pays.
+L SQL injection | The searches are random letters, not database commands, and nothing was read.
+L A popular event | Real fans don't search for random letters in a browser from 2017.
+L Web shell | No files were added, and no commands ran.
+K Rent a crowd | Thousands of hacked cameras and routers.
+K Find the slow part | Search makes the database work.
+K *Send everything | At the worst possible minute.
+K Ask for money | With a date for the next one.
+D *Send traffic through a protection service | It has far more room than you do, and drops the junk before it arrives.
+D *Limit how often anyone can search, or switch search off | The slow part is what's hurting you. Sales can run without it.
+D *Check other alerts while the noise is on | A flood is a good time to do something quieter.
+D Block the 40,000 addresses by hand, starting with the busiest | By the time you've done a hundred, the rest have changed.
+D Pay, so the sale can go ahead | You'll hear from them again on Friday, with a bigger number.
+D Restart the web servers | They come back up into the same flood.
+S A jump in requests to one slow page
+S Visitors from places your customers aren't
+S Old or identical browser details on every request
+F Put a protection service in front before you need it
+F Keep a simple version of the site that needs no database
+E In August 2020 floods of traffic stopped trading on New Zealand's stock exchange, the NZX, over several days.
+
+T sqli | SQL injection | Network and web | T1190
+I A strange thing to search for
+P Your shop's search page is slow today. A developer looks at the log and says, "Why would anyone search for that?"
+A A form passes what you type straight to the database. An attacker types database commands instead of words, and the database obeys.
+C Web log | /search?q=' UNION SELECT email,password FROM customers-- | The quote mark ends the search early. What follows is an order to the database: give me the customers.
+C Replies | Normal reply: 14 KB. From 11:20: 2.3 MB each, 60 times. | Those searches worked. A page of results doesn't weigh 2.3 MB.
+C Who's asking | sqlmap/1.8, one address, 3,000 requests in 9 minutes. | sqlmap is a free tool that finds and uses this fault. The name was left in plain sight.
+C Database account | The website signs in as "sa", the owner of the whole database server. | The website can do anything, so whoever talks through it can too.
+L Denial of service | The slowness is a side effect. They want answers, not an outage.
+L Web shell | No page was added to the server. They're using your own search box.
+L Password spraying | Nobody tried to sign in. The passwords were read from the database.
+K Look for forms | Search, sign in, contact.
+K Add a quote mark | If the page breaks, there's a way in.
+K *Ask for tables | Customers, then orders.
+K Take them | 60 large replies in nine minutes.
+K Crack and sell | Weak password hashes open other sites too.
+D *Take the search page offline | It's the hole. Everything else can stay up.
+D *Fix it so input is sent as data, never as a command | These are called parameters, and they close the hole for good.
+D *Give the website an account that can only read products | Next time a fault gives away prices, not customers.
+D Hide the database's error messages | It makes them slower. The hole is still there.
+D Block sqlmap's address | They'll be back from another one in a minute.
+D Restart the database | The hole is in the website's code, not the database.
+S Quote marks, UNION or SELECT in web addresses
+S Replies far bigger than the page usually sends
+S A tool's name in the browser details
+F Use parameters for every query, and test for this in each release
+F Put a web application firewall in front as a second layer
+E In 2023 the Cl0p group used SQL injection in MOVEit, a file transfer product. More than 2,000 organisations had data taken.

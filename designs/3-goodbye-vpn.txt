@@ -1,0 +1,33 @@
+T Goodbye to the VPN
+I 800 staff, 300 contractors and one tired gateway.
+P An engineering firm has 800 staff and 300 contractors on an old VPN. Once connected, everyone can reach everything, including the drawings its clients pay for. It wants something better this year, without stopping work.
+B 12
+C broker | Access to one app at a time | 4 | People reach apps through a cloud service, not the network, and nothing of yours listens on the internet. You must list every app first.
+C newvpn | A newer VPN | 3 | It's familiar and quick to set up. People still join the whole network, and it still listens on the internet.
+C passkeys | Sign-in that can't be phished | 2 | Passkeys for staff and contractors.
+C device | Only healthy company laptops for staff | 2 | Staff laptops must be managed, updated and encrypted to connect.
+C browser | An isolated browser for contractors | 2 | They use your apps in a browser that runs elsewhere. Nothing is installed, and nothing can be downloaded.
+C expire | Contractor access that ends by itself | 1 | Access stops on the contract's end date unless someone renews it.
+C inspect | Check files leaving over the web | 3 | Opens encrypted web traffic to look for drawings going out. A few sites break, and staff must be told.
+C walls | Firewalls between offices | 4 | Splits the network into zones. It's slow work, and each change needs planning.
+C logs | One watched place for access logs | 2 | Shows who reached what, and flags odd behaviour. Someone has to look.
+C groups | Move one group at a time | 1 | The old VPN stays for those who haven't moved yet, so you run both for a while.
+C weekend | Move everyone in one weekend | 1 | It's over quickly. Anything you forgot turns up on Monday.
+N Nobody loses a day's work in the change | On Monday, 300 people couldn't open the one app nobody had listed. | groups | weekend
+N Contractors can work from their own laptops without putting the firm at risk | Contractors carried on connecting straight in, from laptops nobody has ever checked. | browser | -
+N Everyone can still reach the design software at head office | People working away from the office couldn't open the design software at all. | broker, newvpn | -
+A The gateway flaw | A flaw in VPN gateways is announced on a Friday, and it's being attacked the same day. | broker | walls, logs | You don't have a gateway on the internet any more. You read about it over breakfast. | They get in, but not far or not for long. It still costs you the weekend. | They're in before the fix comes out, and the network is wide open from there.
+A A contractor's password | A contractor uses one password everywhere. It turns up in a list for sale. | passkeys | browser, expire | There's no password to buy. | It works for a while, with limited reach. | It works first time. It would have worked on 40 other sites too.
+A The one who left in March | A contractor finished months ago. Their account is still open, and someone else is using it. | expire | passkeys, logs | The account closed itself on their last day. | It's harder to use, or it's noticed after a week. It should have been closed. | Nobody told IT they'd left. The account has access to nine client projects.
+A The family laptop | A contractor's own laptop is infected. It's also used for homework and free games. | browser | broker, walls | The infected laptop only ever sees a picture of your app. There's nothing for it to infect. | It can reach one app or one office, not all of them. | It joins your network with everything it's carrying.
+A Looking around | An attacker controls one staff laptop and scans for anything else they can reach. | broker, walls | device, logs | There's almost nothing to see. The laptop can only reach the few things its owner uses. | They're slowed or spotted, but the whole network was there to be looked at. | They find 340 machines, including the backup server.
+A Four gigabytes of drawings | Someone about to join a rival uploads a client's drawings to their own cloud storage. | inspect | browser, logs | The upload is stopped, and you hear about it straight away. | It's harder, or you find out later. Some drawings still get out. | You find out when the client does.
+Q - | The operations manager | Our VPN works. Why change it? | Because VPNs are old technology and most of our competitors have already moved to zero trust | *It lets anyone who connects reach everything, so one stolen account is enough | Because the licence is due for renewal and the new option is cheaper over five years | The problem isn't its age. It's how far one person, or one attacker, can go once they're connected.
+Q - | The managing director | Does zero trust mean we don't trust our people? | *No. It means we check each request, so a stolen account can't pretend to be them | In a way, yes. Most security incidents are caused by staff, so we have to be careful | No, it's only a product name, and it doesn't really change anything about how people work | The name puts people off. Explain it as protecting staff from someone using their account.
+Q broker | The design lead | What happens to us if the cloud service that connects us goes down? | It won't. They promise 99.999% in the contract, which is about five minutes a year | *Work stops for apps we reach through it, so the critical ones need a tested backup route | We'd go back to the old VPN, which we'll keep running quietly in the background for good | You've swapped one risk for another. Say so, and plan for it. An old VPN left on "just in case" is the hole you were closing.
+Q !broker | The design lead | You've kept everyone joining the network. What limits an attacker who gets in? | The sign-in, because if that's strong enough nobody gets in to begin with | *Only what's inside it, so splitting up the network has to come next | Our antivirus, which is on every laptop and updates itself every few hours | Assume someone gets in one day. The design has to answer what happens after that.
+M broker, passkeys, browser, expire, groups, logs
+W Reaching one app at a time removes the gateway and most of what an attacker could explore. The isolated browser solves the hardest part, which is laptops you don't own. Passkeys and end dates cover the accounts. Moving in groups keeps people working. That leaves drawings going out over the web, which the logs will show you but not stop, so checking uploads is next.
+H The danger in a VPN isn't the tunnel. It's how much is at the other end.
+H Contractors need their own answer: their laptops aren't yours, and their access should end by itself.
+H Move in groups. A big switch finds every forgotten app on the same Monday.
