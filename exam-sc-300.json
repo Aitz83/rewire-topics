@@ -29,7 +29,7 @@
    "kind": "quiz",
    "title": "A regional help desk should reset passwords only for its own office. What do you use?",
    "options": [
-    "A security group owner",
+    "A security group with the help desk as owner",
     "An administrative unit with a scoped role",
     "A second tenant"
    ],
@@ -65,8 +65,8 @@
    "kind": "quiz",
    "title": "Two companies in one group need users from tenant A to show up automatically in tenant B. What fits?",
    "options": [
-    "Password hash sync",
-    "A shared mailbox",
+    "Password hash sync from both directories",
+    "A shared mailbox that both can open",
     "Cross-tenant synchronisation"
    ],
    "answer": "Cross-tenant synchronisation",
@@ -123,8 +123,8 @@
    "kind": "quiz",
    "title": "You need stronger sign-in only for one sensitive SharePoint site. What do you use?",
    "options": [
-    "A new tenant",
-    "Security defaults",
+    "A named location for the site",
+    "Security defaults for that site",
     "An authentication context"
    ],
    "answer": "An authentication context",
@@ -138,7 +138,7 @@
    "title": "What's the safest way to introduce a new Conditional Access policy?",
    "options": [
     "Report-only mode first, and exclude emergency accounts",
-    "Turn it on at midnight",
+    "Turn it on for everyone overnight, when few people are working",
     "Apply it to admins only, for good"
    ],
    "answer": "Report-only mode first, and exclude emergency accounts",
@@ -159,9 +159,9 @@
    "kind": "quiz",
    "title": "How do you stop staff choosing passwords that include the company name?",
    "options": [
-    "Shorter expiry",
+    "A shorter password expiry for all staff",
     "A custom banned password list",
-    "A longer lockout"
+    "A longer lockout after wrong tries"
    ],
    "answer": "A custom banned password list",
    "body": "It also catches simple swaps such as zero for \"o\". An agent extends it to on-premises Active Directory.",
@@ -175,7 +175,7 @@
    "options": [
     "They're blocked until the device is enrolled and compliant",
     "They get in with a warning",
-    "MFA is asked for instead"
+    "They're asked for MFA, then let in as usual"
    ],
    "answer": "They're blocked until the device is enrolled and compliant",
    "body": "Unless you choose \"require one of\", each required control has to be met.",
@@ -210,7 +210,7 @@
    "title": "What's the difference between delegated and application permissions?",
    "options": [
     "No difference",
-    "Application is weaker",
+    "Delegated is for admins, and application is for ordinary users",
     "Delegated acts as a signed-in user, and application acts as itself"
    ],
    "answer": "Delegated acts as a signed-in user, and application acts as itself",
@@ -232,11 +232,11 @@
    "setup": "Users keep approving risky apps from pop-ups.",
    "title": "What do you set up?",
    "options": [
-    "Block all apps for good",
-    "Limit user consent to verified publishers with low-risk permissions, plus an admin consent request process",
+    "Block every third-party app for good, and remove the ones that are already in use",
+    "Limit user consent to low-risk, verified apps, and add an admin request process",
     "Send a warning email"
    ],
-   "answer": "Limit user consent to verified publishers with low-risk permissions, plus an admin consent request process",
+   "answer": "Limit user consent to low-risk, verified apps, and add an admin request process",
    "body": "People can still ask for what they need, and somebody checks it.",
    "source": "Workload identities · SC-300 outline",
    "simpler": "Let people order from the menu, and ask the chef for anything else.",
@@ -268,8 +268,8 @@
    "kind": "quiz",
    "title": "What does \"eligible\" mean in Privileged Identity Management?",
    "options": [
-    "They have the role now",
-    "They're waiting for a licence",
+    "They have the role now, but can't use it yet",
+    "They're waiting for a licence to be assigned",
     "They can turn the role on when needed"
    ],
    "answer": "They can turn the role on when needed",
@@ -284,7 +284,7 @@
    "options": [
     "Set what happens by default, such as removing access or using recommendations",
     "Nothing can be done",
-    "Extend the review for ever"
+    "Extend the review by a month each time, until every reviewer has answered"
    ],
    "answer": "Set what happens by default, such as removing access or using recommendations",
    "body": "Without a default, silence keeps access in place.",
@@ -296,11 +296,11 @@
    "kind": "quiz",
    "title": "What should you do with emergency access accounts?",
    "options": [
-    "Put them in PIM and forget them",
-    "Keep two cloud-only ones, exclude them from risky policies, and alert on every use",
+    "Put them in PIM, with MFA from the IT manager's phone, and check them yearly",
+    "Keep two cloud-only ones out of risky policies, and alert on every use",
     "Share the password in Teams"
    ],
-   "answer": "Keep two cloud-only ones, exclude them from risky policies, and alert on every use",
+   "answer": "Keep two cloud-only ones out of risky policies, and alert on every use",
    "body": "Give them phishing-resistant sign-in and test them regularly.",
    "source": "Identity governance · SC-300 outline",
    "simpler": "It's a fire axe behind glass: ready, checked, and noisy when used.",
@@ -310,7 +310,7 @@
    "kind": "quiz",
    "title": "Sign-in logs must be kept for two years. What do you set up?",
    "options": [
-    "Nothing, that's the default",
+    "Nothing, since Entra keeps its sign-in logs for two years anyway",
     "Diagnostic settings that send logs to Log Analytics or storage",
     "A monthly screenshot"
    ],

@@ -13,7 +13,7 @@
    "kind": "quiz",
    "title": "Which outline applies if you sit the exam in May 2027?",
    "options": [
-    "The 2024 outline",
+    "The 2024 outline, since it lasts three full years",
     "The new outline, in force from 15 April 2027",
     "Either one"
    ],
@@ -35,8 +35,8 @@
    "kind": "quiz",
    "title": "Can you go back to change an answer in the adaptive exam?",
    "options": [
-    "Yes, at the end",
-    "Only once",
+    "Yes, at the end if there's time",
+    "Only once, on the last question",
     "No, answers are final"
    ],
    "answer": "No, answers are final",
@@ -57,7 +57,7 @@
    "kind": "quiz",
    "title": "What comes first in the ISC2 code of ethics?",
    "options": [
-    "Your employer",
+    "Your employer, who pays for your work",
     "The profession",
     "Society, the common good and public trust"
    ],
@@ -101,7 +101,7 @@
    "kind": "quiz",
    "title": "Does buying cyber insurance remove your responsibility for a breach?",
    "options": [
-    "Yes",
+    "Yes, the insurer becomes accountable for the data",
     "No, it moves some of the cost, not the accountability",
     "Only for small breaches"
    ],
@@ -125,7 +125,7 @@
    "options": [
     "Delete the files",
     "Purge it, for example by cryptographic erase",
-    "Quick format"
+    "Do a quick format, then delete the partitions"
    ],
    "answer": "Purge it, for example by cryptographic erase",
    "body": "Deleting only removes the pointers. Purging makes recovery infeasible, even in a lab.",
@@ -217,8 +217,8 @@
    "kind": "quiz",
    "title": "Which access control model lets the owner of a file decide who gets in?",
    "options": [
-    "Mandatory",
-    "Role-based",
+    "Mandatory, using labels",
+    "Role-based, using job titles",
     "Discretionary"
    ],
    "answer": "Discretionary",
@@ -262,8 +262,8 @@
    "title": "What must you have before a penetration test begins?",
    "options": [
     "Written permission and an agreed scope",
-    "A new firewall",
-    "A list of passwords"
+    "A new firewall and a full set of backups",
+    "A full list of the company's passwords"
    ],
    "answer": "Written permission and an agreed scope",
    "body": "Without them, it may be a crime, and nobody knows when to stop.",
@@ -307,7 +307,7 @@
    "options": [
     "Parameterised queries",
     "Hiding error messages",
-    "A longer password"
+    "A longer database password"
    ],
    "answer": "Parameterised queries",
    "body": "They keep the data apart from the command. Checking input helps as a second layer.",
@@ -319,11 +319,11 @@
    "kind": "quiz",
    "title": "A developer wants to push a fix straight to production during an outage. What does good practice ask for?",
    "options": [
-    "An emergency change process: quick approval, a record and a review afterwards",
+    "An emergency change: quick approval, a record and a later review",
     "Never allow it",
-    "Do it and say nothing"
+    "Let them do it, and record it only if something goes wrong"
    ],
-   "answer": "An emergency change process: quick approval, a record and a review afterwards",
+   "answer": "An emergency change: quick approval, a record and a later review",
    "body": "Emergencies need a faster process, not none.",
    "source": "Secure software and mindset · Domain 8",
    "simpler": "Ambulances may speed, but they still follow rules.",
@@ -334,7 +334,7 @@
    "setup": "You find that a colleague has been reading customer records out of curiosity.",
    "title": "What would CISSP expect you to do first?",
    "options": [
-    "Confront them yourself",
+    "Confront them yourself before telling anyone",
     "Follow the incident and reporting process",
     "Delete their account"
    ],
@@ -349,11 +349,11 @@
    "setup": "Two answers both look right. One is a technical fix and the other is \"assess the risk\".",
    "title": "Which way should you lean?",
    "options": [
-    "Always technical",
+    "Always the technical fix, since the exam tests technical skill",
     "Always the longest",
-    "Usually the step that comes first, unless harm is happening right now"
+    "Usually the step that comes first, unless harm is happening now"
    ],
-   "answer": "Usually the step that comes first, unless harm is happening right now",
+   "answer": "Usually the step that comes first, unless harm is happening now",
    "body": "CISSP rewards the right order: understand, decide, then act. Live danger comes first.",
    "source": "Secure software and mindset · Domain 8",
    "simpler": "Measure twice, cut once, unless something's on fire.",

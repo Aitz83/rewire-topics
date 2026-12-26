@@ -12,7 +12,7 @@ E It's a safe that remembers all your keys. | You sign up to a new site. It make
 S Two-step sign-in · Own Your Online (NCSC NZ)
 C What is two-factor authentication? | A second check when you sign in, such as a code on your phone. A stolen password isn't enough on its own.
 E It's two locks: something you know and something you have. | A thief has your password from a leak. They're asked for a code that's on your phone.
-Q Which second step is best if you have the choice? | A text message | *An authenticator app or security key | A security question | Texts are less secure, but any second step is much better than none.
+Q Which second step is best if you have the choice? | A text message to your own phone | *An authenticator app or security key | A security question | Texts are less secure, but any second step is much better than none.
 E A code made on your phone is harder to steal than one sent to it. | A scammer talks a phone company into moving your number. Your app's codes never move.
 R Protect your email first | Whoever controls your email can reset your other passwords. Turn on the second step there, then for banking and social media.
 E It's the spare key to everything else. | Someone gets into your email and presses "forgot password" on your bank. The code goes to them.

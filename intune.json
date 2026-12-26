@@ -21,7 +21,7 @@
    "kind": "quiz",
    "title": "A compliance policy and a configuration profile disagree on password length. Which one wins?",
    "options": [
-    "The newest one",
+    "The newest one of the two",
     "The compliance policy",
     "The configuration profile"
    ],
@@ -51,7 +51,7 @@
    "kind": "quiz",
    "title": "What do assignment filters do?",
    "options": [
-    "Delete old devices",
+    "Delete devices that haven't checked in for a while",
     "Sort reports",
     "Narrow an assignment by device properties"
    ],
@@ -120,7 +120,7 @@
    "title": "Why connect Defender for Endpoint to compliance?",
    "options": [
     "So a device under attack can lose access",
-    "To install Windows updates",
+    "So Defender can install Windows updates by itself",
     "To back up files"
    ],
    "answer": "So a device under attack can lose access",
@@ -165,8 +165,8 @@
    "title": "What can't app protection do on a phone that isn't enrolled?",
    "options": [
     "Install Wi-Fi settings or certificates",
-    "Require a PIN",
-    "Block copy and paste"
+    "Require a PIN before the app opens",
+    "Block copy and paste into personal apps"
    ],
    "answer": "Install Wi-Fi settings or certificates",
    "body": "Those need device management, not only app protection.",
@@ -232,9 +232,9 @@
    "kind": "quiz",
    "title": "Does Multi Admin Approval cover changes made through Microsoft Graph?",
    "options": [
-    "No, only the portal",
+    "No, only changes made in the portal",
     "Yes, it covers API calls too",
-    "Only for global admins"
+    "Only if a global admin makes them"
    ],
    "answer": "Yes, it covers API calls too",
    "body": "Otherwise an attacker could simply use the API.",
@@ -264,7 +264,7 @@
    "options": [
     "Any file from a trusted publisher",
     "One matched by the file's hash",
-    "Any file in Downloads"
+    "Any file in the Downloads folder"
    ],
    "answer": "One matched by the file's hash",
    "body": "A publisher rule covers everything that publisher signs. A hash matches one exact file.",
@@ -332,7 +332,7 @@
    "options": [
     "They're the same",
     "A deferral delays the offer, a deadline forces the install",
-    "A deadline removes updates"
+    "A deferral is for quality updates, a deadline is for drivers"
    ],
    "answer": "A deferral delays the offer, a deadline forces the install",
    "body": "Use both: wait a little, then make sure it happens.",
@@ -353,7 +353,7 @@
    "setup": "You must push a script to 5,000 laptops today to fix a security hole.",
    "title": "How do you start?",
    "options": [
-    "Assign it to all devices",
+    "Assign it to all devices, and watch for people calling the help desk",
     "Email the script to users",
     "Assign it to a small mixed group, check results, then widen"
    ],
@@ -376,8 +376,8 @@
    "title": "Company-owned or personal: why does the label matter?",
    "options": [
     "It affects what admins can see and do",
-    "It changes the price",
-    "It sets the language"
+    "It changes which country the data is stored in",
+    "It sets the language the device starts in"
    ],
    "answer": "It affects what admins can see and do",
    "body": "On personal devices, for example, admins see less, which protects privacy.",

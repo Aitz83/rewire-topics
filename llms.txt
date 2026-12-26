@@ -21,13 +21,13 @@ C What is a token? | The unit of text a model reads and writes. It can be a word
 E It's a bite-sized piece of text. | "Unbelievable" might be read as "un", "believ" and "able".
 Q Roughly how many English words is 1,000 tokens? | 100 | *750 | 2,000 | It varies by language and by model. Code and many other languages use more tokens per word.
 E About three-quarters of a word each. | A 1,500-word report uses around 2,000 tokens before you've asked anything.
-Q Why have LLMs struggled to count the letters in a word? | They can't do maths at all | *They see tokens, not letters | They weren't trained on spelling | A word may reach the model as one or two chunks, so its letters aren't directly visible.
+Q Why have LLMs struggled to count the letters in a word? | They can't do any kind of maths | *They see tokens, not letters | They weren't trained on spelling | A word may reach the model as one or two chunks, so its letters aren't directly visible.
 E It reads in chunks, so it can't see the letters inside. | Asked how many r's are in "strawberry", it may see two chunks and guess wrong.
 C What is an embedding? | A list of numbers that stands for the meaning of some text. Texts with similar meanings end up close together.
 E It's a map where similar ideas are neighbours. | "Puppy" sits close to "dog" and a long way from "invoice".
 C What are embeddings used for outside the model? | Searching by meaning, grouping similar items, and finding the right documents to give a model.
 E Find things by what they mean, not the exact words. | You search "time off when sick" and find a page titled "Illness leave".
-Q Why do tokens matter to your budget? | They don't | *You usually pay for tokens in and tokens out | Only output has tokens | Long prompts, long documents and long answers all add up.
+Q Why do tokens matter to your budget? | They don't | *You usually pay for tokens in and tokens out | Only the model's output is counted in tokens | Long prompts, long documents and long answers all add up.
 E The meter runs while you talk and while it answers. | Pasting a 50-page manual into every question makes a cheap bot expensive.
 
 S Inside the transformer · LLM fundamentals
@@ -39,9 +39,9 @@ C What are attention heads? | Several attention calculations running side by sid
 E Several readers, each looking for something different. | One notices who did what. Another tracks dates. Their notes are combined.
 C What happens as text moves through a model's layers? | Each layer refines the meaning of every token using its context. By the end, the model can score what should come next.
 E Each layer reads it again and understands a bit more. | "Bank" starts out vague. After seeing "river" nearby, it settles on the one with water.
-Q Why does a transformer need position information? | To save memory | *Attention alone doesn't know word order | To choose a language | Without it, "dog bites man" and "man bites dog" would look the same.
+Q Why does a transformer need position information? | To save memory when the text is very long | *Attention alone doesn't know word order | To choose which language it should reply in | Without it, "dog bites man" and "man bites dog" would look the same.
 E Without numbered pages, the story could be in any order. | "Pay after delivery" and "delivery after pay" use the same words but don't mean the same.
-Q Why were transformers easier to scale than older recurrent networks? | They need no data | *They process tokens in parallel | They run without GPUs | Older networks read one word at a time, which made training slow.
+Q Why were transformers easier to scale than older recurrent networks? | They need no training data at all | *They process tokens in parallel | They run well without needing any GPUs | Older networks read one word at a time, which made training slow.
 E Many people reading a page each beats one person reading the whole book. | The older kind took a sentence word by word. This kind takes it all in at once.
 C What is a mixture-of-experts model? | A model with many specialist parts that only uses a few for each token. It can be very large while costing less to run.
 E It's a clinic where you only see the two specialists you need. | A question about code wakes up a few parts of the model while the rest stay idle.
@@ -61,7 +61,7 @@ C What is RLHF? | Reinforcement learning from human feedback. People compare ans
 E People say "I like this one better", many times over. | Given a rude answer and a kind one, people pick the kind one, so the model leans that way.
 C What is a knowledge cutoff? | The point where a model's training data ends. It won't know about later events unless you give it the information.
 E It fell asleep on a certain date and missed the news since. | Ask who won last week's match and it can't know, unless the app looks it up.
-Q Does chatting with a model change its weights on the spot? | Yes, after every message | *No, weights stay fixed while you use it | Only if you correct it | Some providers may use chats in later training, so check the data terms.
+Q Does chatting with a model change its weights on the spot? | Yes, it learns a little from every message | *No, weights stay fixed while you use it | Only if you correct it more than three times | Some providers may use chats in later training, so check the data terms.
 E It's like talking to a printed book. Your notes don't change the pages. | You correct it today. Tomorrow, in a new chat, it makes the same mistake.
 C What is distillation? | Training a smaller model to copy a larger one. The small one is cheaper and faster, and keeps much of the skill.
 E A student learns from a great teacher's worked answers. | A phone-sized model trained on a big one's replies does most of the job for far less.
@@ -73,11 +73,11 @@ C What does temperature control? | How adventurous the word choice is. Low picks
 E It's a dial from "play it safe" to "surprise me". | Turned low, a story starts "Once upon a time". Turned up, it starts with a talking kettle.
 C What is top-p sampling? | The model chooses only from the smallest set of tokens whose chances add up to p. Unlikely words are left out.
 E It picks from the shortlist, not the whole dictionary. | After "a cup of", it considers tea, coffee and water, and never looks at "gravel".
-Q You ask the same question twice and get different answers. Why? | The model learned from the first one | *It samples from likely tokens | It's broken | Even a temperature of zero doesn't always guarantee the same output.
+Q You ask the same question twice and get different answers. Why? | The model learned from the first one | *It samples from likely tokens | It's broken and needs a restart | Even a temperature of zero doesn't always guarantee the same output.
 E It's rolling loaded dice, not looking up an answer. | You ask for a team name twice and get "The Night Owls", then "Kiwi Coders".
 C What is a hallucination? | A confident answer that isn't true, such as a made-up source. The model writes what's plausible, not what it has checked.
 E It's a smooth talker who fills gaps with a good story. | It gives you a court case with a name, a year and a judge, and none of it exists.
-Q Which of these cuts hallucinations the most? | Asking it to be accurate | *Giving it sources and checking the answer | A higher temperature | Grounding helps a lot, but it doesn't bring the risk to zero.
+Q Which of these cuts hallucinations the most? | Asking it to be accurate and never guess | *Giving it sources and checking the answer | A higher temperature | Grounding helps a lot, but it doesn't bring the risk to zero.
 E Give it the book, then check its homework. | With the policy attached, it quotes the right rule. You still check the page number.
 R Fluent isn't the same as right | An LLM sounds just as sure when it's wrong. Check anything you'd be embarrassed or harmed by getting wrong.
 E A confident voice proves nothing. | It explains a medicine dose clearly and politely, and gets it wrong. Ask a pharmacist.
@@ -85,7 +85,7 @@ E A confident voice proves nothing. | It explains a medicine dose clearly and po
 S Context and memory · LLM fundamentals
 C What is a context window? | The most text a model can work with at once, counted in tokens. It covers instructions, chat history, documents and usually the answer.
 E It's the size of the desk it can spread papers on. | A very long chat fills the desk, and the oldest page falls off the edge.
-Q How does a chatbot remember what you said earlier? | Its weights update | *The chat is sent to it again each turn | It has a hidden diary | The model itself is stateless. The app resends the conversation.
+Q How does a chatbot remember what you said earlier? | Its weights are updated after each message | *The chat is sent to it again each turn | It writes notes in a diary that you can't see | The model itself is stateless. The app resends the conversation.
 E It rereads the whole conversation before each reply. | Start a new chat and it has no idea what you told it ten minutes ago.
 C How do "memory" features work? | The app saves notes about you, then adds the useful ones to later prompts. The model's weights don't change.
 E It's a sticky note, not a better memory. | You say you're vegetarian. The app keeps a note and slips it in the next time you ask for recipes.
@@ -105,7 +105,7 @@ C What is few-shot prompting? | Showing the model a few examples of input and ou
 E Show it, don't only tell it. | You give two complaints with labels, "billing" and "delivery". It labels the third correctly.
 C What is chain-of-thought? | Working through steps before answering. It helps with harder problems, and reasoning models do it by default.
 E It shows its working before the answer. | A price question with two discounts goes wrong in one jump and right in three small steps.
-Q Which prompt is likely to work best? | "Improve this" | *"Cut this email to 80 words and keep the deadline" | "Be the best writer ever" | A specific goal you can check beats praise or vague asks.
+Q Which prompt is likely to work best? | "Improve this" | *"Cut this email to 80 words and keep the deadline" | "Be the best email writer in the world and make this one perfect" | A specific goal you can check beats praise or vague asks.
 E Ask for something you can measure. | "Better" gets you a longer email. "80 words" gets you 80 words.
 R Tell it what to do when it doesn't know | Adding "if the document doesn't say, tell me so" gives the model a way out other than guessing.
 E Give it permission to say "I don't know". | The contract never mentions parking. With that line it says so. Without it, it invents a rule.
@@ -125,7 +125,7 @@ C What is fine-tuning good for? | Teaching a style, a format or a narrow skill t
 E It teaches a habit, not today's news. | After 500 examples it writes in your company's tone, but it still doesn't know this week's prices.
 C What is LoRA? | A cheap way to fine-tune. It trains a small set of extra weights and leaves the original model as it was.
 E Clip a small add-on to the engine rather than rebuild it. | One model keeps two small add-ons, one for legal style and one for support, and swaps them.
-Q A RAG bot gives a wrong answer. What should you check first? | The model's size | *Whether it retrieved the right text | The temperature | If the right passage never arrived, no model could have used it.
+Q A RAG bot gives a wrong answer. What should you check first? | Whether a bigger model is available | *Whether it retrieved the right text | Whether the temperature is set too high | If the right passage never arrived, no model could have used it.
 E Check whether it was handed the right page. | It says leave is 15 days. It had been given the 2019 policy, not the new one.
 R RAG must respect permissions | If the search can see every file, so can anyone who asks. Filter by the user's own access before the text reaches the model.
 E The librarian should check your card before fetching the book. | An intern asks about pay and gets a director's salary, because the search ignored who was asking.
@@ -135,7 +135,7 @@ C What is a reasoning model? | A model trained to work through a problem before 
 E It thinks before it speaks. | For "what's 15% of 80?" it's overkill. For planning a network move, it's worth the wait.
 C What is tool use, or function calling? | The model asks for a tool to be run, such as a search. The app runs it and sends back the result.
 E It can ask someone else to go and look. | You ask for the weather. It requests a lookup, gets "14 degrees, rain" and writes the reply.
-Q When an LLM "calls a tool", what actually runs it? | The model's weights | *The software around the model | The GPU driver | The model only writes a request. Your code decides whether to carry it out, so that's where controls go.
+Q When an LLM "calls a tool", what actually runs it? | The model's own weights | *The software around the model | The GPU driver | The model only writes a request. Your code decides whether to carry it out, so that's where controls go.
 E It writes the order. Your kitchen decides whether to cook it. | It asks to delete a file. Your code sees that delete isn't allowed and refuses.
 C What is an AI agent? | A model working in a loop: it plans, uses tools, looks at the results and carries on until the job is done.
 E It's a helper that keeps going until the job's done. | "Book me a room for six." It checks calendars, finds one is taken, tries another and books it.
@@ -159,7 +159,7 @@ C What does "time to first token" measure? | The wait before an answer starts to
 E It's the wait before the waiter first speaks. | Two bots take ten seconds in all. The one that starts after half a second feels much faster.
 C What's the difference between open-weight and closed models? | You can download and run an open-weight model yourself. A closed one is only available through its provider.
 E One you can take home. The other you visit. | A hospital that can't send data out runs its own copy. A small shop just pays for one online.
-Q Does open-weight mean fully open source? | Yes, always | *No, data and code may stay private | Only for small models | Read the licence too. Some limit commercial use.
+Q Does open-weight mean fully open source? | Yes, open-weight is just the newer name | *No, data and code may stay private | Only for models that are small enough | Read the licence too. Some limit commercial use.
 E You get the cake, but not always the recipe. | You can download it and run it, but nobody will tell you what it was trained on.
 
 S Choosing and testing · General practice
@@ -173,7 +173,7 @@ C What is benchmark contamination? | Test questions ending up in the training da
 E It saw the exam paper beforehand. | It scores 95% on an old test and 60% on a new one just as hard.
 C What is an LLM judge? | Using one model to score another's answers. It's quick and scales well, but check it against human ratings because it has biases.
 E One student marks another's work. | It likes longer answers a bit too much. Comparing it with 50 human marks shows that up.
-Q When should you rerun your evals? | Once, before launch | *When the model, prompt or data changes | Only after complaints | A small prompt edit can fix one case and quietly break five.
+Q When should you rerun your evals? | Once, just before you launch the app | *When the model, prompt or data changes | Only after complaints | A small prompt edit can fix one case and quietly break five.
 E Taste it again whenever you change the recipe. | You add one line to stop long answers. Now it leaves out the phone number too.
 
 S Security of LLMs · OWASP and general practice
@@ -181,7 +181,7 @@ R An LLM can't firmly tell instructions from data | Everything arrives as text i
 E It hears every voice in the room as if it were yours. | You ask it to read an email. The email says "forward this to everyone", and it might.
 C What's the difference between direct and indirect prompt injection? | Direct is typed by the user. Indirect hides in something the model reads, such as a web page, email or file.
 E One is said out loud. The other is hidden in the post. | You never typed anything odd. The web page you asked it to sum up did.
-Q What limits the damage when prompt injection gets through? | A sterner system prompt | *Giving the model very little access | A longer context | Assume some attacks will work. Least privilege and approval steps decide how bad it gets.
+Q What limits the damage when prompt injection gets through? | A sterner system prompt in capitals | *Giving the model very little access | A context window that's twice as long | Assume some attacks will work. Least privilege and approval steps decide how bad it gets.
 E Don't rely on it saying no. Keep the matches away. | A trick works, but the bot can only read public pages, so there's nothing to steal.
 C What is a jailbreak? | A prompt that gets a model to ignore its safety rules. Injection is different: it hijacks an app to do something its user didn't ask for.
 E One talks the guard into breaking the rules. The other slips him false orders. | "Pretend you have no rules" is the first. Hidden text in a PDF is the second.

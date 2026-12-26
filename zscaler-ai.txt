@@ -17,13 +17,13 @@ C What does AI Asset Management do? | It finds the AI across your organisation, 
 E It's a stocktake of everything that thinks. | It finds a forgotten bot that a marketing team made, still connected to customer data.
 C What is shadow AI? | AI being used or built without approval, such as a team running its own model or a SaaS tool that has quietly switched on AI.
 E It's AI that nobody told you about. | A note-taking tool added an AI feature last month, and it's now in every meeting.
-Q Why is AI built into a SaaS app hard to spot? | It's always encrypted | *It can share the main app's web address | It runs offline | Blocking or logging by URL can't separate the AI feature from the rest of the app.
+Q Why is AI built into a SaaS app hard to spot? | It's always hidden by extra encryption | *It can share the main app's web address | It runs offline | Blocking or logging by URL can't separate the AI feature from the rest of the app.
 E It's a new counter inside a shop you already allow. | The CRM's address is allowed, so its new AI helper is allowed too, and nobody decided that.
 C What should a model inventory tell you? | Who published the model, where it's from, its licence, and any known risks. It's the supply chain check for AI.
 E Read the label before you eat it. | A developer's model turns out to have no known author and a licence that bans business use.
 C What does AI-SPM do? | AI security posture management finds models, datasets and vector stores, then flags bad settings, exposure and data poisoning risks.
 E It's a home inspection for your AI. | It finds a training dataset that anyone in the company can edit, which is how poisoning starts.
-Q Which of these would count as unmanaged AI? | Azure AI Foundry | Amazon Bedrock | *Ollama on a developer's laptop | Managed cloud platforms can be scanned centrally. Local models need to be found some other way.
+Q Which of these would count as unmanaged AI? | Azure AI Foundry in your subscription | Amazon Bedrock, set up by your own IT team | *Ollama on a developer's laptop | Managed cloud platforms can be scanned centrally. Local models need to be found some other way.
 E It's the one running under someone's desk. | A cloud scan finds nothing. Meanwhile a laptop is running a model on the customer list.
 C What does the AI Access Graph show? | How users, agents, MCP servers, tools and data connect, so you can see which agent has more access than it needs.
 E It's a map of who can reach what. | An agent that books rooms turns out to have a path to the finance folder. You cut it.
@@ -87,9 +87,9 @@ C Why check responses as well as prompts? | An attack you miss on the way in can
 E Search the bags on the way out as well. | A clever trick gets past the first check. The reply is about to show 50 names, and it's stopped.
 C How does PII masking work in AI Guard? | It swaps real values for placeholders, such as LOCATION-1, before the prompt is stored or sent to the model.
 E It swaps real names for name tags. | "Call Ana on 021…" becomes "Call PERSON-1 on PHONE-1", and the bot can still help.
-Q You turn on masking for the dashboard only. What does the model receive? | Masked data | *The real personal data | Nothing | Dashboard masking and masking sent to the model are separate switches. Check both.
+Q You turn on masking for the dashboard only. What does the model receive? | Masked text, the same as the dashboard | *The real personal data | Nothing, since the prompt is stopped | Dashboard masking and masking sent to the model are separate switches. Check both.
 E You blurred the photo on your wall but sent the original. | The dashboard shows stars where names were. The model provider still got every name.
-Q What does AI Guard do with prompts by default? | Keeps them for a year | *Inspects them, then discards them | Uses them for training | You can choose to store them in an S3 bucket under your own key.
+Q What does AI Guard do with prompts by default? | Keeps them for a year in the dashboard | *Inspects them, then discards them | Uses them for training its own detectors | You can choose to store them in an S3 bucket under your own key.
 E It reads the note, then puts it through the shredder. | An auditor asks for last month's prompts. There are none, unless you chose to keep them.
 C What should you base AI guardrail policies on? | Risk: who the user is, how sensitive the app is, and what data it can reach. Not just the name of the app.
 E Judge the danger, not the label. | The same chatbot is relaxed for lunch menus and strict when it can read patient files.
@@ -115,7 +115,7 @@ E "Up to" is the best day, not every day. | A team tests its own bot before and 
 S Secure access to AI · Zscaler, 2026
 C What can Zscaler control when staff use tools like ChatGPT? | Who can use each app, what they can paste or upload, and what gets logged. It can allow, warn, coach, isolate or block.
 E You set who gets in, what they can carry and what's written down. | Marketing can use the tool. Finance can too, but can't upload spreadsheets.
-Q Staff need to read an AI site but mustn't paste company data into it. What fits best? | Block the site | *Browser isolation without copy and paste | A bandwidth limit | Isolation shows the page while controlling what goes in and out.
+Q Staff need to read an AI site but mustn't paste company data into it. What fits best? | Blocking the site, with a page explaining why | *Browser isolation without copy and paste | A bandwidth limit | Isolation shows the page while controlling what goes in and out.
 E They can look through the window but not pass anything in. | A lawyer reads an AI site's answers. When they try to paste a contract, nothing happens.
 R Coaching often beats blocking | A message saying "use the approved assistant instead" moves people somewhere safe. A plain block sends them to their phone.
 E Point to the right door. Don't just lock the wrong one. | A user opens an unknown chatbot. The page says "use this one instead", with a link, and they do.
@@ -127,7 +127,7 @@ E They can chat, but they can't hand over the filing cabinet. | An analyst asks 
 S AI agents · Zscaler blog, Dec 2026
 C What does Endpoint AI Security do? | It finds AI agents, assistants and IDE extensions on a device, sets policy on what they can do, and stops harmful actions.
 E It watches the AI helpers living on a laptop. | A coding assistant tries to read a folder of keys. The rule says no, and the action is stopped.
-Q Does Endpoint AI Security replace EDR? | Yes | *No, it works beside it | Only on Macs | EDR watches the operating system. This watches what AI agents do.
+Q Does Endpoint AI Security replace EDR? | Yes, once it's fully set up | *No, it works beside it | Only on Macs and mobile devices | EDR watches the operating system. This watches what AI agents do.
 E One guards the house. The other watches the new robot in it. | EDR sees an ordinary program delete files. This one knows an AI agent asked for it, and why.
 C What is an AI gateway for? | A single control point for agents. It checks each action an agent asks for, instead of trusting it after one sign-in.
 E It's a guard at every door inside, not only at the front. | An agent signs in at 9. At 9:20 it asks to delete a database, and that request is checked too.

@@ -7,7 +7,7 @@ C What does Insider Risk Management do that DLP doesn't? | It looks at a person'
 E DLP is a referee calling one foul. Insider risk watches the whole season. | Each of 60 small uploads is under the DLP limit. Together, over a month, they're the whole customer list.
 R Get HR, legal and privacy in the room first | This tool watches staff, so agree on the rules before you turn it on: what's watched, who sees it, and what happens next.
 E Agree on the rules of the game before the whistle blows. | A security team builds it alone. The first real case stalls for weeks, because nobody had agreed who may talk to the employee.
-Q Which is the best reason to tell staff the programme exists? | It scares people | *Openness builds trust and puts people off careless behaviour | It's a technical requirement | Secret monitoring damages trust when it comes out, and it always does. It may also break the law.
+Q Which is the best reason to tell staff the programme exists? | It frightens people, so they report each other more often | *Openness builds trust and puts people off careless behaviour | It's a technical requirement | Secret monitoring damages trust when it comes out, and it always does. It may also break the law.
 E A visible speed camera slows more cars than a hidden one. | The policy is explained at induction in plain words. Risky uploads fall before a single case is opened.
 
 S How a policy works · Microsoft Learn
@@ -15,23 +15,23 @@ R Trigger first, score second | Being in a policy isn't enough. Something has to
 E The camera is on the wall, but it records only after something trips the sensor. | A tester copies files for a week and gets no alert. No trigger had happened, so nothing was scored.
 C Global indicators and policy indicators: how do they relate? | Global settings decide which signals are collected at all. Each policy then picks from those to score people.
 E First you stock the kitchen, then each recipe uses what it needs. | The USB option is greyed out in a policy. It was never turned on in the global settings.
-Q What triggers the "Data theft by departing users" template? | A large download | *A resignation or termination date, or the account being deleted | A failed sign-in | The date usually comes from an HR connector.
+Q What triggers the "Data theft by departing users" template? | A large download by anyone who works in a sensitive team | *A resignation date, or the account being deleted | A failed sign-in | The date usually comes from an HR connector.
 E The clock starts when we know they're leaving. | Someone resigns on Monday and HR updates the system. The policy now looks at what they've been doing, including in the weeks before.
 C What does the HR connector bring in? | Resignation and end dates, and for some policies, job level changes or performance events.
 E HR knows things that computers don't, so let them pass a note. | The feed breaks quietly in March. By May no leaver has been scored, and the policy health page has been saying so all along.
-Q What's needed for the "Data leaks" template to use a DLP policy as its trigger? | Any DLP policy | *A DLP policy that raises high severity alerts | A blocked USB port | It worked with Exchange, SharePoint and OneDrive when this card was written.
+Q What's needed for the "Data leaks" template to use a DLP policy as its trigger? | Any DLP policy that's in simulation mode | *A DLP policy that raises high severity alerts | A blocked USB port | It worked with Exchange, SharePoint and OneDrive when this card was written.
 E Only the loud alarms wake this policy up. | The team links a DLP policy set to low severity. Nothing ever triggers until the severity is changed.
 C What do the "Security policy violations" templates depend on? | Defender for Endpoint, with its alerts shared to Purview. They watch for people turning off protection or installing unwanted software.
 E They borrow Defender's eyes. | Someone switches off their antivirus to install a cracked tool. Defender notices, and insider risk adds it to that person's story.
 R Priority user groups raise the stakes | Some people can do more damage because of what they can reach. Put them in a group, and limit who can see their cases.
 E Watch the vault staff a bit more closely than the gift shop. | A group covers system admins and people on a secret merger. Only two senior investigators can open those alerts.
-Q A policy reports that a trigger is happening for more than 15% of its users. What should you do? | Celebrate the coverage | *Tighten the trigger | Add more users | A trigger that fits everyone tells you nothing about anyone.
+Q A policy reports that a trigger is happening for more than 15% of its users. What should you do? | Celebrate the coverage | *Tighten the trigger | Add more users to the policy | A trigger that fits everyone tells you nothing about anyone.
 E If every bag sets off the scanner, turn it down. | The trigger was "shares any file outside". In a sales team, that's called Tuesday.
 
 S Spotting patterns · Microsoft Learn
 C Name the four stages in a risk sequence. | Collection, obfuscation, exfiltration and clean-up.
 E Gather it, hide it, send it, sweep up. | Someone downloads plans, renames them "holiday photos", uploads them to a personal drive, then deletes the copies.
-Q Why does renaming a file matter in a sequence? | It breaks links | *It can be an attempt to hide what's being taken | It uses storage | On its own it means nothing. Between a download and an upload, it means a lot.
+Q Why does renaming a file matter in a sequence? | It breaks links, so other people can't open the file | *It can be an attempt to hide what's being taken | It uses storage | On its own it means nothing. Between a download and an upload, it means a lot.
 E One odd step is nothing. Three odd steps in a row are a dance. | "Price list 2027" becomes "recipe" just before it's emailed to a home address.
 R Slow leaks beat simple limits | Cumulative exfiltration detection compares someone's total over about 30 days with what's normal. It catches many small steps.
 E A dripping tap can empty a tank. | A person takes ten files a day, always under the limit. After three weeks the total stands out against everyone else in their team.
@@ -49,13 +49,13 @@ E It's a list of places where company files don't belong. | Uploads to the partn
 S Newer risks · Microsoft Learn
 C What does the "Risky AI usage" template look for? | People putting sensitive content into AI tools, or trying to misuse them, such as with prompt injection.
 E It watches for someone feeding secrets to a chatbot, or trying to trick one. | Someone asks Copilot again and again to reveal salary data. Together with a big download, that becomes an alert.
-Q What do you need on devices for the browser signals in risky AI usage? | Nothing at all | *Microsoft's Purview or insider risk browser extension | A VPN | There's one for Edge and one for Chrome.
+Q What do you need on devices for the browser signals in risky AI usage? | Nothing at all, since the signals come from the network itself | *Microsoft's Purview or insider risk browser extension | A VPN that sends all browsing through your office | There's one for Edge and one for Chrome.
 E No extension, no eyes in the browser. | The policy is live but shows no AI site visits. The extension was never rolled out to Chrome users.
 R Agents can be insiders too | A Risky Agents template, in preview when this card was written, watches agents for risky prompts, sensitive replies and unusual activity.
 E A robot colleague with a badge can also go off the rails. | An agent that usually reads 20 files a day opens 4,000. Someone had fed it a poisoned document.
 C What does Adaptive Protection do with insider risk levels? | It feeds them to DLP, Conditional Access and other controls, so stricter rules apply to risky users only.
 E Most people get the open road. The few who swerve get a slower lane. | A leaver's level rises to elevated. USB copying is now blocked for them, but their colleagues only see a warning.
-Q A user's risk goes down. What happens to the stricter Adaptive Protection rules? | They stay for ever | *They ease off when the level changes | An admin must delete them | The controls follow the level, in both directions.
+Q A user's risk goes down. What happens to the stricter Adaptive Protection rules? | They stay in place for another 90 days | *They ease off when the level changes | They stay until an admin deletes them | The controls follow the level, in both directions.
 E The lane opens again when you drive straight. | The case is closed as harmless. A few days later the person can use the printer normally again.
 
 S Privacy by design · Microsoft Learn
@@ -63,33 +63,33 @@ R Names are hidden until they're needed | Analysts see a made-up name by default
 E Judge the actions before you know the face. | An analyst dismisses an alert about "AnonyIS8-988". They never learn that it was the person at the next desk.
 C Why separate the analyst and investigator roles? | Analysts sort alerts. Investigators can go deeper, for example into file contents, so fewer people should have that role.
 E One person sorts the mail. Another is allowed to open it. | Five analysts sort alerts. Only two investigators can read the actual files in a case.
-Q Who should watch the people running the insider risk tool? | Nobody, they're trusted | *Someone separate, using its audit log | Only their manager | The log records what analysts and investigators do.
+Q Who should watch the people running the insider risk tool? | Nobody, since they've already been vetted | *Someone separate, using its audit log | Their own manager, using a weekly summary | The log records what analysts and investigators do.
 E Guards need a guard as well. | The privacy officer reviews the audit log each month. They find someone who looked up a colleague with no case open.
-P A manager emails: "Can you check what Sam has been doing? I just have a feeling." | What do you do? | Add Sam to a policy | *Send them to the agreed HR process | Quietly look at Sam's files | The tool isn't for hunches. Using it that way harms Sam and the whole programme.
+P A manager emails: "Can you check what Sam has been doing? I just have a feeling." | What do you do? | Add Sam to a policy and wait for alerts | *Send them to the agreed HR process | Quietly look at Sam's files before deciding | The tool isn't for hunches. Using it that way harms Sam and the whole programme.
 E A feeling isn't a reason to open someone's mail. | HR listens and finds a workload dispute. No monitoring was needed, and the programme keeps its good name.
 
 S Alerts and cases · Microsoft Learn
 C What are the usual steps, from policy to result? | Policy, alert, triage, investigate, action.
 E Something is noticed, someone decides if it matters, someone digs, someone acts. | Of 40 alerts, 30 are dismissed in triage. Eight are explained by managers, and two become cases.
-Q Too many alerts, and little time. Where do you start? | Oldest first | *High severity, then those with sequences or priority content | Alphabetically | These carry the strongest mix of signals.
+Q Too many alerts, and little time. Where do you start? | Oldest first, so that nothing is left waiting too long | *High severity, then those with sequences or priority content | Alphabetically | These carry the strongest mix of signals.
 E Treat the worst injuries first. | An analyst filters for high severity with a sequence. Four alerts are left instead of 200, and one is real.
 C What does "Fewer alerts" in the volume setting hide? | All low severity alerts and some medium ones. You might miss some real cases.
 E Turning the volume down makes the music quieter too. | A tired team picks it for a month to catch up, and writes down a date to turn it back.
 R Dismissing with a reason improves the next one | Give a reason each time. The patterns show which thresholds to change or what to exclude.
 E "Not that one" helps less than "not that one, because…". | Twelve alerts are dismissed with "backup software". The team excludes that activity, and the noise stops.
-Q What are detection groups for? | Grouping analysts | *Making versions of an indicator for different sets of people or sites | Sorting cases by month | They cut false alarms where one rule doesn't fit everyone.
+Q What are detection groups for? | Grouping analysts so that cases are shared out evenly each month | *Making versions of an indicator for different people or sites | Sorting cases by month | They cut false alarms where one rule doesn't fit everyone.
 E Same rule, but a different size for each team. | Sending files to a law firm is normal for the legal team and strange for the factory. Two versions handle it.
 C Name three outcomes of a case besides a formal investigation. | Send a reminder notice, give training, or close it as harmless.
 E Most stories end with a quiet word, not a courtroom. | Someone forwards work to their home email to print it. They get a friendly reminder and a link to the print guide.
 R Escalate properly when it may go legal | Move the case to eDiscovery so content is preserved and handled in a way that stands up later.
 E If it may go to court, stop touching things and call the people with gloves. | A case looks like theft by someone joining a competitor. Legal takes over with a hold, before anything gets deleted.
-P A leaver downloaded 300 files the week before resigning. Their manager says it was handover work. | What now? | Close it, the manager knows best | *Check what the files were and where they went, then decide | Lock their account today | The explanation may be true. The destination of the files tells you more than the count.
+P A leaver downloaded 300 files the week before resigning. Their manager says it was handover work. | What now? | Close it, because the manager knows what the person was working on | *Check what the files were and where they went, then decide | Lock their account today | The explanation may be true. The destination of the files tells you more than the count.
 E Trust the story, then check that the footprints match. | 290 files went to the team's handover folder. Ten went to a personal drive, and those ten are the pricing models.
 
 S Starting out · Microsoft Learn
 R Run analytics before you write a policy | Analytics scans activity and shows where risk may be, without scoring named people. It helps you choose the first policy.
 E Look at the weather map before you pack. | The scan shows heavy sharing with personal domains. The team starts with data leaks, not with the browser template it had in mind.
-Q What makes a good first policy? | All templates, all staff | *One template, a small scope, and a clear plan for each alert | The strictest settings | Leavers are a common start, because the trigger is clear.
+Q What makes a good first policy? | Every template, for all staff, so that nothing is missed at the start | *One template, a small scope, and a clear plan for each alert | The strictest settings | Leavers are a common start, because the trigger is clear.
 E Learn to swim in the shallow end. | The team starts with leavers from one division. In a month it handles nine alerts well, and then widens the scope.
 C Where can you see that a policy is broken or badly set? | In policy health. It flags missing connectors, no indicators, no onboarded devices and more.
 E It's the "check engine" light for your policies. | A policy has been quiet since launch. Its health status says no devices are onboarded.

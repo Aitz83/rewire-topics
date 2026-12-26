@@ -22,8 +22,8 @@
    "title": "A project asks \"is this secure?\" What's the best first question back?",
    "options": [
     "What are you protecting, and from whom?",
-    "Which product are you using?",
-    "Has it had a penetration test?"
+    "Which product are you using, and what did it cost?",
+    "Has it passed a penetration test this year?"
    ],
    "answer": "What are you protecting, and from whom?",
    "body": "Without knowing the asset and the threat, no control can be called enough.",
@@ -91,7 +91,7 @@
    "options": [
     "How loud an attack is",
     "How much is harmed if one part is taken over",
-    "How long recovery takes"
+    "How long it takes to recover from an attack"
    ],
    "answer": "How much is harmed if one part is taken over",
    "body": "Smaller zones, separate identities and limited rights all shrink it.",
@@ -103,9 +103,9 @@
    "kind": "quiz",
    "title": "What does NIST SP 800-207 describe?",
    "options": [
-    "Password rules",
+    "Password rules for agencies",
     "Zero trust architecture",
-    "Cloud pricing"
+    "Cloud pricing for government"
    ],
    "answer": "Zero trust architecture",
    "body": "It splits the decision (policy engine and administrator) from the place it's enforced (policy enforcement point).",
@@ -149,7 +149,7 @@
    "kind": "quiz",
    "title": "What does TOGAF's Architecture Development Method give you?",
    "options": [
-    "A list of security controls",
+    "A list of security controls to put in place",
     "A repeatable cycle for moving from vision to change",
     "A cloud design tool"
    ],
@@ -186,7 +186,7 @@
    "title": "Your cloud team wants ready-made security guidance mapped to CIS and NIST controls. What helps?",
    "options": [
     "Microsoft cloud security benchmark",
-    "SABSA",
+    "SABSA business attributes profile",
     "STRIDE"
    ],
    "answer": "Microsoft cloud security benchmark",
@@ -224,11 +224,11 @@
    "setup": "You join a project two weeks before launch. The design has a shared admin account and no logging.",
    "title": "What do you do first?",
    "options": [
-    "Block the launch until the whole design is redone",
+    "Block the launch until the whole design has been redone and tested again",
     "Sign it off, since it's too late to change",
-    "Rank the risks, fix the worst before launch and agree dates and an owner for the rest"
+    "Rank the risks, fix the worst before launch and agree dates for the rest"
    ],
-   "answer": "Rank the risks, fix the worst before launch and agree dates and an owner for the rest",
+   "answer": "Rank the risks, fix the worst before launch and agree dates for the rest",
    "body": "Clear ranking lets the business make a real choice. Blocking everything or nothing takes the choice away.",
    "source": "Reviews and decisions · Security architecture",
    "simpler": "Stop the bleeding first, then book the surgery.",
@@ -240,10 +240,10 @@
    "title": "What's the best answer?",
    "options": [
     "Refuse, since standards are standards",
-    "Approve it with no end date",
-    "Approve it for a set time with other controls, an owner and a review date"
+    "Approve it with no end date, since the system will be replaced anyway",
+    "Approve it for a set time, with other controls and an owner"
    ],
-   "answer": "Approve it for a set time with other controls, an owner and a review date",
+   "answer": "Approve it for a set time, with other controls and an owner",
    "body": "Exceptions happen. What hurts is the exception nobody remembers.",
    "source": "Reviews and decisions · Security architecture",
    "simpler": "A temporary pass should have an expiry date on it.",
@@ -254,11 +254,11 @@
    "setup": "Two products both meet the need. One's slightly better, and the other is already owned and understood by the team.",
    "title": "Which do you lean towards?",
    "options": [
-    "Always the better one",
+    "Always the better one, since the team can learn it over time",
     "Buy both to be safe",
-    "The one the team can run well, unless the gap matters for a real threat"
+    "The one the team can run well, unless the gap really matters"
    ],
-   "answer": "The one the team can run well, unless the gap matters for a real threat",
+   "answer": "The one the team can run well, unless the gap really matters",
    "body": "A tool that's run well beats a better one that's run badly. Write the reasoning down.",
    "source": "Reviews and decisions · Security architecture",
    "simpler": "The best camera is the one you know how to use.",
@@ -276,9 +276,9 @@
    "kind": "quiz",
    "title": "Who should accept a serious leftover risk?",
    "options": [
-    "The security architect",
+    "The security architect who found it",
     "The business owner of the system",
-    "The vendor"
+    "The vendor that sold you the system"
    ],
    "answer": "The business owner of the system",
    "body": "Architects explain risk. The person who'd live with the harm should own the choice.",

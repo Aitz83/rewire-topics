@@ -13,7 +13,7 @@
    "kind": "quiz",
    "title": "Rule 100 denies port 22 and rule 300 allows it. What happens to SSH?",
    "options": [
-    "Allowed, since allow wins",
+    "Allowed, since an allow rule beats a deny rule",
     "It asks an admin",
     "Denied, since the lower number is read first"
    ],
@@ -44,8 +44,8 @@
    "title": "Can two virtual machines in the same virtual network talk by default?",
    "options": [
     "Yes, until you add rules to stop it",
-    "No, everything's blocked",
-    "Only in the same subnet"
+    "No, everything between them is blocked",
+    "Only if they're in the same subnet and region"
    ],
    "answer": "Yes, until you add rules to stop it",
    "body": "Default rules allow traffic inside the virtual network. Add your own rules to split it up.",
@@ -66,7 +66,7 @@
    "title": "What happened to outbound access on existing virtual networks?",
    "options": [
     "It was switched off",
-    "They were moved to NAT Gateway",
+    "They were all moved to NAT Gateway without any downtime",
     "Nothing changed, but moving to an explicit method is still advised"
    ],
    "answer": "Nothing changed, but moving to an explicit method is still advised",
@@ -125,7 +125,7 @@
    "kind": "quiz",
    "title": "Spoke A and spoke B are both peered to the hub. Can they reach each other?",
    "options": [
-    "Yes, automatically",
+    "Yes, peering passes traffic on automatically",
     "Only over the internet",
     "Not unless you route it through the hub"
    ],
@@ -148,7 +148,7 @@
    "title": "Why start a WAF in detection mode?",
    "options": [
     "It's cheaper",
-    "Prevention mode isn't secure",
+    "Prevention mode only works on paid certificates",
     "To see false alarms before it blocks real users"
    ],
    "answer": "To see false alarms before it blocks real users",
@@ -177,7 +177,7 @@
    "kind": "quiz",
    "title": "You added a private endpoint to a storage account. Is it off the internet now?",
    "options": [
-    "Yes, always",
+    "Yes, the private endpoint replaces the public address",
     "No, you must also turn off public network access",
     "Only after 24 hours"
    ],
@@ -201,7 +201,7 @@
    "options": [
     "A service endpoint still uses the service's public address",
     "They're the same",
-    "A service endpoint costs more"
+    "A service endpoint gives the service a private address"
    ],
    "answer": "A service endpoint still uses the service's public address",
    "body": "It lets the service trust your subnet, but doesn't give it a private address in your network.",
@@ -229,8 +229,8 @@
    "kind": "quiz",
    "title": "Which access model does Key Vault now use by default for new vaults?",
    "options": [
-    "Access policies",
-    "Shared keys",
+    "Vault access policies set on each vault",
+    "Shared keys that every app can use",
     "Azure role-based access control"
    ],
    "answer": "Azure role-based access control",
@@ -312,7 +312,7 @@
    "setup": "A team wants port 3389 open to the internet \"just for today\".",
    "title": "What do you offer?",
    "options": [
-    "Open it with a strong password",
+    "Open it for one day with a very strong password",
     "Say no and leave it there",
     "Azure Bastion or just-in-time access from their address"
    ],
@@ -329,7 +329,7 @@
    "options": [
     "Route it through Azure Firewall and allow just that name",
     "Give the server a public address",
-    "A NAT gateway with no other rules"
+    "A NAT gateway, since it only allows traffic going out"
    ],
    "answer": "Route it through Azure Firewall and allow just that name",
    "body": "NAT gives a way out to everywhere. The firewall lets you name the one place it may go.",

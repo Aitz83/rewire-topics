@@ -1,13 +1,13 @@
 D Exam: CISSP
 
 S Risk, governance and assets · Domains 1 and 2
-Q Who is ultimately accountable for security in an organisation? | The CISO | *Senior management | The security team | Tasks can be handed down, but accountability can't.
+Q Who is ultimately accountable for security in an organisation? | The CISO and the auditors | *Senior management | The security team | Tasks can be handed down, but accountability can't.
 E The captain answers for the ship. | After a breach, the board asks the chief executive to explain, not the firewall admin.
 Q Which document is mandatory and says what must be done, but not step by step? | A guideline | *A policy | A procedure | Policies set direction, standards give specifics, procedures give the steps, and guidelines advise.
 E The rule, not the recipe. | "All laptops must be encrypted" is the policy. The clicks to do it are the procedure.
 Q A laptop costs $2,000. You lose five a year. What's the annual loss expectancy? | $2,000 | $400 | *$10,000 | Single loss ($2,000) times how often it happens in a year (five).
 E Cost of one, times how many. | A $3,000 tracking service that halves the losses would save $5,000 a year, so it pays for itself.
-Q What does a business impact analysis tell you? | Which firewall to buy | *Which processes matter most, and how long each can be down | Who attacked you | Recovery targets come from it.
+Q What does a business impact analysis tell you? | Which firewall to buy, and how much it should cost | *Which processes matter most, and how long each can be down | Who attacked you | Recovery targets come from it.
 E Ask what hurts first, and how soon. | Orders can stop for two hours before customers leave. The newsletter can stop for a month.
 Q After treating a risk, some is left over. What's it called? | Inherent risk | *Residual risk | Total risk | Management has to accept it, or ask for more to be done.
 E What's still there after you've done your best. | MFA cuts account theft sharply. The small chance that's left is written down and signed off.
@@ -15,51 +15,51 @@ Q Which role decides how data is classified? | The custodian | The user | *The d
 E The person who owns the diary decides who can read it. | The head of HR says salary data is confidential. IT sets up the controls.
 Q In privacy law, who decides why and how personal data is used? | The processor | *The controller | The data subject | A processor acts on the controller's instructions.
 E One gives the orders. The other does the work. | A shop is the controller. The company that sends its email newsletter is the processor.
-Q What's the best way to be sure data on an encrypted drive can never be read again? | Rename the files | *Destroy the encryption keys | Empty the recycle bin | Cryptographic erase leaves only scrambled data, if the encryption was strong and always on.
+Q What's the best way to be sure data on an encrypted drive can never be read again? | Format the drive twice and rename it | *Destroy the encryption keys | Empty the recycle bin, then restart | Cryptographic erase leaves only scrambled data, if the encryption was strong and always on.
 E Throw away the only key to a safe nobody can crack. | A cloud provider retires your disk. You've deleted the key, so what's left is noise.
-Q Why have staff take a mandatory two-week holiday in sensitive roles? | It's cheaper | *Someone else does the job, so fraud can come to light | It reduces email | It's a detective control as much as a kindness.
+Q Why have staff take a mandatory two-week holiday in sensitive roles? | It tests whether the team can manage with fewer people | *Someone else does the job, so fraud can come to light | It reduces email | It's a detective control as much as a kindness.
 E Tricks that need daily care fall apart when you're away. | A stand-in finds invoices from a company that doesn't exist.
-P The business wants to launch a product that carries a risk outside its agreed appetite. | What should the security manager do? | Block the launch | *Explain the risk and options so senior management can decide | Launch it and hope | Security advises. The business owns the risk.
+P The business wants to launch a product that carries a risk outside its agreed appetite. | What should the security manager do? | Block the launch until the risk is back inside the appetite | *Explain the risk and options so senior management can decide | Launch it and hope | Security advises. The business owns the risk.
 E Be the adviser, not the police. | The manager offers three options with costs. Leaders choose to delay one feature by a month.
 
 S Engineering and networks · Domains 3 and 4
-Q Which model stops an adviser seeing data from two competing clients? | Bell-LaPadula | *Brewer-Nash (Chinese Wall) | Biba | Access changes with what you've already seen.
+Q Which model stops an adviser seeing data from two competing clients? | Bell-LaPadula (no read up) | *Brewer-Nash (Chinese Wall) | Biba (no write up, no read down) | Access changes with what you've already seen.
 E Once you've seen one side's cards, you can't look at the other's. | A consultant opens Bank A's files, and Bank B's disappear from their list.
-Q Clark-Wilson protects integrity mainly through what? | Labels | *Controlled programs and separation of duties | Encryption | Users can't change data directly, only through approved transactions.
+Q Clark-Wilson protects integrity mainly through what? | Security labels set by a central authority | *Controlled programs and separation of duties | Encryption | Users can't change data directly, only through approved transactions.
 E Use the till. Don't reach into the drawer. | A clerk can enter a payment only through the app, and someone else approves it.
-Q Which part of a system checks every access request and can't be bypassed? | The TPM | *The reference monitor | The hypervisor | The security kernel is what puts the idea into practice.
+Q Which part of a system checks every access request and can't be bypassed? | The trusted platform module (TPM) | *The reference monitor | The hypervisor's own scheduler | The security kernel is what puts the idea into practice.
 E The one guard who sees everyone, every time. | A program asks for a file. Nothing reaches the disk until the check says yes.
-Q What gives you forward secrecy in TLS? | A longer certificate | *Fresh, temporary keys for each session | Reusing the same key | Stealing the server's private key later won't open old recordings.
+Q What gives you forward secrecy in TLS? | A certificate with a much longer key | *Fresh, temporary keys for each session | Reusing the same key | Stealing the server's private key later won't open old recordings.
 E Burn the key after each conversation. | An attacker records traffic for a year, then steals the server key. The recordings stay unreadable.
-Q Two different files give the same hash. What's that called? | A salt | *A collision | A nonce | It's why MD5 and SHA-1 are no longer trusted for signatures.
+Q Two different files give the same hash. What's that called? | A salt reused | *A collision | A nonce | It's why MD5 and SHA-1 are no longer trusted for signatures.
 E Two people with the same fingerprint. | Someone makes a harmful file that matches the hash of a safe one, and the check passes.
 Q How many keys do 10 people need to talk privately in pairs using only symmetric encryption? | 10 | 20 | *45 | n(n−1)/2, so 10 × 9 ÷ 2.
 E Every pair needs its own secret. | With 100 people it's 4,950 keys. That's why public keys took over the job of sharing them.
 Q Which attack sends fake replies so that traffic for one address goes to the attacker's machine on a local network? | Smurf attack | *ARP poisoning | SQL injection | It links the attacker's MAC address to someone else's IP address.
 E Changing the name on the letterbox. | A laptop in a meeting room starts receiving traffic meant for the router.
-Q Which fire suppression is best where water would ruin equipment and people work nearby? | Wet pipe sprinklers | *A clean agent gas that's safe for people | Carbon dioxide | Carbon dioxide can kill people in a closed room.
+Q Which fire suppression is best where water would ruin equipment and people work nearby? | Wet pipe sprinklers | *A clean agent gas that's safe for people | Carbon dioxide released into the room | Carbon dioxide can kill people in a closed room.
 E Put out the fire without drowning the servers or the staff. | The alarm sounds, gas is released, and everyone can still walk out.
-Q Where does a stateful firewall improve on a simple packet filter? | It reads minds | *It remembers connections and lets matching replies back in | It encrypts traffic | It judges a packet by the conversation it belongs to.
+Q Where does a stateful firewall improve on a simple packet filter? | It reads minds | *It remembers connections and lets matching replies back in | It encrypts traffic between the client and the server | It judges a packet by the conversation it belongs to.
 E It remembers who you were talking to. | A reply gets in because someone inside asked. The same packet with no request is dropped.
 P You must connect two offices over the internet so that everything between them is encrypted. | What do you choose? | Remote desktop | *A site-to-site IPsec VPN in tunnel mode | Transport mode between the gateways | Tunnel mode wraps the whole original packet, so inside addresses are hidden too.
 E Put the letter, envelope and all, into another envelope. | Someone watching the line sees two gateways talking and nothing else.
 
 S Identity, testing and operations · Domains 5, 6 and 7
-Q Which pair is true two-factor authentication? | Password and PIN | *Smart card and PIN | Fingerprint and face | It needs two different kinds: something you know, have or are.
+Q Which pair is true two-factor authentication? | Password and a PIN | *Smart card and PIN | Fingerprint and face | It needs two different kinds: something you know, have or are.
 E Two of the same kind only counts once. | Someone steals the card. Without the PIN, it's a piece of plastic.
-Q In Kerberos, what gives a user their first ticket? | The file server | *The authentication service in the key distribution centre | DNS | The ticket-granting ticket is then swapped for service tickets.
+Q In Kerberos, what gives a user their first ticket? | The file server that they're trying to open | *The authentication service in the key distribution centre | DNS | The ticket-granting ticket is then swapped for service tickets.
 E Get the wristband at the gate, then use it for the rides. | You sign in once in the morning, and the printer, mail and files all just work.
-Q SAML is mainly used for what? | Encrypting disks | *Single sign-on between organisations in a browser | Scanning ports | The identity provider sends a signed statement to the service.
+Q SAML is mainly used for what? | Encrypting files that are sent between organisations | *Single sign-on between organisations in a browser | Scanning ports | The identity provider sends a signed statement to the service.
 E A signed note from someone the shop trusts. | You open the HR website and it never asks for a password, because your company vouched for you.
 Q Which model gives access based on attributes such as department, time and location? | RBAC | *ABAC | MAC | Rules combine facts about the user, the resource and the situation.
 E Not just who you are, but where, when and on what. | A nurse can open records on shift, on a hospital device, and not from home.
-Q What's the main sign of privilege creep? | Slow logins | *People keep old access as they change jobs | Too many password resets | Regular reviews and a good process for movers fix it.
+Q What's the main sign of privilege creep? | Slow logins | *People keep old access as they change jobs | People reset their passwords too often | Regular reviews and a good process for movers fix it.
 E Collecting keys and never handing any back. | Someone has been in four teams in nine years and can still approve payments from the first.
 Q Which test gives the testers full knowledge, including source code? | Black box | *White box | Red team | It finds more in less time, but it's less like a real attack.
 E Hand over the blueprints before the break-in test. | The testers spot a flaw in one line that they'd never have found from outside.
-Q A SOC 2 Type II report tells you what that Type I doesn't? | The price | *That controls worked over a period of time | That there are no flaws | Type I only looks at the design on one day.
+Q A SOC 2 Type II report tells you what that Type I doesn't? | The price | *That controls worked over a period of time | That the company has no security flaws at all | Type I only looks at the design on one day.
 E A video, not a photo. | A supplier's Type I looks fine. The Type II shows access reviews were skipped for four months.
-Q What's the right order for collecting evidence? | Disk, then memory | *Memory, then disk, then backups | Backups first | Take what disappears soonest first.
+Q What's the right order for collecting evidence? | Disk, then backups, then memory | *Memory, then disk, then backups | Backups, then disk, then memory | Take what disappears soonest first.
 E Photograph the footprints before it rains. | The memory holds an encryption key that would've been gone after a restart.
 Q What shows that evidence hasn't been swapped or changed on its way to court? | A strong password | *The chain of custody | The incident ticket | It lists everyone who held it, when and why.
 E A parcel that's signed for at every stop. | One missing signature on a Tuesday, and the drive is thrown out of the case.
@@ -71,13 +71,13 @@ P An incident has just been confirmed. Managers want systems back immediately. |
 E Stop the leak before you mop the floor. | Two servers are isolated within minutes. The rebuild starts once the way in is known.
 
 S Secure software and mindset · Domain 8
-Q When should security requirements be gathered for new software? | During testing | *At the start, with the other requirements | After release | Late fixes cost far more, and some can't be made at all.
+Q When should security requirements be gathered for new software? | During testing, when there's something to check | *At the start, with the other requirements | After release | Late fixes cost far more, and some can't be made at all.
 E Decide where the doors go before pouring the concrete. | "Every payment is logged" goes in the first document, so the design has room for it.
 Q Which testing runs the program and sends it odd input to see if it breaks? | Static analysis | *Fuzzing | Code review | It's a kind of dynamic test and is good at finding crashes.
 E Mash the keys and see what falls over. | A photo with a silly size crashes the app. An attacker could have used that.
-Q What does a software bill of materials give you? | The price of the software | *A list of the components inside it | A list of users | When a library turns out to have a flaw, you know where you use it.
+Q What does a software bill of materials give you? | The full price of the software and support | *A list of the components inside it | A list of the people licensed to use it | When a library turns out to have a flaw, you know where you use it.
 E The ingredients label. | News breaks about a logging library. In ten minutes you know which six apps contain it.
 Q Which attack makes a signed-in user's browser send a request they didn't intend? | XSS | *CSRF | Buffer overflow | Anti-forgery tokens and SameSite cookies are the usual defence.
 E Someone else moves your hand while you hold the pen. | You're signed in to your bank. Another page quietly submits a transfer form.
-Q At the lowest maturity level in CMMI, how does work get done? | It's measured and improving | *By individual effort, and it's unpredictable | It's the same everywhere | Success depends on people being heroes.
+Q At the lowest maturity level in CMMI, how does work get done? | It's measured and improving | *By individual effort, and it's unpredictable | By documented processes that are the same everywhere | Success depends on people being heroes.
 E It works when Sam's here. | A release goes well in May and badly in June, and nobody can say why.

@@ -23,7 +23,7 @@
    "options": [
     "App connectors and Conditional Access app control",
     "Email and phone",
-    "Agents and scanners"
+    "Agents on laptops and scanners on your network"
    ],
    "answer": "App connectors and Conditional Access app control",
    "body": "Connectors use the app's own API after the fact. App control sits in the live browser session.",
@@ -35,11 +35,11 @@
    "kind": "quiz",
    "title": "How is it different from Defender for Cloud?",
    "options": [
-    "It's the older name",
+    "It's the older name for the same product, kept for existing customers",
     "It's only for Azure",
-    "This one guards SaaS apps, and Defender for Cloud guards cloud infrastructure"
+    "This one guards SaaS apps, the other guards cloud infrastructure"
    ],
-   "answer": "This one guards SaaS apps, and Defender for Cloud guards cloud infrastructure",
+   "answer": "This one guards SaaS apps, the other guards cloud infrastructure",
    "body": "The names are close, but one looks at apps like Box, and the other at servers, storage and code.",
    "source": "What it does · Microsoft Learn",
    "simpler": "Apps you rent versus buildings you run.",
@@ -66,8 +66,8 @@
    "title": "What does marking an app \"unsanctioned\" do with Defender for Endpoint connected?",
    "options": [
     "It can block the app on managed devices",
-    "Only adds a label",
-    "Deletes user accounts"
+    "It only adds a label that admins can see",
+    "It removes the app's accounts and deletes its data"
    ],
    "answer": "It can block the app on managed devices",
    "body": "Without that link, or a firewall script, it's only a tag.",
@@ -79,7 +79,7 @@
    "kind": "quiz",
    "title": "You find 200 people using an unapproved AI notes app. What's a good first step?",
    "options": [
-    "Block it today",
+    "Block it today, then wait to see who complains",
     "Find out what they need it for, then offer a safe option",
     "Ignore it"
    ],
@@ -111,7 +111,7 @@
    "options": [
     "None",
     "Access decides on getting in, and session controls what you do inside",
-    "Access is for admins"
+    "Access is for admins, and session is for everyone else on the network"
    ],
    "answer": "Access decides on getting in, and session controls what you do inside",
    "body": "You can let people in and still stop copying, printing or downloads.",
@@ -131,11 +131,11 @@
    "kind": "quiz",
    "title": "Why also block native apps when you use session policies?",
    "options": [
-    "They're slow",
+    "Native apps can't use MFA, so they always count as unmanaged",
     "They cost more",
-    "Session controls work on browser sessions, so a desktop or mobile app could go around them"
+    "A desktop or mobile app could go around browser session controls"
    ],
-   "answer": "Session controls work on browser sessions, so a desktop or mobile app could go around them",
+   "answer": "A desktop or mobile app could go around browser session controls",
    "body": "Microsoft advises an access policy that blocks native clients where needed.",
    "source": "Live control · Microsoft Learn",
    "simpler": "Don't guard the front door and leave the garage open.",
@@ -148,7 +148,7 @@
    "options": [
     "Block all personal devices",
     "Allow browser access, but block downloads on unmanaged devices",
-    "Allow everything with MFA"
+    "Allow everything as long as the person signs in with MFA"
    ],
    "answer": "Allow browser access, but block downloads on unmanaged devices",
    "body": "People can still work, and files don't end up on machines you can't wipe.",
@@ -169,7 +169,7 @@
    "title": "\"Impossible travel\" fires for a user. What's a common harmless reason?",
    "options": [
     "A new phone",
-    "A changed password",
+    "They changed their password earlier the same day",
     "A VPN that makes them look like they're elsewhere"
    ],
    "answer": "A VPN that makes them look like they're elsewhere",
@@ -191,10 +191,10 @@
    "title": "Why doesn't a password reset stop a malicious OAuth app?",
    "options": [
     "Resets take a day",
-    "The app knows the new password",
-    "The app has its own permission and tokens, separate from the password"
+    "The app is told the new password as soon as it's changed",
+    "The app has its own permission, separate from the password"
    ],
-   "answer": "The app has its own permission and tokens, separate from the password",
+   "answer": "The app has its own permission, separate from the password",
    "body": "Revoke the consent and disable the app as well.",
    "source": "Threats and OAuth apps · Microsoft Learn",
    "simpler": "You changed your front door lock, but the cleaner still has their own key.",
@@ -207,7 +207,7 @@
    "options": [
     "Email the user and wait",
     "Disable the app, revoke its consent, then check what it read",
-    "Reset the user's password only"
+    "Reset the user's password, which also signs the app out"
    ],
    "answer": "Disable the app, revoke its consent, then check what it read",
    "body": "Cut off access first. After that, tighten who can approve apps.",
@@ -236,8 +236,8 @@
    "title": "Will your file policies move to Purview by themselves?",
    "options": [
     "No, plan to recreate them",
-    "Yes, on the day",
-    "Only with E3"
+    "Yes, on the day they retire",
+    "Only for customers with an E3 licence"
    ],
    "answer": "No, plan to recreate them",
    "body": "Microsoft has a migration guide with the gaps listed, so check each action has a match.",
@@ -250,7 +250,7 @@
    "title": "Which parts of Defender for Cloud Apps stay after file policies retire?",
    "options": [
     "None",
-    "Only discovery",
+    "Only discovery, since everything else moves to Purview",
     "Discovery, app governance, posture and threat detection"
    ],
    "answer": "Discovery, app governance, posture and threat detection",

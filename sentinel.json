@@ -115,7 +115,7 @@
    "options": [
     "The KQL is too long",
     "The source's clock or time zone doesn't match",
-    "The table is full"
+    "The table is full, so new events are dropped"
    ],
    "answer": "The source's clock or time zone doesn't match",
    "body": "The time in the event and the time in Sentinel can differ, so check both when a rule misses.",
@@ -135,8 +135,8 @@
    "kind": "quiz",
    "title": "You move a table to the data lake tier only. What breaks?",
    "options": [
-    "Nothing",
-    "Old data is deleted",
+    "Nothing, as it's only a cheaper tier",
+    "Data older than 30 days is deleted",
     "Alert rules on that table stop"
    ],
    "answer": "Alert rules on that table stop",
@@ -195,9 +195,9 @@
    "kind": "quiz",
    "title": "A rule runs every hour but only looks back 30 minutes. What's wrong?",
    "options": [
-    "It'll make duplicates",
+    "It'll raise every alert twice",
     "It misses half of each hour",
-    "Nothing"
+    "Nothing, as rules look back by default"
    ],
    "answer": "It misses half of each hour",
    "body": "The lookback should be at least as long as the gap between runs.",
@@ -279,7 +279,7 @@
    "kind": "quiz",
    "title": "A nightly vulnerability scan keeps raising incidents. What's the best first fix?",
    "options": [
-    "Turn the rule off",
+    "Turn the rule off until the scan has finished",
     "Close them by hand",
     "Exclude the scanner's address with a watchlist"
    ],
@@ -325,9 +325,9 @@
    "kind": "quiz",
    "title": "Three automation rules match one incident. How do they run?",
    "options": [
-    "All at once",
+    "All at once, with the first to finish winning",
     "In order, each seeing earlier changes",
-    "Only the first one runs"
+    "Only the first one runs, and the rest stop"
    ],
    "answer": "In order, each seeing earlier changes",
    "body": "Order matters. A rule that closes the incident can affect the ones after it.",
@@ -347,7 +347,7 @@
    "kind": "quiz",
    "title": "A playbook won't run from an automation rule. What permission is often missing?",
    "options": [
-    "Global admin for the analyst",
+    "Global Administrator rights for the analyst who runs it",
     "A Defender licence",
     "Sentinel's own access to the playbook's resource group"
    ],
@@ -418,8 +418,8 @@
    "title": "What should come first in a KQL query on a big table?",
    "options": [
     "A time filter",
-    "A join",
-    "A sort"
+    "A join to another table",
+    "A sort by time"
    ],
    "answer": "A time filter",
    "body": "Cutting the time range first means every later step has less to process.",

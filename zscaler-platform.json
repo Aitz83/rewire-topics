@@ -38,8 +38,8 @@
    "title": "A company replaces its VPN gateway with ZPA. What attack surface goes away?",
    "options": [
     "An internet-facing login box",
-    "Phishing emails",
-    "Stolen laptops"
+    "Phishing emails sent to your staff",
+    "Laptops stolen from staff cars"
    ],
    "answer": "An internet-facing login box",
    "body": "Exposed VPN gateways are a favourite target. ZPA's connectors only call out.",
@@ -158,7 +158,7 @@
    "title": "What's the main advantage of Z-Tunnel 2.0 over 1.0?",
    "options": [
     "It needs no agent",
-    "It skips inspection",
+    "It skips inspection to run faster",
     "It carries all ports and protocols"
    ],
    "answer": "It carries all ports and protocols",
@@ -179,7 +179,7 @@
    "kind": "quiz",
    "title": "Users keep dropping from Z-Tunnel 2.0 to 1.0 at one office. What could cause it?",
    "options": [
-    "Too many URL rules",
+    "Too many URL rules in the office's policy",
     "An expired licence",
     "NAT using several public IPs per device"
    ],
@@ -193,7 +193,7 @@
    "kind": "quiz",
    "title": "An office already sends traffic over GRE. What should you avoid?",
    "options": [
-    "Using ZDX there",
+    "Using ZDX to monitor the same devices",
     "Logging",
     "Running Z-Tunnel 2.0 inside the GRE tunnel"
    ],
@@ -327,7 +327,7 @@
    "kind": "quiz",
    "title": "Why must devices trust Zscaler's certificate, or your own custom one?",
    "options": [
-    "To speed up browsing",
+    "The certificate speeds up browsing",
     "Zscaler re-signs each site's certificate",
     "To log in"
    ],
@@ -350,7 +350,7 @@
    "title": "Which traffic can't ZIA inspect?",
    "options": [
     "Webmail",
-    "File downloads",
+    "Large file downloads",
     "Sites that require mutual TLS"
    ],
    "answer": "Sites that require mutual TLS",
@@ -456,7 +456,7 @@
    "title": "Why is a wildcard segment like *.company.local risky to leave in place?",
    "options": [
     "It's slow",
-    "It breaks DNS",
+    "It breaks DNS for every other private app",
     "It gives access to far more than people need"
    ],
    "answer": "It gives access to far more than people need",
@@ -641,7 +641,7 @@
    "kind": "quiz",
    "title": "Where do most ZPA projects slow down?",
    "options": [
-    "Installing the agent",
+    "Installing the agent on every laptop",
     "Buying licences",
     "Working out who really uses which app"
    ],
@@ -695,7 +695,7 @@
    "kind": "quiz",
    "title": "ZIA inspects a session from a modern browser to an old server. What key exchange is used?",
    "options": [
-    "Classical on both sides",
+    "Classical on both sides, because the server is old",
     "It's blocked",
     "Post-quantum to the browser, classical to the server"
    ],

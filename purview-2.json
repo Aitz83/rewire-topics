@@ -21,7 +21,7 @@
    "kind": "quiz",
    "title": "AI has sorted a big data set into categories. How should you treat the result?",
    "options": [
-    "As complete and final",
+    "As complete, because the AI has read every file",
     "As a prioritised view that can miss things",
     "As legal advice"
    ],
@@ -51,8 +51,8 @@
    "kind": "quiz",
    "title": "What should the scanner do on its first run?",
    "options": [
-    "Label everything",
-    "Delete old files",
+    "Label everything, so that nothing is missed",
+    "Delete old files, to make space",
     "Discovery only, to see what's there"
    ],
    "answer": "Discovery only, to see what's there",
@@ -82,7 +82,7 @@
    "title": "You remove someone's access to an encrypted file. Can they still open a copy?",
    "options": [
     "Possibly, until their offline use licence runs out",
-    "Never",
+    "Never, because access is checked at every opening",
     "Always"
    ],
    "answer": "Possibly, until their offline use licence runs out",
@@ -112,7 +112,7 @@
    "setup": "Legal wants every file encrypted \"to be safe\".",
    "title": "What do you suggest?",
    "options": [
-    "Agree and turn it on",
+    "Agree and turn it on, since encryption never causes harm",
     "Encrypt what's truly sensitive, and label the rest",
     "Refuse to encrypt anything"
    ],
@@ -144,7 +144,7 @@
    "options": [
     "Nothing",
     "It covers Teams chats only, so Copilot needs its own policy",
-    "Both are deleted"
+    "Both are deleted, and their data is kept for only 30 more days"
    ],
    "answer": "It covers Teams chats only, so Copilot needs its own policy",
    "body": "This was Microsoft's plan when this card was written, so check your policies before then.",
@@ -173,7 +173,7 @@
    "title": "When does a static scope still make sense?",
    "options": [
     "Never",
-    "Always for sites",
+    "Always, for sites, since they can't be adaptive",
     "When the list is small and doesn't change"
    ],
    "answer": "When the list is small and doesn't change",
@@ -210,7 +210,7 @@
    "kind": "quiz",
    "title": "People keep picking the wrong label. What usually helps most?",
    "options": [
-    "Longer training",
+    "Longer training, with a test at the end",
     "Stricter punishments",
     "Fewer labels with clear names and a good default"
    ],
@@ -226,7 +226,7 @@
    "title": "What do you check first?",
    "options": [
     "Whether the label's encryption includes them",
-    "Their printer",
+    "Whether the file was too big for their mailbox",
     "Your internet speed"
    ],
    "answer": "Whether the label's encryption includes them",
@@ -256,7 +256,7 @@
    "title": "A user deletes emails the day an investigation starts. What saves you?",
    "options": [
     "A hold placed early",
-    "The recycle bin",
+    "The recycle bin, for a year",
     "Their manager's copy"
    ],
    "answer": "A hold placed early",
@@ -293,7 +293,7 @@
    "kind": "quiz",
    "title": "Which order makes sense for a new Purview programme?",
    "options": [
-    "Block, label, discover",
+    "Block, label, discover, then relax",
     "Discover, label, protect, then monitor",
     "Buy, install, forget"
    ],

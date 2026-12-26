@@ -191,7 +191,7 @@
    "options": [
     "Access settings for the container",
     "Encryption of every file in the site",
-    "Retention of the site's content"
+    "How long the site's content is kept"
    ],
    "answer": "Access settings for the container",
    "body": "It sets things like privacy and guest access on the container, not on the items in it.",
@@ -273,8 +273,8 @@
    "kind": "quiz",
    "title": "Someone in Word sees \"We recommend labelling this Confidential\". What produced it?",
    "options": [
-    "A DLP rule",
-    "A retention label",
+    "A DLP rule running in simulation",
+    "A retention label with a tip added",
     "Client-side auto-labelling"
    ],
    "answer": "Client-side auto-labelling",
@@ -344,7 +344,7 @@
    "title": "Two DLP rules match one SharePoint file: \"audit\" and \"block\". What happens?",
    "options": [
     "The block is enforced and both are logged",
-    "Only the audit rule applies",
+    "Only the audit rule applies, since it came first",
     "The user picks"
    ],
    "answer": "The block is enforced and both are logged",
@@ -441,9 +441,9 @@
    "kind": "quiz",
    "title": "You're turning on just-in-time protection. What's the safer fallback to start with?",
    "options": [
-    "Block the action",
+    "Block the action and tell the user",
     "Allow users to complete the action",
-    "Quarantine the file"
+    "Quarantine the file for an admin"
    ],
    "answer": "Allow users to complete the action",
    "body": "Starting with allow avoids stopping work if evaluation fails.",
@@ -471,7 +471,7 @@
    "kind": "quiz",
    "title": "Can one DLP rule for Copilot use both a label and a sensitive information type?",
    "options": [
-    "Yes",
+    "Yes, joined with \"and\"",
     "No, they need separate rules",
     "Only on E5"
    ],
@@ -502,7 +502,7 @@
    "title": "What does a collection policy do?",
    "options": [
     "Decides which activity signals are captured",
-    "Blocks uploads to AI sites",
+    "Blocks uploads to AI sites and warns the user",
     "Keeps files for legal"
    ],
    "answer": "Decides which activity signals are captured",
@@ -714,8 +714,8 @@
    "title": "What sets a regulatory record apart from a normal record?",
    "options": [
     "Nobody can remove the label",
-    "It's encrypted",
-    "It lasts for ever"
+    "It's encrypted with its own key",
+    "It lasts for ever, whatever you set"
    ],
    "answer": "Nobody can remove the label",
    "body": "Not even a global admin can remove it, and the period can only be extended.",
@@ -781,9 +781,9 @@
    "kind": "quiz",
    "title": "Whose licence decides how long an audit record is kept?",
    "options": [
-    "The admin searching",
+    "The admin who runs the search later",
     "The user who did the activity",
-    "The mailbox owner"
+    "The mailbox owner, even if they've left"
    ],
    "answer": "The user who did the activity",
    "body": "Retention follows the licence of the person who generated the event.",
@@ -837,7 +837,7 @@
    "options": [
     "Copilot, search and co-authoring in the browser",
     "Label names",
-    "Offline access to all files"
+    "Opening protected files on Windows, even with a key"
    ],
    "answer": "Copilot, search and co-authoring in the browser",
    "body": "Services that can't read the content can't work on it, so save it for your most sensitive few percent.",
@@ -927,8 +927,8 @@
    "kind": "quiz",
    "title": "Does a role in Unified Catalog let you read the data it lists?",
    "options": [
-    "Yes, all of it",
-    "Only for owners",
+    "Yes, for every product that you can find",
+    "Only for the owners of a data product",
     "No, it covers metadata only"
    ],
    "answer": "No, it covers metadata only",

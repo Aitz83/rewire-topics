@@ -52,8 +52,8 @@
    "title": "Staff fill in a standard form. You want to detect filled-in copies. What fits?",
    "options": [
     "Document fingerprinting",
-    "Exact data match",
-    "OCR"
+    "Exact data match on the form's title",
+    "Optical character recognition"
    ],
    "answer": "Document fingerprinting",
    "body": "It turns the blank form into a pattern and looks for documents built on it.",
@@ -65,9 +65,9 @@
    "kind": "quiz",
    "title": "Card numbers are leaking inside screenshots. What do you need to turn on?",
    "options": [
-    "Fingerprinting",
+    "A fingerprint of each kind of card",
     "Optical character recognition",
-    "Double Key Encryption"
+    "Double Key Encryption on every image"
    ],
    "answer": "Optical character recognition",
    "body": "OCR reads text in images so your existing rules can see it.",
@@ -110,7 +110,7 @@
    "title": "You need email that you can revoke or let expire for outside readers. What do you need?",
    "options": [
     "DLP",
-    "A mail flow rule only",
+    "A mail flow rule that adds a disclaimer to the message",
     "Microsoft Purview Advanced Message Encryption"
    ],
    "answer": "Microsoft Purview Advanced Message Encryption",
@@ -123,7 +123,7 @@
    "kind": "quiz",
    "title": "Files on an old file server need finding and labelling. What do you use?",
    "options": [
-    "Cloud auto-labelling",
+    "Cloud auto-labelling with a mapped network drive",
     "The Purview Information Protection scanner",
     "Content explorer"
    ],
@@ -137,9 +137,9 @@
    "kind": "quiz",
    "title": "Two DLP rules match the same file. One warns, and the other blocks. What happens?",
    "options": [
-    "The first created wins",
+    "The rule that was created first applies",
     "The most restrictive action applies",
-    "Neither applies"
+    "Neither applies, and the admin is told"
    ],
    "answer": "The most restrictive action applies",
    "body": "If they're equally strict, rule priority settles it.",
@@ -151,9 +151,9 @@
    "kind": "quiz",
    "title": "You need to stop files being copied to USB sticks. What do you use?",
    "options": [
-    "An Exchange DLP policy",
+    "An Exchange DLP policy with a block action",
     "Endpoint DLP on onboarded devices",
-    "A retention label"
+    "A retention label on every USB stick"
    ],
    "answer": "Endpoint DLP on onboarded devices",
    "body": "The device must be onboarded to Purview. Defender for Endpoint onboarding counts.",
@@ -203,7 +203,7 @@
    "kind": "quiz",
    "title": "You need to prove a record hasn't been edited or deleted. What do you use?",
    "options": [
-    "A retention policy",
+    "A retention policy that covers the whole site",
     "A DLP policy",
     "A retention label that marks it as a record"
    ],
@@ -267,9 +267,9 @@
    "kind": "quiz",
    "title": "An investigation needs to know which emails an attacker opened. What do you check in Purview Audit?",
    "options": [
-    "Sign-in logs",
+    "The user's interactive sign-in logs",
     "The MailItemsAccessed event",
-    "The retention policy"
+    "The mailbox's retention policy"
    ],
    "answer": "The MailItemsAccessed event",
    "body": "It shows mail being read, which helps you work out what was exposed.",
@@ -290,7 +290,7 @@
    "title": "You need to see sensitive data being typed into AI apps. Where do you start?",
    "options": [
     "Exchange admin centre",
-    "Azure Monitor",
+    "Azure Monitor, with a workbook for web traffic",
     "Data Security Posture Management for AI in Purview"
    ],
    "answer": "Data Security Posture Management for AI in Purview",
@@ -306,7 +306,7 @@
    "options": [
     "Turn it off",
     "Go back to simulation, tune the conditions and confidence, and retest",
-    "Tell analysts to ignore them"
+    "Tell analysts to ignore them until the policy has settled down"
    ],
    "answer": "Go back to simulation, tune the conditions and confidence, and retest",
    "body": "An alert people ignore protects nothing.",

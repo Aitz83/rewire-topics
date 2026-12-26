@@ -7,7 +7,7 @@
    "options": [
     "Microsoft cloud security benchmark in Defender for Cloud",
     "Azure Monitor",
-    "Microsoft Purview Audit"
+    "Microsoft Purview Audit with a longer retention period"
    ],
    "answer": "Microsoft cloud security benchmark in Defender for Cloud",
    "body": "The benchmark gives the controls, and Defender for Cloud measures you against them.",
@@ -19,7 +19,7 @@
    "kind": "quiz",
    "title": "Which design makes backups survive an attacker who has admin rights?",
    "options": [
-    "Daily backups to the same server",
+    "Daily backups to the same server, under a different admin account",
     "Immutable backups with separate access and a second approver",
     "Backups with longer names"
    ],
@@ -48,7 +48,7 @@
    "title": "A company has 200 security recommendations and a small team. How should an architect order the work?",
    "options": [
     "Alphabetically",
-    "Easiest first",
+    "Easiest first, so that the score climbs as fast as possible",
     "By risk to what the business values most, and effort"
    ],
    "answer": "By risk to what the business values most, and effort",
@@ -62,7 +62,7 @@
    "setup": "A bank's developers release code weekly. Security reviews happen the day before release and always cause delays.",
    "title": "What do you design?",
    "options": [
-    "Skip reviews for small releases",
+    "A second security review the day before release, with a larger review team",
     "Automated checks in the pipeline, with threat modelling at design time",
     "Move reviews to the day after release"
    ],
@@ -104,7 +104,7 @@
    "kind": "quiz",
    "title": "You want security events kept cheaply for years, but only searched now and then. What do you design in Sentinel?",
    "options": [
-    "Everything in the analytics tier",
+    "Everything in the analytics tier, since it's the fastest to search when you need it",
     "Delete after 30 days",
     "Low-cost data lake storage for bulky logs, and analytics for what you alert on"
    ],
@@ -120,7 +120,7 @@
    "options": [
     "More analysts",
     "A playbook that runs those steps automatically",
-    "A longer checklist"
+    "A longer checklist with a sign-off at each step"
    ],
    "answer": "A playbook that runs those steps automatically",
    "body": "Automation frees people for the cases that need judgement.",
@@ -147,7 +147,7 @@
    "title": "Admins should have no standing rights to Azure or Entra. What do you design around?",
    "options": [
     "Longer passwords",
-    "A weekly role review",
+    "A role review each week by the security team",
     "Privileged Identity Management with approval"
    ],
    "answer": "Privileged Identity Management with approval",
@@ -160,7 +160,7 @@
    "kind": "quiz",
    "title": "Which policy setup best blocks stolen tokens and password guessing for admins?",
    "options": [
-    "SMS codes on every sign-in",
+    "SMS codes on every sign-in, from any device they like",
     "Password changes every 30 days",
     "Phishing-resistant MFA from a compliant or privileged device"
    ],
@@ -189,8 +189,8 @@
    "title": "Data must stay in Australia or New Zealand regions. What enforces it for new Azure resources?",
    "options": [
     "Azure Policy with allowed locations",
-    "A naming standard",
-    "Resource tags"
+    "A naming standard with the region in it",
+    "Resource tags that show the region"
    ],
    "answer": "Azure Policy with allowed locations",
    "body": "Policy refuses the deployment, where a tag only describes it.",
@@ -203,7 +203,7 @@
    "setup": "Two companies merge. Staff need each other's apps within weeks, but the tenants will stay separate for two years.",
    "title": "What do you recommend?",
    "options": [
-    "Move everyone into one tenant now",
+    "Move everyone into one tenant now, before anything else",
     "Cross-tenant sync with Conditional Access on both sides",
     "Shared accounts for each app"
    ],
@@ -231,7 +231,7 @@
    "kind": "quiz",
    "title": "A storage account should be reachable only from your virtual network, with no public address. What do you use?",
    "options": [
-    "A service tag",
+    "A service tag in the network security group",
     "A longer account name",
     "A private endpoint with public access off"
    ],
@@ -259,8 +259,8 @@
    "kind": "quiz",
    "title": "You need agentless and agent-based protection for servers, including vulnerability checks. Which plan?",
    "options": [
-    "Defender for Storage",
-    "Azure Backup",
+    "Defender for Storage with malware scanning",
+    "Azure Backup with vault protection",
     "Defender for Servers Plan 2"
    ],
    "answer": "Defender for Servers Plan 2",
@@ -273,7 +273,7 @@
    "kind": "quiz",
    "title": "Containers are deployed from many sources. How do you stop unsafe images reaching the cluster?",
    "options": [
-    "Ask teams to be careful",
+    "Ask teams to use only images they trust, and check on them each month",
     "Restart the cluster nightly",
     "Scan in the registry and block unapproved images at admission"
    ],
@@ -301,7 +301,7 @@
    "kind": "quiz",
    "title": "A public website faces both traffic floods and web attacks. Which pair fits?",
    "options": [
-    "NSGs and backups",
+    "Network security groups and a second region",
     "Bastion and Lighthouse",
     "DDoS protection and a web application firewall"
    ],
@@ -317,10 +317,10 @@
    "title": "What do you design?",
    "options": [
     "Leave them, since they work",
-    "Put them on their own network with only the traffic they need, and watch it",
-    "Install the newest antivirus and move on"
+    "Isolate them, allow only the traffic they need, and watch it",
+    "Install the newest antivirus, and scan them every night"
    ],
-   "answer": "Put them on their own network with only the traffic they need, and watch it",
+   "answer": "Isolate them, allow only the traffic they need, and watch it",
    "body": "If you can't fix it, box it in and listen.",
    "source": "Infrastructure · SC-100 outline",
    "simpler": "Keep the fragile thing in a glass case.",
@@ -330,7 +330,7 @@
    "kind": "quiz",
    "title": "An app holds database passwords in its settings. What's the best redesign?",
    "options": [
-    "Encrypt the settings file",
+    "Encrypt the settings file and keep the key beside it",
     "Rotate the password yearly",
     "Use a managed identity, so there's no password"
    ],
@@ -359,7 +359,7 @@
    "title": "A company must find where its sensitive data sits across clouds and databases before protecting it. Where do you start?",
    "options": [
     "Discovery and classification with Purview and Defender for Cloud",
-    "Encrypt everything",
+    "Encrypting every database first, then asking the owners what's inside",
     "Buy a new firewall"
    ],
    "answer": "Discovery and classification with Purview and Defender for Cloud",
@@ -372,7 +372,7 @@
    "kind": "quiz",
    "title": "How should an internal AI app be protected against prompt injection?",
    "options": [
-    "A strict system prompt alone",
+    "A strict system prompt that tells the model to ignore any attacks",
     "Prompt shields, few permissions and human approval for risky actions",
     "A bigger model"
    ],
@@ -400,8 +400,8 @@
    "kind": "quiz",
    "title": "APIs are being called with valid tokens but far too often. What's the simplest fix in API Management?",
    "options": [
-    "Turn off the API",
-    "Longer tokens",
+    "Turn off the API at busy times",
+    "Tokens that last longer",
     "Rate limits per client"
    ],
    "answer": "Rate limits per client",

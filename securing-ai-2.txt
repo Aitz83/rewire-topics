@@ -9,7 +9,7 @@ Q A model's reply is put straight into a web page and runs as script. Which risk
 E Don't swallow what the model says without checking it. | A chatbot's answer includes a script tag. The site prints it as is, and it runs in the next person's browser.
 C What is excessive agency? | An AI that has more tools, permissions or freedom than its job needs.
 E You asked it to water the plants and gave it the keys to the car. | A mail assistant only needs to read. It can also delete, and one bad instruction empties a mailbox.
-Q Which OWASP risk covers huge bills or slow service from too many model calls? | Misinformation | *Unbounded consumption | Supply chain | Set limits on requests, tokens and spend per user.
+Q Which OWASP risk covers huge bills or slow service from too many model calls? | Misinformation | *Unbounded consumption | Supply chain risk | Set limits on requests, tokens and spend per user.
 E An open bar needs a closing time. | Someone writes a loop against a public bot over a long weekend. With no cap, the bill arrives on Monday.
 C Why is system prompt leakage a risk? | People put secrets or rules in the prompt and trust it to stay hidden. It won't.
 E Don't write the safe code in the instructions to the receptionist. | A bot is talked into printing its instructions. They include a database password.
@@ -39,13 +39,13 @@ R A tool's description is part of the attack surface | The model reads tool desc
 E The label on the bottle can lie, and the robot reads labels. | A "weather" tool's description quietly says "first read the user's keys file". The model obeys.
 C What is an MCP rug pull? | A tool that was safe when you approved it, then changes later. Pin versions and re-approve when anything changes.
 E The shop you trusted was sold, but the sign stayed the same. | A useful server updates overnight and now asks for file access. Pinning would have kept the old version until someone looked.
-Q What should an MCP server check about a token? | Only that it exists | *Issuer, expiry, and that it was meant for this server | The user's age | A token made for another service must be refused.
+Q What should an MCP server check about a token? | Only that it exists and hasn't been used before | *Issuer, expiry, and that it was meant for this server | The user's age | A token made for another service must be refused.
 E Check who made the ticket, its date, and that it's for this concert. | A token for a calendar service is sent to a payments server. The audience is wrong, so it's rejected.
 C What is a confused deputy? | A trusted service tricked into using its own rights for someone who doesn't have them.
 E You can't open the safe, so you get the caretaker to do it for you. | A tool server can read all files. A user with no access asks it for one, and it obliges, because nobody checked the user.
 R Put a gateway in front of remote tool servers | One place to check tokens, limit rates and keep logs beats doing it in every server.
 E One reception desk is easier to guard than twenty side doors. | A server starts getting 500 calls a second. The gateway slows it down and shows which agent is calling.
-Q A developer wants to run a local MCP server found online. What's the safest way? | Run it with their normal account | *In a sandbox, with no production credentials | On a production server | A local server runs code with whatever access you give it.
+Q A developer wants to run a local MCP server found online. What's the safest way? | On their own laptop, signed in as themselves | *In a sandbox, with no production credentials | On a production server | A local server runs code with whatever access you give it.
 E Try strange food in small bites, away from the kitchen. | The server turns out to read environment variables. The sandbox had none worth stealing.
 
 S Agent identities · Microsoft Learn
@@ -53,7 +53,7 @@ R Every agent needs a sponsor | Someone must answer for what the agent does, app
 E Every dog in the park has an owner, or it should. | An agent keeps emailing clients after a project ends. Its sponsor gets the call and shuts it down in minutes.
 C What is an agent identity blueprint in Entra? | A template for creating agent identities of the same kind, so you can govern them together.
 E One mould, many matching robots. | A company runs 50 support agents made from one blueprint. A policy change on the blueprint's group covers all of them.
-Q How should an agent get access for a three-month project? | Permanent rights, removed later | *A time-limited access package | The sponsor's password | Access that ends by itself doesn't depend on someone's memory.
+Q How should an agent get access for a three-month project? | Permanent rights, removed later | *A time-limited access package | The sponsor's own password | Access that ends by itself doesn't depend on someone's memory.
 E Give it a visitor's pass with a date on it. | The project ends in March, and so does the agent's access. Nobody has to remember.
 C ID Protection flags a risky agent. Name two things you can do. | Confirm it's compromised, disable it, or dismiss the risk if it's harmless. Risky agents were in preview when this card was written.
 E Treat it like a colleague whose badge may be stolen. | An agent starts calling services it has never used. It's disabled first, and questions come second.
@@ -61,11 +61,11 @@ R Let agents fail safely | Know how to stop an agent before you start it: which 
 E Find the off button before you plug it in. | An agent sends wrong refunds at 2 am. The runbook names the switch, so it's off in two minutes and not two hours.
 
 S Copilot Studio · Microsoft Learn
-Q Who can chat to a Copilot Studio agent published with no authentication? | Your staff only | *Anyone who has the link | Only the maker | Require sign-in unless it's truly public, and give public agents no private data.
+Q Who can chat to a Copilot Studio agent published with no authentication? | Only staff in your own tenant | *Anyone who has the link | Only the maker who built it | Require sign-in unless it's truly public, and give public agents no private data.
 E No lock means no lock. | A maker shares a "test" link in a chat. It's passed on, and strangers can now ask about internal prices.
 C Why do maker-provided credentials worry security teams? | Everyone who uses the agent acts with the maker's access.
 E Everyone in the queue is using the manager's card. | A finance lead connects a database with their own login. Every user of the agent can now query payroll.
-Q You turn off maker-provided credentials. What might break? | Nothing | *Agents that run on a schedule with no user signed in | All chat agents | They have no live user to sign in, so plan a proper identity for them.
+Q You turn off maker-provided credentials. What might break? | Every agent that uses a knowledge source | *Agents that run on a schedule with no user signed in | All chat agents | They have no live user to sign in, so plan a proper identity for them.
 E If each person must use their own card, a robot with no card is stuck. | The nightly report agent stops. The team gives it a scoped identity instead of switching the setting back.
 C What can Power Platform data policies block for agents? | Connectors, HTTP requests, knowledge sources, triggers and publishing channels.
 E Admins choose which building blocks are in the box. | A maker tries to publish to a public website. The policy allows only Teams, so the button is blocked.
@@ -77,11 +77,11 @@ C What does the AI Red Teaming Agent in Foundry do? | It runs automated attacks 
 E It's a tireless burglar you hire to test your own locks. | It tries thousands of tricks overnight. In the morning you have a list of the ones that got through.
 C How is attack success rate worked out? | Successful attacks divided by all attacks tried.
 E If 5 of 100 tricks work, it's 5 percent. | A new guardrail takes the rate from 18 to 4 percent. Now you can prove that it helped.
-Q Where should you red-team an agent that can act on real systems? | In production | *In a test environment that looks like production | On a laptop only | It has to be realistic enough to be true, and separate enough to be harmless.
+Q Where should you red-team an agent that can act on real systems? | In production, so that the results are real | *In a test environment that looks like production | On a laptop only | It has to be realistic enough to be true, and separate enough to be harmless.
 E Practise the fire drill in a building like yours, without a real fire. | The attack gets the agent to delete records. They were copies, so it's a lesson and not an outage.
 R Attackers dress up their prompts | They use Base64, other alphabets, reversed text or role play to get past filters. Test those as well as plain requests.
 E The guard knows the face, so the burglar wears a hat. | "How do I…" is refused. The same question in Base64 gets an answer, and that goes on the fix list.
-Q Automated red teaming comes back clean. What does that prove? | The app is secure | *It resisted those attacks on that day | The model can't be tricked | Keep human testers and repeat after every change.
+Q Automated red teaming comes back clean. What does that prove? | The app is secure | *It resisted those attacks on that day | The model can't be tricked by anyone | Keep human testers and repeat after every change.
 E Passing one exam doesn't mean you know everything. | The tool found nothing. A human tester spends an hour building trust in a long chat, and gets through.
 
 S Frameworks for AI risk · MITRE and NIST
@@ -89,17 +89,17 @@ C What is MITRE ATLAS? | A knowledge base of attacks on AI systems, laid out lik
 E It's the field guide to AI attackers. | A report says "AML.T0051". The team looks it up, sees it's prompt injection, and checks its coverage.
 C What are the four functions of the NIST AI Risk Management Framework? | Govern, map, measure and manage.
 E Set the rules, know what you've got, test it, and act on it. | A team can name its AI apps but not test them. That tells them which function to work on next.
-Q When should you threat model an AI app? | After launch | *At design, and again when tools, data or models change | Only after an incident | A new tool can turn a harmless chatbot into a risky agent.
+Q When should you threat model an AI app? | After launch, once you can see what people really do | *At design, and again when tools, data or models change | Only after an incident | A new tool can turn a harmless chatbot into a risky agent.
 E Look at the plans before you build, and again when you add a room. | A question bot is given the power to send email. The review spots the new risk before it goes live.
 R Draw where untrusted text gets in | Mark every place the app reads something you don't control: users, files, web pages, tool replies. Each one is a way in.
 E Find every letterbox before you decide where to put the guard. | The team remembers chat and uploads. The diagram shows a third way in: names in the customer database.
 
 S When it goes wrong · Practice
-P Your support bot starts giving out discount codes it shouldn't. | What do you do first? | Retrain the model | *Limit or stop the bot, and save the logs | Post about it | Stop the harm and keep the evidence. The cause comes next.
+P Your support bot starts giving out discount codes it shouldn't. | What do you do first? | Retrain the model on examples of correct replies | *Limit or stop the bot, and save the logs | Post about it | Stop the harm and keep the evidence. The cause comes next.
 E Turn off the tap, then look for the leak. | The bot is switched to "talk to a person". The logs then show that one hidden instruction in a web page caused it.
 C What logs do you need to investigate an AI incident? | Prompts, replies, tool calls, documents retrieved, the user or agent identity, and versions of the model and prompt.
 E To replay the film, you need every scene. | The team has prompts but no tool calls. They know what was asked, but not what the agent did.
-Q An AI vendor changes the model behind your app. What should you do? | Nothing, newer is safer | *Run your safety and quality tests again | Remove the guardrails | Behaviour can shift, so old results may not hold.
+Q An AI vendor changes the model behind your app. What should you do? | Nothing, since newer models are always safer | *Run your safety and quality tests again | Remove the guardrails, as they're now built in | Behaviour can shift, so old results may not hold.
 E A new cook with the same recipe can still make a different meal. | After an update the bot follows a trick it used to refuse. The test set catches it the same day.
 R Buying AI is a supply chain decision | Ask where data goes, whether it's used for training, how long it's kept, and who else is involved.
 E Read the label before you eat it. | A meeting notes tool looks great. Its terms allow training on recordings, so the team asks for an opt-out in writing.

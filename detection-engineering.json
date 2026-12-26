@@ -21,7 +21,7 @@
    "kind": "quiz",
    "title": "What should you start from when you build a new detection?",
    "options": [
-    "Whatever logs you have",
+    "Whatever logs you already collect, then a rule for each one",
     "A rule that looks clever",
     "A threat that matters to you, then the data it leaves behind"
    ],
@@ -73,9 +73,9 @@
    "kind": "quiz",
    "title": "A rule runs every hour but looks back only 30 minutes. What's wrong?",
    "options": [
-    "Nothing",
+    "Nothing, since the runs overlap and cover it",
     "Half of each hour is never checked",
-    "It alerts twice"
+    "It alerts twice for every single event"
    ],
    "answer": "Half of each hour is never checked",
    "body": "The lookback has to be at least as long as the gap between runs.",
@@ -111,7 +111,7 @@
    "kind": "quiz",
    "title": "What are watchlists good for?",
    "options": [
-    "Storing passwords",
+    "Storing the passwords and keys that your playbooks need to run",
     "Bringing your own lists, such as VIPs or approved scanners, into queries",
     "Watching videos"
    ],
@@ -226,7 +226,7 @@
    "title": "A rule fires on a known backup server every night. What's the best fix?",
    "options": [
     "Delete the rule",
-    "Raise the threshold for all",
+    "Raise the threshold for every server until the alerts stop",
     "Exclude that server from that behaviour only, and write down why"
    ],
    "answer": "Exclude that server from that behaviour only, and write down why",
@@ -272,7 +272,7 @@
    "title": "Which sign is worth a rule for a hijacked mailbox?",
    "options": [
     "A new inbox rule that hides or forwards mail",
-    "Many emails read",
+    "One person reading a lot of email in a day",
     "A changed signature"
    ],
    "answer": "A new inbox rule that hides or forwards mail",
@@ -295,7 +295,7 @@
    "title": "What next?",
    "options": [
     "Block the address and close it",
-    "Reset all 300 passwords",
+    "Reset all 300 passwords and tell everyone to be careful",
     "Treat the one account as compromised, then check what it did"
    ],
    "answer": "Treat the one account as compromised, then check what it did",
@@ -310,7 +310,7 @@
    "options": [
     "Ask at lunch",
     "Look for traffic to known AI sites in proxy, DNS or Defender data",
-    "Read their email"
+    "Read staff email for the names of AI companies and products"
    ],
    "answer": "Look for traffic to known AI sites in proxy, DNS or Defender data",
    "body": "Group by site and team. You're looking for a need to meet as well as a risk.",

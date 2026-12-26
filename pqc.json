@@ -21,8 +21,8 @@
    "kind": "quiz",
    "title": "Which algorithms would a large quantum computer break?",
    "options": [
-    "AES-256",
-    "SHA-256",
+    "AES-256 and other symmetric ciphers",
+    "SHA-256 and other hashes",
     "RSA and elliptic curve"
    ],
    "answer": "RSA and elliptic curve",
@@ -43,8 +43,8 @@
    "kind": "quiz",
    "title": "What does Grover's algorithm mean for AES?",
    "options": [
-    "AES is broken",
-    "AES must be replaced with RSA",
+    "AES is broken and must be switched off",
+    "AES must be replaced with RSA before 2030",
     "AES-256 still has a good safety margin"
    ],
    "answer": "AES-256 still has a good safety margin",
@@ -95,9 +95,9 @@
    "kind": "quiz",
    "title": "What is ML-KEM used for?",
    "options": [
-    "Signing software",
+    "Signing software updates",
     "Agreeing on a shared key",
-    "Hashing passwords"
+    "Hashing passwords in a database"
    ],
    "answer": "Agreeing on a shared key",
    "body": "It replaces the job done by Diffie-Hellman or elliptic curve key exchange.",
@@ -284,7 +284,7 @@
    "title": "Which system should move first?",
    "options": [
     "A public website with no logins",
-    "A test server",
+    "A test server with made-up data",
     "A VPN carrying health records"
    ],
    "answer": "A VPN carrying health records",
@@ -321,8 +321,8 @@
    "kind": "quiz",
    "title": "A vendor says its own secret algorithm is \"quantum-proof\". What should you do?",
    "options": [
-    "Buy it",
-    "Use it next to RSA",
+    "Buy it before your competitors do",
+    "Use it, as long as RSA runs beside it",
     "Ask for ML-KEM and ML-DSA instead"
    ],
    "answer": "Ask for ML-KEM and ML-DSA instead",

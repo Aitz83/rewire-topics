@@ -59,8 +59,8 @@
    "kind": "quiz",
    "title": "Which gap does a tabletop exercise find best?",
    "options": [
-    "Slow malware scanning",
-    "Weak passwords",
+    "Malware that scanners were too slow to find",
+    "Weak passwords on staff accounts",
     "Unclear decisions and missing contacts"
    ],
    "answer": "Unclear decisions and missing contacts",
@@ -90,8 +90,8 @@
    "title": "You find malware on one laptop. What should you find out before wiping it?",
    "options": [
     "How it got there and where else it is",
-    "The laptop's age",
-    "Who bought it"
+    "When the laptop was last updated, and how old it is",
+    "Who bought it, and whether it's under warranty"
    ],
    "answer": "How it got there and where else it is",
    "body": "Wipe first and you lose the evidence, and you may leave the attacker on other machines.",
@@ -112,10 +112,10 @@
    "title": "Why might you wait a little before kicking an attacker out?",
    "options": [
     "To save money",
-    "To find every way in first, so they can't come back through another",
-    "To let them finish"
+    "To find every way in, so they can't come back another way",
+    "To let them finish, so that there's more evidence for the police"
    ],
-   "answer": "To find every way in first, so they can't come back through another",
+   "answer": "To find every way in, so they can't come back another way",
    "body": "It's a real trade-off. If they're destroying data right now, act at once.",
    "source": "First hours · NIST SP 800-61r3",
    "simpler": "Block all the rabbit holes, not just one.",
@@ -141,9 +141,9 @@
    "kind": "quiz",
    "title": "You switch off a compromised server straight away. What's the main cost?",
    "options": [
-    "Higher power use",
+    "The server room uses more power",
     "You lose what was in memory",
-    "Licences expire"
+    "The server's licences could expire"
    ],
    "answer": "You lose what was in memory",
    "body": "Isolate it from the network instead when you can. Memory may hold keys, malware and connections.",
@@ -173,7 +173,7 @@
    "options": [
     "Call a number you already had",
     "Reply and ask them to confirm",
-    "Check the logo"
+    "Check that the logo looks right"
    ],
    "answer": "Call a number you already had",
    "body": "If their mailbox is taken over, the attacker will happily confirm by reply.",
@@ -186,7 +186,7 @@
    "setup": "Ransomware is spreading through file servers right now.",
    "title": "What do you do first?",
    "options": [
-    "Start restoring from backup",
+    "Start restoring from backup before more files are lost",
     "Contact the attackers to negotiate",
     "Isolate affected systems and protect the backups"
    ],
@@ -209,7 +209,7 @@
    "title": "What should you check before restoring after ransomware?",
    "options": [
     "That the backup is clean and the way in is closed",
-    "That the backup is the newest",
+    "That the backup is the newest one, taken after the attack began",
     "That staff have changed desktops"
    ],
    "answer": "That the backup is clean and the way in is closed",
@@ -225,7 +225,7 @@
    "options": [
     "Tell them to be careful next time",
     "Revoke their sessions, reset credentials and look at what that sign-in touched",
-    "Wait to see if an alert fires"
+    "Wait to see whether an alert fires in the next hour, then decide what to do"
    ],
    "answer": "Revoke their sessions, reset credentials and look at what that sign-in touched",
    "body": "They told you quickly. Thank them, because that habit is worth more than any tool.",
@@ -247,7 +247,7 @@
    "options": [
     "Ideally within 72 hours of knowing about it",
     "Within 30 days",
-    "Only when the investigation ends"
+    "Only when the investigation ends and the cause is known"
    ],
    "answer": "Ideally within 72 hours of knowing about it",
    "body": "You can report before you know everything and add to it later.",
@@ -283,8 +283,8 @@
    "kind": "quiz",
    "title": "Which measure best shows that your response is improving?",
    "options": [
-    "Number of alerts",
-    "Number of tools",
+    "Number of alerts closed by each analyst",
+    "Number of security tools you have running",
     "Time from first sign to containment"
    ],
    "answer": "Time from first sign to containment",

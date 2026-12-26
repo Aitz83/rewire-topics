@@ -5,9 +5,9 @@
    "kind": "quiz",
    "title": "You need a group whose members change by themselves when someone's department changes. What do you create?",
    "options": [
-    "An assigned group",
+    "An assigned group with two owners",
     "A dynamic membership group",
-    "A distribution list"
+    "A distribution list for each team"
    ],
    "answer": "A dynamic membership group",
    "body": "A rule on user attributes adds and removes people. It needs Entra ID P1.",
@@ -47,7 +47,7 @@
    "kind": "quiz",
    "title": "Users should be able to reset a forgotten password in the cloud and have it work on site too. What do you need?",
    "options": [
-    "Staged rollout",
+    "Staged rollout with pass-through authentication",
     "Seamless SSO",
     "Self-service password reset with password writeback"
    ],
@@ -61,8 +61,8 @@
    "kind": "quiz",
    "title": "You want only certain partner domains to be invited as guests. Where do you set this?",
    "options": [
-    "Conditional Access",
-    "Security defaults",
+    "A Conditional Access policy for guests",
+    "Security defaults, in the guest section",
     "External collaboration settings"
    ],
    "answer": "External collaboration settings",
@@ -90,8 +90,8 @@
    "title": "You're adding 400 users from a spreadsheet. What's the simplest built-in way?",
    "options": [
     "Bulk create with the CSV template",
-    "Create them one by one",
-    "Entra Connect"
+    "Create them one by one in the admin centre",
+    "Entra Connect, pointed at the file"
    ],
    "answer": "Bulk create with the CSV template",
    "body": "The admin centre has a template to fill in and upload.",
@@ -104,7 +104,7 @@
    "setup": "A regional manager should manage users only in the Wellington office, and nothing else.",
    "title": "What do you set up?",
    "options": [
-    "Make them User Administrator",
+    "User Administrator for the whole tenant, with a written limit",
     "An administrative unit with a role limited to it",
     "Give them a shared admin account"
    ],
@@ -119,8 +119,8 @@
    "title": "Which control lets you require a specific kind of MFA, such as phishing-resistant, in a policy?",
    "options": [
     "Authentication strength",
-    "Security defaults",
-    "Named locations"
+    "Security defaults, set to strict",
+    "Named locations with trusted addresses"
    ],
    "answer": "Authentication strength",
    "body": "A grant control can ask for a strength, not just \"MFA\".",
@@ -132,7 +132,7 @@
    "kind": "quiz",
    "title": "Security defaults are on, and you want to start using Conditional Access. What must you do?",
    "options": [
-    "Nothing",
+    "Nothing, since both run together and the stricter setting wins",
     "Buy a second tenant",
     "Turn security defaults off, and have policies ready to replace them"
    ],
@@ -162,7 +162,7 @@
    "options": [
     "Block access",
     "Session control with app-enforced restrictions or Defender for Cloud Apps",
-    "Sign-in frequency"
+    "A shorter sign-in frequency that asks them to sign in again each hour"
    ],
    "answer": "Session control with app-enforced restrictions or Defender for Cloud Apps",
    "body": "Session controls limit what happens after sign-in.",
@@ -174,9 +174,9 @@
    "kind": "quiz",
    "title": "Which sign-ins should you block outright because they can't do MFA?",
    "options": [
-    "Browser sign-ins",
+    "Sign-ins from a web browser",
     "Legacy authentication",
-    "Mobile apps"
+    "Sign-ins from mobile apps"
    ],
    "answer": "Legacy authentication",
    "body": "Old protocols such as basic auth for IMAP skip modern checks.",
@@ -190,7 +190,7 @@
    "options": [
     "Their user risk, so a policy can make them reset the password",
     "Nothing",
-    "A device wipe"
+    "Their device risk, so Intune wipes the phone straight away"
    ],
    "answer": "Their user risk, so a policy can make them reset the password",
    "body": "Reporting suspicious activity can mark them as high risk.",
@@ -202,7 +202,7 @@
    "kind": "quiz",
    "title": "What does Continuous Access Evaluation add?",
    "options": [
-    "Longer sessions",
+    "Longer sessions, so people sign in less often",
     "Near real-time cut-off when something critical changes",
     "Weekly reports"
    ],
@@ -233,7 +233,7 @@
    "options": [
     "A second policy",
     "Emergency access accounts left out of the policy",
-    "A longer grace period"
+    "A longer grace period before the policy starts"
    ],
    "answer": "Emergency access accounts left out of the policy",
    "body": "Break-glass accounts exist for this. Test them often, and alert on any use.",
@@ -247,7 +247,7 @@
    "options": [
     "User-assigned managed identity",
     "System-assigned managed identity",
-    "A shared user account"
+    "A shared user account with a long password"
    ],
    "answer": "User-assigned managed identity",
    "body": "It's a resource of its own that you can attach to several others.",
@@ -274,7 +274,7 @@
    "title": "A SaaS app should create and remove accounts when people join or leave. What do you set up?",
    "options": [
     "Automatic provisioning, usually with SCIM",
-    "A shared login",
+    "A shared login that each new starter is given",
     "A weekly export"
    ],
    "answer": "Automatic provisioning, usually with SCIM",
@@ -288,7 +288,7 @@
    "title": "You want to see which third-party apps have risky permissions to your data. Where do you look?",
    "options": [
     "App governance in Defender for Cloud Apps",
-    "Azure Policy",
+    "Azure Policy, with a compliance report",
     "Password protection"
    ],
    "answer": "App governance in Defender for Cloud Apps",
@@ -301,7 +301,7 @@
    "kind": "quiz",
    "title": "Which is the safest credential for an app that can't use a managed identity?",
    "options": [
-    "A secret that lasts two years",
+    "A secret that lasts two years, kept in a vault",
     "A user's password",
     "A certificate, or federation with no secret"
    ],
@@ -316,7 +316,7 @@
    "title": "Can Conditional Access apply to a service principal?",
    "options": [
     "Yes, for single-tenant ones, with Workload ID Premium",
-    "No, only to people",
+    "No, policies only ever apply to people and their devices",
     "Yes, for every Microsoft app"
    ],
    "answer": "Yes, for single-tenant ones, with Workload ID Premium",
@@ -331,10 +331,10 @@
    "title": "What do you do?",
    "options": [
     "Leave it, since it isn't broken",
-    "Find out if it's needed, cut its rights, change the credential and give it a new owner",
-    "Delete every app without an owner today"
+    "Check if it's needed, cut its rights, change the secret and find a new owner",
+    "Delete it today, along with every other app that doesn't have an owner listed"
    ],
-   "answer": "Find out if it's needed, cut its rights, change the credential and give it a new owner",
+   "answer": "Check if it's needed, cut its rights, change the secret and find a new owner",
    "body": "It could be vital or forgotten, so check before you cut.",
    "source": "Workload identities · SC-300 outline",
    "simpler": "Find out who feeds the dog before you rehome it.",
@@ -344,9 +344,9 @@
    "kind": "quiz",
    "title": "Managers should confirm every quarter that guests still need access. What do you set up?",
    "options": [
-    "A calendar reminder",
+    "A calendar reminder for each of the managers",
     "A recurring access review",
-    "A dynamic group"
+    "A dynamic group for all the guests"
    ],
    "answer": "A recurring access review",
    "body": "It asks the reviewers, records answers and can remove access by itself.",
@@ -372,7 +372,7 @@
    "kind": "quiz",
    "title": "The same person could both create and approve payments through two access packages. What prevents it?",
    "options": [
-    "A naming rule",
+    "A naming rule that shows which package does what",
     "Sign-in frequency",
     "Separation of duties, with incompatible packages"
    ],
@@ -386,7 +386,7 @@
    "kind": "quiz",
    "title": "What can lifecycle workflows do on someone's first day?",
    "options": [
-    "Order a laptop",
+    "Order a laptop and book their first week of training",
     "Send a Temporary Access Pass and add them to groups",
     "Write their contract"
    ],
@@ -401,7 +401,7 @@
    "title": "PIM can alert you to what kind of problem?",
    "options": [
     "Slow sign-ins",
-    "Full mailboxes",
+    "Mailboxes that are full, or close to their limit",
     "Roles given out outside PIM, or too many global admins"
    ],
    "answer": "Roles given out outside PIM, or too many global admins",

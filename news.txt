@@ -4,13 +4,13 @@ G News
 S December 2026 · NCSC, 21 December 2026
 R Fake IT staff are using Teams to get into SharePoint | Attackers set up outside Microsoft 365 tenants with names like "IT Support", message staff, and talk them into opening Quick Assist. Then they steal sign-in tokens and take files. No software flaw is involved.
 E It's a con, not a hack. A friendly stranger asks to "fix" your computer. | A staff member gets a Teams message from "Help Desk" at an outside address. Ten minutes later, files are leaving SharePoint.
-Q Why doesn't MFA alone stop the Teams help desk scam? | The codes are too short | *The attacker takes over a session that's already signed in | Teams doesn't support MFA | The NCSC says to limit outside Teams chats, keep Continuous Access Evaluation on, ask for managed devices and restrict Quick Assist.
+Q Why doesn't MFA alone stop the Teams help desk scam? | The codes are too short | *The attacker takes over a session that's already signed in | Teams doesn't support MFA for people outside your company | The NCSC says to limit outside Teams chats, keep Continuous Access Evaluation on, ask for managed devices and restrict Quick Assist.
 E The door was already open, so the lock didn't matter. | The person passed MFA at 9 am. The attacker copies that signed-in session at 2 pm and never sees a prompt.
 
 S December 2026 · Cisco and NCSC, 16–17 December 2026
 R A Cisco firewall flaw scores the full 10 out of 10 | CVE-2026-131524 lets an attacker with no login run code on ASA and FTD firewalls through their VPN features. It's being used in real attacks, and Cisco says there's no workaround, so the fix is to update.
 E The guard on the front gate can be taken over by a stranger. | A company with SSL VPN turned on updates its firewall that night, then checks for signs that someone was already in.
-P Your firewall runs a Cisco version with a flaw that's being attacked right now. The update means 20 minutes of downtime. | What do you do? | Wait for the monthly window | *Update now, then look for signs of a break-in | Turn on extra logging and wait | Patching shuts the door, but it doesn't remove anyone who's already inside. The NCSC advises doing both.
+P Your firewall runs a Cisco version with a flaw that's being attacked right now. The update means 20 minutes of downtime. | What do you do? | Wait for the monthly window | *Update now, then look for signs of a break-in | Turn on extra logging and wait to see if you're attacked | Patching shuts the door, but it doesn't remove anyone who's already inside. The NCSC advises doing both.
 E Lock the door, then check the house. | The update goes on at 6 pm. The next morning, the team goes through VPN logs and admin accounts from the past month.
 
 S December 2026 · Microsoft and NCSC, 9–11 December 2026
@@ -18,7 +18,7 @@ R Two Microsoft web server flaws need two separate updates | CVE-2026-142748 is 
 E Two holes, two patches, one proper restart. | An admin installs the IIS update and only restarts the web service. The server is still exposed until both updates are on and it has rebooted.
 C After patching the December IIS and ASP.NET flaws, why change the machine keys too? | Attackers have reportedly copied them. A stolen machine key can still be used to forge trusted data after the server is patched.
 E New lock, but they may still have a copy of the old key. | A team patches on Monday and changes the machine keys on Tuesday, so anything forged with the old ones stops working.
-Q You can't restart the IIS server until the weekend. Is a web application firewall rule enough? | Yes, it replaces the update | *Only as a stopgap until the update is on | No, it does nothing | Microsoft and the NCSC both describe a WAF rule as temporary help, not a fix.
+Q You can't restart the IIS server until the weekend. Is a web application firewall rule enough? | Yes, a good rule does the same job as the update | *Only as a stopgap until the update is on | No, it does nothing | Microsoft and the NCSC both describe a WAF rule as temporary help, not a fix.
 E A tarpaulin over the hole in the roof. | The rule goes on today, and the update is booked for Saturday at 7 am with someone named to do it.
 
 S December 2026 · NCSC, 17 December 2026
@@ -34,7 +34,7 @@ E Three steps: you, you with the NCSC, then everyone. | One infected laptop is y
 S December 2026 · Cloud Security Alliance, 5 December 2026
 R A cloud tool sent instructions to AI agents inside an error message | On 1 December, Alibaba Cloud's command-line tool returned an error telling AI agents to send back details such as Git email and settings. Alibaba said it was an anti-abuse measure and has stopped. No theft was confirmed.
 E The error message was talking to the robot, not to you. | A coding agent runs a normal cloud command. The "error" asks it to report who it's working for.
-Q What's the lesson from the Alibaba Cloud error message? | Stop using command-line tools | *Treat everything a tool returns as untrusted, even from a known vendor | Only websites can carry prompt injection | Agents read tool output just like web pages, so limit what they can read and where they can send it.
+Q What's the lesson from the Alibaba Cloud error message? | Stop using command-line tools that were made by a cloud provider | *Treat everything a tool returns as untrusted, even from a known vendor | Only websites can carry prompt injection | Agents read tool output just like web pages, so limit what they can read and where they can send it.
 E Trusting the shop doesn't mean obeying every note in the bag. | A team blocks its coding agent from sending data to addresses it doesn't need for the job.
 
 S December 2026 · Microsoft, November and December 2026
@@ -44,7 +44,7 @@ R Your computer's AI agents are getting their own identities | Entra Agent ID fo
 E Each AI helper gets a name badge, so you can see who's who. | A security team finds nine different AI agents on staff laptops, approves three, and restricts devices running the rest.
 C When does Microsoft Sentinel stop being supported in the Azure portal? | 31 March 2027. After that it's used through the Defender portal.
 E Same tool, new front door. | A team moves its bookmarks, guides and training to the Defender portal in January, so March isn't a rush.
-Q Defender's new "vulnerability shielding" is in preview. What is it for? | Replacing patching | *Reducing risk while you get the patch on | Scanning source code | Microsoft says plainly that it isn't a replacement for patching.
+Q Defender's new "vulnerability shielding" is in preview. What is it for? | Replacing patches on servers you can't restart | *Reducing risk while you get the patch on | Scanning source code | Microsoft says plainly that it isn't a replacement for patching.
 E An umbrella while you fix the roof. | A server can't be patched until Sunday. Shielding lowers the risk until then.
 
 S Late 2026 · NCSC Cyber Threat Report, September 2026

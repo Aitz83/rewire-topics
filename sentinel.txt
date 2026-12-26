@@ -27,13 +27,13 @@ R Filter before you pay | An ingestion-time transformation can drop noisy rows o
 E Throw out the junk mail before you pay to store it. | A rule drops a chatty "connection allowed" event, and the daily volume falls by a third.
 C What can you use when there's no ready-made connector? | The Codeless Connector Framework for APIs, or the Logs Ingestion API to push your own data.
 E If the shop has no adapter, build a simple one. | A small HR app has an API but no connector. A codeless connector pulls its audit log every few minutes.
-Q A rule on TimeGenerated misses events from an overseas server. What's a likely cause? | The KQL is too long | *The source's clock or time zone doesn't match | The table is full | The time in the event and the time in Sentinel can differ, so check both when a rule misses.
+Q A rule on TimeGenerated misses events from an overseas server. What's a likely cause? | The KQL is too long | *The source's clock or time zone doesn't match | The table is full, so new events are dropped | The time in the event and the time in Sentinel can differ, so check both when a rule misses.
 E Two clocks disagree, so you looked in the wrong hour. | A server sends local time marked as UTC. Its events look 12 hours old, so the rule skips them.
 
 S Tiers and storage · Microsoft Learn
 C What are Sentinel's two storage tiers? | Analytics, for fast queries and live detections, and data lake, for cheap storage of up to 12 years.
 E One is quick and dear. The other is slow and cheap. | You alert on sign-ins from the fast tier, and look up two-year-old proxy records in the lake.
-Q You move a table to the data lake tier only. What breaks? | Nothing | Old data is deleted | *Alert rules on that table stop | Real-time analytics rules and custom detections need the analytics tier.
+Q You move a table to the data lake tier only. What breaks? | Nothing, as it's only a cheaper tier | Data older than 30 days is deleted | *Alert rules on that table stop | Real-time analytics rules and custom detections need the analytics tier.
 E The guard only watches the front room. Move the painting to storage and nobody's watching it. | A team moves DNS logs to save money, and its DNS tunnelling rule goes silent.
 C Which logs suit the data lake tier? | High-volume, low-signal logs, such as NetFlow, proxy and storage access logs. You want them in an investigation, not in every alert rule.
 E Keep it in case you need it, but don't stare at it all day. | After a breach, investigators search NetFlow to see how much data left. No daily rule ever used it.
@@ -47,7 +47,7 @@ E Keep the daily totals so you needn't recount every receipt. | A rule stores ho
 S Analytics rules · Microsoft Learn
 C What are the main parts of a scheduled analytics rule? | A KQL query, how often it runs, how far back it looks, and the threshold that triggers an alert.
 E What to look for, how often, how far back, and how much is too much. | "Every hour, check the last hour for more than 20 failed sign-ins by one user."
-Q A rule runs every hour but only looks back 30 minutes. What's wrong? | It'll make duplicates | *It misses half of each hour | Nothing | The lookback should be at least as long as the gap between runs.
+Q A rule runs every hour but only looks back 30 minutes. What's wrong? | It'll raise every alert twice | *It misses half of each hour | Nothing, as rules look back by default | The lookback should be at least as long as the gap between runs.
 E You check the oven once an hour but only remember the last half hour. | An attack at 10:10 is missed by a run at 11:00 that looks back only to 10:30.
 C What is a near-real-time rule? | A rule that runs every minute with about a two-minute delay. Use it for the few things that can't wait.
 E It's a guard who checks every minute. | Someone uses the emergency admin account. The team hears within minutes, not at the next hourly run.
@@ -67,7 +67,7 @@ E Colour in the map and the white patches show themselves. | The map shows plent
 S Tuning and threat intelligence · Microsoft Learn
 C What are watchlists good for? | Adding your own context, such as VIPs, leavers, service accounts or known-safe IPs, to queries.
 E It's your own sticky-note list that the system can read. | HR's leavers list goes into a watchlist. A rule flags any sign-in by someone on it.
-Q A nightly vulnerability scan keeps raising incidents. What's the best first fix? | Turn the rule off | *Exclude the scanner's address with a watchlist | Close them by hand | You keep the detection for everybody else, and the exception is easy to review.
+Q A nightly vulnerability scan keeps raising incidents. What's the best first fix? | Turn the rule off until the scan has finished | *Exclude the scanner's address with a watchlist | Close them by hand | You keep the detection for everybody else, and the exception is easy to review.
 E Tell the guard dog who the postie is. Don't get rid of the dog. | The scanner's address is excluded. A week later the same rule catches a real scan from a laptop.
 C What is ASIM? | A common schema. It gives logs from different vendors the same column names, so one rule works across all of them.
 E Everyone fills in the same form, whatever language they speak. | One rule for failed sign-ins works on three vendors' logs, because the columns share names.
@@ -79,11 +79,11 @@ E Old "wanted" posters get innocent people stopped. | An indicator from two year
 S Automation · Microsoft Learn
 C What's the difference between an automation rule and a playbook? | An automation rule handles simple steps: assign, tag, close, or start a playbook. A playbook is a full workflow in Azure Logic Apps.
 E One is a light switch. The other is a whole recipe. | An automation rule assigns the case. A playbook looks up the user, asks their manager and resets the session.
-Q Three automation rules match one incident. How do they run? | All at once | *In order, each seeing earlier changes | Only the first one runs | Order matters. A rule that closes the incident can affect the ones after it.
+Q Three automation rules match one incident. How do they run? | All at once, with the first to finish winning | *In order, each seeing earlier changes | Only the first one runs, and the rest stop | Order matters. A rule that closes the incident can affect the ones after it.
 E They queue up, and each sees what the last one did. | Rule 1 lowers the severity. Rule 2 pages someone only for high severity, so nobody is paged.
 C When would you give an automation rule an expiry date? | For something temporary, such as closing alerts from a planned penetration test.
 E A visitor's pass should stop working when the visit ends. | Test alerts are closed automatically until Friday. On Monday, the same alert is taken seriously again.
-Q A playbook won't run from an automation rule. What permission is often missing? | *Sentinel's own access to the playbook's resource group | Global admin for the analyst | A Defender licence | Sentinel needs the Automation Contributor role on that resource group.
+Q A playbook won't run from an automation rule. What permission is often missing? | *Sentinel's own access to the playbook's resource group | Global Administrator rights for the analyst who runs it | A Defender licence | Sentinel needs the Automation Contributor role on that resource group.
 E The helper has the instructions but not the key to the room. | The rule looks right but nothing happens. Giving Sentinel the role on the playbook's group fixes it.
 R Start automation with things you can undo | Adding context to an incident is safe. Disabling an account at 3 am on a weak signal isn't. Get approval for the risky steps.
 E Let the robot fetch the file, not fire the person. | A playbook adds the user's location at once. Disabling the account waits for a click from the analyst.
@@ -103,7 +103,7 @@ E A sticky tab on the page you'll want to show someone. | You save the odd sign-
 S KQL · Microsoft Learn
 C In KQL, what do where, summarize and project do? | Where filters rows, summarize groups and counts, and project picks columns.
 E Pick the rows, count them, then choose which columns to show. | Keep failed sign-ins, count them per user, and show just the name and the number.
-Q What should come first in a KQL query on a big table? | A join | *A time filter | A sort | Cutting the time range first means every later step has less to process.
+Q What should come first in a KQL query on a big table? | A join to another table | *A time filter | A sort by time | Cutting the time range first means every later step has less to process.
 E Open the right month's drawer before you start reading. | A query over 90 days times out. Add "last day" as the first line and it finishes in seconds.
 Q Which KQL operator counts failed sign-ins per user? | project | extend | *summarize | For example: summarize count() by UserPrincipalName.
 E It turns a long list into a tally. | 40,000 rows become 12 names with a count beside each. One name has 900.

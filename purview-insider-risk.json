@@ -30,7 +30,7 @@
    "title": "Which is the best reason to tell staff the programme exists?",
    "options": [
     "Openness builds trust and puts people off careless behaviour",
-    "It scares people",
+    "It frightens people, so they report each other more often",
     "It's a technical requirement"
    ],
    "answer": "Openness builds trust and puts people off careless behaviour",
@@ -59,11 +59,11 @@
    "kind": "quiz",
    "title": "What triggers the \"Data theft by departing users\" template?",
    "options": [
-    "A large download",
-    "A resignation or termination date, or the account being deleted",
+    "A large download by anyone who works in a sensitive team",
+    "A resignation date, or the account being deleted",
     "A failed sign-in"
    ],
-   "answer": "A resignation or termination date, or the account being deleted",
+   "answer": "A resignation date, or the account being deleted",
    "body": "The date usually comes from an HR connector.",
    "source": "How a policy works · Microsoft Learn",
    "simpler": "The clock starts when we know they're leaving.",
@@ -81,7 +81,7 @@
    "kind": "quiz",
    "title": "What's needed for the \"Data leaks\" template to use a DLP policy as its trigger?",
    "options": [
-    "Any DLP policy",
+    "Any DLP policy that's in simulation mode",
     "A DLP policy that raises high severity alerts",
     "A blocked USB port"
    ],
@@ -112,7 +112,7 @@
    "title": "A policy reports that a trigger is happening for more than 15% of its users. What should you do?",
    "options": [
     "Celebrate the coverage",
-    "Add more users",
+    "Add more users to the policy",
     "Tighten the trigger"
    ],
    "answer": "Tighten the trigger",
@@ -133,7 +133,7 @@
    "kind": "quiz",
    "title": "Why does renaming a file matter in a sequence?",
    "options": [
-    "It breaks links",
+    "It breaks links, so other people can't open the file",
     "It uses storage",
     "It can be an attempt to hide what's being taken"
    ],
@@ -209,9 +209,9 @@
    "kind": "quiz",
    "title": "What do you need on devices for the browser signals in risky AI usage?",
    "options": [
-    "Nothing at all",
+    "Nothing at all, since the signals come from the network itself",
     "Microsoft's Purview or insider risk browser extension",
-    "A VPN"
+    "A VPN that sends all browsing through your office"
    ],
    "answer": "Microsoft's Purview or insider risk browser extension",
    "body": "There's one for Edge and one for Chrome.",
@@ -239,9 +239,9 @@
    "kind": "quiz",
    "title": "A user's risk goes down. What happens to the stricter Adaptive Protection rules?",
    "options": [
-    "They stay for ever",
+    "They stay in place for another 90 days",
     "They ease off when the level changes",
-    "An admin must delete them"
+    "They stay until an admin deletes them"
    ],
    "answer": "They ease off when the level changes",
    "body": "The controls follow the level, in both directions.",
@@ -270,8 +270,8 @@
    "title": "Who should watch the people running the insider risk tool?",
    "options": [
     "Someone separate, using its audit log",
-    "Nobody, they're trusted",
-    "Only their manager"
+    "Nobody, since they've already been vetted",
+    "Their own manager, using a weekly summary"
    ],
    "answer": "Someone separate, using its audit log",
    "body": "The log records what analysts and investigators do.",
@@ -284,9 +284,9 @@
    "setup": "A manager emails: \"Can you check what Sam has been doing? I just have a feeling.\"",
    "title": "What do you do?",
    "options": [
-    "Add Sam to a policy",
+    "Add Sam to a policy and wait for alerts",
     "Send them to the agreed HR process",
-    "Quietly look at Sam's files"
+    "Quietly look at Sam's files before deciding"
    ],
    "answer": "Send them to the agreed HR process",
    "body": "The tool isn't for hunches. Using it that way harms Sam and the whole programme.",
@@ -307,7 +307,7 @@
    "title": "Too many alerts, and little time. Where do you start?",
    "options": [
     "High severity, then those with sequences or priority content",
-    "Oldest first",
+    "Oldest first, so that nothing is left waiting too long",
     "Alphabetically"
    ],
    "answer": "High severity, then those with sequences or priority content",
@@ -336,11 +336,11 @@
    "kind": "quiz",
    "title": "What are detection groups for?",
    "options": [
-    "Grouping analysts",
+    "Grouping analysts so that cases are shared out evenly each month",
     "Sorting cases by month",
-    "Making versions of an indicator for different sets of people or sites"
+    "Making versions of an indicator for different people or sites"
    ],
-   "answer": "Making versions of an indicator for different sets of people or sites",
+   "answer": "Making versions of an indicator for different people or sites",
    "body": "They cut false alarms where one rule doesn't fit everyone.",
    "source": "Alerts and cases · Microsoft Learn",
    "simpler": "Same rule, but a different size for each team.",
@@ -367,7 +367,7 @@
    "setup": "A leaver downloaded 300 files the week before resigning. Their manager says it was handover work.",
    "title": "What now?",
    "options": [
-    "Close it, the manager knows best",
+    "Close it, because the manager knows what the person was working on",
     "Check what the files were and where they went, then decide",
     "Lock their account today"
    ],
@@ -389,7 +389,7 @@
    "kind": "quiz",
    "title": "What makes a good first policy?",
    "options": [
-    "All templates, all staff",
+    "Every template, for all staff, so that nothing is missed at the start",
     "The strictest settings",
     "One template, a small scope, and a clear plan for each alert"
    ],

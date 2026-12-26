@@ -21,7 +21,7 @@
    "setup": "The review finds 40 SharePoint sites with doubtful permissions. The Copilot launch is in a week and can't move.",
    "title": "What's the best holding move?",
    "options": [
-    "Delete the 40 sites",
+    "Delete the 40 sites now, and restore any that people ask for later",
     "Tell staff not to search for sensitive things",
     "Turn on Restricted Content Discovery for those sites, then fix access"
    ],
@@ -38,7 +38,7 @@
    "options": [
     "Removing the lawyers' access",
     "A Purview DLP policy for Copilot that matches the label",
-    "Turning off Copilot for the whole company"
+    "Turning off Copilot for the company until lawyers have a separate tenant"
    ],
    "answer": "A Purview DLP policy for Copilot that matches the label",
    "body": "The policy stops Copilot using the content of labelled files, and people can still open them. Files may still be named in citations.",
@@ -53,7 +53,7 @@
    "options": [
     "Block sensitive pastes and make the approved tool easy to get",
     "Send a reminder about the policy",
-    "Block every AI site and leave it there"
+    "Block every AI site on the network, and leave the approved tool as it is"
    ],
    "answer": "Block sensitive pastes and make the approved tool easy to get",
    "body": "Blocking alone pushes people to phones and other sites. They have a real need, so give them a safe way to meet it.",
@@ -66,11 +66,11 @@
    "setup": "A manager asks for proof that Copilot is safe before signing off a wider rollout.",
    "title": "What's the most useful thing to bring?",
    "options": [
-    "The vendor's security brochure",
+    "The vendor's security brochure and its list of certificates",
     "A promise that it follows permissions",
-    "Pilot results: what was overshared, what was fixed and what's still open"
+    "Pilot results: what was overshared, and what's still open"
    ],
-   "answer": "Pilot results: what was overshared, what was fixed and what's still open",
+   "answer": "Pilot results: what was overshared, and what's still open",
    "body": "A sign-off is a decision about remaining risk. Evidence from your own data shows what that risk is, and who should own it.",
    "source": "Copilot and data · Practice scenario, a judgement call",
    "simpler": "Bring results, not promises.",
@@ -81,7 +81,7 @@
    "setup": "A team wants an agent that reads support emails from the public and can issue refunds.",
    "title": "What worries you most?",
    "options": [
-    "The agent's replies might be too long",
+    "The agent's replies might be too long or sound unfriendly",
     "The model may be updated later",
     "An email could carry instructions that trigger a refund"
    ],
@@ -96,11 +96,11 @@
    "setup": "The refund agent must go ahead. You can require one safeguard before launch.",
    "title": "Which one do you pick?",
    "options": [
-    "A longer system prompt telling it to be careful",
+    "A longer system prompt that tells it to be careful with money",
     "A content filter on its replies",
-    "A person approves refunds above a small limit, enforced outside the model"
+    "A person approves large refunds, enforced outside the model"
    ],
-   "answer": "A person approves refunds above a small limit, enforced outside the model",
+   "answer": "A person approves large refunds, enforced outside the model",
    "body": "A limit in code holds even when the model is fooled. Prompts and filters lower the odds but can be talked around.",
    "source": "AI agents · Practice scenario, a judgement call",
    "simpler": "Put a real lock on the till, not a polite sign.",
@@ -111,7 +111,7 @@
    "setup": "A developer has given an agent an admin's API key so that it \"just works\" for the demo.",
    "title": "What do you ask for instead?",
    "options": [
-    "The same key, changed every month",
+    "The same key, changed every month and kept in a vault",
     "Its own identity with only the access this task needs",
     "The key moved into the system prompt"
    ],
@@ -126,7 +126,7 @@
    "setup": "You discover 60 agents built by different teams. Nobody can say who owns half of them.",
    "title": "What comes first?",
    "options": [
-    "Turn them all off today",
+    "Turn them all off today, then wait to see who asks",
     "Write an agent standard for next year",
     "List them with an owner, their access and their tools"
    ],
@@ -141,7 +141,7 @@
    "setup": "A team wants to connect an agent to an MCP server they found on GitHub.",
    "title": "What's the sensible answer?",
    "options": [
-    "Yes, because the code is open source",
+    "Yes, because open source code has been checked by many people",
     "No, because MCP is unsafe",
     "Review it, pin the version and allow only the tools needed"
    ],
@@ -157,7 +157,7 @@
    "title": "What do you do before turning it on?",
    "options": [
     "Nothing, because MFA is always safe",
-    "Exclude all the administrators",
+    "Exclude all the administrators, so that nobody important is locked out",
     "Exclude emergency accounts and run it in report-only first"
    ],
    "answer": "Exclude emergency accounts and run it in report-only first",
@@ -171,7 +171,7 @@
    "setup": "A supplier needs to look after one server. They've asked for VPN access to the network.",
    "title": "What do you offer?",
    "options": [
-    "VPN access with a strong password",
+    "VPN access with a strong password, reviewed at the end of the contract",
     "A shared admin account",
     "Access to that one server, for set hours, with MFA and logging"
    ],
@@ -188,7 +188,7 @@
    "options": [
     "Put it behind a proxy that checks identity, and isolate it",
     "Accept the risk and wait",
-    "Give it its own local passwords"
+    "Give it its own local passwords, longer than the normal ones"
    ],
    "answer": "Put it behind a proxy that checks identity, and isolate it",
    "body": "The proxy adds modern checks in front of an app that can't do them, and isolation limits the damage if it's breached.",
@@ -203,7 +203,7 @@
    "options": [
     "Leave it, because they're trusted",
     "Make the role available on request, for a limited time",
-    "Remove it with no replacement"
+    "Remove it today, and give them no other way to do the work"
    ],
    "answer": "Make the role available on request, for a limited time",
    "body": "The issue isn't trust. A stolen account with standing rights gives an attacker everything, at any hour.",
@@ -218,7 +218,7 @@
    "options": [
     "With those on an attack path to something important",
     "With the oldest",
-    "With the quickest, to raise the score"
+    "With the quickest ones, so that the score rises every week"
    ],
    "answer": "With those on an attack path to something important",
    "body": "An attack path links an exposed way in to a valuable target. Breaking one of those cuts more risk than dozens of tidy-ups.",
@@ -232,7 +232,7 @@
    "title": "What do you do first?",
    "options": [
     "Raise a ticket for next sprint",
-    "Delete the storage account",
+    "Delete the storage account now, before anyone else finds the files",
     "Agree an urgent block with the owner, and check the access logs"
    ],
    "answer": "Agree an urgent block with the owner, and check the access logs",
@@ -248,7 +248,7 @@
    "options": [
     "Use policy to deny public storage, with a way to ask for exceptions",
     "Email the teams again",
-    "Scan more often"
+    "Scan every hour, and close anything public as soon as it's found again"
    ],
    "answer": "Use policy to deny public storage, with a way to ask for exceptions",
    "body": "Prevention beats finding it again. The exception route matters, because without one people work around the rule.",
@@ -261,11 +261,11 @@
    "setup": "A project wants to go live on Friday. Its design has one serious gap that will take three weeks to fix.",
    "title": "What's your best move?",
    "options": [
-    "Set out the risk, a stopgap and a fix date, for the risk owner to decide",
+    "Set out the risk, a stopgap and a fix date for the risk owner",
     "Block it and say no more",
-    "Approve it quietly to keep the peace"
+    "Approve it quietly this time, and raise the gap after it goes live"
    ],
-   "answer": "Set out the risk, a stopgap and a fix date, for the risk owner to decide",
+   "answer": "Set out the risk, a stopgap and a fix date for the risk owner",
    "body": "Your job is to make the choice clear. The person who owns the business risk should accept it in writing, with an end date.",
    "source": "Cloud posture · Practice scenario, a judgement call",
    "simpler": "Lay out the choice, and let the owner choose.",
@@ -276,7 +276,7 @@
    "setup": "At 2 am an alert shows a staff member signing in from a new country, then creating an inbox rule that hides mail.",
    "title": "What do you do first?",
    "options": [
-    "Email the user to ask about it",
+    "Email the user to ask about it, and wait for their reply",
     "Wait for a second alert",
     "Revoke their sessions, reset sign-in and remove the rule"
    ],
@@ -292,7 +292,7 @@
    "title": "What's the best response?",
    "options": [
     "Move them to cheaper storage and keep what detections need",
-    "Stop collecting firewall logs",
+    "Stop collecting firewall logs, since no detection uses them today",
     "Ask for more budget"
    ],
    "answer": "Move them to cheaper storage and keep what detections need",
@@ -306,11 +306,11 @@
    "setup": "One detection rule fires 300 times a day. Analysts now close its alerts without looking.",
    "title": "What do you do?",
    "options": [
-    "Tell analysts to look harder",
-    "Tune it to what's worth acting on, then test it still catches the attack",
+    "Tell analysts to look harder, and check on them each week",
+    "Tune it, then test that it still catches the attack",
     "Turn it off for good"
    ],
-   "answer": "Tune it to what's worth acting on, then test it still catches the attack",
+   "answer": "Tune it, then test that it still catches the attack",
    "body": "A rule that's always ignored protects nobody. Tuning wins back attention, and the test proves you haven't tuned out the real thing.",
    "source": "Security operations · Practice scenario, a judgement call",
    "simpler": "An alarm that never stops is the same as no alarm.",
@@ -322,10 +322,10 @@
    "title": "What's the best first step?",
    "options": [
     "Buy quantum key distribution equipment",
-    "Wait until a quantum computer breaks RSA",
-    "List where you use public-key encryption and which data must stay secret longest"
+    "Wait until a quantum computer breaks RSA, then replace everything together",
+    "List where you use public-key encryption and what must stay secret longest"
    ],
-   "answer": "List where you use public-key encryption and which data must stay secret longest",
+   "answer": "List where you use public-key encryption and what must stay secret longest",
    "body": "You can't plan a move without knowing what to move. Long-lived secrets go first, because attackers can record them now and decrypt them later.",
    "source": "Post-quantum · Practice scenario, a judgement call",
    "simpler": "Make a list before you start packing.",
@@ -337,10 +337,10 @@
    "title": "Which question matters most for post-quantum?",
    "options": [
     "Does it use AES-256?",
-    "When will it support ML-KEM, and can algorithms be changed by an update?",
-    "Is the vendor building a quantum computer?"
+    "When will it support ML-KEM through an update?",
+    "Is the vendor building its own quantum computer?"
    ],
-   "answer": "When will it support ML-KEM, and can algorithms be changed by an update?",
+   "answer": "When will it support ML-KEM through an update?",
    "body": "Key exchange is the part at risk, and ML-KEM is the standard replacement. AES-256 is already considered strong enough.",
    "source": "Post-quantum · Practice scenario, a judgement call",
    "simpler": "Ask whether the lock can be changed later.",
@@ -352,7 +352,7 @@
    "title": "How do you respond?",
    "options": [
     "Decline, and ask for standard algorithms in a validated module",
-    "Trial it on your most sensitive data",
+    "Trial it on your most sensitive data, since that needs it most",
     "Trust it if it costs more"
    ],
    "answer": "Decline, and ask for standard algorithms in a validated module",

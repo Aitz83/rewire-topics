@@ -14,8 +14,8 @@
    "title": "What is new about ARTEX?",
    "options": [
     "AI does the planning between steps",
-    "Its secret exploits",
-    "It can't be detected"
+    "It carries secret exploits nobody else has",
+    "It can't be detected by any security tool"
    ],
    "answer": "AI does the planning between steps",
    "body": "It mostly runs well-known tools. What changes is speed: the software picks the next step, not a person.",
@@ -67,8 +67,8 @@
    "kind": "quiz",
    "title": "Did removing the original ARTEX repository end the problem?",
    "options": [
-    "Yes",
-    "Only in Europe",
+    "Yes, the code only worked from that repository",
+    "Only for people who live in Europe",
     "No, copies and forks live on"
    ],
    "answer": "No, copies and forks live on",
@@ -113,9 +113,9 @@
    "kind": "quiz",
    "title": "How does Cobalt Strike differ from an agentic framework?",
    "options": [
-    "It's faster",
+    "It plans its own next steps once it's running",
     "A human decides each step",
-    "It has no implant"
+    "It has no implant to leave behind"
    ],
    "answer": "A human decides each step",
    "body": "Agentic tools replace the human's thinking time with a planning loop.",
@@ -173,7 +173,7 @@
    "kind": "quiz",
    "title": "Someone says \"we saw ARTEX, so it must be China\". What's wrong with that?",
    "options": [
-    "Nothing",
+    "Nothing, the name proves it",
     "Anyone can download it",
     "ARTEX is only used by criminals"
    ],
@@ -225,8 +225,8 @@
    "kind": "quiz",
    "title": "Are these attacks fully autonomous?",
    "options": [
-    "Yes, from start to finish",
-    "No AI is really involved",
+    "Yes, from the first scan to the final report",
+    "No AI is really involved in any of the steps",
     "Not usually, people still steer them"
    ],
    "answer": "Not usually, people still steer them",
@@ -256,7 +256,7 @@
    "title": "Which web traffic pattern suggests an agent rather than a person?",
    "options": [
     "Several client tools from one address within a minute",
-    "One slow scan from one tool",
+    "One tool scanning slowly over several weeks",
     "A single failed sign-in"
    ],
    "answer": "Several client tools from one address within a minute",
@@ -293,9 +293,9 @@
    "kind": "quiz",
    "title": "You write a rule for the user agent \"artex-enrich/1.0\". How long will it stay useful?",
    "options": [
-    "For years",
+    "For years, because the name is built in",
     "Until someone changes the default",
-    "It never works"
+    "It never works, because agents hide it"
    ],
    "answer": "Until someone changes the default",
    "body": "Default names are a cheap early catch. Rely on behaviour for lasting detection.",
@@ -332,7 +332,7 @@
    "title": "You disable a user in Entra. How long might an access token keep working without continuous access evaluation?",
    "options": [
     "60 to 90 minutes",
-    "5 minutes",
+    "5 minutes, because tokens are checked constantly",
     "24 hours"
    ],
    "answer": "60 to 90 minutes",
@@ -378,8 +378,8 @@
    "title": "Which sign-in control matters most against stolen passwords?",
    "options": [
     "Phishing-resistant MFA",
-    "Longer passwords",
-    "SMS codes"
+    "Longer passwords, changed every 30 days",
+    "Codes sent by text message"
    ],
    "answer": "Phishing-resistant MFA",
    "body": "Passkeys and security keys can't be sprayed, guessed or passed on by a fake sign-in page.",
@@ -409,7 +409,7 @@
    "options": [
     "A workbook",
     "A watchlist of decoys and a rule on any use",
-    "A longer retention period"
+    "A longer retention period on the sign-in logs"
    ],
    "answer": "A watchlist of decoys and a rule on any use",
    "body": "Nobody should ever use a decoy, so the rule can be simple and nearly free of false alarms.",

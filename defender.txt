@@ -23,7 +23,7 @@ E It's a list of everything done, with an undo button beside many items. | A scr
 S Attack disruption · Microsoft Learn
 C What is automatic attack disruption? | Defender spots an active attack with high confidence, then contains the devices or disables the users involved, in the middle of the attack.
 E It pulls the fire door shut while the fire is still small. | At 2 am ransomware starts on one PC. The account is disabled before the file server is touched.
-Q Which attacks is automatic disruption built for? | Phishing simulations | *Ransomware and business email compromise | Missing patches | It also covers adversary-in-the-middle phishing, where session cookies get stolen.
+Q Which attacks is automatic disruption built for? | Phishing simulations | *Ransomware and business email compromise | Missing patches and weak device settings | It also covers adversary-in-the-middle phishing, where session cookies get stolen.
 E It's for attacks where every minute costs you. | Someone takes over a mailbox to change an invoice. The account is disabled before the payment goes out.
 R Don't rush to release a contained device | Disruption can be undone with a click, but work out how the attacker got in first. Otherwise you let them straight back in.
 E Don't unlock the door until you know how they got the key. | A device is released on Monday. The stolen password was never changed, so they're back on Tuesday.
@@ -35,7 +35,7 @@ C What's the main difference between Plan 1 and Plan 2? | Plan 1 is prevention: 
 E One is a lock. The other adds cameras and a detective. | With Plan 1 you know malware was blocked. With Plan 2 you can see what happened just before it.
 C What does EDR do that antivirus doesn't? | It records behaviour and spots an attack in progress, even when no file is known to be bad.
 E It watches what things do, not only what they're called. | Word starts PowerShell, which downloads a file. Nothing is on a bad list, but the behaviour raises an alert.
-Q You isolate a device. What still works? | Web browsing | *Its connection to Defender | File shares | You can keep investigating it. Outlook and Teams can be left on if you choose.
+Q You isolate a device. What still works? | Web browsing, but only to trusted sites | *Its connection to Defender | File shares inside your own network | You can keep investigating it. Outlook and Teams can be left on if you choose.
 E The patient is in quarantine, but the doctor can still phone. | A laptop can't reach the internet or the file shares, yet you still collect evidence from it.
 C What's the difference between isolating and containing a device? | Isolate acts on the managed device itself. Contain tells your other devices to refuse traffic from one you may not manage.
 E One locks somebody in their room. The other tells everyone not to open the door to them. | An old printer with no agent is misbehaving, so the managed devices are told to ignore it.
@@ -53,7 +53,7 @@ R Attack surface reduction blocks the tricks, not the malware | Rules stop behav
 E It bans the crowbar, not each burglar. | A brand-new virus arrives in a Word file. It can't start another program, so it goes nowhere.
 C How do you roll out attack surface reduction rules safely? | Start in audit mode, review what would be blocked, add exclusions, then warn or block in rings.
 E Watch first, then warn, then block. | Audit mode shows that the payroll macro would break. It gets an exclusion before blocking starts.
-Q What do attack surface reduction rules need on the device? | A third-party antivirus | *Defender Antivirus in active mode | Defender for Identity | With another antivirus in charge and Defender passive, the rules don't work.
+Q What do attack surface reduction rules need on the device? | A third-party antivirus in active mode | *Defender Antivirus in active mode | A Defender for Identity sensor running | With another antivirus in charge and Defender passive, the rules don't work.
 E The rules only work if the right guard is on duty. | A company's rules do nothing for a year, because another antivirus was in charge the whole time.
 C What does network protection do? | It blocks connections to dangerous or banned sites from any process on the device, not just the browser.
 E It checks every phone call out of the house, whoever dials. | A script, not a browser, tries to reach a known bad site. The connection is refused.
@@ -63,7 +63,7 @@ C When does Safe Links check a link? | When the user clicks it, as well as on de
 E It checks the bridge as you step on, not only when it was built. | A link is clean at 8 am and turned into a fake login page at noon. The 1 pm click is blocked.
 C What does Safe Attachments do? | It opens the attachment in a sandbox and watches what it does before letting it through.
 E Someone opens the parcel in a safe room first. | An invoice opens in the sandbox and tries to download a program. The user never receives it.
-Q People complain that Safe Attachments holds up their email. Which mode helps? | Off | Monitor | *Dynamic Delivery | The message arrives straight away, and the attachment follows once it's been checked.
+Q People complain that Safe Attachments holds up their email. Which mode helps? | Off, but only for managers | Monitor, which delivers everything | *Dynamic Delivery | The message arrives straight away, and the attachment follows once it's been checked.
 E You get the letter now and the parcel once it's checked. | A recruiter reads the email straight away. The CV opens two minutes later.
 C What is zero-hour auto purge? | It pulls messages out of mailboxes after delivery, once they're found to be bad, whether they were read or not.
 E It's a recall on something already delivered. | An email seemed fine at 9. At 10 it's known to be phishing, and it disappears from every inbox.
@@ -77,7 +77,7 @@ E Nobody gets to open the poison cupboard themselves. | A user is sure an invoic
 S Defender for Identity · Microsoft Learn
 C What does Defender for Identity protect? | On-premises Active Directory. It watches domain controllers for recon, stolen credentials and lateral movement.
 E It watches the building where all the keys are kept. | A PC in reception suddenly asks for a list of every admin. That's not normal, so an alert is raised.
-Q Where do Defender for Identity sensors go? | On every laptop | *On all domain controllers, plus AD FS, AD CS and Entra Connect | In Azure only | One domain controller without a sensor is a blind spot.
+Q Where do Defender for Identity sensors go? | On every laptop that signs in to the domain, but not on servers | *On all domain controllers, plus AD FS, AD CS and Entra Connect | In Azure only | One domain controller without a sensor is a blind spot.
 E Put a camera on every door to the key room. | A forgotten domain controller at a branch has no sensor. That's the one the attacker uses.
 C Why does an AD FS server need the same protection as a domain controller? | An attacker who controls it can forge sign-in tokens, get around MFA and become anyone.
 E Whoever owns the stamp can make any passport. | An attacker takes the signing certificate and signs in to cloud mail as the finance director.
@@ -93,7 +93,7 @@ C What does Defender for Cloud Apps do? | It finds the SaaS apps people use, sco
 E It shows which web apps people really use, and what they do there. | It finds a team keeping customer lists in a free file-sharing site that nobody approved.
 R You have more shadow IT than you think | IT teams tend to guess 30 or 40 cloud apps. Microsoft says the average organisation uses more than 1,000.
 E You can't guard rooms you don't know exist. | A company expects 40 apps. The first report lists several hundred, including three PDF converters.
-Q You tag an AI app "Unsanctioned". What enforces the block on laptops? | Safe Links | *Defender for Endpoint's network protection | Conditional Access | It can take a few hours to reach every device.
+Q You tag an AI app "Unsanctioned". What enforces the block on laptops? | Safe Links, by rewriting the app's address | *Defender for Endpoint's network protection | Conditional Access | It can take a few hours to reach every device.
 E The label is the decision. The laptop does the stopping. | You tag a chatbot on Monday morning. By the afternoon, laptops show a block page.
 C What is Conditional Access App Control? | A proxy for live sessions. For example, someone on a personal laptop can read files but not download them.
 E You can look at the book in the library but not take it home. | A contractor on their own laptop views a report. The download button gives a message instead.
@@ -103,7 +103,7 @@ E You changed the locks, but you'd already given someone a key. | A "calendar he
 S Defender for Cloud · Microsoft Learn
 C What are the two halves of Defender for Cloud? | Posture management, which finds weaknesses, and workload protection, which detects attacks.
 E One checks the locks. The other listens for breaking glass. | Monday: a storage account is open to the public. Tuesday: someone is downloading from it at speed.
-Q Which of these is in the free tier of Defender for Cloud? | Attack path analysis | *Recommendations and secure score | Agentless scanning | Attack paths and agentless scanning need the paid Defender CSPM plan.
+Q Which of these is in the free tier of Defender for Cloud? | Attack path analysis and cloud security explorer | *Recommendations and secure score | Agentless scanning of every server | Attack paths and agentless scanning need the paid Defender CSPM plan.
 E The checklist is free. The map of break-in routes costs extra. | A small firm starts with the free score and fixes the ten worst items before paying for anything.
 C What does attack path analysis show? | How an attacker could chain weaknesses from the internet to something valuable, so you fix what's really reachable.
 E It draws the burglar's route, door by door. | Public server, weak permission, customer database. Close the public port and the route is gone.

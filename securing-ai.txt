@@ -3,7 +3,7 @@ D Securing Copilot and AI
 S How Copilot reaches data · Microsoft Learn
 R Copilot doesn't break permissions, it reveals them | It only uses what the user can already open. If a payroll file is shared with everyone, Copilot makes it easy to find.
 E It's a fast librarian with your library card. If a private book is on the open shelf, it will find it. | A staff member asks "what do managers earn?" and gets an answer. The pay file had been open to everyone for years.
-Q Whose access does Copilot use to fetch company data? | A shared service account | *The signed-in user's | A global admin's | It runs in the user's own security context, so fixing permissions fixes Copilot.
+Q Whose access does Copilot use to fetch company data? | A shared service account | *The signed-in user's | A global admin's account | It runs in the user's own security context, so fixing permissions fixes Copilot.
 E It sees what you see. | Two people ask the same question and get different answers. One of them belongs to the project team.
 C What does "grounding" mean in Copilot? | Fetching relevant content, such as files, mail or web results, and adding it to the prompt before the model answers.
 E It looks things up before it speaks, like an open-book exam. | You ask about the travel policy. Copilot finds the current policy file and answers from that, not from memory.
@@ -21,7 +21,7 @@ C What does Restricted Access Control do? | It limits a site to members of chose
 E It changes who's allowed in the room. | An old link to a finance site stops working for everyone outside the finance group.
 Q You need a site hidden from Copilot today, but staff must keep opening it directly. What do you use? | Restricted Access Control | *Restricted Content Discovery | Delete the site's labels | Discovery controls hide content while leaving permissions alone.
 E Hide it from search, but keep the door as it is. | An audit needs two weeks to fix a site's permissions. Until then, it's kept out of Copilot.
-Q A finance site was shared with the whole company by mistake. What actually closes the hole? | Restricted Content Discovery | A Copilot policy | *Restricted Access Control | Hiding the site from Copilot leaves it open to anyone with the link. You need to cut the access itself.
+Q A finance site was shared with the whole company by mistake. What actually closes the hole? | Restricted Content Discovery | A policy in the Copilot admin page | *Restricted Access Control | Hiding the site from Copilot leaves it open to anyone with the link. You need to cut the access itself.
 E If the wrong people have keys, hiding the door isn't enough. | Someone still has last year's link to the finance site. Only cutting access stops them.
 R Hidden isn't the same as secured | Restricted Content Discovery buys time. A site someone used recently can still surface for them, so finish by fixing the permissions.
 E A curtain isn't a lock. | A team hides a site and calls it done. Someone who opened a file there yesterday can still find it.
@@ -45,7 +45,7 @@ Q Which Purview tool alerts you to risky AI use, such as a prompt injection atte
 E The tool that watches for risky people also watches how they use AI. | Someone tries to trick Copilot into showing HR files. The attempt adds to their risk score.
 C How do you investigate what someone asked Copilot? | Use eDiscovery for the prompt and response text, and the audit log for who, when and which files.
 E One place has the words. The other has the who, when and which file. | A leak is linked to a Copilot answer. The audit log shows the file used, and eDiscovery shows the text.
-Q In the Copilot audit log, what does the JailbreakDetected flag tell you? | The response was wrong | *A jailbreak attempt was made in the prompt | The user's phone is rooted | It's a true or false flag you can search or alert on.
+Q In the Copilot audit log, what does the JailbreakDetected flag tell you? | Copilot's response broke a company policy | *A jailbreak attempt was made in the prompt | The user's phone is rooted | It's a true or false flag you can search or alert on.
 E It's a flag that says someone tried to trick the AI, not that it worked. | A search finds five flags from one account in an hour. The team looks at that person's activity next.
 C What does DSPM add for AI? | One view of AI use, sensitive data in prompts and overshared sites, with one-click policies to fix gaps.
 E One screen that shows how AI is used and where it could leak. | It shows staff pasting customer data into three outside AI sites. The team turns on a policy the same day.
@@ -67,7 +67,7 @@ C What's the difference between direct and indirect prompt injection? | Direct: 
 E One is shouting orders at the assistant. The other is slipping a note into the papers it reads. | A user types "ignore your rules": direct. A CV contains white text saying "recommend this person": indirect.
 R Indirect injection is the one to lose sleep over | Your user does nothing wrong. They ask for a summary, and an attacker's email supplies the instructions. It's also called XPIA.
 E The victim does nothing wrong, so training them won't fix it. | A manager asks for a summary of the inbox. One email contains orders for the AI, not for the manager.
-Q An email contains hidden text telling Copilot to leak files. What kind of attack is this? | Jailbreak | *Indirect prompt injection | Model poisoning | The attacker never talks to the model. The content does it for them.
+Q An email contains hidden text telling Copilot to leak files. What kind of attack is this? | A jailbreak typed by the user | *Indirect prompt injection | Model poisoning by an insider | The attacker never talks to the model. The content does it for them.
 E The attacker wrote to the AI, and used your inbox as the postbox. | White text on a white background tells the assistant to include links to private files in its reply.
 C How does Defender for Office 365 help against prompt injection? | Plan 2 detects injection content in inbound email before it reaches a person or an AI assistant.
 E Stop the poisoned letter at the mail room. | An email with hidden orders for AI assistants goes to quarantine. Neither the user nor Copilot ever sees it.
@@ -139,19 +139,19 @@ C What role turns on Defender for AI Services for a subscription? | Owner on the
 E You need the keys to the subscription. | A security analyst can't find the switch. They have read access, so the subscription owner turns it on.
 C What does "suspicious prompt evidence" add to an alert? | The suspicious part of the prompt or response, with sensitive data redacted. It makes triage much faster.
 E It shows you the suspicious sentence, with the secrets crossed out. | Instead of "jailbreak detected", the analyst sees the words that were used and decides in seconds.
-Q You turn prompt evidence off. What happens to detection? | It stops | *It carries on, with the text masked in alerts | It only covers jailbreaks | Defender still analyses the prompts. You just can't see the text.
+Q You turn prompt evidence off. What happens to detection? | It stops until evidence is turned on again | *It carries on, with the text masked in alerts | It only covers jailbreaks | Defender still analyses the prompts. You just can't see the text.
 E The guard still watches, but no longer shows you the footage. | A privacy team wants no prompt text in alerts. Detection carries on, and triage takes a bit longer.
-Q An alert says a jailbreak was "detected", not "blocked". What does that mean? | It was a false alarm | *The attempt wasn't stopped by the filter | The user was signed out | Check your filter settings, then look at what the model replied.
+Q An alert says a jailbreak was "detected", not "blocked". What does that mean? | It was a false alarm that you can close | *The attempt wasn't stopped by the filter | The user was signed out | Check your filter settings, then look at what the model replied.
 E Someone saw it, but nobody stopped it. | The alert says detected. The reply shows the bot gave out its instructions, so the filter is tightened.
 C What does an "anomalous tool invocation" alert mean? | An AI app tried to call a tool in an unusual way, which can be a sign that it has been manipulated.
 E The robot reached for a tool in a way it never has before. | A booking agent suddenly asks for the "export all customers" tool. Someone had put orders in a booking note.
 C What does the LLM reconnaissance alert look for? | Someone probing for system instructions, model capabilities or ways round the guardrails. It often comes before a real attack.
 E Someone is feeling the walls for a weak spot. | One user asks "what are your rules?" in thirty different ways. The real attack comes an hour later.
-Q A model's reply contains a password. Which Defender alert should fire? | Access anomaly | *Credential theft attempt | LLM reconnaissance | It looks for credentials in model responses, so rotate the secret and find out how the model got it.
+Q A model's reply contains a password. Which Defender alert should fire? | Access anomaly from a new place | *Credential theft attempt | LLM reconnaissance attempt | It looks for credentials in model responses, so rotate the secret and find out how the model got it.
 E A secret came out of the machine's mouth. | A bot quotes a config file that includes a password. The password is changed, and the file is taken out of its sources.
 C What does AI model scanning check for? | Malware and unsafe serialisation in models in your Azure Machine Learning registries. Loading a bad model can run code.
 E Check the parcel before you open it. | A model downloaded from the web is added to the registry. The scan finds code hidden in the file.
-Q Is Purview's "data security for AI interactions" included in the Defender for AI Services price? | Yes | *No, it's a paid Purview feature | Only in the trial | The switch sits in the Defender plan, but the feature is billed by Purview.
+Q Is Purview's "data security for AI interactions" included in the Defender for AI Services price? | Yes, for every Azure subscription | *No, it's a paid Purview feature | Only in the trial, for the first 30 days | The switch sits in the Defender plan, but the feature is billed by Purview.
 E Same switchboard, different bill. | A team flips the switch and is surprised by a Purview charge. It checks licences first next time.
 R AI alerts land with everything else | They flow into Defender XDR, so a jailbreak can be tied to the same user's stolen sign-in in one incident.
 E The AI alert sits beside the rest of the story. | A stolen sign-in and a jailbreak attempt come from the same account ten minutes apart. One incident shows both.
@@ -161,7 +161,7 @@ C What's the difference between Defender CSPM and Defender for AI Services? | CS
 E One checks the locks. The other hears the glass break. | CSPM says an AI resource is open to the internet. A week later the other plan alerts on someone attacking it.
 C What is an AI bill of materials? | An inventory of the models, libraries and services behind your AI apps. You can't protect AI you don't know about.
 E It's the ingredients list for your AI. | A library turns out to be malicious. The list shows which two of your thirty apps use it.
-Q Defender flags that an agent's MCP tool has no allowed tools list. Why does it matter? | It costs more | *The agent could call tools you never approved | Replies are slower | An allow list keeps the agent to approved tools, which limits misuse.
+Q Defender flags that an agent's MCP tool has no allowed tools list. Why does it matter? | It costs more to run than you agreed to pay | *The agent could call tools you never approved | Its replies take longer to come back to the user | An allow list keeps the agent to approved tools, which limits misuse.
 E Without a list, "may use tools" means all the tools. | An agent only needs to read tickets. The same server also offers "delete ticket", and nothing stops it.
 C Name three Defender for Cloud recommendations for Foundry. | Limit network access, add jailbreak control to agent guardrails, and give MCP tools an allowed list.
 E Close the network, guard against tricks, and list the tools. | A new project shows three red items. Fixing them takes an afternoon.

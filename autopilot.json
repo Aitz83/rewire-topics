@@ -21,7 +21,7 @@
    "kind": "quiz",
    "title": "Does Autopilot replace Windows with a company image?",
    "options": [
-    "Yes, always",
+    "Yes, it wipes the disk and installs your own image",
     "No, it configures the Windows that's already there",
     "Only on desktops"
    ],
@@ -44,8 +44,8 @@
    "title": "Who's best placed to register new laptops?",
    "options": [
     "The manufacturer or reseller",
-    "Each user",
-    "The help desk, by hand"
+    "Each user, on their first day at work",
+    "The help desk, by typing in each serial number"
    ],
    "answer": "The manufacturer or reseller",
    "body": "They can register at purchase, so nobody has to unbox the devices.",
@@ -73,7 +73,7 @@
    "kind": "quiz",
    "title": "Should you register someone's personal laptop?",
    "options": [
-    "Yes, it's quicker",
+    "Yes, it's quicker and the user can undo it later",
     "No, registered devices are treated as corporate",
     "Only if it's new"
    ],
@@ -103,11 +103,11 @@
    "kind": "quiz",
    "title": "What does pre-provisioning do?",
    "options": [
-    "Lets IT or a partner do the slow part before the user gets the device",
-    "Skips security settings",
+    "Lets IT do the slow part before the user gets the device",
+    "Skips the security settings so that the user can start work sooner",
     "Installs Windows from USB"
    ],
-   "answer": "Lets IT or a partner do the slow part before the user gets the device",
+   "answer": "Lets IT do the slow part before the user gets the device",
    "body": "The user then finishes a much shorter setup.",
    "source": "Setup modes · Microsoft Learn",
    "simpler": "The kitchen does the prep, so the meal is quick to serve.",
@@ -149,8 +149,8 @@
    "kind": "quiz",
    "title": "Setup takes 90 minutes. What's the first thing to look at?",
    "options": [
-    "The user's password",
-    "The laptop's colour",
+    "Whether the user typed the right password",
+    "Whether the laptop is the newest model",
     "How many apps block the desktop"
    ],
    "answer": "How many apps block the desktop",

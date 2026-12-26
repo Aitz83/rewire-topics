@@ -22,7 +22,7 @@
    "title": "Which conditions are usually the strongest starting point?",
    "options": [
     "Sensitivity labels combined with who it's shared with",
-    "File names",
+    "The names of files and the folders they're kept in",
     "File size"
    ],
    "answer": "Sensitivity labels combined with who it's shared with",
@@ -51,7 +51,7 @@
    "kind": "quiz",
    "title": "You raise the confidence level a rule needs. What usually happens?",
    "options": [
-    "More matches",
+    "More matches, because the rule looks at every file twice",
     "Nothing",
     "Fewer false alarms, but some real data may be missed"
    ],
@@ -67,7 +67,7 @@
    "title": "What's your best first move?",
    "options": [
     "Agree on the top two or three risks and start those in simulation",
-    "Turn on every template in block mode",
+    "Turn on every template in block mode, then remove those that cause trouble",
     "Say no"
    ],
    "answer": "Agree on the top two or three risks and start those in simulation",
@@ -80,11 +80,11 @@
    "kind": "quiz",
    "title": "In SharePoint, a file matches four rules. Which one is enforced?",
    "options": [
-    "The newest",
-    "All four",
-    "The most restrictive one, and the highest priority if there's a tie"
+    "The one that was edited most recently",
+    "All four, one after another",
+    "The most restrictive one"
    ],
-   "answer": "The most restrictive one, and the highest priority if there's a tie",
+   "answer": "The most restrictive one",
    "body": "The other matches are still recorded.",
    "source": "Rules and priority · Microsoft Learn",
    "simpler": "The strictest rule wins, and a tie goes to whoever is first in line.",
@@ -140,11 +140,11 @@
    "kind": "quiz",
    "title": "In SharePoint, can one DLP rule make an exception for a single person?",
    "options": [
-    "Yes, always",
-    "Not directly, because the policy follows the site, not the user",
-    "Only for owners"
+    "Only for the owner of the site, and only for one day",
+    "Not directly, because the policy follows the site",
+    "Yes, by adding the person to the rule's allow list"
    ],
-   "answer": "Not directly, because the policy follows the site, not the user",
+   "answer": "Not directly, because the policy follows the site",
    "body": "OneDrive policies can be scoped to users. SharePoint policies are scoped to sites.",
    "source": "Exchange, SharePoint and Teams · Microsoft Learn",
    "simpler": "The rule belongs to the room, not to the people in it.",
@@ -162,11 +162,11 @@
    "kind": "quiz",
    "title": "Why might a policy tip not appear, even though the policy works?",
    "options": [
-    "Tips are random",
-    "The app or file type may not support it, for example an encrypted file",
-    "The user is on holiday"
+    "Tips are only shown once a day to each user",
+    "The app or file type may not support it",
+    "The user is on holiday or working part-time"
    ],
-   "answer": "The app or file type may not support it, for example an encrypted file",
+   "answer": "The app or file type may not support it",
    "body": "Support varies by app, so test the ones your people actually use.",
    "source": "Exchange, SharePoint and Teams · Microsoft Learn",
    "simpler": "The alarm works, but not every room has a screen to show it.",
@@ -269,7 +269,7 @@
    "options": [
     "They use more memory",
     "A browser without DLP support could bypass the upload rule",
-    "They're out of date"
+    "They're usually out of date, so files are damaged on upload"
    ],
    "answer": "A browser without DLP support could bypass the upload rule",
    "body": "Sensitive files are blocked there, and the user is pointed to a supported browser.",
@@ -305,7 +305,7 @@
    "kind": "quiz",
    "title": "What should come along with a block on public AI tools?",
    "options": [
-    "A warning letter",
+    "A warning letter to anyone who tried them",
     "An approved AI tool people can use instead",
     "A slower network"
    ],
@@ -384,7 +384,7 @@
    "options": [
     "Ask what they're trying to do, then fix the process or the rule",
     "Remove their laptop",
-    "Turn off overrides for everyone"
+    "Turn off overrides for everyone and tell managers who caused it"
    ],
    "answer": "Ask what they're trying to do, then fix the process or the rule",
    "body": "Repeated overrides usually mean a real job has no approved way to get done.",
@@ -397,7 +397,7 @@
    "title": "What's a good sign that a DLP programme is working?",
    "options": [
     "Fewer risky events and fewer false alarms over time",
-    "Zero alerts",
+    "No alerts at all for three months in a row",
     "More policies each month"
    ],
    "answer": "Fewer risky events and fewer false alarms over time",
@@ -428,7 +428,7 @@
    "options": [
     "The policy hasn't reached the device yet",
     "DLP is broken",
-    "The user is an admin"
+    "The user has admin rights, so DLP skips them"
    ],
    "answer": "The policy hasn't reached the device yet",
    "body": "Changes take time to sync, so check the device's policy sync status before you edit again.",

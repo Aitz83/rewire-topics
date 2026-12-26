@@ -45,7 +45,7 @@
    "options": [
     "The colour of the header",
     "Explorer means Plan 2, and Real-time detections means Plan 1",
-    "Only Microsoft can tell you"
+    "Neither shows it, so only Microsoft support can tell you"
    ],
    "answer": "Explorer means Plan 2, and Real-time detections means Plan 1",
    "body": "They sit in the same place in the menu under Email and collaboration.",
@@ -97,7 +97,7 @@
    "options": [
     "You might block your own newsletters and invoices",
     "It costs more",
-    "It turns off SPF"
+    "It turns off SPF and DKIM checks for your own domain"
    ],
    "answer": "You might block your own newsletters and invoices",
    "body": "Start with none, read the reports, fix your real senders, then move to quarantine and reject.",
@@ -110,10 +110,10 @@
    "title": "Someone adds a partner's domain to the allowed senders list. What's the risk?",
    "options": [
     "Email gets slower",
-    "The partner gets access to your mail",
-    "Attackers who fake or take over that domain skip much of the filtering"
+    "The partner can read any mail your staff send to them",
+    "Attackers who fake that domain skip much of the filtering"
    ],
-   "answer": "Attackers who fake or take over that domain skip much of the filtering",
+   "answer": "Attackers who fake that domain skip much of the filtering",
    "body": "Microsoft advises against it. Submit the wrongly blocked email instead.",
    "source": "Policies · Microsoft Learn",
    "simpler": "You told the guard never to check anyone in that jacket.",
@@ -123,8 +123,8 @@
    "kind": "quiz",
    "title": "Which mail is quarantined even if the sender is on an anti-spam allow list?",
    "options": [
-    "Bulk mail",
-    "Newsletters",
+    "Bulk mail that people have complained about",
+    "Newsletters that people signed up for years ago",
     "Malware and high confidence phishing"
    ],
    "answer": "Malware and high confidence phishing",
@@ -175,9 +175,9 @@
    "kind": "quiz",
    "title": "Which attack often has no link and no attachment?",
    "options": [
-    "Ransomware email",
+    "Malware in a password-protected file",
     "Business email compromise",
-    "Drive-by download"
+    "A drive-by download from a hacked site"
    ],
    "answer": "Business email compromise",
    "body": "It's just words: \"Are you free? I need a payment made.\" Impersonation and behaviour checks matter more here.",
@@ -207,7 +207,7 @@
    "options": [
     "The Junk folder",
     "Submissions in the Defender portal",
-    "A support ticket"
+    "A support ticket to Microsoft"
    ],
    "answer": "Submissions in the Defender portal",
    "body": "It tells Microsoft and gives you a verdict. It can also create a temporary allow or block.",
@@ -229,7 +229,7 @@
    "options": [
     "How many people reported it, and how fast",
     "Who clicked",
-    "How many opened it"
+    "How many opened it, and on which device"
    ],
    "answer": "How many people reported it, and how fast",
    "body": "Someone will always click. A quick report lets you protect everyone else.",
@@ -250,11 +250,11 @@
    "setup": "Four people clicked a phishing link before it was blocked.",
    "title": "What do you do about them?",
    "options": [
-    "Send them a reminder about phishing",
+    "Send them a reminder about phishing, and book them on the next training course",
     "Only delete the email",
-    "Check their sign-ins, revoke sessions, reset passwords and look for new inbox rules"
+    "Check sign-ins, revoke sessions, reset passwords and look for new inbox rules"
    ],
-   "answer": "Check their sign-ins, revoke sessions, reset passwords and look for new inbox rules",
+   "answer": "Check sign-ins, revoke sessions, reset passwords and look for new inbox rules",
    "body": "Deleting the email doesn't undo a stolen session.",
    "source": "Investigate and respond · Microsoft Learn",
    "simpler": "Removing the bait doesn't unhook the fish.",
@@ -266,10 +266,10 @@
    "title": "What's the best fix?",
    "options": [
     "Turn off anti-phishing for finance",
-    "Allow the supplier's domain everywhere",
-    "Submit the emails, find out why they fail, and get the supplier to fix its email authentication"
+    "Allow the supplier's domain everywhere so that nothing is held up again",
+    "Submit the emails and get the supplier to fix its email authentication"
    ],
-   "answer": "Submit the emails, find out why they fail, and get the supplier to fix its email authentication",
+   "answer": "Submit the emails and get the supplier to fix its email authentication",
    "body": "It fixes the cause without giving attackers a gap.",
    "source": "Investigate and respond · Microsoft Learn",
    "simpler": "Mend the supplier's badge, don't sack the guard.",

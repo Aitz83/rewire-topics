@@ -9,7 +9,7 @@ C What are the main Zscaler products, in one line each? | ZIA protects internet 
 E One for the web, one for your own apps, one for "why is it slow?" | You browse the news through ZIA, open the HR system through ZPA, and ZDX explains the lag.
 C What does "inside-out connection" mean? | The private app's side dials out to Zscaler. Nothing listens for incoming connections, so there's nothing to find from the internet.
 E You can't knock on a door that isn't there. | An attacker scans the company's addresses and finds nothing, because the app phones out instead.
-Q A company replaces its VPN gateway with ZPA. What attack surface goes away? | Phishing emails | *An internet-facing login box | Stolen laptops | Exposed VPN gateways are a favourite target. ZPA's connectors only call out.
+Q A company replaces its VPN gateway with ZPA. What attack surface goes away? | Phishing emails sent to your staff | *An internet-facing login box | Laptops stolen from staff cars | Exposed VPN gateways are a favourite target. ZPA's connectors only call out.
 E You take away the front door that everyone was picking. | A flaw in VPN boxes hits the news on Friday. A company that removed theirs has a quiet weekend.
 R Hiding an app isn't the same as securing it | ZPA removes the open door, but a stolen session or a weak app is still a risk. You still need MFA, device checks and patching.
 E A hidden house can still be robbed by someone with the key. | Someone steals a signed-in session from a laptop. A device check and MFA are what stop them.
@@ -37,13 +37,13 @@ C What is Zscaler Client Connector? | The agent on a user's device. It sends tra
 E It's the small helper on your laptop that knows which way to send things. | It notices that your disk encryption is off, and policy then blocks the finance app.
 C How does Client Connector decide between ZIA and ZPA? | If the destination matches one of your private apps, it goes to ZPA. Internet and SaaS traffic goes to ZIA.
 E It reads the address and picks the right road. | "wiki.company.local" goes one way and "news.co.nz" goes the other. You don't notice.
-Q What's the main advantage of Z-Tunnel 2.0 over 1.0? | It needs no agent | *It carries all ports and protocols | It skips inspection | Tunnel 1.0 works like a web proxy, mostly for ports 80 and 443. Tunnel 2.0 sends everything.
+Q What's the main advantage of Z-Tunnel 2.0 over 1.0? | It needs no agent | *It carries all ports and protocols | It skips inspection to run faster | Tunnel 1.0 works like a web proxy, mostly for ports 80 and 443. Tunnel 2.0 sends everything.
 E One carries only web pages. The other carries everything. | A program phones home on an odd port. The old tunnel misses it and the new one sees it.
 C What does Z-Tunnel 2.0 use to carry traffic? | DTLS or TLS. If it can't connect, it falls back to Z-Tunnel 1.0.
 E It tries the fast road first, then falls back to the old one. | A hotel blocks the traffic it prefers. You still get web protection through the older tunnel.
-Q Users keep dropping from Z-Tunnel 2.0 to 1.0 at one office. What could cause it? | Too many URL rules | *NAT using several public IPs per device | An expired licence | Control and data connections then land on different Service Edges, and the tunnel fails.
+Q Users keep dropping from Z-Tunnel 2.0 to 1.0 at one office. What could cause it? | Too many URL rules in the office's policy | *NAT using several public IPs per device | An expired licence | Control and data connections then land on different Service Edges, and the tunnel fails.
 E Half your call goes to one office and half to another, so nobody can follow it. | One site has a pool of public addresses. Pinning each device to one address stops the drops.
-Q An office already sends traffic over GRE. What should you avoid? | Using ZDX there | *Running Z-Tunnel 2.0 inside the GRE tunnel | Logging | Zscaler advises against it. Use Tunnel 1.0 on that trusted network, or route 2.0 around GRE.
+Q An office already sends traffic over GRE. What should you avoid? | Using ZDX to monitor the same devices | *Running Z-Tunnel 2.0 inside the GRE tunnel | Logging | Zscaler advises against it. Use Tunnel 1.0 on that trusted network, or route 2.0 around GRE.
 E Don't post a parcel inside another parcel. | An office gets slow, broken pages after the agent is upgraded. The double tunnel was the reason.
 C What's the difference between a forwarding profile and an app profile? | A forwarding profile decides how traffic is sent on each type of network. An app profile applies settings, such as bypasses, to users and devices.
 E One picks the road. The other sets the rules for the car. | At the office, web traffic uses the site's tunnel. An app setting lets one banking tool bypass inspection.
@@ -73,11 +73,11 @@ E Keep a lane free for the ambulance. | On the day of a big match, video streams
 S TLS inspection · Zscaler Help
 C How does ZIA inspect encrypted traffic? | It acts as a proxy with two separate TLS sessions, one to the user and one to the website, and inspects what's in between.
 E It opens the letter, reads it, seals it again and sends it on. | A download from a secure site hides malware. It's caught in the middle, before it reaches you.
-Q Why must devices trust Zscaler's certificate, or your own custom one? | To speed up browsing | *Zscaler re-signs each site's certificate | To log in | Without that trust, browsers warn on every inspected site.
+Q Why must devices trust Zscaler's certificate, or your own custom one? | The certificate speeds up browsing | *Zscaler re-signs each site's certificate | To log in | Without that trust, browsers warn on every inspected site.
 E You have to know the guard's seal, or every letter looks tampered with. | A new Mac shows warnings on every site. Installing the certificate fixes them all.
 R No TLS inspection means very little security | Most web traffic and most malware is encrypted. Without inspection, DLP and sandboxing never see the content.
 E It's a guard checking sealed envelopes by weight. | A user uploads a customer list to a personal site. Without inspection, the log only shows a visit.
-Q Which traffic can't ZIA inspect? | Webmail | *Sites that require mutual TLS | File downloads | The site expects the user's own client certificate, and a proxy can't present it.
+Q Which traffic can't ZIA inspect? | Webmail | *Sites that require mutual TLS | Large file downloads | The site expects the user's own client certificate, and a proxy can't present it.
 E The other side wants to see your ID, and the guard can't show it for you. | A supplier's site fails through the proxy. It asks for the laptop's own certificate, so it gets a bypass.
 C Why do some apps break under TLS inspection? | They use certificate pinning: they only trust their own certificate, so they refuse the proxy's. They need a bypass.
 E It only opens for one face and won't talk to the guard. | A banking app shows "no connection" while the browser works fine. It needs an exception.
@@ -101,7 +101,7 @@ Q How does ZPA evaluate access rules? | All rules, strictest wins | *From the to
 E It reads the list from the top and stops at the first line that fits. | A broad "allow staff" rule sits above "block contractors", so the block never happens.
 C What is an application segment? | A group of apps, defined by name or IP and by port. It's the thing you grant access to.
 E It's a labelled bundle of doors. | "Finance apps, port 443" is one bundle, and only the finance team is given it.
-Q Why is a wildcard segment like *.company.local risky to leave in place? | It's slow | *It gives access to far more than people need | It breaks DNS | Use it to discover apps, then replace it with specific segments.
+Q Why is a wildcard segment like *.company.local risky to leave in place? | It's slow | *It gives access to far more than people need | It breaks DNS for every other private app | Use it to discover apps, then replace it with specific segments.
 E It's a master key you made just for moving day. | A wildcard finds 60 apps in a month. Six months on, everyone can still reach all 60.
 C What is a Private Service Edge? | A Service Edge you host yourself, so people in the office get the same zero trust checks without going out to the cloud.
 E It's the same checkpoint, but in your own building. | A factory's internet goes down for an hour. Staff inside can still open the local system safely.
@@ -151,7 +151,7 @@ R Run App Connectors in pairs at least | One connector is a single point of fail
 E Never have only one bridge. | One connector is updated at noon and 12 apps go dark. With two, nobody notices.
 C A private app fails through ZPA for everyone. What should you check first? | Whether the App Connector itself can resolve the name and reach the app on that port. The connector makes the final connection.
 E Ask the person standing next to the door whether it opens. | From the connector, the app's name doesn't resolve. Fix the DNS and everyone's back.
-Q Where do most ZPA projects slow down? | Installing the agent | *Working out who really uses which app | Buying licences | App discovery and owner sign-off take longer than the technology.
+Q Where do most ZPA projects slow down? | Installing the agent on every laptop | *Working out who really uses which app | Buying licences | App discovery and owner sign-off take longer than the technology.
 E The locks are easy. Finding out who needs a key is hard. | The agent is installed in two weeks. Agreeing who uses 200 old apps takes six months.
 R Roll out TLS inspection in rings | Start with IT, then a friendly team, then everyone. Developer tools often keep their own certificate stores and break first.
 E Test the water with your own toe first. | IT finds that a coding tool breaks on day one. It's fixed before 500 developers ever see it.
@@ -165,7 +165,7 @@ R Post-quantum traffic is already on your network | Current browsers use hybrid 
 E The new traffic is already here, whether you planned for it or not. | A team thinks this is a 2030 problem. A log shows that half its visits already use it.
 C Why can post-quantum TLS break older firewalls? | The first message is much bigger and gets split over several packets. Some devices can't put it back together.
 E The hello got too big for one envelope. | A few sites won't load through one old firewall. It throws away the second half of the message.
-Q ZIA inspects a session from a modern browser to an old server. What key exchange is used? | Classical on both sides | *Post-quantum to the browser, classical to the server | It's blocked | Each side is negotiated separately, so the half you control can still be protected.
+Q ZIA inspects a session from a modern browser to an old server. What key exchange is used? | Classical on both sides, because the server is old | *Post-quantum to the browser, classical to the server | It's blocked | Each side is negotiated separately, so the half you control can still be protected.
 E The guard speaks the new language to you and the old one to them. | You're on a new laptop visiting an old supplier site. Your side of the trip gets the stronger lock.
 C How can Zscaler help with a cryptography inventory? | It logs the key exchange and signature used in each session. A visibility report shows how much traffic is classical or post-quantum.
 E It keeps a tally of which locks people used. | The report shows that one old partner site makes up most of the weak traffic, so you call them.

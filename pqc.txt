@@ -5,11 +5,11 @@ C What is post-quantum cryptography? | New algorithms that run on ordinary compu
 E New locks for ordinary doors, built to hold against a future tool. | Your browser may already use it when you visit a big site, on the same laptop you've always had.
 R Harvest now, decrypt later | An attacker can record encrypted traffic today and open it once quantum computers are good enough. Secrets that must last for years are already at risk.
 E Someone steals your locked safe today and waits for a better drill. | Health records sent today could still embarrass someone in 20 years, so they need the new lock now.
-Q Which algorithms would a large quantum computer break? | AES-256 | *RSA and elliptic curve | SHA-256 | Shor's algorithm solves the maths behind RSA, Diffie-Hellman and elliptic curves.
+Q Which algorithms would a large quantum computer break? | AES-256 and other symmetric ciphers | *RSA and elliptic curve | SHA-256 and other hashes | Shor's algorithm solves the maths behind RSA, Diffie-Hellman and elliptic curves.
 E Some locks fail completely. Others only need to be a bit thicker. | The handshake that starts a secure visit breaks. The AES that protects the data after it holds up.
 C What does Shor's algorithm do? | It factors large numbers and solves discrete logarithms quickly on a quantum computer. That breaks today's public-key cryptography.
 E It finds the hidden pattern that the lock depends on. | A key that would take longer than the age of the universe to crack might take hours or days.
-Q What does Grover's algorithm mean for AES? | AES is broken | *AES-256 still has a good safety margin | AES must be replaced with RSA | Grover only speeds up guessing. Larger keys make up for it.
+Q What does Grover's algorithm mean for AES? | AES is broken and must be switched off | *AES-256 still has a good safety margin | AES must be replaced with RSA before 2030 | Grover only speeds up guessing. Larger keys make up for it.
 E It halves the effort, so use a longer key. | Trying AES-256 keys would still take more steps than anyone could ever run.
 C What is a CRQC? | A cryptographically relevant quantum computer: one powerful enough to break real keys. None is publicly known to exist, and nobody can say when one will.
 E It means a quantum computer that's truly strong enough to matter. | Today's machines make headlines, but none can open the keys that protect your bank.
@@ -21,7 +21,7 @@ E If the job takes longer than the time you have, you've already started late. |
 S The new standards · NIST
 C What are the three main NIST post-quantum standards? | FIPS 203 (ML-KEM), FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA). All three came out in August 2024.
 E One for sharing keys and two for signing. | A plan reads "ML-KEM for the VPN, ML-DSA for our software", and everyone knows which standard is which.
-Q What is ML-KEM used for? | Signing software | *Agreeing on a shared key | Hashing passwords | It replaces the job done by Diffie-Hellman or elliptic curve key exchange.
+Q What is ML-KEM used for? | Signing software updates | *Agreeing on a shared key | Hashing passwords in a database | It replaces the job done by Diffie-Hellman or elliptic curve key exchange.
 E It's how two strangers agree on a secret in a crowded room. | Your browser and a website use it in the first moments, then switch to AES.
 Q Which standard is the everyday choice for digital signatures? | ML-KEM | *ML-DSA | AES-GCM | SLH-DSA is the more cautious alternative, with bigger and slower signatures.
 E It's the everyday pen for signing. | A software company signs its updates with it, so your device can tell a real one from a fake.
@@ -65,7 +65,7 @@ C What is a CBOM? | A cryptography bill of materials. It lists the algorithms, k
 E It's an ingredients list, but for locks. | A flaw is found in one library. The list shows in minutes which six systems use it.
 C What is crypto-agility? | Being able to swap an algorithm through settings or an update, without rebuilding the system.
 E It's a lamp with a changeable bulb. | One team changes a setting and is done. Another has the algorithm written into its code and needs a year.
-Q Which system should move first? | A public website with no logins | *A VPN carrying health records | A test server | Long-lived secrets crossing networks you don't control are the most exposed to harvesting.
+Q Which system should move first? | A public website with no logins | *A VPN carrying health records | A test server with made-up data | Long-lived secrets crossing networks you don't control are the most exposed to harvesting.
 E Move the things that stay secret longest and travel furthest. | Medical data crosses the internet every day and matters for life. The brochure site can wait.
 C Name four places people forget they use public-key cryptography. | Any four of VPNs, SSH, code signing, device firmware, smart cards, email encryption, backups and links between services.
 E The locks you never see are the ones you forget. | Websites are done, and then someone asks how the office door cards are signed.
@@ -73,7 +73,7 @@ R Long-lived devices are the hard part | A controller installed today may still 
 E Think about the thing that'll still be bolted to the wall in 2040. | A water pump controller can only trust one old signature type. Replacing it means a site visit.
 C What should you ask a vendor about post-quantum support? | Which standards, in which version, when it's on by default, and whether the module has been validated.
 E "Which one, since when, is it on, and who checked?" | A vendor says "quantum-ready". The four questions show that it's a beta that is off by default.
-Q A vendor says its own secret algorithm is "quantum-proof". What should you do? | Buy it | *Ask for ML-KEM and ML-DSA instead | Use it next to RSA | Trust public standards that have been attacked for years, not claims you can't check.
+Q A vendor says its own secret algorithm is "quantum-proof". What should you do? | Buy it before your competitors do | *Ask for ML-KEM and ML-DSA instead | Use it, as long as RSA runs beside it | Trust public standards that have been attacked for years, not claims you can't check.
 E Don't trust a lock that nobody else has been allowed to pick. | A salesperson won't explain the method "for security reasons". That's your answer.
 C How is quantum key distribution different from post-quantum cryptography? | QKD uses special hardware and physics to share keys. Post-quantum cryptography is software, which is why it's what most organisations will use.
 E One needs a special pipe between two buildings. The other is an update. | A bank tries QKD between two sites. Its 10,000 laptops get the new maths through a normal patch.

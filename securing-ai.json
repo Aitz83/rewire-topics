@@ -15,7 +15,7 @@
    "options": [
     "The signed-in user's",
     "A shared service account",
-    "A global admin's"
+    "A global admin's account"
    ],
    "answer": "The signed-in user's",
    "body": "It runs in the user's own security context, so fixing permissions fixes Copilot.",
@@ -97,7 +97,7 @@
    "options": [
     "Restricted Access Control",
     "Restricted Content Discovery",
-    "A Copilot policy"
+    "A policy in the Copilot admin page"
    ],
    "answer": "Restricted Access Control",
    "body": "Hiding the site from Copilot leaves it open to anyone with the link. You need to cut the access itself.",
@@ -202,7 +202,7 @@
    "title": "In the Copilot audit log, what does the JailbreakDetected flag tell you?",
    "options": [
     "A jailbreak attempt was made in the prompt",
-    "The response was wrong",
+    "Copilot's response broke a company policy",
     "The user's phone is rooted"
    ],
    "answer": "A jailbreak attempt was made in the prompt",
@@ -286,8 +286,8 @@
    "title": "An email contains hidden text telling Copilot to leak files. What kind of attack is this?",
    "options": [
     "Indirect prompt injection",
-    "Jailbreak",
-    "Model poisoning"
+    "A jailbreak typed by the user",
+    "Model poisoning by an insider"
    ],
    "answer": "Indirect prompt injection",
    "body": "The attacker never talks to the model. The content does it for them.",
@@ -589,7 +589,7 @@
    "kind": "quiz",
    "title": "You turn prompt evidence off. What happens to detection?",
    "options": [
-    "It stops",
+    "It stops until evidence is turned on again",
     "It carries on, with the text masked in alerts",
     "It only covers jailbreaks"
    ],
@@ -604,7 +604,7 @@
    "title": "An alert says a jailbreak was \"detected\", not \"blocked\". What does that mean?",
    "options": [
     "The attempt wasn't stopped by the filter",
-    "It was a false alarm",
+    "It was a false alarm that you can close",
     "The user was signed out"
    ],
    "answer": "The attempt wasn't stopped by the filter",
@@ -633,9 +633,9 @@
    "kind": "quiz",
    "title": "A model's reply contains a password. Which Defender alert should fire?",
    "options": [
-    "Access anomaly",
+    "Access anomaly from a new place",
     "Credential theft attempt",
-    "LLM reconnaissance"
+    "LLM reconnaissance attempt"
    ],
    "answer": "Credential theft attempt",
    "body": "It looks for credentials in model responses, so rotate the secret and find out how the model got it.",
@@ -655,9 +655,9 @@
    "kind": "quiz",
    "title": "Is Purview's \"data security for AI interactions\" included in the Defender for AI Services price?",
    "options": [
-    "Yes",
+    "Yes, for every Azure subscription",
     "No, it's a paid Purview feature",
-    "Only in the trial"
+    "Only in the trial, for the first 30 days"
    ],
    "answer": "No, it's a paid Purview feature",
    "body": "The switch sits in the Defender plan, but the feature is billed by Purview.",
@@ -693,9 +693,9 @@
    "kind": "quiz",
    "title": "Defender flags that an agent's MCP tool has no allowed tools list. Why does it matter?",
    "options": [
-    "It costs more",
+    "It costs more to run than you agreed to pay",
     "The agent could call tools you never approved",
-    "Replies are slower"
+    "Its replies take longer to come back to the user"
    ],
    "answer": "The agent could call tools you never approved",
    "body": "An allow list keeps the agent to approved tools, which limits misuse.",

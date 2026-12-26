@@ -3,7 +3,7 @@
   {
    "name": "Architect scenarios",
    "cards": 24,
-   "version": "d7053a7d",
+   "version": "def7e65b",
    "files": [
     "scenarios.json"
    ],
@@ -13,7 +13,7 @@
   {
    "name": "ARTEX and AI attack agents",
    "cards": 45,
-   "version": "dc0f41b1",
+   "version": "00ceddd5",
    "files": [
     "artex.json"
    ],
@@ -23,7 +23,7 @@
   {
    "name": "Azure Network and Platform Security",
    "cards": 32,
-   "version": "cb56f66f",
+   "version": "024c7175",
    "files": [
     "azure-security.json"
    ],
@@ -33,7 +33,7 @@
   {
    "name": "Conditional Access",
    "cards": 52,
-   "version": "adee5f2a",
+   "version": "5f58f49a",
    "files": [
     "conditional-access-diagrams.json",
     "conditional-access.json"
@@ -45,7 +45,7 @@
   {
    "name": "Defender for Cloud",
    "cards": 82,
-   "version": "751dd906",
+   "version": "a6b5d3d2",
    "files": [
     "defender-for-cloud-diagrams.json",
     "defender-for-cloud.json"
@@ -57,7 +57,7 @@
   {
    "name": "Defender for Cloud Apps",
    "cards": 23,
-   "version": "ac5d48c0",
+   "version": "9df4a07c",
    "files": [
     "defender-for-cloud-apps.json"
    ],
@@ -67,7 +67,7 @@
   {
    "name": "Defender for Office 365",
    "cards": 25,
-   "version": "010b9ef0",
+   "version": "d9ac139e",
    "files": [
     "defender-for-office-365.json"
    ],
@@ -77,7 +77,7 @@
   {
    "name": "Detection Engineering and KQL",
    "cards": 33,
-   "version": "dc13e654",
+   "version": "0996fa3c",
    "files": [
     "detection-engineering.json"
    ],
@@ -87,7 +87,7 @@
   {
    "name": "Exam: CISSP",
    "cards": 68,
-   "version": "3fe6d8bc",
+   "version": "4bffee9c",
    "files": [
     "exam-cissp-2.json",
     "exam-cissp.json"
@@ -98,7 +98,7 @@
   {
    "name": "Exam: SC-100",
    "cards": 55,
-   "version": "0fdfa5e9",
+   "version": "a828523f",
    "files": [
     "exam-sc-100-2.json",
     "exam-sc-100.json"
@@ -109,7 +109,7 @@
   {
    "name": "Exam: SC-300",
    "cards": 57,
-   "version": "80569dd0",
+   "version": "4deca748",
    "files": [
     "exam-sc-300-2.json",
     "exam-sc-300.json"
@@ -120,7 +120,7 @@
   {
    "name": "Exam: SC-401",
    "cards": 56,
-   "version": "ab955a8d",
+   "version": "dd8cf883",
    "files": [
     "exam-sc-401-2.json",
     "exam-sc-401.json"
@@ -131,7 +131,7 @@
   {
    "name": "Identity Governance",
    "cards": 29,
-   "version": "be07b9e5",
+   "version": "c9da4b50",
    "files": [
     "identity-governance-diagrams.json",
     "identity-governance.json"
@@ -143,7 +143,7 @@
   {
    "name": "Incident Response",
    "cards": 30,
-   "version": "d42389d8",
+   "version": "81f6fd30",
    "files": [
     "incident-response-diagrams.json",
     "incident-response.json"
@@ -155,7 +155,7 @@
   {
    "name": "Large language models",
    "cards": 87,
-   "version": "1fc8981e",
+   "version": "effad7d2",
    "files": [
     "llms-diagrams.json",
     "llms.json"
@@ -167,7 +167,7 @@
   {
    "name": "Microsoft Defender",
    "cards": 51,
-   "version": "ba0a70a6",
+   "version": "e6bd242c",
    "files": [
     "defender.json"
    ],
@@ -177,7 +177,7 @@
   {
    "name": "Microsoft Defender for Identity",
    "cards": 39,
-   "version": "54fcdb07",
+   "version": "4026825c",
    "files": [
     "defender-for-identity.json"
    ],
@@ -187,7 +187,7 @@
   {
    "name": "Microsoft Entra",
    "cards": 47,
-   "version": "4728bb9b",
+   "version": "bdaa7cf6",
    "files": [
     "entra-diagrams.json",
     "entra.json"
@@ -199,7 +199,7 @@
   {
    "name": "Microsoft Intune",
    "cards": 39,
-   "version": "e90dcff2",
+   "version": "6046979e",
    "files": [
     "intune.json"
    ],
@@ -209,7 +209,7 @@
   {
    "name": "Microsoft Purview",
    "cards": 134,
-   "version": "3656d51b",
+   "version": "9fd0f053",
    "files": [
     "purview-2.json",
     "purview-diagrams.json",
@@ -222,7 +222,7 @@
   {
    "name": "Microsoft Sentinel",
    "cards": 57,
-   "version": "14b49def",
+   "version": "6ee201ad",
    "files": [
     "sentinel-diagrams.json",
     "sentinel.json"
@@ -234,7 +234,7 @@
   {
    "name": "Money basics",
    "cards": 22,
-   "version": "3cb69ff2",
+   "version": "ba4dc0c6",
    "files": [
     "money-basics.json"
    ],
@@ -244,7 +244,7 @@
   {
    "name": "Post-quantum cryptography",
    "cards": 36,
-   "version": "748f764d",
+   "version": "e39e3639",
    "files": [
     "pqc-diagrams.json",
     "pqc.json"
@@ -256,7 +256,7 @@
   {
    "name": "Privacy and AI Law",
    "cards": 29,
-   "version": "f05f1b61",
+   "version": "69b6addf",
    "files": [
     "privacy-ai-law.json"
    ],
@@ -266,7 +266,7 @@
   {
    "name": "Purview: Data Loss Prevention",
    "cards": 43,
-   "version": "782cdd88",
+   "version": "47e7caa1",
    "files": [
     "purview-dlp-diagrams.json",
     "purview-dlp.json"
@@ -278,7 +278,7 @@
   {
    "name": "Purview: Insider Risk Management",
    "cards": 42,
-   "version": "3fd5f9a5",
+   "version": "3533a446",
    "files": [
     "purview-insider-risk-diagrams.json",
     "purview-insider-risk.json"
@@ -290,7 +290,7 @@
   {
    "name": "Securing Copilot and AI",
    "cards": 126,
-   "version": "8a0d4014",
+   "version": "2731c647",
    "files": [
     "securing-ai-2.json",
     "securing-ai-diagrams.json",
@@ -303,7 +303,7 @@
   {
    "name": "Security Architecture",
    "cards": 27,
-   "version": "3e7c8e16",
+   "version": "9bb02eba",
    "files": [
     "security-architecture.json"
    ],
@@ -313,7 +313,7 @@
   {
    "name": "Security Copilot",
    "cards": 23,
-   "version": "f1eeda9b",
+   "version": "f0db4374",
    "files": [
     "security-copilot.json"
    ],
@@ -323,7 +323,7 @@
   {
    "name": "Security Frameworks and NZISM",
    "cards": 30,
-   "version": "fe4641bd",
+   "version": "182c8fb7",
    "files": [
     "security-frameworks.json"
    ],
@@ -333,7 +333,7 @@
   {
    "name": "Security news",
    "cards": 18,
-   "version": "dc56ddec",
+   "version": "35228c6a",
    "files": [
     "news.json"
    ],
@@ -343,7 +343,7 @@
   {
    "name": "Staying safe online",
    "cards": 18,
-   "version": "0b13c250",
+   "version": "d8d940b5",
    "files": [
     "online-safety.json"
    ],
@@ -353,7 +353,7 @@
   {
    "name": "The solar system",
    "cards": 19,
-   "version": "1c1a3eb9",
+   "version": "9f69d9dc",
    "files": [
     "solar-system.json"
    ],
@@ -363,7 +363,7 @@
   {
    "name": "Vulnerability Management",
    "cards": 26,
-   "version": "54236ffb",
+   "version": "b1e7e32e",
    "files": [
     "vulnerability-management.json"
    ],
@@ -373,7 +373,7 @@
   {
    "name": "Windows Autopilot",
    "cards": 26,
-   "version": "e513a71a",
+   "version": "61ec5850",
    "files": [
     "autopilot.json"
    ],
@@ -383,7 +383,7 @@
   {
    "name": "Zscaler",
    "cards": 140,
-   "version": "dd2ce994",
+   "version": "fd017d5d",
    "files": [
     "zscaler-ai.json",
     "zscaler-diagrams.json",

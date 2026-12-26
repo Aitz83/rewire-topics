@@ -51,7 +51,7 @@
    "kind": "quiz",
    "title": "Who's expected to use the NZISM?",
    "options": [
-    "Only the military",
+    "Only the military and its direct suppliers",
     "Government agencies, and others are encouraged to",
     "Banks only"
    ],
@@ -135,9 +135,9 @@
    "kind": "quiz",
    "title": "A small team has no framework at all. Where's a practical place to start?",
    "options": [
-    "All of 800-53",
+    "Every control in NIST SP 800-53",
     "CIS Implementation Group 1",
-    "ISO certification"
+    "Full ISO 27001 certification"
    ],
    "answer": "CIS Implementation Group 1",
    "body": "It's short and practical, and it covers the attacks you're most likely to see.",
@@ -173,7 +173,7 @@
    "kind": "quiz",
    "title": "What do Essential Eight maturity levels describe?",
    "options": [
-    "The age of your systems",
+    "How old your systems are, and how soon they need replacing",
     "How well the controls hold up against more capable attackers",
     "How many staff you have"
    ],
@@ -203,7 +203,7 @@
    "kind": "quiz",
    "title": "What does a policy enforcement point do?",
    "options": [
-    "Writes the policy",
+    "Writes the policy, then sends it out to every device and user",
     "Stores passwords",
     "Allows or blocks each request, based on the decision made elsewhere"
    ],
@@ -242,7 +242,7 @@
    "title": "You want to move DMARC to reject. What comes first?",
    "options": [
     "Turn it on tonight",
-    "Remove SPF",
+    "Remove SPF, so the two don't clash",
     "Read the reports and fix every genuine sender"
    ],
    "answer": "Read the reports and fix every genuine sender",
@@ -272,11 +272,11 @@
    "setup": "A board member asks, \"Are we secure?\" You have 30 seconds.",
    "title": "What's the best answer?",
    "options": [
-    "\"Yes, we passed the audit\"",
+    "\"Yes, we passed the audit with no serious findings\"",
     "\"Nobody is ever secure\"",
-    "\"Here are our top risks, what we've done, and what we need from you\""
+    "\"Here are our top risks, and what we need from you\""
    ],
-   "answer": "\"Here are our top risks, what we've done, and what we need from you\"",
+   "answer": "\"Here are our top risks, and what we need from you\"",
    "body": "Give them a decision they can make, not a feeling.",
    "source": "Using them well · Practice",
    "simpler": "Tell the captain about the rocks, not just that the boat is nice.",

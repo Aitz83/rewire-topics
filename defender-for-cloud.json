@@ -43,7 +43,7 @@
    "kind": "quiz",
    "title": "How is Defender for Cloud different from Defender for Cloud Apps?",
    "options": [
-    "They're the same product",
+    "They're the same product, sold under two licences",
     "One protects cloud infrastructure, the other SaaS use",
     "One is for AWS only"
    ],
@@ -133,9 +133,9 @@
    "kind": "quiz",
    "title": "What is the default security standard in Defender for Cloud?",
    "options": [
-    "PCI DSS",
+    "PCI DSS, because it covers payment data",
     "Microsoft cloud security benchmark",
-    "ISO 27001"
+    "ISO 27001, with your own changes added"
    ],
    "answer": "Microsoft cloud security benchmark",
    "body": "It's applied automatically when you turn Defender for Cloud on.",
@@ -171,7 +171,7 @@
    "kind": "quiz",
    "title": "Your classic score fell in July 2026, but nothing in your setup changed. What's a likely reason?",
    "options": [
-    "A breach",
+    "An attacker changed your settings to hide a breach",
     "New AWS and GCP recommendations now count",
     "The score expired"
    ],
@@ -232,7 +232,7 @@
    "title": "Your attack path page is empty. What does that mean?",
    "options": [
     "No externally exploitable path was found",
-    "You're completely secure",
+    "You're completely secure and can stop looking",
     "The plan is broken"
    ],
    "answer": "No externally exploitable path was found",
@@ -255,7 +255,7 @@
    "options": [
     "The one with the older name",
     "The internet-facing one that can read customer data",
-    "The one that's easier to patch"
+    "The one that's easiest to patch without any downtime"
    ],
    "answer": "The internet-facing one that can read customer data",
    "body": "Same flaw, different risk. That context is what you pay for in Defender CSPM.",
@@ -276,7 +276,7 @@
    "title": "A recommendation shows \"Not evaluated\" for risk. Why might that be?",
    "options": [
     "It's harmless",
-    "It was already fixed",
+    "It was already fixed and will disappear soon",
     "The resource isn't covered by Defender CSPM"
    ],
    "answer": "The resource isn't covered by Defender CSPM",
@@ -305,7 +305,7 @@
    "kind": "quiz",
    "title": "What replaced the Permissions Creep Index in Defender for Cloud?",
    "options": [
-    "Secure score",
+    "A new column in the secure score",
     "Nothing",
     "Recommendations based on activity"
    ],
@@ -373,9 +373,9 @@
    "kind": "quiz",
    "title": "Which machine will agentless scanning miss?",
    "options": [
-    "A Linux server",
+    "A Linux server without an agent",
     "One that's switched off",
-    "One in AWS"
+    "A server that runs in AWS"
    ],
    "answer": "One that's switched off",
    "body": "It only scans machines that are running at the scheduled time.",
@@ -403,8 +403,8 @@
    "kind": "quiz",
    "title": "A VM with customer-managed disk encryption isn't being scanned. What should you check?",
    "options": [
-    "Its operating system",
-    "Its size in memory",
+    "Whether its operating system is Windows",
+    "Whether it has enough memory for the scanner",
     "Whether the scanner can use the key"
    ],
    "answer": "Whether the scanner can use the key",
@@ -464,8 +464,8 @@
    "title": "How do on-premises servers join Defender for Servers with full features?",
    "options": [
     "Through Azure Arc",
-    "Through a VPN",
-    "They can't"
+    "Through a site-to-site VPN",
+    "They can't, only cloud servers do"
    ],
    "answer": "Through Azure Arc",
    "body": "Arc makes an outside server show up as an Azure resource, so policies and extensions can reach it.",
@@ -600,8 +600,8 @@
    "title": "Which APIs does Defender for APIs protect?",
    "options": [
     "Those published in Azure API Management",
-    "Any API on the internet",
-    "Only AWS APIs"
+    "Any API your developers call from the internet",
+    "Only APIs that are hosted in AWS or GCP"
    ],
    "answer": "Those published in Azure API Management",
    "body": "It checks for things like APIs without authentication, unused APIs and OWASP API threats.",
@@ -630,8 +630,8 @@
    "title": "You connect the AWS management account. What happens to new member accounts?",
    "options": [
     "They get connectors automatically",
-    "You add each one by hand",
-    "They're ignored"
+    "You add each one by hand from the portal",
+    "They're ignored until you reconnect"
    ],
    "answer": "They get connectors automatically",
    "body": "You can exclude specific accounts if you need to.",
@@ -643,9 +643,9 @@
    "kind": "quiz",
    "title": "Which AWS setup isn't supported for connecting the whole organisation?",
    "options": [
-    "The management account",
+    "The management account for the organisation",
     "A delegated administrator account",
-    "A single account"
+    "A single account with no members in it"
    ],
    "answer": "A delegated administrator account",
    "body": "Microsoft says to use the AWS management account itself.",
@@ -712,7 +712,7 @@
    "title": "What is a grace period in a governance rule?",
    "options": [
     "Time when open items don't lower the score",
-    "Time before an alert fires",
+    "Time you wait before an alert is sent out",
     "A free trial"
    ],
    "answer": "Time when open items don't lower the score",
@@ -747,9 +747,9 @@
    "kind": "quiz",
    "title": "A compliance control is greyed out. What does it mean?",
    "options": [
-    "You passed",
+    "You passed it and don't need to look again",
     "It can't be checked automatically",
-    "You failed"
+    "You failed it more than 30 days ago"
    ],
    "answer": "It can't be checked automatically",
    "body": "You need to assess it yourself and attach evidence.",

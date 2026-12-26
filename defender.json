@@ -91,7 +91,7 @@
    "options": [
     "Phishing simulations",
     "Ransomware and business email compromise",
-    "Missing patches"
+    "Missing patches and weak device settings"
    ],
    "answer": "Ransomware and business email compromise",
    "body": "It also covers adversary-in-the-middle phishing, where session cookies get stolen.",
@@ -136,8 +136,8 @@
    "title": "You isolate a device. What still works?",
    "options": [
     "Its connection to Defender",
-    "Web browsing",
-    "File shares"
+    "Web browsing, but only to trusted sites",
+    "File shares inside your own network"
    ],
    "answer": "Its connection to Defender",
    "body": "You can keep investigating it. Outlook and Teams can be left on if you choose.",
@@ -212,8 +212,8 @@
    "title": "What do attack surface reduction rules need on the device?",
    "options": [
     "Defender Antivirus in active mode",
-    "A third-party antivirus",
-    "Defender for Identity"
+    "A third-party antivirus in active mode",
+    "A Defender for Identity sensor running"
    ],
    "answer": "Defender Antivirus in active mode",
    "body": "With another antivirus in charge and Defender passive, the rules don't work.",
@@ -249,9 +249,9 @@
    "kind": "quiz",
    "title": "People complain that Safe Attachments holds up their email. Which mode helps?",
    "options": [
-    "Off",
+    "Off, but only for managers",
     "Dynamic Delivery",
-    "Monitor"
+    "Monitor, which delivers everything"
    ],
    "answer": "Dynamic Delivery",
    "body": "The message arrives straight away, and the attachment follows once it's been checked.",
@@ -316,7 +316,7 @@
    "title": "Where do Defender for Identity sensors go?",
    "options": [
     "On all domain controllers, plus AD FS, AD CS and Entra Connect",
-    "On every laptop",
+    "On every laptop that signs in to the domain, but not on servers",
     "In Azure only"
    ],
    "answer": "On all domain controllers, plus AD FS, AD CS and Entra Connect",
@@ -378,7 +378,7 @@
    "title": "You tag an AI app \"Unsanctioned\". What enforces the block on laptops?",
    "options": [
     "Defender for Endpoint's network protection",
-    "Safe Links",
+    "Safe Links, by rewriting the app's address",
     "Conditional Access"
    ],
    "answer": "Defender for Endpoint's network protection",
@@ -415,8 +415,8 @@
    "kind": "quiz",
    "title": "Which of these is in the free tier of Defender for Cloud?",
    "options": [
-    "Attack path analysis",
-    "Agentless scanning",
+    "Attack path analysis and cloud security explorer",
+    "Agentless scanning of every server",
     "Recommendations and secure score"
    ],
    "answer": "Recommendations and secure score",

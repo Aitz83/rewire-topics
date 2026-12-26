@@ -29,7 +29,7 @@
    "kind": "quiz",
    "title": "When should you tell someone under principle 3A?",
    "options": [
-    "Within a year",
+    "Within a year of collecting it, in your annual report",
     "As soon as reasonably practicable after collecting it",
     "Only if they ask"
    ],
@@ -45,7 +45,7 @@
    "options": [
     "The information is already publicly available",
     "It costs a bit of money",
-    "The person might complain"
+    "The person might complain if you told them"
    ],
    "answer": "The information is already publicly available",
    "body": "Cost or inconvenience on its own isn't enough. Others include serious threats and harm to the purpose of collection.",
@@ -75,7 +75,7 @@
    "options": [
     "When it has caused, or might cause, serious harm",
     "Always",
-    "Only when hackers are involved"
+    "Only when hackers got in from outside the organisation"
    ],
    "answer": "When it has caused, or might cause, serious harm",
    "body": "An email sent to the wrong person can count. How sensitive it is and who has it both matter.",
@@ -95,11 +95,11 @@
    "kind": "quiz",
    "title": "What must come before collecting biometrics under the code?",
    "options": [
-    "A press release",
-    "Showing it's necessary and proportionate, with safeguards in place",
+    "Getting approval from the police and a biometrics vendor",
+    "Showing it's necessary and proportionate, with safeguards",
     "Buying insurance"
    ],
-   "answer": "Showing it's necessary and proportionate, with safeguards in place",
+   "answer": "Showing it's necessary and proportionate, with safeguards",
    "body": "People must also be told clearly, including whether there's another option.",
    "source": "New Zealand privacy · Privacy Commissioner",
    "simpler": "Prove you need the big hammer before you swing it.",
@@ -117,8 +117,8 @@
    "kind": "quiz",
    "title": "When is the best time for a privacy impact assessment?",
    "options": [
-    "After launch",
-    "When a complaint comes in",
+    "After launch, when you can see real use",
+    "When a complaint comes in from a customer",
     "While the design can still change"
    ],
    "answer": "While the design can still change",
@@ -140,10 +140,10 @@
    "title": "Can GDPR apply to a New Zealand business?",
    "options": [
     "Never",
-    "Only with an EU office",
-    "Yes, if it offers goods or services to people in the EU or monitors them there"
+    "Only if it has an office or staff inside the EU",
+    "Yes, if it serves or monitors people in the EU"
    ],
-   "answer": "Yes, if it offers goods or services to people in the EU or monitors them there",
+   "answer": "Yes, if it serves or monitors people in the EU",
    "body": "Being far away doesn't matter. Who you're aiming at does.",
    "source": "Privacy ideas that travel · GDPR and Privacy Commissioner",
    "simpler": "Sell into their market, and you follow their rules.",
@@ -154,7 +154,7 @@
    "title": "How long does GDPR give a controller to tell the regulator about a breach?",
    "options": [
     "24 hours",
-    "30 days",
+    "30 days from the date that the breach began",
     "72 hours after becoming aware, where feasible"
    ],
    "answer": "72 hours after becoming aware, where feasible",
@@ -184,8 +184,8 @@
    "title": "When do the main high-risk duties now start?",
    "options": [
     "2 December 2027 for the listed uses",
-    "August 2026",
-    "They were cancelled"
+    "August 2026, as first planned, for all listed uses",
+    "They were cancelled, and nothing replaces them"
    ],
    "answer": "2 December 2027 for the listed uses",
    "body": "A 2026 change, Regulation (EU) 2026/1744, moved them. AI built into regulated products has until 2 August 2028.",
@@ -205,7 +205,7 @@
    "kind": "quiz",
    "title": "Which kind of system did the 2026 change add to the banned list?",
    "options": [
-    "Chatbots",
+    "Chatbots that don't tell people they're talking to a machine",
     "Spam filters",
     "AI that makes non-consensual intimate images or child abuse material"
    ],
@@ -219,7 +219,7 @@
    "kind": "quiz",
    "title": "What does the Act now ask about AI literacy?",
    "options": [
-    "Every worker must pass a test",
+    "Every worker who uses AI must pass a yearly test set by the EU",
     "Providers and deployers must support staff in building it",
     "Nothing"
    ],
@@ -241,11 +241,11 @@
    "kind": "quiz",
    "title": "Can a deployer turn into a provider?",
    "options": [
-    "Yes, for example by putting its own name on a high-risk system or changing it substantially",
+    "Yes, for example by changing a high-risk system substantially",
     "No",
-    "Only by buying the vendor"
+    "Only by buying the vendor or hiring the team that built the system"
    ],
-   "answer": "Yes, for example by putting its own name on a high-risk system or changing it substantially",
+   "answer": "Yes, for example by changing a high-risk system substantially",
    "body": "With the new role come the heavier duties, so check before you rebrand.",
    "source": "The EU AI Act · European Union",
    "simpler": "Put your badge on the car and you answer for the brakes.",
@@ -281,10 +281,10 @@
    "title": "What's your best answer?",
    "options": [
     "Ban all AI",
-    "Give them an approved tool with the right contract, and explain what not to paste elsewhere",
-    "Let them, if they delete names"
+    "Give them an approved tool, and explain what not to paste elsewhere",
+    "Let them, as long as they take out the customer's name each time"
    ],
-   "answer": "Give them an approved tool with the right contract, and explain what not to paste elsewhere",
+   "answer": "Give them an approved tool, and explain what not to paste elsewhere",
    "body": "Free tools may keep or learn from what's pasted. A safe option beats a ban people ignore.",
    "source": "Putting it to work · Privacy and AI governance",
    "simpler": "Offer a safe path across the river, not just a \"no swimming\" sign.",
@@ -295,11 +295,11 @@
    "setup": "A supplier says its AI is \"fully compliant\".",
    "title": "What do you ask for?",
    "options": [
-    "A signature",
+    "A signed letter from the supplier's chief executive",
     "Nothing more",
-    "Which laws, for which use, with what evidence, and who does which duties"
+    "Which laws, for which use, with what evidence"
    ],
-   "answer": "Which laws, for which use, with what evidence, and who does which duties",
+   "answer": "Which laws, for which use, with what evidence",
    "body": "Compliance depends on the use. The same model can be low risk in one job and high risk in another.",
    "source": "Putting it to work · Privacy and AI governance",
    "simpler": "Ask \"compliant with what, doing what?\"",
@@ -310,9 +310,9 @@
    "setup": "An AI tool suggests turning down a loan. A person clicks \"agree\" on every one.",
    "title": "What's wrong?",
    "options": [
-    "Nothing, there's a human",
+    "Nothing, because a human approves each one",
     "The human isn't really deciding",
-    "The tool is too slow"
+    "The tool takes too long to give its answer"
    ],
    "answer": "The human isn't really deciding",
    "body": "Real oversight needs time, information and the power to disagree. Track how often people overrule it.",

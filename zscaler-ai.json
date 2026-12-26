@@ -68,7 +68,7 @@
    "title": "Why is AI built into a SaaS app hard to spot?",
    "options": [
     "It can share the main app's web address",
-    "It's always encrypted",
+    "It's always hidden by extra encryption",
     "It runs offline"
    ],
    "answer": "It can share the main app's web address",
@@ -97,8 +97,8 @@
    "kind": "quiz",
    "title": "Which of these would count as unmanaged AI?",
    "options": [
-    "Azure AI Foundry",
-    "Amazon Bedrock",
+    "Azure AI Foundry in your subscription",
+    "Amazon Bedrock, set up by your own IT team",
     "Ollama on a developer's laptop"
    ],
    "answer": "Ollama on a developer's laptop",
@@ -383,9 +383,9 @@
    "kind": "quiz",
    "title": "You turn on masking for the dashboard only. What does the model receive?",
    "options": [
-    "Masked data",
+    "Masked text, the same as the dashboard",
     "The real personal data",
-    "Nothing"
+    "Nothing, since the prompt is stopped"
    ],
    "answer": "The real personal data",
    "body": "Dashboard masking and masking sent to the model are separate switches. Check both.",
@@ -397,9 +397,9 @@
    "kind": "quiz",
    "title": "What does AI Guard do with prompts by default?",
    "options": [
-    "Keeps them for a year",
+    "Keeps them for a year in the dashboard",
     "Inspects them, then discards them",
-    "Uses them for training"
+    "Uses them for training its own detectors"
    ],
    "answer": "Inspects them, then discards them",
    "body": "You can choose to store them in an S3 bucket under your own key.",
@@ -497,7 +497,7 @@
    "kind": "quiz",
    "title": "Staff need to read an AI site but mustn't paste company data into it. What fits best?",
    "options": [
-    "Block the site",
+    "Blocking the site, with a page explaining why",
     "Browser isolation without copy and paste",
     "A bandwidth limit"
    ],
@@ -549,9 +549,9 @@
    "kind": "quiz",
    "title": "Does Endpoint AI Security replace EDR?",
    "options": [
-    "Yes",
+    "Yes, once it's fully set up",
     "No, it works beside it",
-    "Only on Macs"
+    "Only on Macs and mobile devices"
    ],
    "answer": "No, it works beside it",
    "body": "EDR watches the operating system. This watches what AI agents do.",

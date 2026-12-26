@@ -44,7 +44,7 @@
    "title": "Which OWASP risk covers huge bills or slow service from too many model calls?",
    "options": [
     "Misinformation",
-    "Supply chain",
+    "Supply chain risk",
     "Unbounded consumption"
    ],
    "answer": "Unbounded consumption",
@@ -166,7 +166,7 @@
    "title": "What should an MCP server check about a token?",
    "options": [
     "Issuer, expiry, and that it was meant for this server",
-    "Only that it exists",
+    "Only that it exists and hasn't been used before",
     "The user's age"
    ],
    "answer": "Issuer, expiry, and that it was meant for this server",
@@ -195,7 +195,7 @@
    "kind": "quiz",
    "title": "A developer wants to run a local MCP server found online. What's the safest way?",
    "options": [
-    "Run it with their normal account",
+    "On their own laptop, signed in as themselves",
     "On a production server",
     "In a sandbox, with no production credentials"
    ],
@@ -227,7 +227,7 @@
    "options": [
     "A time-limited access package",
     "Permanent rights, removed later",
-    "The sponsor's password"
+    "The sponsor's own password"
    ],
    "answer": "A time-limited access package",
    "body": "Access that ends by itself doesn't depend on someone's memory.",
@@ -256,8 +256,8 @@
    "title": "Who can chat to a Copilot Studio agent published with no authentication?",
    "options": [
     "Anyone who has the link",
-    "Your staff only",
-    "Only the maker"
+    "Only staff in your own tenant",
+    "Only the maker who built it"
    ],
    "answer": "Anyone who has the link",
    "body": "Require sign-in unless it's truly public, and give public agents no private data.",
@@ -277,7 +277,7 @@
    "kind": "quiz",
    "title": "You turn off maker-provided credentials. What might break?",
    "options": [
-    "Nothing",
+    "Every agent that uses a knowledge source",
     "Agents that run on a schedule with no user signed in",
     "All chat agents"
    ],
@@ -323,7 +323,7 @@
    "kind": "quiz",
    "title": "Where should you red-team an agent that can act on real systems?",
    "options": [
-    "In production",
+    "In production, so that the results are real",
     "On a laptop only",
     "In a test environment that looks like production"
    ],
@@ -347,7 +347,7 @@
    "options": [
     "It resisted those attacks on that day",
     "The app is secure",
-    "The model can't be tricked"
+    "The model can't be tricked by anyone"
    ],
    "answer": "It resisted those attacks on that day",
    "body": "Keep human testers and repeat after every change.",
@@ -376,7 +376,7 @@
    "title": "When should you threat model an AI app?",
    "options": [
     "At design, and again when tools, data or models change",
-    "After launch",
+    "After launch, once you can see what people really do",
     "Only after an incident"
    ],
    "answer": "At design, and again when tools, data or models change",
@@ -398,7 +398,7 @@
    "setup": "Your support bot starts giving out discount codes it shouldn't.",
    "title": "What do you do first?",
    "options": [
-    "Retrain the model",
+    "Retrain the model on examples of correct replies",
     "Post about it",
     "Limit or stop the bot, and save the logs"
    ],
@@ -420,8 +420,8 @@
    "kind": "quiz",
    "title": "An AI vendor changes the model behind your app. What should you do?",
    "options": [
-    "Nothing, newer is safer",
-    "Remove the guardrails",
+    "Nothing, since newer models are always safer",
+    "Remove the guardrails, as they're now built in",
     "Run your safety and quality tests again"
    ],
    "answer": "Run your safety and quality tests again",

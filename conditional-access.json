@@ -43,7 +43,7 @@
    "kind": "quiz",
    "title": "Can you use security defaults and Conditional Access together?",
    "options": [
-    "Yes, they add up",
+    "Yes, the stricter of the two always wins",
     "No, you turn security defaults off first",
     "Only for guests"
    ],
@@ -82,7 +82,7 @@
    "title": "Is an office IP address enough reason to skip MFA?",
    "options": [
     "Yes, the office is safe",
-    "Only for managers",
+    "Only for managers and executives",
     "No, it's a weak signal"
    ],
    "answer": "No, it's a weak signal",
@@ -111,7 +111,7 @@
    "kind": "quiz",
    "title": "What does a filter for devices do?",
    "options": [
-    "Finds lost devices",
+    "Finds lost devices and blocks them until they're returned",
     "Targets or excludes devices by their properties",
     "Blocks old browsers"
    ],
@@ -158,7 +158,7 @@
    "title": "Which of these counts as phishing-resistant?",
    "options": [
     "A FIDO2 security key",
-    "An SMS code",
+    "A code sent by text message",
     "Authenticator phone sign-in"
    ],
    "answer": "A FIDO2 security key",
@@ -188,8 +188,8 @@
    "title": "A device is enrolled and compliant, but the user opens an InPrivate window in Edge. What does the policy see?",
    "options": [
     "A device it can't confirm as compliant",
-    "A compliant device",
-    "A blocked user"
+    "A compliant device, since Edge always sends its identity",
+    "A blocked user who needs an admin's help"
    ],
    "answer": "A device it can't confirm as compliant",
    "body": "The private window doesn't pass the device's identity.",
@@ -279,7 +279,7 @@
    "title": "Where was token protection still only in preview for browsers when this card was written?",
    "options": [
     "Azure Resource Manager web apps",
-    "Exchange on Windows",
+    "Exchange Online on Windows desktop apps",
     "SharePoint on iOS"
    ],
    "answer": "Azure Resource Manager web apps",
@@ -308,8 +308,8 @@
    "kind": "quiz",
    "title": "What should you do about device code flow?",
    "options": [
-    "Allow it for everyone",
-    "Require a longer code",
+    "Allow it for everyone who has MFA turned on",
+    "Require a longer code that expires sooner",
     "Block it, except for documented needs"
    ],
    "answer": "Block it, except for documented needs",
@@ -331,7 +331,7 @@
    "setup": "A user reports a strange \"enter this code\" message and says they did it five minutes ago.",
    "title": "What matters most right now?",
    "options": [
-    "Tell them to ignore it",
+    "Tell them to ignore it, since the code has now expired",
     "Change the Wi-Fi password",
     "Revoke their sessions, then check what was accessed"
    ],
@@ -353,7 +353,7 @@
    "kind": "quiz",
    "title": "How should a break-glass account sign in?",
    "options": [
-    "A long password only",
+    "A long password only, locked in the IT manager's safe",
     "A passkey or certificate that differs from normal admins' method",
     "SMS to the IT manager"
    ],
@@ -399,7 +399,7 @@
    "kind": "quiz",
    "title": "A user is blocked and doesn't know why. Where do you look first?",
    "options": [
-    "The Intune device list",
+    "The device's compliance page in Intune",
     "The audit log",
     "The sign-in log's Conditional Access tab"
    ],
@@ -439,7 +439,7 @@
    "options": [
     "The author's initials",
     "A number, the apps, the response, and who it's for",
-    "The date only"
+    "The date it was last changed, then a version number"
    ],
    "answer": "A number, the apps, the response, and who it's for",
    "body": "Policies have no owner field, so the name has to do a lot of work.",
@@ -461,7 +461,7 @@
    "title": "What's the best next step?",
    "options": [
     "Turn it on for a pilot group, then widen it in waves",
-    "Turn it on for everyone tonight",
+    "Turn it on for everyone tonight, since the report is clean",
     "Wait another year"
    ],
    "answer": "Turn it on for a pilot group, then widen it in waves",
@@ -491,7 +491,7 @@
    "title": "Can an AI agent's own identity satisfy MFA?",
    "options": [
     "No, so policies for agent identities block instead",
-    "Yes, with a certificate",
+    "Yes, by using a certificate as its second factor",
     "Only in Teams"
    ],
    "answer": "No, so policies for agent identities block instead",

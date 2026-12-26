@@ -21,7 +21,7 @@
    "kind": "quiz",
    "title": "Is Entra ID just Active Directory in the cloud?",
    "options": [
-    "Yes, it's the same product",
+    "Yes, it's the same product running on Microsoft's own domain controllers",
     "Only in hybrid setups",
     "No, it uses web protocols and has no group policy or domain controllers"
    ],
@@ -61,7 +61,7 @@
    "options": [
     "It allows leaked credential detection and gives you a backup",
     "It's faster",
-    "It removes the need for MFA"
+    "It removes the need for MFA, because Microsoft checks the password"
    ],
    "answer": "It allows leaked credential detection and gives you a backup",
    "body": "Entra can only compare your users' passwords with leaked ones if it has the hashes.",
@@ -89,9 +89,9 @@
    "kind": "quiz",
    "title": "Should your cloud Global Administrators be synced from Active Directory?",
    "options": [
-    "Yes, it's simpler",
+    "Only the two that you use most often",
     "No, keep them cloud-only",
-    "Only two of them"
+    "Yes, so there's only one account to disable"
    ],
    "answer": "No, keep them cloud-only",
    "body": "If on-premises is breached, synced admin accounts give the attacker a path into the cloud.",
@@ -127,7 +127,7 @@
    "kind": "quiz",
    "title": "What is a Temporary Access Pass for?",
    "options": [
-    "Daily sign-in",
+    "Signing in every day on devices that can't use a passkey",
     "Setting up strong methods, or recovering, for a limited time",
     "Guest Wi-Fi"
    ],
@@ -157,7 +157,7 @@
    "kind": "quiz",
    "title": "What's the weak point of self-service password reset?",
    "options": [
-    "It's slow",
+    "It's slow, so people call the help desk",
     "Weak reset methods, such as only an email or SMS",
     "It needs a licence"
    ],
@@ -196,8 +196,8 @@
    "title": "Should user risk and sign-in risk go in the same policy?",
    "options": [
     "No, make a separate policy for each",
-    "Yes, it's tidier",
-    "Only for admins"
+    "Yes, so that both are checked together",
+    "Only for people with an admin role"
    ],
    "answer": "No, make a separate policy for each",
    "body": "Both conditions would have to be true, so many real attacks would slip past.",
@@ -218,7 +218,7 @@
    "title": "A user changes their password through a risk policy. What happens to their risk?",
    "options": [
     "It stays until an admin clears it",
-    "It doubles",
+    "It doubles until they sign in again",
     "It's cleared automatically"
    ],
    "answer": "It's cleared automatically",
@@ -233,7 +233,7 @@
    "title": "What's the best next step?",
    "options": [
     "Check that the addresses, device and activity fit the VPN before dismissing it",
-    "Dismiss it, VPNs do that",
+    "Dismiss it, since VPNs often look like this and the user has explained it",
     "Delete the account"
    ],
    "answer": "Check that the addresses, device and activity fit the VPN before dismissing it",
@@ -284,7 +284,7 @@
    "kind": "quiz",
    "title": "Why turn on the admin consent workflow?",
    "options": [
-    "It speeds up sign-in",
+    "It lets users approve apps themselves with a manager's help",
     "It gives users admin rights",
     "Blocked users can ask properly instead of working around you"
    ],
@@ -306,7 +306,7 @@
    "kind": "quiz",
    "title": "Which is the best choice for an app hosted in Azure?",
    "options": [
-    "A client secret",
+    "A client secret in the code",
     "A managed identity",
     "A certificate in a file"
    ],
@@ -353,7 +353,7 @@
    "title": "Why keep admin accounts separate from everyday accounts?",
    "options": [
     "Email and web browsing put the account at risk",
-    "It looks tidy",
+    "Each account needs its own licence to be secure",
     "It saves licences"
    ],
    "answer": "Email and web browsing put the account at risk",
@@ -382,7 +382,7 @@
    "kind": "quiz",
    "title": "What do cross-tenant access settings control?",
    "options": [
-    "Internet speed between tenants",
+    "Which country your data is stored in, and who can move it between regions",
     "Licence sharing",
     "Which organisations you work with, and whether you trust their MFA"
    ],
@@ -420,7 +420,7 @@
    "kind": "quiz",
    "title": "What does Entra Internet Access add?",
    "options": [
-    "Free Wi-Fi",
+    "A private network link to each of your office sites",
     "Faster downloads",
     "Filtering of web traffic, with identity in the decision"
    ],

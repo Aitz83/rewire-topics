@@ -16,7 +16,7 @@
    "options": [
     "The attacker takes over a session that's already signed in",
     "The codes are too short",
-    "Teams doesn't support MFA"
+    "Teams doesn't support MFA for people outside your company"
    ],
    "answer": "The attacker takes over a session that's already signed in",
    "body": "The NCSC says to limit outside Teams chats, keep Continuous Access Evaluation on, ask for managed devices and restrict Quick Assist.",
@@ -39,7 +39,7 @@
    "options": [
     "Wait for the monthly window",
     "Update now, then look for signs of a break-in",
-    "Turn on extra logging and wait"
+    "Turn on extra logging and wait to see if you're attacked"
    ],
    "answer": "Update now, then look for signs of a break-in",
    "body": "Patching shuts the door, but it doesn't remove anyone who's already inside. The NCSC advises doing both.",
@@ -67,7 +67,7 @@
    "kind": "quiz",
    "title": "You can't restart the IIS server until the weekend. Is a web application firewall rule enough?",
    "options": [
-    "Yes, it replaces the update",
+    "Yes, a good rule does the same job as the update",
     "No, it does nothing",
     "Only as a stopgap until the update is on"
    ],
@@ -120,7 +120,7 @@
    "title": "What's the lesson from the Alibaba Cloud error message?",
    "options": [
     "Treat everything a tool returns as untrusted, even from a known vendor",
-    "Stop using command-line tools",
+    "Stop using command-line tools that were made by a cloud provider",
     "Only websites can carry prompt injection"
    ],
    "answer": "Treat everything a tool returns as untrusted, even from a known vendor",
@@ -157,7 +157,7 @@
    "kind": "quiz",
    "title": "Defender's new \"vulnerability shielding\" is in preview. What is it for?",
    "options": [
-    "Replacing patching",
+    "Replacing patches on servers you can't restart",
     "Reducing risk while you get the patch on",
     "Scanning source code"
    ],

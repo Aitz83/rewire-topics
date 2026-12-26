@@ -45,7 +45,7 @@ C Where does the most restrictive label go in the label list? | At the bottom. O
 E The list goes from open to secret, top to bottom. | A new "Highly Confidential" label is added at the top by mistake. Users can now "downgrade" to it without giving a reason.
 R Labelling a site doesn't label its files | A label on a Teams team or SharePoint site protects the container: privacy, guest access, unmanaged devices. The files inside need their own labels.
 E Locking the room doesn't put a lock on each folder. | A Confidential site blocks guests. Someone downloads a file from it and emails it out, and the file has no protection of its own.
-Q What does a "Groups & sites" label control? | Encryption of every file in the site | *Access settings for the container | Retention of the site's content | It sets things like privacy and guest access on the container, not on the items in it.
+Q What does a "Groups & sites" label control? | Encryption of every file in the site | *Access settings for the container | How long the site's content is kept | It sets things like privacy and guest access on the container, not on the items in it.
 E It sets the rules for the room, not for the papers in it. | Choosing the label makes a new team private with no guests. The documents still need their own labels.
 C What four behaviours can a label policy set? | A default label, mandatory labelling, a reason for downgrading, and a link to help.
 E Start here, always choose, explain if you lower it, and here's help. | Someone changes Confidential to Public. They're asked why, and the answer is logged.
@@ -65,7 +65,7 @@ Q Which kind of auto-labelling has a simulation mode? | Client-side, in Office a
 E Only the big tidy-up has a rehearsal, and it needs one. | Simulation shows the policy would label 40,000 newsletters as Confidential. The rule is fixed before anything is touched.
 C How many files a day can service-side auto-labelling label? | Up to 500,000 per tenant. That's a ceiling, not a promise, so a large backlog takes time.
 E It works through the pile, but the pile may be large. | With four million old files, even at top speed the job takes over a week. The team plans for that and starts with the riskiest sites.
-Q Someone in Word sees "We recommend labelling this Confidential". What produced it? | A DLP rule | *Client-side auto-labelling | A retention label | Only client-side labelling can recommend and let the user decide.
+Q Someone in Word sees "We recommend labelling this Confidential". What produced it? | A DLP rule running in simulation | *Client-side auto-labelling | A retention label with a tip added | Only client-side labelling can recommend and let the user decide.
 E If it asks you while you're typing, it's running inside the app. | Someone sees the hint, realises the file is a public brochure, and says no.
 C Which licence level brings automatic labelling, E3 or E5? | E5. E3 covers manual labelling.
 E You can label by hand on the cheaper plan. Doing it automatically costs more. | A company on E3 trains people to label by hand. It buys E5 for the finance team first, where mistakes cost most.
@@ -85,7 +85,7 @@ R DLP is a rollout, not a switch | Go from off, to simulation, to simulation wit
 E Watch, warn, then stop. | A bank learns in simulation that payroll emails a file to its provider each month. It adds an exception before blocking anything.
 C Name five places a DLP policy can apply. | Any five of Exchange, SharePoint, OneDrive, Teams, devices, on-premises repositories, Fabric and Power BI, and Copilot.
 E Mail, files, chat, laptops, old servers, reports, and AI. | A team protects email and feels safe. Then someone shares the same data in a chat, which they hadn't covered.
-Q Two DLP rules match one SharePoint file: "audit" and "block". What happens? | Only the audit rule applies | *The block is enforced and both are logged | The user picks | The most restrictive action wins, and every match is still recorded.
+Q Two DLP rules match one SharePoint file: "audit" and "block". What happens? | Only the audit rule applies, since it came first | *The block is enforced and both are logged | The user picks | The most restrictive action wins, and every match is still recorded.
 E The strictest rule acts, but every rule writes in the diary. | A file is blocked. The report also lists the audit rule, so you can see both were working.
 C How long can a DLP simulation run, and how long are results kept? | It runs for up to 15 days, and results are kept for 30.
 E A two-week trial, with a month to read the results. | A team starts a simulation just before a long holiday. They come back in time to read the results, but only just.
@@ -107,7 +107,7 @@ Q A laptop goes offline. What happens to its Endpoint DLP policies? | They stop 
 E The rules live on the laptop, not only in the cloud. | On a plane with no Wi-Fi, a user tries to copy a protected file to USB. It's still blocked.
 C What does just-in-time protection do? | It holds back risky actions on a file that has never been classified, until it has been checked.
 E "Hold on, I haven't checked that one yet." | An old file nobody has opened for years is dragged to a USB stick. The laptop pauses the copy, checks it, then decides.
-Q You're turning on just-in-time protection. What's the safer fallback to start with? | *Allow users to complete the action | Block the action | Quarantine the file | Starting with allow avoids stopping work if evaluation fails.
+Q You're turning on just-in-time protection. What's the safer fallback to start with? | *Allow users to complete the action | Block the action and tell the user | Quarantine the file for an admin | Starting with allow avoids stopping work if evaluation fails.
 E If the check breaks, let people work while you learn. | The check times out on a huge video file. With allow as the fallback, the user carries on and the team sees it in the log.
 
 S DLP for Copilot · Microsoft Learn
@@ -115,7 +115,7 @@ R DLP can stop Copilot reading labelled files | A policy on the Copilot location
 E Copilot can point to the book but isn't allowed to read it aloud. | Someone asks about a Highly Confidential plan. Copilot shows a link but won't summarise it.
 C DLP can check a Copilot prompt too. What does it look for? | Sensitive information types, such as card numbers. It can block the whole prompt or just stop it being used for web search.
 E It checks the question as well as the documents. | Someone pastes a customer's card number into a prompt. Copilot declines, and the number goes no further.
-Q Can one DLP rule for Copilot use both a label and a sensitive information type? | Yes | *No, they need separate rules | Only on E5 | The two conditions can't be combined in one rule.
+Q Can one DLP rule for Copilot use both a label and a sensitive information type? | Yes, joined with "and" | *No, they need separate rules | Only on E5 | The two conditions can't be combined in one rule.
 E One rule, one kind of clue. | An admin can't find how to add both conditions to one rule. Two rules in the same policy do the job.
 
 S DSPM · Microsoft Learn
@@ -123,7 +123,7 @@ R DSPM shows where you're exposed before you write policy | Data Security Postur
 E It's a health check that also offers the medicine. | The report shows 3,000 card numbers on open sites. The team turns on the suggested policy and tracks the number down.
 C What does a data risk assessment in DSPM check by default? | Oversharing in the 100 most-used SharePoint sites, every week.
 E Every week it checks whether your busiest rooms have the doors open. | It finds a popular site shared with everyone that holds salary files. The owner fixes access that day.
-Q What does a collection policy do? | Blocks uploads to AI sites | *Decides which activity signals are captured | Keeps files for legal | It tunes what Purview collects. It doesn't enforce anything.
+Q What does a collection policy do? | Blocks uploads to AI sites and warns the user | *Decides which activity signals are captured | Keeps files for legal | It tunes what Purview collects. It doesn't enforce anything.
 E It decides what gets written down, not what gets stopped. | You want to see prompts sent to outside AI tools. Until a collection policy covers them, there's nothing to look at.
 
 S Insider Risk Management · Microsoft Learn
@@ -179,7 +179,7 @@ E What you don't keep can't leak. | Copilot answers with a price list from 2014.
 S Records Management · Microsoft Learn
 C What does marking an item as a record add? | It restricts editing and deletion, logs more activity, and gives proof when the item is disposed of.
 E It freezes the document and keeps proof of its life. | A signed policy is marked as a record. A later "small fix" is refused, so the original stays true.
-Q What sets a regulatory record apart from a normal record? | It's encrypted | *Nobody can remove the label | It lasts for ever | Not even a global admin can remove it, and the period can only be extended.
+Q What sets a regulatory record apart from a normal record? | It's encrypted with its own key | *Nobody can remove the label | It lasts for ever, whatever you set | Not even a global admin can remove it, and the period can only be extended.
 E A normal record has a lock. This one has no key. | An admin tries to remove the label from a regulated file. They can't, and that's what the regulator wanted.
 C What is a disposition review? | A person checks and approves content at the end of its retention, before it's permanently deleted.
 E Someone looks in the box before it's burned. | Files reach the end of seven years. The reviewer spots one that's part of a court case and extends it.
@@ -195,7 +195,7 @@ R Audit retention is fixed when the event is logged | Buying a longer plan after
 E You can't buy yesterday's recording today. | After an incident a company upgrades its licence. The logs from before are still gone.
 C Which audit event shows what mail an attacker may have read? | MailItemsAccessed. It helps you scope a mailbox breach instead of assuming everything was read.
 E It shows which letters were opened, not only that someone was in the room. | An attacker had a mailbox for two days. The log shows they read 40 messages, so you notify 3 people instead of 300.
-Q Whose licence decides how long an audit record is kept? | The admin searching | *The user who did the activity | The mailbox owner | Retention follows the licence of the person who generated the event.
+Q Whose licence decides how long an audit record is kept? | The admin who runs the search later | *The user who did the activity | The mailbox owner, even if they've left | Retention follows the licence of the person who generated the event.
 E It depends on who did it, not on who's asking. | Your investigator has the top licence. The attacked user didn't, so their log is shorter.
 
 S eDiscovery · Microsoft Learn
@@ -211,7 +211,7 @@ E What you ask the AI is kept like an email. | In an investigation, someone's pr
 S Encryption and keys · Microsoft Learn
 C What is Double Key Encryption? | Content needs two keys to open: one in Azure and one you hold. Microsoft can't read it without yours.
 E Two keys, two people, and both have to turn. | A government order goes to the cloud provider. Without your key, what they hold is unreadable.
-Q What do you give up with Double Key Encryption? | Label names | *Copilot, search and co-authoring in the browser | Offline access to all files | Services that can't read the content can't work on it, so save it for your most sensitive few percent.
+Q What do you give up with Double Key Encryption? | Label names | *Copilot, search and co-authoring in the browser | Opening protected files on Windows, even with a key | Services that can't read the content can't work on it, so save it for your most sensitive few percent.
 E If the service can't read it, the service can't help with it. | A team puts it on everything and Copilot stops being useful. They cut it back to the board papers.
 C What's the difference between Customer Key and Double Key Encryption? | With Customer Key you control the root keys, but the service can still read your data. With Double Key Encryption it can't.
 E With one you own the lock. With the other, only you can open the door. | A company wants control and working search, so it picks Customer Key. Its secret formulas get Double Key.
@@ -237,5 +237,5 @@ C What's the difference between Data Map and Unified Catalog? | Data Map is the 
 E One is the store room list. The other is the shop window. | An engineer scans 50 databases with Data Map. A business user finds "Customer sales" in the catalogue and asks for access.
 R Governance in Purview is being retired | Data Map and Unified Catalog are in maintenance until 12 November 2027, while Microsoft moves governance to Fabric. Labels, DLP and the compliance tools aren't affected.
 E Part of the house is closing, but not the part most security teams live in. | A project plans to build on Unified Catalog. The team pauses and looks at Fabric first.
-Q Does a role in Unified Catalog let you read the data it lists? | Yes, all of it | *No, it covers metadata only | Only for owners | Catalogue roles never grant access to the source data.
+Q Does a role in Unified Catalog let you read the data it lists? | Yes, for every product that you can find | *No, it covers metadata only | Only for the owners of a data product | Catalogue roles never grant access to the source data.
 E The library card tells you the book exists. It doesn't hand you the book. | A user sees "Payroll 2026" in the catalogue. They still have to ask the owner for the data.

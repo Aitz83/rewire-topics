@@ -5,7 +5,7 @@
    "kind": "quiz",
    "title": "Who is ultimately accountable for security in an organisation?",
    "options": [
-    "The CISO",
+    "The CISO and the auditors",
     "Senior management",
     "The security team"
    ],
@@ -48,7 +48,7 @@
    "title": "What does a business impact analysis tell you?",
    "options": [
     "Which processes matter most, and how long each can be down",
-    "Which firewall to buy",
+    "Which firewall to buy, and how much it should cost",
     "Who attacked you"
    ],
    "answer": "Which processes matter most, and how long each can be down",
@@ -103,8 +103,8 @@
    "kind": "quiz",
    "title": "What's the best way to be sure data on an encrypted drive can never be read again?",
    "options": [
-    "Rename the files",
-    "Empty the recycle bin",
+    "Format the drive twice and rename it",
+    "Empty the recycle bin, then restart",
     "Destroy the encryption keys"
    ],
    "answer": "Destroy the encryption keys",
@@ -117,7 +117,7 @@
    "kind": "quiz",
    "title": "Why have staff take a mandatory two-week holiday in sensitive roles?",
    "options": [
-    "It's cheaper",
+    "It tests whether the team can manage with fewer people",
     "Someone else does the job, so fraud can come to light",
     "It reduces email"
    ],
@@ -132,7 +132,7 @@
    "setup": "The business wants to launch a product that carries a risk outside its agreed appetite.",
    "title": "What should the security manager do?",
    "options": [
-    "Block the launch",
+    "Block the launch until the risk is back inside the appetite",
     "Explain the risk and options so senior management can decide",
     "Launch it and hope"
    ],
@@ -147,8 +147,8 @@
    "title": "Which model stops an adviser seeing data from two competing clients?",
    "options": [
     "Brewer-Nash (Chinese Wall)",
-    "Bell-LaPadula",
-    "Biba"
+    "Bell-LaPadula (no read up)",
+    "Biba (no write up, no read down)"
    ],
    "answer": "Brewer-Nash (Chinese Wall)",
    "body": "Access changes with what you've already seen.",
@@ -160,7 +160,7 @@
    "kind": "quiz",
    "title": "Clark-Wilson protects integrity mainly through what?",
    "options": [
-    "Labels",
+    "Security labels set by a central authority",
     "Controlled programs and separation of duties",
     "Encryption"
    ],
@@ -174,8 +174,8 @@
    "kind": "quiz",
    "title": "Which part of a system checks every access request and can't be bypassed?",
    "options": [
-    "The TPM",
-    "The hypervisor",
+    "The trusted platform module (TPM)",
+    "The hypervisor's own scheduler",
     "The reference monitor"
    ],
    "answer": "The reference monitor",
@@ -189,7 +189,7 @@
    "title": "What gives you forward secrecy in TLS?",
    "options": [
     "Fresh, temporary keys for each session",
-    "A longer certificate",
+    "A certificate with a much longer key",
     "Reusing the same key"
    ],
    "answer": "Fresh, temporary keys for each session",
@@ -203,7 +203,7 @@
    "title": "Two different files give the same hash. What's that called?",
    "options": [
     "A collision",
-    "A salt",
+    "A salt reused",
     "A nonce"
    ],
    "answer": "A collision",
@@ -246,7 +246,7 @@
    "options": [
     "A clean agent gas that's safe for people",
     "Wet pipe sprinklers",
-    "Carbon dioxide"
+    "Carbon dioxide released into the room"
    ],
    "answer": "A clean agent gas that's safe for people",
    "body": "Carbon dioxide can kill people in a closed room.",
@@ -260,7 +260,7 @@
    "options": [
     "It reads minds",
     "It remembers connections and lets matching replies back in",
-    "It encrypts traffic"
+    "It encrypts traffic between the client and the server"
    ],
    "answer": "It remembers connections and lets matching replies back in",
    "body": "It judges a packet by the conversation it belongs to.",
@@ -287,7 +287,7 @@
    "kind": "quiz",
    "title": "Which pair is true two-factor authentication?",
    "options": [
-    "Password and PIN",
+    "Password and a PIN",
     "Smart card and PIN",
     "Fingerprint and face"
    ],
@@ -301,7 +301,7 @@
    "kind": "quiz",
    "title": "In Kerberos, what gives a user their first ticket?",
    "options": [
-    "The file server",
+    "The file server that they're trying to open",
     "The authentication service in the key distribution centre",
     "DNS"
    ],
@@ -315,7 +315,7 @@
    "kind": "quiz",
    "title": "SAML is mainly used for what?",
    "options": [
-    "Encrypting disks",
+    "Encrypting files that are sent between organisations",
     "Scanning ports",
     "Single sign-on between organisations in a browser"
    ],
@@ -345,7 +345,7 @@
    "options": [
     "People keep old access as they change jobs",
     "Slow logins",
-    "Too many password resets"
+    "People reset their passwords too often"
    ],
    "answer": "People keep old access as they change jobs",
    "body": "Regular reviews and a good process for movers fix it.",
@@ -372,7 +372,7 @@
    "title": "A SOC 2 Type II report tells you what that Type I doesn't?",
    "options": [
     "The price",
-    "That there are no flaws",
+    "That the company has no security flaws at all",
     "That controls worked over a period of time"
    ],
    "answer": "That controls worked over a period of time",
@@ -385,9 +385,9 @@
    "kind": "quiz",
    "title": "What's the right order for collecting evidence?",
    "options": [
-    "Disk, then memory",
+    "Disk, then backups, then memory",
     "Memory, then disk, then backups",
-    "Backups first"
+    "Backups, then disk, then memory"
    ],
    "answer": "Memory, then disk, then backups",
    "body": "Take what disappears soonest first.",
@@ -456,7 +456,7 @@
    "kind": "quiz",
    "title": "When should security requirements be gathered for new software?",
    "options": [
-    "During testing",
+    "During testing, when there's something to check",
     "After release",
     "At the start, with the other requirements"
    ],
@@ -484,8 +484,8 @@
    "kind": "quiz",
    "title": "What does a software bill of materials give you?",
    "options": [
-    "The price of the software",
-    "A list of users",
+    "The full price of the software and support",
+    "A list of the people licensed to use it",
     "A list of the components inside it"
    ],
    "answer": "A list of the components inside it",
@@ -513,7 +513,7 @@
    "title": "At the lowest maturity level in CMMI, how does work get done?",
    "options": [
     "It's measured and improving",
-    "It's the same everywhere",
+    "By documented processes that are the same everywhere",
     "By individual effort, and it's unpredictable"
    ],
    "answer": "By individual effort, and it's unpredictable",

@@ -3,17 +3,17 @@ D Azure Network and Platform Security
 S Network basics · Microsoft Learn
 C What does a network security group (NSG) do? | It allows or denies traffic to a subnet or network card by address, port and protocol. Lower priority numbers are checked first.
 E It's a doorman with a numbered list, who stops at the first match. | Rule 100 allows port 443. Rule 200 denies everything. Web traffic gets in, and nothing else does.
-Q Rule 100 denies port 22 and rule 300 allows it. What happens to SSH? | Allowed, since allow wins | *Denied, since the lower number is read first | It asks an admin | Processing stops at the first match, whichever way it goes.
+Q Rule 100 denies port 22 and rule 300 allows it. What happens to SSH? | Allowed, since an allow rule beats a deny rule | *Denied, since the lower number is read first | It asks an admin | Processing stops at the first match, whichever way it goes.
 E First match wins, not best match. | An admin adds an allow rule at 300 and can't work out why SSH still fails. The deny at 100 got there first.
 C What's an application security group? | A label for groups of virtual machines, so rules can say "web servers to database servers" instead of listing addresses.
 E Write "the kitchen team", not everyone's name. | A new web server joins the group and gets the right rules straight away, with no change to the rule list.
 C What is a service tag? | A Microsoft-kept name for a set of address ranges, such as Storage or AzureMonitor, that you can use in rules.
 E It's a contact group someone else keeps up to date. | A rule allows traffic to the AzureMonitor tag. When Microsoft adds addresses, the rule doesn't need touching.
-Q Can two virtual machines in the same virtual network talk by default? | No, everything's blocked | *Yes, until you add rules to stop it | Only in the same subnet | Default rules allow traffic inside the virtual network. Add your own rules to split it up.
+Q Can two virtual machines in the same virtual network talk by default? | No, everything between them is blocked | *Yes, until you add rules to stop it | Only if they're in the same subnet and region | Default rules allow traffic inside the virtual network. Add your own rules to split it up.
 E Inside the house, the bedroom doors start unlocked. | One web server is broken into. With only default rules, the attacker can try the database directly.
 R New virtual networks no longer get free internet access | With API versions after 31 March 2026, new virtual networks use private subnets by default. Give them an explicit way out, such as NAT Gateway.
 E The back gate used to be open. Now you have to build one. | A new template deploys fine but Windows Update fails. The subnet needs a NAT gateway or a firewall route.
-Q What happened to outbound access on existing virtual networks? | It was switched off | *Nothing changed, but moving to an explicit method is still advised | They were moved to NAT Gateway | The default address belongs to Microsoft and can change without notice, so don't rely on it.
+Q What happened to outbound access on existing virtual networks? | It was switched off | *Nothing changed, but moving to an explicit method is still advised | They were all moved to NAT Gateway without any downtime | The default address belongs to Microsoft and can change without notice, so don't rely on it.
 E The old gate still works, but someone else holds the key. | A partner allows your servers' address through its firewall. One day the default address changes and the feed stops.
 C What replaces NSG flow logs? | Virtual network flow logs. You can't create new NSG flow logs, and the old ones retire on 30 September 2027.
 E Record at the front gate, not at every inside door. | A team turns on one flow log for the whole virtual network and drops thirty separate ones.
@@ -27,11 +27,11 @@ C How do you make traffic go through the firewall? | A route table on each workl
 E Put up a detour sign, or drivers keep using the old road. | The firewall logs look oddly quiet. One subnet never got the route and was skipping it.
 C What is hub and spoke? | Shared things like firewalls and gateways sit in a central hub network. Each workload has its own spoke connected to it.
 E Think of an airport hub: flights connect through the middle. | A new app gets its own spoke. It uses the hub's firewall on day one and can't reach other apps directly.
-Q Spoke A and spoke B are both peered to the hub. Can they reach each other? | Yes, automatically | *Not unless you route it through the hub | Only over the internet | Peering doesn't pass through. That's useful, because the firewall gets to decide.
+Q Spoke A and spoke B are both peered to the hub. Can they reach each other? | Yes, peering passes traffic on automatically | *Not unless you route it through the hub | Only over the internet | Peering doesn't pass through. That's useful, because the firewall gets to decide.
 E Two friends of yours don't automatically know each other. | A route sends spoke traffic to the hub firewall, which allows just the one port that's needed.
 C What does a web application firewall (WAF) stop? | Attacks inside web requests, such as SQL injection and cross-site scripting. It runs on Application Gateway or Front Door.
 E A normal firewall checks the envelope. A WAF reads the letter. | A search box gets a request with database commands in it. The WAF blocks it before the app sees it.
-Q Why start a WAF in detection mode? | It's cheaper | *To see false alarms before it blocks real users | Prevention mode isn't secure | Tune the rules against real traffic, then switch to prevention. Don't forget the second step.
+Q Why start a WAF in detection mode? | It's cheaper | *To see false alarms before it blocks real users | Prevention mode only works on paid certificates | Tune the rules against real traffic, then switch to prevention. Don't forget the second step.
 E Try the new guard on quiet shifts before giving them the keys. | In week one it flags a normal checkout form. The team excludes that field, then turns on blocking.
 C What does DDoS Network Protection give you that DDoS IP Protection doesn't? | Rapid Response experts, cost protection and a WAF discount. The core attack blocking is the same.
 E Same shield, but one comes with a phone number and insurance. | A firm with three public addresses picks IP Protection. One with sixty picks Network Protection.
@@ -39,17 +39,17 @@ E Same shield, but one comes with a phone number and insurance. | A firm with th
 S Private access and secrets · Microsoft Learn
 C What does a private endpoint do? | It gives a service like Storage or SQL a private address inside your virtual network.
 E The shop gets a door straight into your building. | An app reads its database at 10.1.2.5. The public address can then be switched off.
-Q You added a private endpoint to a storage account. Is it off the internet now? | Yes, always | *No, you must also turn off public network access | Only after 24 hours | The private door doesn't lock the public one. That's a separate setting.
+Q You added a private endpoint to a storage account. Is it off the internet now? | Yes, the private endpoint replaces the public address | *No, you must also turn off public network access | Only after 24 hours | The private door doesn't lock the public one. That's a separate setting.
 E Adding a side door doesn't close the front. | A review finds a "private" storage account still answering from anywhere, because nobody changed the setting.
 C Why does DNS matter so much with private endpoints? | The service's normal name has to resolve to the private address. If DNS is wrong, traffic goes to the public one or fails.
 E The new door is no use if the map still shows the old one. | The app times out after the change. The private DNS zone wasn't linked to that virtual network.
-Q How does a service endpoint differ from a private endpoint? | They're the same | *A service endpoint still uses the service's public address | A service endpoint costs more | It lets the service trust your subnet, but doesn't give it a private address in your network.
+Q How does a service endpoint differ from a private endpoint? | They're the same | *A service endpoint still uses the service's public address | A service endpoint gives the service a private address | It lets the service trust your subnet, but doesn't give it a private address in your network.
 E One's a trusted road to the public door. The other's your own private door. | On-premises servers need the database privately. Only the private endpoint works for them.
 C What does Azure Bastion do? | It lets you reach virtual machines by RDP or SSH without giving them public addresses.
 E You meet visitors at reception instead of handing out your home address. | A scan of the company's public addresses used to find eleven open RDP ports. Now it finds none.
 C What belongs in Azure Key Vault? | Secrets, keys and certificates. Apps fetch them when they run, so they're never in code or config files.
 E It's a safe with a visitor log. | A developer shares some code publicly. The password isn't in it, just the name of a vault.
-Q Which access model does Key Vault now use by default for new vaults? | Access policies | *Azure role-based access control | Shared keys | It's the default from API version 2026-02-01. Existing vaults keep the model they have.
+Q Which access model does Key Vault now use by default for new vaults? | Vault access policies set on each vault | *Azure role-based access control | Shared keys that every app can use | It's the default from API version 2026-02-01. Existing vaults keep the model they have.
 E New safes come with the building's own key-card system. | An old template expects access policies. The team sets the model explicitly so nothing breaks.
 C What do soft delete and purge protection do in Key Vault? | Soft delete keeps deleted items for a while. Purge protection stops anyone erasing them early.
 E It's a recycle bin with a time lock. | An attacker deletes the encryption keys. Purge protection means they can be brought back.
@@ -67,7 +67,7 @@ C What are management groups for? | They sit above subscriptions, so one policy 
 E Set the rule for the whole street, not house by house. | A "no public databases" policy at the top covers a subscription created next year too.
 C What's an Azure landing zone? | A ready-made environment with networking, identity, policy and logging in place, so teams start in a safe spot.
 E It's a section with power, water and rules already connected. | A new project gets a subscription in a day, with logs and policies there before the first resource.
-P A team wants port 3389 open to the internet "just for today". | What do you offer? | Open it with a strong password | *Azure Bastion or just-in-time access from their address | Say no and leave it there | Open RDP is found and attacked quickly. Give them a safe way that's just as quick.
+P A team wants port 3389 open to the internet "just for today". | What do you offer? | Open it for one day with a very strong password | *Azure Bastion or just-in-time access from their address | Say no and leave it there | Open RDP is found and attacked quickly. Give them a safe way that's just as quick.
 E Lend them a pass, not the front door. | Just-in-time access opens the port for one address for two hours, then closes it.
-P An app in a private subnet needs one outside payment service and nothing else. | What's the tightest sensible design? | Give the server a public address | A NAT gateway with no other rules | *Route it through Azure Firewall and allow just that name | NAT gives a way out to everywhere. The firewall lets you name the one place it may go.
+P An app in a private subnet needs one outside payment service and nothing else. | What's the tightest sensible design? | Give the server a public address | A NAT gateway, since it only allows traffic going out | *Route it through Azure Firewall and allow just that name | NAT gives a way out to everywhere. The firewall lets you name the one place it may go.
 E Give them a taxi to one address, not the car keys. | Malware on the server later tries to call home. The firewall refuses and logs it.

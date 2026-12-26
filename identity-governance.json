@@ -23,7 +23,7 @@
    "options": [
     "Someone joins",
     "Someone moves to another team",
-    "Someone leaves"
+    "Someone leaves the company"
    ],
    "answer": "Someone moves to another team",
    "body": "Movers still work here, so nobody complains about access they no longer need.",
@@ -59,7 +59,7 @@
    "kind": "quiz",
    "title": "Which three things can PIM manage?",
    "options": [
-    "Users, devices, licences",
+    "Users, managed devices, software licences",
     "Mail, files, chats",
     "Entra roles, Azure resource roles, groups"
    ],
@@ -112,7 +112,7 @@
    "setup": "An engineer activates Global Administrator every morning \"to be ready\".",
    "title": "What do you do?",
    "options": [
-    "Shorten the time to one hour",
+    "Shorten the activation time to one hour each day",
     "Find out which tasks they do and give a smaller role",
     "Block the engineer"
    ],
@@ -165,7 +165,7 @@
    "title": "How can a workflow do something outside Entra, such as closing a ticket?",
    "options": [
     "It can't",
-    "It sends a fax",
+    "It emails the ticket's owner and waits for them",
     "A custom task extension calls a Logic App"
    ],
    "answer": "A custom task extension calls a Logic App",
@@ -194,7 +194,7 @@
    "kind": "quiz",
    "title": "Reviewers approve everything without looking. What helps most?",
    "options": [
-    "Longer reviews",
+    "Longer reviews that cover every group in one sitting",
     "Smaller reviews with recommendations based on last use",
     "More reminder emails"
    ],
@@ -224,7 +224,7 @@
    "kind": "quiz",
    "title": "What should happen if nobody answers an access review?",
    "options": [
-    "Keep all access",
+    "Keep all access until they do",
     "Remove it, for sensitive access",
     "Send it to HR"
    ],
@@ -247,7 +247,7 @@
    "title": "Where should you assign Azure roles?",
    "options": [
     "At the smallest scope that works, and to groups",
-    "As high as possible",
+    "As high as possible, so that nothing is missed",
     "Always to single users"
    ],
    "answer": "At the smallest scope that works, and to groups",
@@ -278,7 +278,7 @@
    "options": [
     "Ask everyone by email",
     "Compare permissions with sign-in and activity logs",
-    "Wait for an audit"
+    "Wait for the auditors to list what nobody has used"
    ],
    "answer": "Compare permissions with sign-in and activity logs",
    "body": "If something hasn't been used for months, it's usually a safe place to start cutting.",

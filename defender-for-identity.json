@@ -67,9 +67,9 @@
    "kind": "quiz",
    "title": "Which account does a version 3 sensor use for its work?",
    "options": [
-    "A gMSA you create",
+    "A gMSA you create and manage yourself",
     "The server's local system account",
-    "A domain admin"
+    "A domain admin account kept for the sensor"
    ],
    "answer": "The server's local system account",
    "body": "Version 3 ignores the gMSA settings that version 2 sensors use.",
@@ -122,7 +122,7 @@
    "title": "Where do you find out that a sensor is missing traffic or auditing?",
    "options": [
     "In health issues",
-    "In Secure Score",
+    "In Microsoft Secure Score",
     "In the audit log"
    ],
    "answer": "In health issues",
@@ -159,8 +159,8 @@
    "kind": "quiz",
    "title": "What's the best defence against Kerberoasting for a service account?",
    "options": [
-    "A yearly password change",
-    "Hiding the account name",
+    "A yearly change to a longer password",
+    "Hiding the account's name from users",
     "A group managed service account"
    ],
    "answer": "A group managed service account",
@@ -191,7 +191,7 @@
    "options": [
     "The KRBTGT account's hash",
     "A domain admin's password",
-    "A stolen smart card"
+    "A smart card stolen from an admin"
    ],
    "answer": "The KRBTGT account's hash",
    "body": "KRBTGT signs every ticket-granting ticket, so its key lets you mint your own.",
@@ -220,7 +220,7 @@
    "setup": "An alert says a domain controller got a replication request from a machine that isn't a domain controller.",
    "title": "What do you do first?",
    "options": [
-    "Close it, because replication is normal",
+    "Close it, because domain controllers replicate all the time and this is normal",
     "Reboot the domain controller",
     "Find out if that machine is a known sync server, then contain the account"
    ],
@@ -243,7 +243,7 @@
    "title": "What's the best way to cut a lateral movement path?",
    "options": [
     "Stop admins signing in to ordinary machines",
-    "Give every admin a longer password",
+    "Give every admin a longer password and change it monthly",
     "Turn on more alerts"
    ],
    "answer": "Stop admins signing in to ordinary machines",
@@ -265,7 +265,7 @@
    "title": "What makes a honeytoken believable?",
    "options": [
     "A realistic name, some history and tempting group membership",
-    "A name like \"honeypot1\"",
+    "A name like \"honeypot1\", so that your own staff know to avoid it",
     "A blank password"
    ],
    "answer": "A realistic name, some history and tempting group membership",
@@ -303,7 +303,7 @@
    "title": "Why look closely at certificate templates in AD CS?",
    "options": [
     "A badly set template can let a normal user get a certificate as an admin",
-    "Certificates slow down sign-in",
+    "Old templates slow down sign-in for every user on the domain",
     "They expire too often"
    ],
    "answer": "A badly set template can let a normal user get a certificate as an admin",
@@ -340,7 +340,7 @@
    "kind": "quiz",
    "title": "You disable a hybrid user in Active Directory only. What could go wrong?",
    "options": [
-    "Nothing, it's instant everywhere",
+    "Nothing, because the change reaches the cloud instantly",
     "Their existing cloud sessions may carry on for a while",
     "Their mailbox is deleted"
    ],
@@ -372,7 +372,7 @@
    "title": "What's the best response?",
    "options": [
     "Exclude that scanner from that detection, and record why",
-    "Turn off the detection for everyone",
+    "Turn off the detection, since the scanner makes it unreliable",
     "Ignore it each night"
    ],
    "answer": "Exclude that scanner from that detection, and record why",

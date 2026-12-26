@@ -51,8 +51,8 @@
    "kind": "quiz",
    "title": "Which should you protect first in Microsoft's ransomware guidance?",
    "options": [
-    "Email signatures",
-    "Printer networks",
+    "Email gateways and staff laptops",
+    "Printers and the office Wi-Fi network",
     "Backups and privileged access"
    ],
    "answer": "Backups and privileged access",
@@ -73,7 +73,7 @@
    "kind": "quiz",
    "title": "You need a rapid, repeatable way to give new teams a safe Azure starting point. What fits?",
    "options": [
-    "A penetration test",
+    "A penetration test for each team",
     "Azure landing zones",
     "A shared subscription"
    ],
@@ -96,11 +96,11 @@
    "setup": "A company wants to adopt zero trust but has money for only one project this year.",
    "title": "What do you recommend starting with?",
    "options": [
-    "Strong identity: phishing-resistant MFA, Conditional Access and fewer standing admins",
-    "Rebuild the network into small segments",
+    "Identity: phishing-resistant MFA, Conditional Access and fewer standing admins",
+    "The network: rebuild it into small segments before changing how people sign in",
     "Buy a new SIEM"
    ],
-   "answer": "Strong identity: phishing-resistant MFA, Conditional Access and fewer standing admins",
+   "answer": "Identity: phishing-resistant MFA, Conditional Access and fewer standing admins",
    "body": "Most attacks involve identity, and it covers every app at once.",
    "source": "Best practices and priorities · SC-100 outline",
    "simpler": "Fix the lock everyone uses first.",
@@ -133,8 +133,8 @@
    "title": "Admins manage Entra ID from the same laptop they use for email. What should you design?",
    "options": [
     "Privileged access workstations",
-    "A longer password",
-    "A second browser"
+    "A longer password for the admin accounts",
+    "A second browser used only for admin"
    ],
    "answer": "Privileged access workstations",
    "body": "One phishing email shouldn't be able to reach your most powerful accounts.",
@@ -146,7 +146,7 @@
    "kind": "quiz",
    "title": "Partners need access to three apps for a six-month project. What's the best fit?",
    "options": [
-    "Create normal staff accounts",
+    "Normal staff accounts, deleted by hand when it ends",
     "An access package with an end date and reviews",
     "Share one guest account"
    ],
@@ -168,7 +168,7 @@
    "kind": "quiz",
    "title": "How do you enforce a rule that all storage must refuse public access, everywhere in Azure?",
    "options": [
-    "An email to all teams",
+    "An email to all teams with a deadline",
     "Azure Policy at management group level",
     "A role assignment"
    ],
@@ -204,9 +204,9 @@
    "kind": "quiz",
    "title": "Factory control systems can't have software installed on them. How do you monitor them?",
    "options": [
-    "Defender for Endpoint",
+    "Defender for Endpoint in passive mode",
     "Defender for IoT with network sensors",
-    "Intune"
+    "Intune, with a compliance policy for each one"
    ],
    "answer": "Defender for IoT with network sensors",
    "body": "It listens to a copy of the network traffic, so it doesn't touch the machines.",
@@ -232,8 +232,8 @@
    "kind": "quiz",
    "title": "You want to replace a VPN with access to single private apps, checked by Conditional Access. What fits?",
    "options": [
-    "ExpressRoute",
-    "Azure Bastion",
+    "ExpressRoute with private peering",
+    "Azure Bastion on each server",
     "Entra Private Access"
    ],
    "answer": "Entra Private Access",
@@ -268,9 +268,9 @@
    "kind": "quiz",
    "title": "Partners call your APIs directly. You need limits, sign-in checks and logging in one place. What do you put in front?",
    "options": [
-    "A load balancer",
+    "A load balancer with a public address",
     "Azure API Management",
-    "A bigger server"
+    "A bigger server with more memory"
    ],
    "answer": "Azure API Management",
    "body": "It can check tokens, limit rates and hide the back end.",
@@ -283,7 +283,7 @@
    "title": "You must stop even database administrators from reading card numbers in Azure SQL. What fits best?",
    "options": [
     "Transparent Data Encryption",
-    "A firewall rule",
+    "A firewall rule for admins",
     "Always Encrypted"
    ],
    "answer": "Always Encrypted",
@@ -298,10 +298,10 @@
    "title": "What do you recommend?",
    "options": [
     "Cancel Copilot",
-    "Fix oversharing first, add labels and DLP, and pilot with a small group",
-    "Turn it on for everyone and watch"
+    "Fix oversharing, add labels and DLP, then pilot with a small group",
+    "Turn it on for everyone, then fix each problem as it's reported"
    ],
-   "answer": "Fix oversharing first, add labels and DLP, and pilot with a small group",
+   "answer": "Fix oversharing, add labels and DLP, then pilot with a small group",
    "body": "Copilot respects permissions, so bad permissions become easy to find.",
    "source": "Applications and data · SC-100 outline",
    "simpler": "Tidy the cupboards before you hire a very fast finder.",

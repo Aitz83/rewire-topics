@@ -90,7 +90,7 @@
    "title": "Why have LLMs struggled to count the letters in a word?",
    "options": [
     "They see tokens, not letters",
-    "They can't do maths at all",
+    "They can't do any kind of maths",
     "They weren't trained on spelling"
    ],
    "answer": "They see tokens, not letters",
@@ -120,7 +120,7 @@
    "title": "Why do tokens matter to your budget?",
    "options": [
     "They don't",
-    "Only output has tokens",
+    "Only the model's output is counted in tokens",
     "You usually pay for tokens in and tokens out"
    ],
    "answer": "You usually pay for tokens in and tokens out",
@@ -165,8 +165,8 @@
    "kind": "quiz",
    "title": "Why does a transformer need position information?",
    "options": [
-    "To save memory",
-    "To choose a language",
+    "To save memory when the text is very long",
+    "To choose which language it should reply in",
     "Attention alone doesn't know word order"
    ],
    "answer": "Attention alone doesn't know word order",
@@ -179,9 +179,9 @@
    "kind": "quiz",
    "title": "Why were transformers easier to scale than older recurrent networks?",
    "options": [
-    "They need no data",
+    "They need no training data at all",
     "They process tokens in parallel",
-    "They run without GPUs"
+    "They run well without needing any GPUs"
    ],
    "answer": "They process tokens in parallel",
    "body": "Older networks read one word at a time, which made training slow.",
@@ -257,9 +257,9 @@
    "kind": "quiz",
    "title": "Does chatting with a model change its weights on the spot?",
    "options": [
-    "Yes, after every message",
+    "Yes, it learns a little from every message",
     "No, weights stay fixed while you use it",
-    "Only if you correct it"
+    "Only if you correct it more than three times"
    ],
    "answer": "No, weights stay fixed while you use it",
    "body": "Some providers may use chats in later training, so check the data terms.",
@@ -305,7 +305,7 @@
    "options": [
     "The model learned from the first one",
     "It samples from likely tokens",
-    "It's broken"
+    "It's broken and needs a restart"
    ],
    "answer": "It samples from likely tokens",
    "body": "Even a temperature of zero doesn't always guarantee the same output.",
@@ -325,7 +325,7 @@
    "kind": "quiz",
    "title": "Which of these cuts hallucinations the most?",
    "options": [
-    "Asking it to be accurate",
+    "Asking it to be accurate and never guess",
     "Giving it sources and checking the answer",
     "A higher temperature"
    ],
@@ -356,8 +356,8 @@
    "title": "How does a chatbot remember what you said earlier?",
    "options": [
     "The chat is sent to it again each turn",
-    "Its weights update",
-    "It has a hidden diary"
+    "Its weights are updated after each message",
+    "It writes notes in a diary that you can't see"
    ],
    "answer": "The chat is sent to it again each turn",
    "body": "The model itself is stateless. The app resends the conversation.",
@@ -441,7 +441,7 @@
    "options": [
     "\"Improve this\"",
     "\"Cut this email to 80 words and keep the deadline\"",
-    "\"Be the best writer ever\""
+    "\"Be the best email writer in the world and make this one perfect\""
    ],
    "answer": "\"Cut this email to 80 words and keep the deadline\"",
    "body": "A specific goal you can check beats praise or vague asks.",
@@ -523,8 +523,8 @@
    "kind": "quiz",
    "title": "A RAG bot gives a wrong answer. What should you check first?",
    "options": [
-    "The model's size",
-    "The temperature",
+    "Whether a bigger model is available",
+    "Whether the temperature is set too high",
     "Whether it retrieved the right text"
    ],
    "answer": "Whether it retrieved the right text",
@@ -561,7 +561,7 @@
    "kind": "quiz",
    "title": "When an LLM \"calls a tool\", what actually runs it?",
    "options": [
-    "The model's weights",
+    "The model's own weights",
     "The GPU driver",
     "The software around the model"
    ],
@@ -668,8 +668,8 @@
    "title": "Does open-weight mean fully open source?",
    "options": [
     "No, data and code may stay private",
-    "Yes, always",
-    "Only for small models"
+    "Yes, open-weight is just the newer name",
+    "Only for models that are small enough"
    ],
    "answer": "No, data and code may stay private",
    "body": "Read the licence too. Some limit commercial use.",
@@ -721,7 +721,7 @@
    "kind": "quiz",
    "title": "When should you rerun your evals?",
    "options": [
-    "Once, before launch",
+    "Once, just before you launch the app",
     "When the model, prompt or data changes",
     "Only after complaints"
    ],
@@ -751,9 +751,9 @@
    "kind": "quiz",
    "title": "What limits the damage when prompt injection gets through?",
    "options": [
-    "A sterner system prompt",
+    "A sterner system prompt in capitals",
     "Giving the model very little access",
-    "A longer context"
+    "A context window that's twice as long"
    ],
    "answer": "Giving the model very little access",
    "body": "Assume some attacks will work. Least privilege and approval steps decide how bad it gets.",
