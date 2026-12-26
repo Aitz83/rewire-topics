@@ -1,0 +1,33 @@
+T The update nobody wrote
+I A trusted code library has turned bad, and your builds use it.
+N start | Tuesday, 7:50 am | News breaks that a popular code package was hijacked last night. The bad version steals secrets from any machine that installs it. Your developers use it. What first?
+O Find which builds and laptops installed the bad version, and pause new builds | found | 0 | Builds stop for the morning. The lock files and build logs name two build servers and one laptop.
+O Email developers asking them not to update anything | quiet | 20 | Most people read it by lunch. The build servers don't read email, and they fetch the bad version twice more.
+O Wait for the package's owners to publish a fix, then update everything to it at once | quiet | 30 | The fix lands at 11 am. By then your builds have run the bad version nine times.
+N quiet | Tuesday, 11:30 am | A cloud alert shows your build account signing in from a country you don't work in. The package has already done its job. What now?
+O Pause all builds and list every machine that installed the bad version | found | 5 | Two build servers and one laptop had it. At least you now know where to look.
+O Block sign-ins from that country and let the builds carry on as normal | found | 20 | The attacker switches to a server in your own region within minutes. The stolen secrets still work.
+N found | Tuesday, 12:10 pm | Three machines ran the bad version. Between them they could read the cloud deployment key, a code signing key and 14 other secrets. What do you do about the secrets?
+O Replace the ones the logs show being used | spread | 20 | Two are replaced. That evening the attacker uses a third, which hadn't shown up in any log yet.
+O Replace every secret those machines could read, most powerful first | clean | 0 | The deployment key goes first. Anything the attacker copied stops working within two hours.
+O Remove the package from all three machines, then watch closely to see if anything else happens | spread | 30 | The package is gone, but the secrets were copied hours ago. Removing it takes nothing back.
+N spread | Tuesday, 8:20 pm | Someone has used one of your keys to add a line to your own code. It hasn't gone out to customers yet. What's the move?
+O Block releases, replace all remaining secrets and check every change since last night | clean | 5 | One bad change is found and removed. Nothing reached customers, but only by a few hours.
+O Undo that one change and release as planned | clean | 25 | There was a second change in a file nobody checked. It goes out with the release.
+N clean | Wednesday, 9:00 am | The secrets are new. What do you do with the two build servers and the laptop?
+O Rebuild them from a clean image | ship | 0 | They're back by lunchtime, and nobody has to wonder what was left behind.
+O Uninstall the package, run a full scan and put them back to work | ship | 15 | The scan is clean. A week later you find a small scheduled task that the scan didn't recognise.
+N ship | Wednesday, 2:00 pm | A big customer asks if the software you shipped this week is safe. What do you tell them?
+O Say you weren't affected | fix | 25 | They ask for proof. You can't give any, and now they doubt everything else you say.
+O Say you're investigating and can't comment | fix | 10 | It's true but unhelpful. They block your updates until they hear more.
+O Say what happened, which releases you've checked and how you checked them | fix | 0 | They thank you, check the versions you listed and carry on.
+N fix | Friday, 10:00 am | What one change would shrink the next attack like this the most?
+O Ban open source packages | end | 15 | Nobody can work without them. Within a month people are copying code in by hand, with no record of it.
+O Pin versions, delay brand new ones and give builds short-lived keys | end | 0 | Most hijacked packages are caught within days, so a short wait avoids them. Short-lived keys leave little to steal.
+O Ask developers to read the code of each package before they use it | end | 10 | The app has 900 packages. Nobody reads them all.
+X 10 | A quiet Wednesday | The bad package got in, but everything it stole was useless before anyone could use it.
+X 45 | Too close | You kept it away from customers, just. The team spent two weeks checking what the attacker had touched.
+X 100 | You shipped it | Customers installed your software and got the attacker's code with it. Some of them found out before you told them.
+H When a package turns bad, removing it isn't enough. Assume every secret the machine could read has been copied.
+H Pinned versions and a short delay on new releases stop most hijacked packages.
+H Know what's in your software before you need to. A software bill of materials turns a two-day search into a two-minute one.

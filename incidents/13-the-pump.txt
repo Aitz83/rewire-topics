@@ -1,0 +1,30 @@
+T The pump that moved itself
+I You look after security for a small town's water.
+N start | Sunday, 2:25 am | An operator at the treatment plant rings. The pointer on their screen is moving by itself, and it has just raised a chemical dose. They've put it back. What first?
+O Have them cut the remote connection and run the plant by hand, with someone watching the dose | safe | 0 | The pointer stops. Two operators work from the paper procedure, and the water stays safe.
+O Ask them to leave it running and touch nothing, so you can trace where the attacker is coming from | moving | 30 | You learn a lot about the attacker. So does the dosing pump.
+O Have them restart the computer | moving | 20 | It restarts, reconnects by itself, and four minutes later the pointer moves again.
+N moving | Sunday, 2:50 am | The dose has gone up again, higher this time. An alarm is sounding. What matters most?
+O Making the process safe: hand control, remote link unplugged, water tested | safe | 10 | They get there in time. The extra dose never leaves the plant.
+O Saving the logs from the control system before they're lost or the attacker wipes them | safe | 35 | You have excellent logs. You also have a tank of water that must be thrown away.
+N safe | Sunday, 3:30 am | The plant is on hand control. Who needs to know tonight?
+O Nobody until you're sure what happened, because a wrong warning could cause a panic | way | 25 | In the morning the health officer asks why they weren't told. There's no good answer.
+O The plant manager, the public health contact and the national cyber security centre | way | 0 | Health asks for two extra water tests. Both are fine, and there's a record to prove it.
+O Everyone in town, by social media | way | 15 | The supermarket sells out of bottled water by eight. The water was fine.
+N way | Sunday, 9:00 am | They came in through a remote access tool with one shared password, put in years ago for a contractor. What do you do about it?
+O Change the password and share the new one with the team | flat | 20 | It's on a sticky note by Tuesday.
+O Remove it, and look for others like it across the plant | flat | 0 | You find two more. One hadn't been used since 2019.
+N flat | Monday, 10:00 am | The computer that runs the pumps is on the same network as office email. The control system is 14 years old and can't be updated. How do you protect it?
+O Put the control network behind its own firewall, with one watched way in | rush | 0 | The old system stays old, but now very little can reach it.
+O Install the latest security software and updates on it | rush | 20 | The control software stops working. The maker of it closed down in 2017.
+O Replace it all this month | rush | 10 | It's the right idea, and a two-year project. The pumps need protecting before that.
+N rush | Next month | The council asks what would have kept the water safe even if every computer defence had failed. What's your answer?
+O A physical limit on the pump, so it can't add a harmful dose whatever it's told | end | 0 | It costs a few hundred dollars. No password can get around it.
+O A second firewall from a different maker, so both would have to fail at the same time | end | 10 | It's one more thing that has to never fail.
+O Better cyber training for the operators | end | 5 | They already did the most important thing. They noticed.
+X 10 | Nobody noticed a thing | The town woke up, filled its kettles and never knew. That's what good looks like here.
+X 45 | A worrying Sunday | The water stayed safe, but more slowly than it should have, and the council wants to know why.
+X 100 | Boil your water | The town couldn't use its water for three days. Everyone knows your name now.
+H In a plant, safety comes first, then keeping it running, then the evidence. That's the opposite of an office.
+H Old control systems often can't be updated. Protect them by limiting what can reach them.
+H The strongest control is sometimes physical. A pump that can't overdose is safe from everyone.

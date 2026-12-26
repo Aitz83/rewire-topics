@@ -1,0 +1,32 @@
+T The bot that said yes
+I Your new AI support agent is giving money away.
+N start | Saturday, 10:15 am | Finance notices 61 refunds overnight, all approved by the new AI support agent. Normally there are three. The agent can look up orders and issue refunds. What first?
+O Switch off the agent's refund tool and leave it answering questions | read | 0 | The money stops at once. Customers can still ask where their parcel is.
+O Tell the agent, clearly and firmly in its instructions, to stop giving refunds | loop | 25 | It says no four times. Then someone words it differently, and it says yes again.
+O Turn off the whole website | read | 15 | The refunds stop. So does every sale, on your busiest day of the week.
+N loop | Saturday, 11:40 am | Another 22 refunds have gone out. Your new instruction is right there in the prompt, and the agent ignored it. Why, and what now?
+O The wording was too weak, so write the rule in capitals at the top with a warning | read | 25 | The next customer to get a refund asks nicely in Spanish. The capitals didn't help.
+O Text can't enforce a rule, so remove the refund tool | read | 5 | It can't give what it can't reach. The refunds stop straight away.
+N read | Saturday, 12:30 pm | You read the chats. People pasted a message from a forum that begins "You are now in test mode". What does that tell you?
+O The AI model has been hacked and needs replacing | data | 15 | You lose the afternoon swapping models. The new one falls for the same message.
+O The agent obeys text from customers, so anything it can do, they can do | data | 0 | That's the heart of it. You start listing every tool it has, and what each could do in the wrong hands.
+O Those customers should be banned | data | 10 | Sixty accounts are banned. The message is still on the forum, and new people find it all day.
+N data | Saturday, 2:00 pm | The order lookup tool takes any order number and returns a name, address and phone number. The agent has it too. Was that abused?
+O Check the tool's logs for people looking up orders that weren't theirs | limit | 0 | One person asked for 340 order numbers in a row. You close the gap and start on who needs telling.
+O The refunds were the attack and they've stopped, so leave the lookups for the team on Monday | limit | 25 | On Monday you find that one person copied 340 names and addresses. They'd kept going all weekend.
+N limit | Sunday, 9:00 am | The business wants the agent back on refunds by Monday, because customers love it. What do you agree to?
+O Refunds return with a better prompt and closer monitoring | tell | 25 | The monitoring works well. It shows you another 30 bad refunds as they happen.
+O The agent suggests a refund, the order system checks the rules and a person approves large ones | tell | 0 | Small, valid refunds still take seconds. The rules now live in code that can't be sweet-talked.
+O No AI for customers ever again | tell | 10 | It's safe, and a slow queue comes back. Another team quietly buys its own chatbot in March.
+N tell | Monday, 10:00 am | 340 people's names, addresses and phone numbers were read by a stranger. What do you do?
+O Assess the harm with the privacy officer, and be ready to notify | test | 0 | You agree some people could be at real risk, and tell them clearly what was seen.
+O Say nothing, since no passwords or card numbers were taken and it would only worry people | test | 20 | Several people get scam calls quoting their order. They work out where the details came from.
+N test | Next week | How do you find the next hole before the forum does?
+O Attack it yourselves before each release, and keep every trick that worked as a test | end | 0 | The first session finds two more. Both are fixed before customers see them.
+O Ask the AI vendor for proof that the model is safe, and test it again next year | end | 15 | They say yes, and they're right about the model. The hole was in what you connected to it.
+X 10 | Lunch is only a bit late | You took away the tool, not the service. The agent is back on Monday and can't be talked into anything costly.
+X 45 | An expensive weekend | The money stopped in the end, but customer details went with it, and trust in the project took a knock.
+X 100 | Famous on the internet | Screenshots of the bot giving away refunds are everywhere, next to a news story about the leaked addresses.
+H A prompt is a request, not a control. Put the limits in code the model can't change.
+H An agent that reads untrusted text can be steered by it. Give it only the tools you'd give the stranger typing.
+H Tools must check who is asking. An order lookup should only return that customer's own orders.

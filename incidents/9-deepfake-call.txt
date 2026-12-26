@@ -1,0 +1,30 @@
+T The face on the call
+I The finance chief was on video asking for a payment. Or were they?
+N start | Thursday, 3:20 pm | A payments officer rings, uneasy. On a video call an hour ago, the finance chief told them to pay $480,000 for a secret deal. They've just sent it. What first?
+O Ring the finance chief on a number you already have | bank | 5 | It takes four minutes to reach them. They know nothing about it, so now you're certain.
+O Ring the bank's fraud line now and ask them to recall the payment, while someone checks with the chief | bank | 0 | The bank starts a recall. A minute later the finance chief confirms they were never on that call.
+O Reply to the meeting invite asking if it was real | wait | 30 | A friendly answer comes back straight away. It's from the person who faked the call.
+N wait | Thursday, 4:30 pm | The reply says "All good, please send part two". The real finance chief has just walked past your desk. What now?
+O Ring the bank's fraud line and ask for a recall | bank | 10 | They act quickly, but the money has already moved once. Part of it is out of reach.
+O Look into the video call first, so you can explain exactly what happened to the bank | bank | 30 | An hour goes on the video. The bank says that hour was the one that mattered.
+N bank | Thursday, 4:45 pm | The bank is chasing the money. What else could still be going wrong right now?
+O Nothing. It was one payment to one account, and the bank is dealing with it | second | 25 | A second officer was on a call of their own. They sent $90,000 at five o'clock.
+O Warn all payments staff and hold any new or changed payee | second | 0 | A second officer speaks up. They had the same call booked for five o'clock.
+O Turn off video calls across the company | second | 15 | It causes chaos, and the next attempt comes by phone.
+N second | Friday, 9:00 am | How did they know enough to make the call believable? You look for a way in.
+O Assume it all came from the website and social media, and move on to getting the money back | people | 15 | Some was. The deal's code name wasn't, and it was in a mailbox someone else was reading.
+O Check the finance mailboxes for strange sign-ins, rules and app consents | people | 0 | One assistant's mailbox has a hidden forwarding rule from three weeks ago. You close it.
+N people | Friday, 11:00 am | The payments officer is mortified. A director wants them named in the company update as a warning. What do you say?
+O Name them, so people take it seriously | rule | 25 | People do take it seriously. The next person who makes a mistake hides it for two days.
+O Leave the name out and thank them for speaking up within the hour | rule | 0 | Two more people report odd calls that week. One was real.
+O Leave the name out, but send them on a course | rule | 5 | It's fair enough, though everyone can guess who it was and why.
+N rule | The next week | What change stops this, however good the fakes get?
+O Teach staff to spot fake video by looking for odd blinking, strange lighting and lips that don't match | end | 15 | The next generation of fakes blinks perfectly well.
+O Big payments need a second person and a call back to a known number, whoever is asking | end | 0 | It works against fake voices, fake faces and fake emails, because it never relies on recognising anyone.
+O Buy a tool that detects fake video | end | 10 | It helps on some calls. The next request comes in a voice message, which it doesn't check.
+X 10 | The money comes back | The bank froze almost all of it. The one person who felt uneasy, and said so, saved the company.
+X 45 | Some of it comes back | Part of the money was recovered. The rest left the country while people were working out what had happened.
+X 100 | A very real loss | Most of the money is gone, and so is a second payment. The insurer has questions about who was allowed to approve what.
+H When money has gone, ring the bank first. The first hour matters most.
+H Don't rely on spotting a fake. Use a check that works even if the fake is perfect.
+H People report quickly when they won't be punished for it. That speed is a control.

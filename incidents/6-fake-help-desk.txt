@@ -1,22 +1,22 @@
 T Hello, this is IT
 I A stranger on Teams says they're from your help desk.
 N start | Thursday, 1:40 pm | A staff member says "IT Support" messaged them on Teams from outside the company, then had them open Quick Assist to fix a fault. The call has just ended. What first?
-O Ask them to restart the computer | device | 25 | It drops the remote session, but whatever was installed starts again with Windows.
+O Ask them to restart the computer and ring back if anything odd happens | device | 25 | It drops the remote session, but whatever was installed starts again with Windows.
 O Isolate the device and revoke the person's sessions | device | 0 | The remote tool goes quiet, and stolen sign-in tokens stop working.
 O Check with the real help desk whether it was them | device | 15 | It wasn't. That took twelve minutes, and the attacker used all of them.
 N device | Thursday, 2:05 pm | MFA was on the whole time, so a manager says the account must be safe. What do you tell them?
-O They're right, because MFA stops this | files | 30 | The attacker used a session that had already passed MFA. Files are leaving SharePoint while you talk.
+O They're right, because MFA stops anyone else from signing in to the account | files | 30 | The attacker used a session that had already passed MFA. Files are leaving SharePoint while you talk.
 O MFA was already passed in that session, so look at what it did | files | 0 | The log shows 480 file downloads from SharePoint in eight minutes, from an unfamiliar address.
 N files | Thursday, 2:30 pm | You have a list of the files taken. What matters most right now?
 O Changing the names of the files | others | 25 | The copies are already gone. This helps nobody.
 O Which ones hold personal or sensitive data, and who needs to know | others | 0 | Twelve files matter. The privacy officer has the list before three o'clock.
-O Working out exactly which group did this | others | 15 | It's interesting, but it can wait. The people whose data it is can't.
+O Working out exactly which group did this, so you know what they usually do next | others | 15 | It's interesting, but it can wait. The people whose data it is can't.
 N others | Thursday, 3:15 pm | Did anyone else get the same message?
 O Wait for people to report it | block | 20 | Two do. A third is embarrassed, and stays quiet until Monday.
 O Search Teams for messages from that outside tenant, and for Quick Assist use | block | 0 | Five people were contacted. One more had started Quick Assist, and their device is isolated too.
 N block | Friday, 9:00 am | How do you make this trick harder to pull off?
 O Allow Teams chats only from outside organisations you trust, and restrict Quick Assist | end | 0 | Strangers can't start a chat, and staff know that the real help desk never asks for remote access this way.
-O Send a reminder to be careful | end | 15 | It's true, and forgotten by lunchtime on Monday.
+O Send everyone a reminder that the help desk will never message them first | end | 15 | It's true, and forgotten by lunchtime on Monday.
 O Turn Teams off for a week | end | 25 | People move their work chats to personal apps, where you can't see anything.
 X 10 | Hung up in time | Twelve files needed attention, and you knew which ones within the hour. Outside chat is now limited to partners.
 X 45 | Too many files | The attacker had most of an afternoon. The notification letters go out next week.

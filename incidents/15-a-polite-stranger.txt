@@ -1,0 +1,33 @@
+T A polite stranger
+I Someone emails to say your files are open to the world.
+N start | Tuesday, 4:50 pm | An email from someone you don't know says a cloud storage folder of yours is public. It names the folder and says they're "happy to help". It looks a bit like a scam. What first?
+O Check the folder yourself, without clicking anything in the email | open | 0 | It's real. Anyone on the internet can list and open 26,000 scanned application forms.
+O Delete it as spam, because real security companies don't write like this | ignored | 30 | It wasn't spam. It was the politest warning you'll ever get.
+O Reply asking them to send proof | open | 10 | They send three real forms, with names and photos. Now one more person has copies.
+N ignored | Thursday, 9:00 am | A journalist rings. The stranger got no answer, so they tried the news. The story runs at noon. What do you do right now?
+O Close the public access, then ring the journalist back with facts | open | 10 | The folder is shut by 9:15. The story now says that you acted when told, which is nearly true.
+O Ask your lawyers to stop the story | open | 30 | The story now has a second headline, about the lawyers.
+N open | The same day | The folder is still public. How do you close it?
+O Turn off public access for the whole storage account and save the logs first | logs | 0 | It's shut in a minute, and the logs you need are safe.
+O Delete the folder and everything in it, so there's nothing left to see | logs | 25 | It's certainly closed. So is the only copy of 26,000 forms, and any chance of seeing who opened them.
+O Rename it to something hard to guess | logs | 20 | The listing is public too. The new name appears in it straight away.
+N logs | Later that day | Who else opened the files while they were public?
+O Nobody, or we would have heard by now. The address would be very hard to guess | person | 25 | The logs would have shown four other addresses. You didn't look, so you can't say so when asked.
+O Check the storage logs for every address that read files, for as long as it was public | person | 0 | It was open for seven weeks. Four addresses read files: the stranger, two search robots and one you can't explain.
+N person | Wednesday, 10:00 am | Your manager wants to report the stranger to the police for hacking. What do you advise?
+O Report them, since they opened files that weren't theirs and may have kept copies | tell | 25 | The security community hears about it. The next person who finds a hole tells the internet, not you.
+O Thank them, ask them to delete any copies and tell them when it's fixed | tell | 0 | They confirm in writing that they've deleted three files, and point out one more small problem.
+O Don't answer, on legal advice | tell | 10 | They wonder if you've fixed it, and check again. And again.
+N tell | Wednesday, 2:00 pm | The forms hold names, birth dates and passport scans. One visitor is unexplained. What now?
+O Treat it as likely to cause serious harm, and notify the regulator and the people affected quickly | guard | 0 | It's a hard letter to send. It tells people what was exposed and how to protect themselves.
+O Wait to see if anyone reports identity theft, since four visitors isn't many and most were harmless | guard | 30 | Someone does, in March. The regulator asks when you first knew.
+N guard | Next month | A developer had made the folder public to test something. How do you stop the next one?
+O Remind developers to be careful, and add it to the training that new starters do | end | 15 | They were being careful. It was meant to be public for ten minutes.
+O A cloud policy that blocks public storage, with exceptions that expire | end | 0 | The next attempt fails with a message that says who to ask.
+O Take cloud access away from developers | end | 10 | Work slows to a crawl, and a team buys its own account with a credit card.
+X 10 | A good stranger, well met | It was closed in minutes, explained in days, and you gained a friend who finds holes for fun.
+X 45 | It could have been kinder | It's fixed, but people found out later and less clearly than they should have.
+X 100 | Front page | The story isn't that a folder was open. It's what you did after you were told.
+H Warnings from strangers can be real. Check for yourself, without using their links.
+H Publish a security contact, such as a security.txt file, so people know who to tell.
+H Stop mistakes with a policy that blocks them, not a reminder that asks nicely.

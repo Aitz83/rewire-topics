@@ -1,21 +1,21 @@
 T The invoice that wasn't
 I A finance officer signs in to a fake page. You're on call.
 N start | Tuesday, 9:12 am | A finance officer rings. They opened an invoice link, signed in and approved the MFA prompt. The page then went blank. Nothing else looks wrong. What first?
-O Reset their password and close the ticket | quiet | 25 | The password changes, but the attacker captured a signed-in session, not just the password. That session still works.
+O Reset their password, tell them to pick a longer one and close the ticket as phishing | quiet | 25 | The password changes, but the attacker captured a signed-in session, not just the password. That session still works.
 O Revoke their sessions, reset the password and check recent sign-ins | logs | 0 | The stolen session stops working within minutes. The sign-in log shows a second login from a hosting provider overseas.
 O Ask them to forward the email and wait for a virus scan | quiet | 30 | The scan finds nothing, because there's no malware. Forty minutes pass while someone else reads the mailbox.
 N quiet | Tuesday, 10:05 am | A supplier rings. They've had an email from your finance officer asking to change bank details. The officer didn't send it. What now?
-O Tell the supplier to ignore it and look into it after lunch | logs | 20 | The supplier is safe, but three others got the same email and nobody has warned them.
+O Tell the supplier to ignore it, thank them for calling and look into it properly after lunch | logs | 20 | The supplier is safe, but three others got the same email and nobody has warned them.
 O Revoke all sessions, block the account for now and warn payments staff | logs | 5 | The attacker is out. Payments staff put a hold on every bank detail change made today.
 N logs | Tuesday, 10:40 am | The attacker is out of the account. What do you check next, to be sure they can't get back in or carry on quietly?
 O Inbox rules, new MFA methods, app consents and new devices | scope | 0 | You find an inbox rule hiding replies from suppliers, and a phone number the officer doesn't recognise. Both are removed.
-O The officer's laptop, with a full antivirus scan | rule | 15 | The laptop is clean. The attack never touched it. Meanwhile a hidden inbox rule is still deleting supplier replies.
+O The officer's laptop, with a full antivirus scan and a check for new programs | rule | 15 | The laptop is clean. The attack never touched it. Meanwhile a hidden inbox rule is still deleting supplier replies.
 O Nothing more, since the sessions are gone | rule | 25 | By afternoon the attacker is back, using the MFA phone number they added this morning.
 N rule | Tuesday, 2:15 pm | Suppliers say their replies are going unanswered. You find a rule sending them to a hidden folder, and an extra MFA method. What do you do?
 O Delete the rule | scope | 15 | Mail flows again, but the extra MFA method is still there until someone notices it that evening.
 O Remove both, revoke sessions again and search for the same rule everywhere | scope | 0 | One more mailbox has the same rule. You clean both and now know two people were caught.
 N scope | Tuesday, 3:00 pm | The same phishing email went to 140 people. How do you deal with the rest?
-O Email everyone telling them to delete it | report | 15 | Some people open it to see what it was. Two more sign in to the fake page.
+O Email all 140 people with a picture of it and ask them to delete it | report | 15 | Some people open it to see what it was. Two more sign in to the fake page.
 O Pull it from every mailbox, block the site and check who clicked | report | 0 | It's gone from all 140 mailboxes. Six people clicked, one signed in, and you've already secured them.
 O Block the sender's address | report | 10 | The next wave comes from a new address twenty minutes later, and the first emails are still sitting in mailboxes.
 N report | Wednesday, 9:00 am | The mailbox held customer names, addresses and some bank details, and the attacker had access. A manager asks if you need to tell anyone outside. What's your advice?
@@ -24,7 +24,7 @@ O Assess the harm with your privacy officer today, and notify if it's serious | 
 N fix | Thursday, 10:00 am | It's over. You can fund one change this quarter. Which would have stopped this attack?
 O Passkeys or security keys, starting with finance and admins | end | 0 | A passkey only works on the real site, so the fake page would have got nothing.
 O Longer passwords, changed every 60 days | end | 15 | The attacker didn't guess a password. They were handed one, along with the session.
-O Another awareness course for everyone | end | 5 | It helps a little. On a busy morning, someone will still click.
+O Another awareness course for everyone, with a practice phishing email each month | end | 5 | It helps a little. On a busy morning, someone will still click.
 X 10 | Contained by lunch | The attacker had under an hour and got nothing they could use. Finance starts using passkeys next month.
 X 45 | A messy week | You got there, but the attacker had time to read mail and write to suppliers. Customers had to be told more than you'd have liked.
 X 100 | The money moved | A supplier paid $68,000 to the wrong account, and the attacker came back twice. The review asks why it took so long to see.

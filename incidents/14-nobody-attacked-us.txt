@@ -1,0 +1,31 @@
+T Nobody attacked us
+I Every computer is crashing, and there's no attacker.
+N start | Friday, 1:15 pm | Hundreds of Windows computers crash at once, restart and crash again. Social media says it's happening around the world. Your security software updated itself at 1 pm. What first?
+O Declare a cyber attack and disconnect everything | cause | 20 | The computers that still worked now don't either. Half your team is hunting for an attacker who isn't there.
+O Stop the security software's updates and find out what the crashed machines share | cause | 0 | They all took the 1 pm update. The machines that were switched off at lunch are fine, and you keep them that way.
+O Restart them all again, since that fixes most things after a bad update | cause | 25 | They crash again. The ones that hadn't had the update restart, fetch it and join in.
+N cause | Friday, 2:00 pm | The maker confirms a faulty update. The fix is to delete one file on each computer, by hand. You have 900 down and six people. Where do you start?
+O The executive floor, because they have to make decisions and speak to the press today | bitlocker | 25 | The executives can read their email. The customer service phones are still dead.
+O The systems that customers and other systems rely on, from the list in your continuity plan | bitlocker | 0 | Sign-in, phones and payments come back in that order. Everything after that is easier.
+O Whoever shouts loudest | bitlocker | 15 | It keeps the noise down. The payments server doesn't shout, so nobody gets to it until six.
+N bitlocker | Friday, 3:20 pm | To reach the file you need each computer's disk recovery key. The keys are stored on a server, and it's down too. What now?
+O Turn off disk encryption everywhere, so nobody ever needs a recovery key again | scam | 25 | You can't, because the machines won't start. And next month a laptop is stolen.
+O Fix that server first, using the copy of its key kept offline | scam | 0 | Someone wrote that copy into the plan two years ago. You owe them a coffee.
+O Wipe and rebuild the computers instead | scam | 20 | It works, at 50 minutes each. Anything saved on them is gone.
+N scam | Friday, 5:00 pm | Staff are getting emails with a "crash repair tool" attached. The security software is still off on many machines. What do you do?
+O Tell staff that fixes only come from you, and block the lookalike sites | off | 0 | Eleven people report the email. Nobody runs it.
+O Nothing for now, because your six people are flat out and everyone's too busy to read email | off | 25 | Three people are desperate enough to try it. Now there really is an attacker.
+N off | Saturday, 10:00 am | Most computers are back. Someone wants to remove the security software for good. What do you say?
+O Agree, since it has now done more damage than any hacker ever did to you | learn | 25 | It's popular for a month. Then there's a real attack.
+O Keep it, and change how its updates reach you | learn | 0 | Updates will go to a small group first, then to everyone else a little later.
+O Turn it off until the maker says sorry | learn | 20 | They do, on Monday. You spent the weekend with no protection while scammers were busy.
+N learn | Two weeks later | What's the most useful thing to take from this?
+O One maker's mistake can stop everything, so practise working without key systems | end | 0 | The first practice finds that the plan itself was only stored online.
+O We need a different security maker, one that has never had an update go wrong like this | end | 15 | The new one also updates every computer at once.
+O It was bad luck and won't happen again | end | 20 | It happens again in 14 months, with a different maker.
+X 10 | The calmest place in town | You knew what mattered and in what order. Customers noticed a slow afternoon.
+X 45 | A lost weekend | Everything came back, just not in the order anyone would have chosen.
+X 100 | Now there's an attacker | The outage was an accident. What followed wasn't. Someone walked in while the doors were open.
+H Not every incident is an attack. Look for what the broken things have in common before you decide.
+H Keep recovery keys and plans somewhere that works when nothing else does.
+H Criminals follow the news. Expect fake fixes within hours of any big outage.

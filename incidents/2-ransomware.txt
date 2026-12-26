@@ -1,17 +1,17 @@
 T Friday night, files locking
 I Ransomware is spreading through a mid-sized company.
 N start | Friday, 8:47 pm | An alert says a file server is renaming thousands of files a minute. One admin is online, and it's you. What first?
-O Shut the server down at the power button | spread | 15 | The encryption stops there, but anything useful in memory is gone, and the attacker is on other machines too.
+O Shut the server down at the power button before it can rename any more files | spread | 15 | The encryption stops there, but anything useful in memory is gone, and the attacker is on other machines too.
 O Isolate the server from the network and call the incident lead | spread | 0 | The server is cut off but still running, so its memory can be captured. The response team is awake within ten minutes.
 O Watch it for a while to be sure it isn't a backup job | spread | 30 | By the time you're sure, two shared drives are gone and a second server has started.
 N spread | Friday, 9:10 pm | The changes came from a domain admin account that belongs to someone on holiday. What do you do about it?
 O Disable the account, and isolate every machine it signed in to tonight | backup | 0 | Five machines drop off the network. New encryption stops at 9:21 pm.
-O Reset its password and see if it stops | backup | 20 | Existing sign-ins keep working for a while. Three more servers are hit before the attacker loses access.
+O Reset its password to something long, then watch the file server to see if it stops | backup | 20 | Existing sign-ins keep working for a while. Three more servers are hit before the attacker loses access.
 O Phone the person on holiday to ask if it's them | backup | 25 | They're asleep in another time zone. It takes thirty minutes to learn what you'd already guessed.
 N backup | Friday, 10:30 pm | Someone wants to start restoring right now so Monday is normal. The backup system uses the same domain accounts. What do you say?
 O Start restoring straight away | restore | 30 | The attacker still has a way in and reaches the backup server. Last night's backup is deleted.
 O Take the backup system offline and check it before anything is restored | restore | 0 | The backups are fine. One attempt to delete them was made at 8:20 pm and failed, because that copy can't be changed.
-O Restore only the finance server | restore | 15 | It's encrypted again within the hour, because nobody has found how the attacker got in.
+O Restore only the finance server tonight, since that's the one Monday depends on | restore | 15 | It's encrypted again within the hour, because nobody has found how the attacker got in.
 N restore | Saturday, 7:00 am | A note demands payment in three days and says 200 GB of data was copied. The chief executive asks if you should pay. What's your advice?
 O Pay quickly, so it all goes away | way | 30 | The key they send works on some files, slowly. The copied data turns up for sale a month later anyway.
 O Don't reply, and don't tell anyone outside yet | way | 15 | Staff see the note on social media before they hear it from you. The insurer asks why they weren't told.
@@ -22,7 +22,7 @@ O Close the VPN hole, reset all admin accounts and look for anything added since
 N rebuild | Sunday, 9:00 am | You can start restoring. What goes first?
 O Whatever is fastest to restore | end | 15 | The staff photo archive is back by lunch. Payroll isn't.
 O Identity systems first, then the services the business listed as most important | end | 0 | People can sign in safely by the evening. Orders and payroll are running by Monday afternoon.
-O Everything at once | end | 20 | The restores fight each other for bandwidth, and nothing is finished by Monday.
+O Everything at once, with every spare person helping, so nobody has to wait for their team's turn | end | 20 | The restores fight each other for bandwidth, and nothing is finished by Monday.
 X 10 | Open on Monday | You lost one server's evening of work. The backups held, nobody paid, and the VPN now asks for MFA.
 X 50 | Ten long days | Most systems came back within two weeks. Some data was lost, and the copied files still have to be dealt with.
 X 100 | Starting again | The backups went, along with a month of business. The company is rebuilding from paper records and old laptops.

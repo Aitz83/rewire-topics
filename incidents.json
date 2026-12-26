@@ -11,7 +11,7 @@
      "text": "A finance officer rings. They opened an invoice link, signed in and approved the MFA prompt. The page then went blank. Nothing else looks wrong. What first?",
      "choices": [
       {
-       "text": "Reset their password and close the ticket",
+       "text": "Reset their password, tell them to pick a longer one and close the ticket as phishing",
        "next": "quiet",
        "harm": 25,
        "result": "The password changes, but the attacker captured a signed-in session, not just the password. That session still works."
@@ -42,7 +42,7 @@
        "result": "The attacker is out. Payments staff put a hold on every bank detail change made today."
       },
       {
-       "text": "Tell the supplier to ignore it and look into it after lunch",
+       "text": "Tell the supplier to ignore it, thank them for calling and look into it properly after lunch",
        "next": "logs",
        "harm": 20,
        "result": "The supplier is safe, but three others got the same email and nobody has warned them."
@@ -61,7 +61,7 @@
        "result": "You find an inbox rule hiding replies from suppliers, and a phone number the officer doesn't recognise. Both are removed."
       },
       {
-       "text": "The officer's laptop, with a full antivirus scan",
+       "text": "The officer's laptop, with a full antivirus scan and a check for new programs",
        "next": "rule",
        "harm": 15,
        "result": "The laptop is clean. The attack never touched it. Meanwhile a hidden inbox rule is still deleting supplier replies."
@@ -105,7 +105,7 @@
        "result": "The next wave comes from a new address twenty minutes later, and the first emails are still sitting in mailboxes."
       },
       {
-       "text": "Email everyone telling them to delete it",
+       "text": "Email all 140 people with a picture of it and ask them to delete it",
        "next": "report",
        "harm": 15,
        "result": "Some people open it to see what it was. Two more sign in to the fake page."
@@ -143,7 +143,7 @@
      "text": "It's over. You can fund one change this quarter. Which would have stopped this attack?",
      "choices": [
       {
-       "text": "Another awareness course for everyone",
+       "text": "Another awareness course for everyone, with a practice phishing email each month",
        "next": "",
        "harm": 5,
        "result": "It helps a little. On a busy morning, someone will still click."
@@ -203,7 +203,7 @@
        "result": "By the time you're sure, two shared drives are gone and a second server has started."
       },
       {
-       "text": "Shut the server down at the power button",
+       "text": "Shut the server down at the power button before it can rename any more files",
        "next": "spread",
        "harm": 15,
        "result": "The encryption stops there, but anything useful in memory is gone, and the attacker is on other machines too."
@@ -234,7 +234,7 @@
        "result": "Five machines drop off the network. New encryption stops at 9:21 pm."
       },
       {
-       "text": "Reset its password and see if it stops",
+       "text": "Reset its password to something long, then watch the file server to see if it stops",
        "next": "backup",
        "harm": 20,
        "result": "Existing sign-ins keep working for a while. Three more servers are hit before the attacker loses access."
@@ -259,7 +259,7 @@
        "result": "The backups are fine. One attempt to delete them was made at 8:20 pm and failed, because that copy can't be changed."
       },
       {
-       "text": "Restore only the finance server",
+       "text": "Restore only the finance server tonight, since that's the one Monday depends on",
        "next": "restore",
        "harm": 15,
        "result": "It's encrypted again within the hour, because nobody has found how the attacker got in."
@@ -322,7 +322,7 @@
        "result": "People can sign in safely by the evening. Orders and payroll are running by Monday afternoon."
       },
       {
-       "text": "Everything at once",
+       "text": "Everything at once, with every spare person helping, so nobody has to wait for their team's turn",
        "next": "",
        "harm": 20,
        "result": "The restores fight each other for bandwidth, and nothing is finished by Monday."
@@ -376,7 +376,7 @@
        "result": "By the afternoon, screenshots are going around in a group chat."
       },
       {
-       "text": "Turn Copilot off for the whole company",
+       "text": "Turn Copilot off for the whole company until you know what else it can see",
        "next": "scope",
        "harm": 15,
        "result": "It stops the answers. Everyone can still open the file through search, because Copilot only showed what they already had access to."
@@ -395,7 +395,7 @@
      "text": "The file is locked down. How do you find out who saw it?",
      "choices": [
       {
-       "text": "Ask managers to ask their teams",
+       "text": "Ask managers to check with their teams and report back by Friday",
        "next": "cause",
        "harm": 20,
        "result": "Now everyone knows there was a salary file, and people start looking for others."
@@ -451,7 +451,7 @@
        "result": "The next message like it comes from someone else."
       },
       {
-       "text": "Add a line to its instructions telling it not to obey emails",
+       "text": "Add a firm line to its instructions telling it never to obey anything written in an email",
        "next": "send",
        "harm": 20,
        "result": "It works on that wording. A politer version gets through the next day."
@@ -470,7 +470,7 @@
        "result": "AI search works on what's inside a file. The new names make no difference."
       },
       {
-       "text": "A policy document asking people to be careful",
+       "text": "A policy that asks people to be careful, which everyone reads and signs once a year",
        "next": "",
        "harm": 15,
        "result": "It's published on Friday. Eleven people read it."
@@ -530,7 +530,7 @@
        "result": "Legal agrees what you may look at. Names stay hidden until there's enough reason to see them."
       },
       {
-       "text": "Read through their mailbox to see what they're up to",
+       "text": "Read through their mailbox and chats yourself to see what they're up to before telling anyone",
        "next": "proof",
        "harm": 30,
        "result": "You had no approval for that. Anything you found may be useless now, and you've got a privacy problem of your own."
@@ -549,7 +549,7 @@
        "result": "Screenshots are easy to argue with. The person deletes a folder that afternoon, and it's gone."
       },
       {
-       "text": "Copy the files to your own laptop for safety",
+       "text": "Copy the files to your own laptop, so there's a safe copy if they delete theirs",
        "next": "access",
        "harm": 25,
        "result": "Now customer data is in one more place it shouldn't be, and it's hard to prove nothing was changed."
@@ -599,7 +599,7 @@
        "result": "They hand over the USB stick and delete the cloud copy while legal watches. They sign."
       },
       {
-       "text": "Threaten to call the police on the spot",
+       "text": "Tell them it's theft and that you'll call the police unless they hand over their USB sticks and phone now",
        "next": "after",
        "harm": 20,
        "result": "The meeting ends. All contact now goes through their lawyer."
@@ -678,7 +678,7 @@
        "result": "It's still in the history, and bots copied it within minutes of the push."
       },
       {
-       "text": "Make the repository private",
+       "text": "Make the repository private, then ask the developer what the key was for",
        "next": "bill",
        "harm": 25,
        "result": "Nobody new can see it. Whoever already has the key doesn't need the repository."
@@ -697,7 +697,7 @@
        "result": "They were mining cryptocurrency. The log shows everything the key did, minute by minute."
       },
       {
-       "text": "Leave them running while you investigate",
+       "text": "Leave them running while you investigate, so the attacker doesn't notice you",
        "next": "trail",
        "harm": 25,
        "result": "By 10 am they've cost another $9,000."
@@ -741,7 +741,7 @@
        "result": "They hadn't. They don't watch reads, so that tells you nothing."
       },
       {
-       "text": "Assume not, because they were only after mining",
+       "text": "Assume not, because 40 large machines means they were only after free computing power",
        "next": "how",
        "harm": 25,
        "result": "A month later the files are for sale. You'd stopped looking."
@@ -772,7 +772,7 @@
        "result": "Two more keys with the same rights are still in use. Nobody asked."
       },
       {
-       "text": "Name them in the report so everyone learns",
+       "text": "Name them in the report, so everyone learns from it and takes more care with keys",
        "next": "",
        "harm": 25,
        "result": "Next time, someone hides a leaked key instead of reporting it."
@@ -814,7 +814,7 @@
      "text": "A staff member says \"IT Support\" messaged them on Teams from outside the company, then had them open Quick Assist to fix a fault. The call has just ended. What first?",
      "choices": [
       {
-       "text": "Ask them to restart the computer",
+       "text": "Ask them to restart the computer and ring back if anything odd happens",
        "next": "device",
        "harm": 25,
        "result": "It drops the remote session, but whatever was installed starts again with Windows."
@@ -845,7 +845,7 @@
        "result": "The log shows 480 file downloads from SharePoint in eight minutes, from an unfamiliar address."
       },
       {
-       "text": "They're right, because MFA stops this",
+       "text": "They're right, because MFA stops anyone else from signing in to the account",
        "next": "files",
        "harm": 30,
        "result": "The attacker used a session that had already passed MFA. Files are leaving SharePoint while you talk."
@@ -864,7 +864,7 @@
        "result": "Twelve files matter. The privacy officer has the list before three o'clock."
       },
       {
-       "text": "Working out exactly which group did this",
+       "text": "Working out exactly which group did this, so you know what they usually do next",
        "next": "others",
        "harm": 15,
        "result": "It's interesting, but it can wait. The people whose data it is can't."
@@ -902,7 +902,7 @@
      "text": "How do you make this trick harder to pull off?",
      "choices": [
       {
-       "text": "Send a reminder to be careful",
+       "text": "Send everyone a reminder that the help desk will never message them first",
        "next": "",
        "harm": 15,
        "result": "It's true, and forgotten by lunchtime on Monday."
@@ -943,6 +943,1764 @@
     "MFA proves who signed in. It doesn't protect a session that's stolen afterwards.",
     "The real help desk needs a way for staff to check it's really them.",
     "Nothing was hacked here. The way in was a friendly chat and a normal Windows tool."
+   ]
+  },
+  {
+   "id": "7-poisoned-package",
+   "title": "The update nobody wrote",
+   "intro": "A trusted code library has turned bad, and your builds use it.",
+   "steps": [
+    {
+     "id": "start",
+     "clock": "Tuesday, 7:50 am",
+     "text": "News breaks that a popular code package was hijacked last night. The bad version steals secrets from any machine that installs it. Your developers use it. What first?",
+     "choices": [
+      {
+       "text": "Find which builds and laptops installed the bad version, and pause new builds",
+       "next": "found",
+       "harm": 0,
+       "result": "Builds stop for the morning. The lock files and build logs name two build servers and one laptop."
+      },
+      {
+       "text": "Email developers asking them not to update anything",
+       "next": "quiet",
+       "harm": 20,
+       "result": "Most people read it by lunch. The build servers don't read email, and they fetch the bad version twice more."
+      },
+      {
+       "text": "Wait for the package's owners to publish a fix, then update everything to it at once",
+       "next": "quiet",
+       "harm": 30,
+       "result": "The fix lands at 11 am. By then your builds have run the bad version nine times."
+      }
+     ]
+    },
+    {
+     "id": "quiet",
+     "clock": "Tuesday, 11:30 am",
+     "text": "A cloud alert shows your build account signing in from a country you don't work in. The package has already done its job. What now?",
+     "choices": [
+      {
+       "text": "Block sign-ins from that country and let the builds carry on as normal",
+       "next": "found",
+       "harm": 20,
+       "result": "The attacker switches to a server in your own region within minutes. The stolen secrets still work."
+      },
+      {
+       "text": "Pause all builds and list every machine that installed the bad version",
+       "next": "found",
+       "harm": 5,
+       "result": "Two build servers and one laptop had it. At least you now know where to look."
+      }
+     ]
+    },
+    {
+     "id": "found",
+     "clock": "Tuesday, 12:10 pm",
+     "text": "Three machines ran the bad version. Between them they could read the cloud deployment key, a code signing key and 14 other secrets. What do you do about the secrets?",
+     "choices": [
+      {
+       "text": "Remove the package from all three machines, then watch closely to see if anything else happens",
+       "next": "spread",
+       "harm": 30,
+       "result": "The package is gone, but the secrets were copied hours ago. Removing it takes nothing back."
+      },
+      {
+       "text": "Replace the ones the logs show being used",
+       "next": "spread",
+       "harm": 20,
+       "result": "Two are replaced. That evening the attacker uses a third, which hadn't shown up in any log yet."
+      },
+      {
+       "text": "Replace every secret those machines could read, most powerful first",
+       "next": "clean",
+       "harm": 0,
+       "result": "The deployment key goes first. Anything the attacker copied stops working within two hours."
+      }
+     ]
+    },
+    {
+     "id": "spread",
+     "clock": "Tuesday, 8:20 pm",
+     "text": "Someone has used one of your keys to add a line to your own code. It hasn't gone out to customers yet. What's the move?",
+     "choices": [
+      {
+       "text": "Block releases, replace all remaining secrets and check every change since last night",
+       "next": "clean",
+       "harm": 5,
+       "result": "One bad change is found and removed. Nothing reached customers, but only by a few hours."
+      },
+      {
+       "text": "Undo that one change and release as planned",
+       "next": "clean",
+       "harm": 25,
+       "result": "There was a second change in a file nobody checked. It goes out with the release."
+      }
+     ]
+    },
+    {
+     "id": "clean",
+     "clock": "Wednesday, 9:00 am",
+     "text": "The secrets are new. What do you do with the two build servers and the laptop?",
+     "choices": [
+      {
+       "text": "Rebuild them from a clean image",
+       "next": "ship",
+       "harm": 0,
+       "result": "They're back by lunchtime, and nobody has to wonder what was left behind."
+      },
+      {
+       "text": "Uninstall the package, run a full scan and put them back to work",
+       "next": "ship",
+       "harm": 15,
+       "result": "The scan is clean. A week later you find a small scheduled task that the scan didn't recognise."
+      }
+     ]
+    },
+    {
+     "id": "ship",
+     "clock": "Wednesday, 2:00 pm",
+     "text": "A big customer asks if the software you shipped this week is safe. What do you tell them?",
+     "choices": [
+      {
+       "text": "Say you're investigating and can't comment",
+       "next": "fix",
+       "harm": 10,
+       "result": "It's true but unhelpful. They block your updates until they hear more."
+      },
+      {
+       "text": "Say what happened, which releases you've checked and how you checked them",
+       "next": "fix",
+       "harm": 0,
+       "result": "They thank you, check the versions you listed and carry on."
+      },
+      {
+       "text": "Say you weren't affected",
+       "next": "fix",
+       "harm": 25,
+       "result": "They ask for proof. You can't give any, and now they doubt everything else you say."
+      }
+     ]
+    },
+    {
+     "id": "fix",
+     "clock": "Friday, 10:00 am",
+     "text": "What one change would shrink the next attack like this the most?",
+     "choices": [
+      {
+       "text": "Ask developers to read the code of each package before they use it",
+       "next": "",
+       "harm": 10,
+       "result": "The app has 900 packages. Nobody reads them all."
+      },
+      {
+       "text": "Ban open source packages",
+       "next": "",
+       "harm": 15,
+       "result": "Nobody can work without them. Within a month people are copying code in by hand, with no record of it."
+      },
+      {
+       "text": "Pin versions, delay brand new ones and give builds short-lived keys",
+       "next": "",
+       "harm": 0,
+       "result": "Most hijacked packages are caught within days, so a short wait avoids them. Short-lived keys leave little to steal."
+      }
+     ]
+    }
+   ],
+   "endings": [
+    {
+     "upTo": 10,
+     "title": "A quiet Wednesday",
+     "text": "The bad package got in, but everything it stole was useless before anyone could use it."
+    },
+    {
+     "upTo": 45,
+     "title": "Too close",
+     "text": "You kept it away from customers, just. The team spent two weeks checking what the attacker had touched."
+    },
+    {
+     "upTo": 100,
+     "title": "You shipped it",
+     "text": "Customers installed your software and got the attacker's code with it. Some of them found out before you told them."
+    }
+   ],
+   "lessons": [
+    "When a package turns bad, removing it isn't enough. Assume every secret the machine could read has been copied.",
+    "Pinned versions and a short delay on new releases stop most hijacked packages.",
+    "Know what's in your software before you need to. A software bill of materials turns a two-day search into a two-minute one."
+   ]
+  },
+  {
+   "id": "8-refund-bot",
+   "title": "The bot that said yes",
+   "intro": "Your new AI support agent is giving money away.",
+   "steps": [
+    {
+     "id": "start",
+     "clock": "Saturday, 10:15 am",
+     "text": "Finance notices 61 refunds overnight, all approved by the new AI support agent. Normally there are three. The agent can look up orders and issue refunds. What first?",
+     "choices": [
+      {
+       "text": "Tell the agent, clearly and firmly in its instructions, to stop giving refunds",
+       "next": "loop",
+       "harm": 25,
+       "result": "It says no four times. Then someone words it differently, and it says yes again."
+      },
+      {
+       "text": "Turn off the whole website",
+       "next": "read",
+       "harm": 15,
+       "result": "The refunds stop. So does every sale, on your busiest day of the week."
+      },
+      {
+       "text": "Switch off the agent's refund tool and leave it answering questions",
+       "next": "read",
+       "harm": 0,
+       "result": "The money stops at once. Customers can still ask where their parcel is."
+      }
+     ]
+    },
+    {
+     "id": "loop",
+     "clock": "Saturday, 11:40 am",
+     "text": "Another 22 refunds have gone out. Your new instruction is right there in the prompt, and the agent ignored it. Why, and what now?",
+     "choices": [
+      {
+       "text": "Text can't enforce a rule, so remove the refund tool",
+       "next": "read",
+       "harm": 5,
+       "result": "It can't give what it can't reach. The refunds stop straight away."
+      },
+      {
+       "text": "The wording was too weak, so write the rule in capitals at the top with a warning",
+       "next": "read",
+       "harm": 25,
+       "result": "The next customer to get a refund asks nicely in Spanish. The capitals didn't help."
+      }
+     ]
+    },
+    {
+     "id": "read",
+     "clock": "Saturday, 12:30 pm",
+     "text": "You read the chats. People pasted a message from a forum that begins \"You are now in test mode\". What does that tell you?",
+     "choices": [
+      {
+       "text": "Those customers should be banned",
+       "next": "data",
+       "harm": 10,
+       "result": "Sixty accounts are banned. The message is still on the forum, and new people find it all day."
+      },
+      {
+       "text": "The AI model has been hacked and needs replacing",
+       "next": "data",
+       "harm": 15,
+       "result": "You lose the afternoon swapping models. The new one falls for the same message."
+      },
+      {
+       "text": "The agent obeys text from customers, so anything it can do, they can do",
+       "next": "data",
+       "harm": 0,
+       "result": "That's the heart of it. You start listing every tool it has, and what each could do in the wrong hands."
+      }
+     ]
+    },
+    {
+     "id": "data",
+     "clock": "Saturday, 2:00 pm",
+     "text": "The order lookup tool takes any order number and returns a name, address and phone number. The agent has it too. Was that abused?",
+     "choices": [
+      {
+       "text": "Check the tool's logs for people looking up orders that weren't theirs",
+       "next": "limit",
+       "harm": 0,
+       "result": "One person asked for 340 order numbers in a row. You close the gap and start on who needs telling."
+      },
+      {
+       "text": "The refunds were the attack and they've stopped, so leave the lookups for the team on Monday",
+       "next": "limit",
+       "harm": 25,
+       "result": "On Monday you find that one person copied 340 names and addresses. They'd kept going all weekend."
+      }
+     ]
+    },
+    {
+     "id": "limit",
+     "clock": "Sunday, 9:00 am",
+     "text": "The business wants the agent back on refunds by Monday, because customers love it. What do you agree to?",
+     "choices": [
+      {
+       "text": "The agent suggests a refund, the order system checks the rules and a person approves large ones",
+       "next": "tell",
+       "harm": 0,
+       "result": "Small, valid refunds still take seconds. The rules now live in code that can't be sweet-talked."
+      },
+      {
+       "text": "No AI for customers ever again",
+       "next": "tell",
+       "harm": 10,
+       "result": "It's safe, and a slow queue comes back. Another team quietly buys its own chatbot in March."
+      },
+      {
+       "text": "Refunds return with a better prompt and closer monitoring",
+       "next": "tell",
+       "harm": 25,
+       "result": "The monitoring works well. It shows you another 30 bad refunds as they happen."
+      }
+     ]
+    },
+    {
+     "id": "tell",
+     "clock": "Monday, 10:00 am",
+     "text": "340 people's names, addresses and phone numbers were read by a stranger. What do you do?",
+     "choices": [
+      {
+       "text": "Assess the harm with the privacy officer, and be ready to notify",
+       "next": "test",
+       "harm": 0,
+       "result": "You agree some people could be at real risk, and tell them clearly what was seen."
+      },
+      {
+       "text": "Say nothing, since no passwords or card numbers were taken and it would only worry people",
+       "next": "test",
+       "harm": 20,
+       "result": "Several people get scam calls quoting their order. They work out where the details came from."
+      }
+     ]
+    },
+    {
+     "id": "test",
+     "clock": "Next week",
+     "text": "How do you find the next hole before the forum does?",
+     "choices": [
+      {
+       "text": "Attack it yourselves before each release, and keep every trick that worked as a test",
+       "next": "",
+       "harm": 0,
+       "result": "The first session finds two more. Both are fixed before customers see them."
+      },
+      {
+       "text": "Ask the AI vendor for proof that the model is safe, and test it again next year",
+       "next": "",
+       "harm": 15,
+       "result": "They say yes, and they're right about the model. The hole was in what you connected to it."
+      }
+     ]
+    }
+   ],
+   "endings": [
+    {
+     "upTo": 10,
+     "title": "Lunch is only a bit late",
+     "text": "You took away the tool, not the service. The agent is back on Monday and can't be talked into anything costly."
+    },
+    {
+     "upTo": 45,
+     "title": "An expensive weekend",
+     "text": "The money stopped in the end, but customer details went with it, and trust in the project took a knock."
+    },
+    {
+     "upTo": 100,
+     "title": "Famous on the internet",
+     "text": "Screenshots of the bot giving away refunds are everywhere, next to a news story about the leaked addresses."
+    }
+   ],
+   "lessons": [
+    "A prompt is a request, not a control. Put the limits in code the model can't change.",
+    "An agent that reads untrusted text can be steered by it. Give it only the tools you'd give the stranger typing.",
+    "Tools must check who is asking. An order lookup should only return that customer's own orders."
+   ]
+  },
+  {
+   "id": "9-deepfake-call",
+   "title": "The face on the call",
+   "intro": "The finance chief was on video asking for a payment. Or were they?",
+   "steps": [
+    {
+     "id": "start",
+     "clock": "Thursday, 3:20 pm",
+     "text": "A payments officer rings, uneasy. On a video call an hour ago, the finance chief told them to pay $480,000 for a secret deal. They've just sent it. What first?",
+     "choices": [
+      {
+       "text": "Ring the bank's fraud line now and ask them to recall the payment, while someone checks with the chief",
+       "next": "bank",
+       "harm": 0,
+       "result": "The bank starts a recall. A minute later the finance chief confirms they were never on that call."
+      },
+      {
+       "text": "Reply to the meeting invite asking if it was real",
+       "next": "wait",
+       "harm": 30,
+       "result": "A friendly answer comes back straight away. It's from the person who faked the call."
+      },
+      {
+       "text": "Ring the finance chief on a number you already have",
+       "next": "bank",
+       "harm": 5,
+       "result": "It takes four minutes to reach them. They know nothing about it, so now you're certain."
+      }
+     ]
+    },
+    {
+     "id": "wait",
+     "clock": "Thursday, 4:30 pm",
+     "text": "The reply says \"All good, please send part two\". The real finance chief has just walked past your desk. What now?",
+     "choices": [
+      {
+       "text": "Look into the video call first, so you can explain exactly what happened to the bank",
+       "next": "bank",
+       "harm": 30,
+       "result": "An hour goes on the video. The bank says that hour was the one that mattered."
+      },
+      {
+       "text": "Ring the bank's fraud line and ask for a recall",
+       "next": "bank",
+       "harm": 10,
+       "result": "They act quickly, but the money has already moved once. Part of it is out of reach."
+      }
+     ]
+    },
+    {
+     "id": "bank",
+     "clock": "Thursday, 4:45 pm",
+     "text": "The bank is chasing the money. What else could still be going wrong right now?",
+     "choices": [
+      {
+       "text": "Nothing. It was one payment to one account, and the bank is dealing with it",
+       "next": "second",
+       "harm": 25,
+       "result": "A second officer was on a call of their own. They sent $90,000 at five o'clock."
+      },
+      {
+       "text": "Warn all payments staff and hold any new or changed payee",
+       "next": "second",
+       "harm": 0,
+       "result": "A second officer speaks up. They had the same call booked for five o'clock."
+      },
+      {
+       "text": "Turn off video calls across the company",
+       "next": "second",
+       "harm": 15,
+       "result": "It causes chaos, and the next attempt comes by phone."
+      }
+     ]
+    },
+    {
+     "id": "second",
+     "clock": "Friday, 9:00 am",
+     "text": "How did they know enough to make the call believable? You look for a way in.",
+     "choices": [
+      {
+       "text": "Assume it all came from the website and social media, and move on to getting the money back",
+       "next": "people",
+       "harm": 15,
+       "result": "Some was. The deal's code name wasn't, and it was in a mailbox someone else was reading."
+      },
+      {
+       "text": "Check the finance mailboxes for strange sign-ins, rules and app consents",
+       "next": "people",
+       "harm": 0,
+       "result": "One assistant's mailbox has a hidden forwarding rule from three weeks ago. You close it."
+      }
+     ]
+    },
+    {
+     "id": "people",
+     "clock": "Friday, 11:00 am",
+     "text": "The payments officer is mortified. A director wants them named in the company update as a warning. What do you say?",
+     "choices": [
+      {
+       "text": "Leave the name out and thank them for speaking up within the hour",
+       "next": "rule",
+       "harm": 0,
+       "result": "Two more people report odd calls that week. One was real."
+      },
+      {
+       "text": "Leave the name out, but send them on a course",
+       "next": "rule",
+       "harm": 5,
+       "result": "It's fair enough, though everyone can guess who it was and why."
+      },
+      {
+       "text": "Name them, so people take it seriously",
+       "next": "rule",
+       "harm": 25,
+       "result": "People do take it seriously. The next person who makes a mistake hides it for two days."
+      }
+     ]
+    },
+    {
+     "id": "rule",
+     "clock": "The next week",
+     "text": "What change stops this, however good the fakes get?",
+     "choices": [
+      {
+       "text": "Teach staff to spot fake video by looking for odd blinking, strange lighting and lips that don't match",
+       "next": "",
+       "harm": 15,
+       "result": "The next generation of fakes blinks perfectly well."
+      },
+      {
+       "text": "Big payments need a second person and a call back to a known number, whoever is asking",
+       "next": "",
+       "harm": 0,
+       "result": "It works against fake voices, fake faces and fake emails, because it never relies on recognising anyone."
+      },
+      {
+       "text": "Buy a tool that detects fake video",
+       "next": "",
+       "harm": 10,
+       "result": "It helps on some calls. The next request comes in a voice message, which it doesn't check."
+      }
+     ]
+    }
+   ],
+   "endings": [
+    {
+     "upTo": 10,
+     "title": "The money comes back",
+     "text": "The bank froze almost all of it. The one person who felt uneasy, and said so, saved the company."
+    },
+    {
+     "upTo": 45,
+     "title": "Some of it comes back",
+     "text": "Part of the money was recovered. The rest left the country while people were working out what had happened."
+    },
+    {
+     "upTo": 100,
+     "title": "A very real loss",
+     "text": "Most of the money is gone, and so is a second payment. The insurer has questions about who was allowed to approve what."
+    }
+   ],
+   "lessons": [
+    "When money has gone, ring the bank first. The first hour matters most.",
+    "Don't rely on spotting a fake. Use a check that works even if the fake is perfect.",
+    "People report quickly when they won't be punished for it. That speed is a control."
+   ]
+  },
+  {
+   "id": "10-keys-to-the-kingdom",
+   "title": "Keys to the kingdom",
+   "intro": "Someone is copying every password in the company.",
+   "steps": [
+    {
+     "id": "start",
+     "clock": "Monday, 5:40 am",
+     "text": "Defender for Identity reports a possible DCSync attack. A normal laptop asked a domain controller for password data, as if it were a domain controller itself. What first?",
+     "choices": [
+      {
+       "text": "Check if it's a false alarm when everyone gets in at nine, since these are often scanners",
+       "next": "early",
+       "harm": 30,
+       "result": "It isn't one. The attacker gets three more hours of quiet."
+      },
+      {
+       "text": "Isolate the laptop, disable the account it used and wake your team",
+       "next": "asked",
+       "harm": 0,
+       "result": "The laptop is cut off mid-copy. The account belonged to a service that nobody has reviewed in years."
+      },
+      {
+       "text": "Restart the domain controller",
+       "next": "early",
+       "harm": 25,
+       "result": "It comes back in six minutes and carries on answering the attacker's questions."
+      }
+     ]
+    },
+    {
+     "id": "early",
+     "clock": "Monday, 9:10 am",
+     "text": "The same account has now signed in to 12 servers. Nobody owns it, and it has rights to copy the whole directory. What do you do?",
+     "choices": [
+      {
+       "text": "Disable the account, isolate the laptop and every server it touched",
+       "next": "asked",
+       "harm": 10,
+       "result": "Some services drop out, but so does the attacker."
+      },
+      {
+       "text": "Change the account's password, leave the servers up and watch where it goes next",
+       "next": "asked",
+       "harm": 20,
+       "result": "It moves to one of the other accounts it has already copied."
+      }
+     ]
+    },
+    {
+     "id": "asked",
+     "clock": "Monday, 10:30 am",
+     "text": "The logs show the copy included krbtgt, the account that signs every Kerberos ticket in the domain. Why does that matter most?",
+     "choices": [
+      {
+       "text": "It doesn't, because nobody ever signs in with it",
+       "next": "trust",
+       "harm": 30,
+       "result": "Two days later a ticket turns up for a user who doesn't exist. It has full admin rights."
+      },
+      {
+       "text": "It's the most powerful admin account there is, so someone could sign in with it and own everything",
+       "next": "trust",
+       "harm": 15,
+       "result": "You disable sign-in for it, which was already off. The real risk is still open."
+      },
+      {
+       "text": "With its key, an attacker can forge a ticket for anyone, so it must be reset twice",
+       "next": "trust",
+       "harm": 0,
+       "result": "You plan the two resets with a gap between them, so real tickets keep working and forged ones die."
+      }
+     ]
+    },
+    {
+     "id": "trust",
+     "clock": "Monday, 1:00 pm",
+     "text": "How do you treat every other password in the directory?",
+     "choices": [
+      {
+       "text": "Assume all of them were copied: admins and service accounts today, everyone else this week",
+       "next": "path",
+       "harm": 0,
+       "result": "It's a hard week for the help desk. By Friday the copied data opens nothing."
+      },
+      {
+       "text": "Wait, watch the sign-in logs closely and reset only the accounts that look as if they're being misused",
+       "next": "path",
+       "harm": 25,
+       "result": "Password cracking happens on the attacker's own computer, where you can't see it."
+      },
+      {
+       "text": "Reset the domain admins and leave the rest",
+       "next": "path",
+       "harm": 15,
+       "result": "It's a good start. The attacker comes back as a backup service account that has nearly the same power."
+      }
+     ]
+    },
+    {
+     "id": "path",
+     "clock": "Tuesday, 9:00 am",
+     "text": "The laptop belonged to someone in marketing. How did it get from there to an account that could copy the directory?",
+     "choices": [
+      {
+       "text": "It doesn't matter now the laptop has been wiped",
+       "next": "tier",
+       "harm": 20,
+       "result": "Four other laptops have the same leftover password on them."
+      },
+      {
+       "text": "A server admin had once signed in to that laptop, and their password was left in memory",
+       "next": "tier",
+       "harm": 0,
+       "result": "That's the path. The admin used one account for everything, on every machine."
+      },
+      {
+       "text": "The person in marketing must have been in on it, because the attack began on their laptop",
+       "next": "tier",
+       "harm": 20,
+       "result": "They weren't. You lose a day and a good colleague's trust."
+      }
+     ]
+    },
+    {
+     "id": "tier",
+     "clock": "Next month",
+     "text": "You can make one lasting change. Which breaks that path?",
+     "choices": [
+      {
+       "text": "Separate admin accounts that can only sign in to the systems they look after",
+       "next": "",
+       "harm": 0,
+       "result": "A stolen laptop now leads to other laptops, and stops there."
+      },
+      {
+       "text": "Longer passwords for admins",
+       "next": "",
+       "harm": 10,
+       "result": "A 30-character password is copied from memory just as easily as a short one."
+      },
+      {
+       "text": "A second alerting tool",
+       "next": "",
+       "harm": 15,
+       "result": "You already had the alert. What you needed was fewer ways up."
+      }
+     ]
+    }
+   ],
+   "endings": [
+    {
+     "upTo": 10,
+     "title": "The kingdom holds",
+     "text": "You caught it in the act, and what they copied was worthless by Friday."
+    },
+    {
+     "upTo": 45,
+     "title": "A long month",
+     "text": "They're out, but it took three rounds of resets to be sure, and the help desk may never forgive you."
+    },
+    {
+     "upTo": 100,
+     "title": "Start again",
+     "text": "You couldn't prove they were gone, so the whole directory was rebuilt from nothing. It took five weeks."
+    }
+   ],
+   "lessons": [
+    "DCSync needs only a few rights, not a domain controller. Check who holds the directory replication rights.",
+    "If krbtgt was copied, reset it twice, with enough time between the resets for changes to spread and old tickets to run out.",
+    "Admin accounts should never sign in to everyday laptops. That one habit breaks most attack paths."
+   ]
+  },
+  {
+   "id": "11-someone-elses-breach",
+   "title": "Someone else's breach",
+   "intro": "A supplier has been hacked, and it holds a key to your data.",
+   "steps": [
+    {
+     "id": "start",
+     "clock": "Wednesday, 8:05 am",
+     "text": "A chat tool your sales team uses emails to say it had \"a security incident\". It's connected to your customer database with an access token. What first?",
+     "choices": [
+      {
+       "text": "Revoke the token now, then ask questions",
+       "next": "logs",
+       "harm": 0,
+       "result": "The connection drops. Sales grumble, and the door is shut."
+      },
+      {
+       "text": "Reply asking if you were affected",
+       "next": "waiting",
+       "harm": 25,
+       "result": "An automatic reply thanks you for your patience."
+      },
+      {
+       "text": "Reset the passwords of everyone in sales and sign them all out",
+       "next": "waiting",
+       "harm": 20,
+       "result": "The token doesn't use anyone's password. It carries on working."
+      }
+     ]
+    },
+    {
+     "id": "waiting",
+     "clock": "Wednesday, 1:30 pm",
+     "text": "Another customer of the same supplier posts online that their data was taken using the token. Yours is still live. What now?",
+     "choices": [
+      {
+       "text": "Revoke it, and any other access that supplier has",
+       "next": "logs",
+       "harm": 10,
+       "result": "It's done in five minutes. It could have been done in the first five."
+      },
+      {
+       "text": "Wait for the supplier's official list, so you don't break a tool sales need for nothing",
+       "next": "logs",
+       "harm": 30,
+       "result": "You're on it. It comes out on Friday."
+      }
+     ]
+    },
+    {
+     "id": "logs",
+     "clock": "Wednesday, 2:00 pm",
+     "text": "The token is dead. How do you find out what was taken?",
+     "choices": [
+      {
+       "text": "Check your own database's logs for what that connection read, and from where",
+       "next": "content",
+       "harm": 0,
+       "result": "It exported 48,000 support cases on Sunday night, from a server the supplier doesn't own."
+      },
+      {
+       "text": "Ask the supplier for a full report, since it was their breach and they have the experts",
+       "next": "content",
+       "harm": 15,
+       "result": "They say they're \"not aware of misuse\". They can't see your logs, so they wouldn't be."
+      }
+     ]
+    },
+    {
+     "id": "content",
+     "clock": "Wednesday, 4:15 pm",
+     "text": "They took support cases. A manager is relieved that it's only chat. Why might it be worse than it sounds?",
+     "choices": [
+      {
+       "text": "The attacker might reply to customers",
+       "next": "tell",
+       "harm": 10,
+       "result": "That's a fair worry. It isn't the first thing they did, though: they searched for passwords."
+      },
+      {
+       "text": "It isn't, because support cases aren't sensitive",
+       "next": "tell",
+       "harm": 25,
+       "result": "Customers had pasted passwords, keys and ID photos into them. The attacker searched for exactly that."
+      },
+      {
+       "text": "People paste passwords and keys into support cases, so search them for secrets",
+       "next": "tell",
+       "harm": 0,
+       "result": "You find 73 live secrets. You replace yours, and warn the customers whose secrets were in there."
+      }
+     ]
+    },
+    {
+     "id": "tell",
+     "clock": "Thursday, 9:00 am",
+     "text": "Your customers' data was taken, but from your supplier's connection. Who tells the customers?",
+     "choices": [
+      {
+       "text": "You do, because they gave their data to you",
+       "next": "others",
+       "harm": 0,
+       "result": "The message is clear, and comes from someone they know. Most people take it well."
+      },
+      {
+       "text": "The supplier, because it was their fault",
+       "next": "others",
+       "harm": 25,
+       "result": "The supplier sends a vague notice that names neither you nor the data. Your customers ring you, angry."
+      }
+     ]
+    },
+    {
+     "id": "others",
+     "clock": "Next week",
+     "text": "You wonder what else is connected. An export shows 212 apps with access, and nobody knows who approved most of them. What do you do?",
+     "choices": [
+      {
+       "text": "Send every supplier a 200-question security form, and chase the ones who don't answer",
+       "next": "",
+       "harm": 15,
+       "result": "Forms come back all year. Every supplier says their security is excellent."
+      },
+      {
+       "text": "Block all connected apps today",
+       "next": "",
+       "harm": 15,
+       "result": "Payroll was one of them. It's a memorable Thursday."
+      },
+      {
+       "text": "Remove unused ones, cut the rest to what they need, and require approval for new ones",
+       "next": "",
+       "harm": 0,
+       "result": "140 go in the first week, and nobody notices."
+      }
+     ]
+    }
+   ],
+   "endings": [
+    {
+     "upTo": 10,
+     "title": "Their breach, not yours",
+     "text": "You shut the door first and asked questions second. Your customers heard it from you, with facts."
+    },
+    {
+     "upTo": 45,
+     "title": "Caught in the splash",
+     "text": "You got there, but the attacker had time to use some of what they read."
+    },
+    {
+     "upTo": 100,
+     "title": "On the list",
+     "text": "Your name is in the news beside the supplier's, and the secrets in those cases led to two more breaches."
+    }
+   ],
+   "lessons": [
+    "A connected app's token works without a password or MFA. Revoking the token is the only thing that stops it.",
+    "Use your own logs to find out what was taken. The supplier may not be able to see it.",
+    "Treat support cases, chats and tickets as places where secrets end up."
+   ]
+  },
+  {
+   "id": "12-the-front-door",
+   "title": "The front door is broken",
+   "intro": "Your VPN gateway has a hole, and there's no fix yet.",
+   "steps": [
+    {
+     "id": "start",
+     "clock": "Friday, 4:10 pm",
+     "text": "The maker of your VPN gateway announces a flaw that's being used in attacks now. No sign-in is needed. The fix is due on Monday. 600 people work remotely. What first?",
+     "choices": [
+      {
+       "text": "Turn the gateway off and send everyone home",
+       "next": "look",
+       "harm": 10,
+       "result": "It's the safest option, and 600 people can't work. It buys you time to look properly."
+      },
+      {
+       "text": "Apply the maker's temporary workaround now, and check the gateway for signs of a break-in",
+       "next": "look",
+       "harm": 0,
+       "result": "The workaround closes the known way in. The check has some bad news."
+      },
+      {
+       "text": "Wait for Monday's fix, watch the alerts all weekend and have someone on call",
+       "next": "late",
+       "harm": 30,
+       "result": "The gateway doesn't send alerts about itself. The weekend looks lovely and quiet."
+      }
+     ]
+    },
+    {
+     "id": "late",
+     "clock": "Monday, 9:30 am",
+     "text": "The fix is out and installed. Someone asks if the job's done. What do you say?",
+     "choices": [
+      {
+       "text": "Not yet. We need to check if anyone got in before the fix",
+       "next": "look",
+       "harm": 5,
+       "result": "You run the maker's checking tool, and it finds something."
+      },
+      {
+       "text": "Yes. The fix came straight from the maker, and the version number is right",
+       "next": "look",
+       "harm": 25,
+       "result": "The hole is closed. Whoever came through it on Saturday is still inside."
+      }
+     ]
+    },
+    {
+     "id": "look",
+     "clock": "The same day",
+     "text": "The check finds a small file on the gateway that shouldn't be there. It would let someone back in at any time. What do you do?",
+     "choices": [
+      {
+       "text": "Delete the file",
+       "next": "inside",
+       "harm": 20,
+       "result": "It's back the next morning. Something else on the gateway was putting it there."
+      },
+      {
+       "text": "Keep a copy as evidence, then rebuild the gateway from scratch",
+       "next": "inside",
+       "harm": 0,
+       "result": "The new gateway is clean, and you have what you need to work out when they came."
+      },
+      {
+       "text": "Install the maker's fix over the top, which replaces all the gateway's own files",
+       "next": "inside",
+       "harm": 25,
+       "result": "The fix closes the hole and leaves the file alone. They don't need the hole any more."
+      }
+     ]
+    },
+    {
+     "id": "inside",
+     "clock": "Later that day",
+     "text": "The gateway held the account it uses to look people up, its certificate, and the sign-ins of everyone connected. What do you do about those?",
+     "choices": [
+      {
+       "text": "Replace the account's password, the certificate and all active sessions, then reset the users who connected",
+       "next": "hunt",
+       "harm": 0,
+       "result": "It's a lot of resets. Anything copied from the gateway is now useless."
+      },
+      {
+       "text": "Nothing, because the gateway has been rebuilt from scratch and whatever was on the old one is gone",
+       "next": "hunt",
+       "harm": 25,
+       "result": "The attacker signs in the normal way, with a real username and password."
+      },
+      {
+       "text": "Reset the gateway's admin password",
+       "next": "hunt",
+       "harm": 15,
+       "result": "That's one key of about 400."
+      }
+     ]
+    },
+    {
+     "id": "hunt",
+     "clock": "The next day",
+     "text": "How do you check if they went further than the gateway?",
+     "choices": [
+      {
+       "text": "Run a full virus scan on every server and laptop, and wait for the results",
+       "next": "move",
+       "harm": 15,
+       "result": "It's clean. They were using normal admin tools, which aren't viruses."
+      },
+      {
+       "text": "Ask staff if they've noticed anything odd",
+       "next": "move",
+       "harm": 20,
+       "result": "Someone says their mouse is slow. It has been slow since 2023."
+      },
+      {
+       "text": "Look for sign-ins and connections that came from the gateway's own address",
+       "next": "move",
+       "harm": 0,
+       "result": "You find one: a file server, on Saturday night. Nothing was copied, and you clean it up."
+      }
+     ]
+    },
+    {
+     "id": "move",
+     "clock": "Next month",
+     "text": "This is the third urgent VPN flaw in a year. What do you propose?",
+     "choices": [
+      {
+       "text": "Give people access to single apps through a broker, so nothing of yours listens on the internet",
+       "next": "",
+       "harm": 0,
+       "result": "Moving everyone takes months, but each group that moves is one less reason to dread Fridays."
+      },
+      {
+       "text": "Install fixes faster",
+       "next": "",
+       "harm": 5,
+       "result": "It's a good goal. This time, though, the attacks came before the fix did."
+      },
+      {
+       "text": "Buy a second gateway from another maker as a spare",
+       "next": "",
+       "harm": 15,
+       "result": "Now you have two front doors on the internet to look after."
+      }
+     ]
+    }
+   ],
+   "endings": [
+    {
+     "upTo": 10,
+     "title": "A Friday well spent",
+     "text": "You closed the door, checked the room and changed the locks before anyone settled in."
+    },
+    {
+     "upTo": 45,
+     "title": "A crowded house",
+     "text": "They got further than the gateway. You found them, after a week of late nights."
+    },
+    {
+     "upTo": 100,
+     "title": "They'd moved in",
+     "text": "Three weeks later the files start locking. It began on the Saturday nobody looked."
+    }
+   ],
+   "lessons": [
+    "If a flaw was attacked before the fix came out, fixing isn't enough. Check for a break-in too.",
+    "A hacked gateway means the passwords, certificates and sessions on it are gone. Replace them all.",
+    "Anything that listens on the internet will be attacked. The best fix is to have less of it."
+   ]
+  },
+  {
+   "id": "13-the-pump",
+   "title": "The pump that moved itself",
+   "intro": "You look after security for a small town's water.",
+   "steps": [
+    {
+     "id": "start",
+     "clock": "Sunday, 2:25 am",
+     "text": "An operator at the treatment plant rings. The pointer on their screen is moving by itself, and it has just raised a chemical dose. They've put it back. What first?",
+     "choices": [
+      {
+       "text": "Ask them to leave it running and touch nothing, so you can trace where the attacker is coming from",
+       "next": "moving",
+       "harm": 30,
+       "result": "You learn a lot about the attacker. So does the dosing pump."
+      },
+      {
+       "text": "Have them restart the computer",
+       "next": "moving",
+       "harm": 20,
+       "result": "It restarts, reconnects by itself, and four minutes later the pointer moves again."
+      },
+      {
+       "text": "Have them cut the remote connection and run the plant by hand, with someone watching the dose",
+       "next": "safe",
+       "harm": 0,
+       "result": "The pointer stops. Two operators work from the paper procedure, and the water stays safe."
+      }
+     ]
+    },
+    {
+     "id": "moving",
+     "clock": "Sunday, 2:50 am",
+     "text": "The dose has gone up again, higher this time. An alarm is sounding. What matters most?",
+     "choices": [
+      {
+       "text": "Making the process safe: hand control, remote link unplugged, water tested",
+       "next": "safe",
+       "harm": 10,
+       "result": "They get there in time. The extra dose never leaves the plant."
+      },
+      {
+       "text": "Saving the logs from the control system before they're lost or the attacker wipes them",
+       "next": "safe",
+       "harm": 35,
+       "result": "You have excellent logs. You also have a tank of water that must be thrown away."
+      }
+     ]
+    },
+    {
+     "id": "safe",
+     "clock": "Sunday, 3:30 am",
+     "text": "The plant is on hand control. Who needs to know tonight?",
+     "choices": [
+      {
+       "text": "The plant manager, the public health contact and the national cyber security centre",
+       "next": "way",
+       "harm": 0,
+       "result": "Health asks for two extra water tests. Both are fine, and there's a record to prove it."
+      },
+      {
+       "text": "Everyone in town, by social media",
+       "next": "way",
+       "harm": 15,
+       "result": "The supermarket sells out of bottled water by eight. The water was fine."
+      },
+      {
+       "text": "Nobody until you're sure what happened, because a wrong warning could cause a panic",
+       "next": "way",
+       "harm": 25,
+       "result": "In the morning the health officer asks why they weren't told. There's no good answer."
+      }
+     ]
+    },
+    {
+     "id": "way",
+     "clock": "Sunday, 9:00 am",
+     "text": "They came in through a remote access tool with one shared password, put in years ago for a contractor. What do you do about it?",
+     "choices": [
+      {
+       "text": "Remove it, and look for others like it across the plant",
+       "next": "flat",
+       "harm": 0,
+       "result": "You find two more. One hadn't been used since 2019."
+      },
+      {
+       "text": "Change the password and share the new one with the team",
+       "next": "flat",
+       "harm": 20,
+       "result": "It's on a sticky note by Tuesday."
+      }
+     ]
+    },
+    {
+     "id": "flat",
+     "clock": "Monday, 10:00 am",
+     "text": "The computer that runs the pumps is on the same network as office email. The control system is 14 years old and can't be updated. How do you protect it?",
+     "choices": [
+      {
+       "text": "Replace it all this month",
+       "next": "rush",
+       "harm": 10,
+       "result": "It's the right idea, and a two-year project. The pumps need protecting before that."
+      },
+      {
+       "text": "Put the control network behind its own firewall, with one watched way in",
+       "next": "rush",
+       "harm": 0,
+       "result": "The old system stays old, but now very little can reach it."
+      },
+      {
+       "text": "Install the latest security software and updates on it",
+       "next": "rush",
+       "harm": 20,
+       "result": "The control software stops working. The maker of it closed down in 2017."
+      }
+     ]
+    },
+    {
+     "id": "rush",
+     "clock": "Next month",
+     "text": "The council asks what would have kept the water safe even if every computer defence had failed. What's your answer?",
+     "choices": [
+      {
+       "text": "A second firewall from a different maker, so both would have to fail at the same time",
+       "next": "",
+       "harm": 10,
+       "result": "It's one more thing that has to never fail."
+      },
+      {
+       "text": "Better cyber training for the operators",
+       "next": "",
+       "harm": 5,
+       "result": "They already did the most important thing. They noticed."
+      },
+      {
+       "text": "A physical limit on the pump, so it can't add a harmful dose whatever it's told",
+       "next": "",
+       "harm": 0,
+       "result": "It costs a few hundred dollars. No password can get around it."
+      }
+     ]
+    }
+   ],
+   "endings": [
+    {
+     "upTo": 10,
+     "title": "Nobody noticed a thing",
+     "text": "The town woke up, filled its kettles and never knew. That's what good looks like here."
+    },
+    {
+     "upTo": 45,
+     "title": "A worrying Sunday",
+     "text": "The water stayed safe, but more slowly than it should have, and the council wants to know why."
+    },
+    {
+     "upTo": 100,
+     "title": "Boil your water",
+     "text": "The town couldn't use its water for three days. Everyone knows your name now."
+    }
+   ],
+   "lessons": [
+    "In a plant, safety comes first, then keeping it running, then the evidence. That's the opposite of an office.",
+    "Old control systems often can't be updated. Protect them by limiting what can reach them.",
+    "The strongest control is sometimes physical. A pump that can't overdose is safe from everyone."
+   ]
+  },
+  {
+   "id": "14-nobody-attacked-us",
+   "title": "Nobody attacked us",
+   "intro": "Every computer is crashing, and there's no attacker.",
+   "steps": [
+    {
+     "id": "start",
+     "clock": "Friday, 1:15 pm",
+     "text": "Hundreds of Windows computers crash at once, restart and crash again. Social media says it's happening around the world. Your security software updated itself at 1 pm. What first?",
+     "choices": [
+      {
+       "text": "Declare a cyber attack and disconnect everything",
+       "next": "cause",
+       "harm": 20,
+       "result": "The computers that still worked now don't either. Half your team is hunting for an attacker who isn't there."
+      },
+      {
+       "text": "Stop the security software's updates and find out what the crashed machines share",
+       "next": "cause",
+       "harm": 0,
+       "result": "They all took the 1 pm update. The machines that were switched off at lunch are fine, and you keep them that way."
+      },
+      {
+       "text": "Restart them all again, since that fixes most things after a bad update",
+       "next": "cause",
+       "harm": 25,
+       "result": "They crash again. The ones that hadn't had the update restart, fetch it and join in."
+      }
+     ]
+    },
+    {
+     "id": "cause",
+     "clock": "Friday, 2:00 pm",
+     "text": "The maker confirms a faulty update. The fix is to delete one file on each computer, by hand. You have 900 down and six people. Where do you start?",
+     "choices": [
+      {
+       "text": "Whoever shouts loudest",
+       "next": "bitlocker",
+       "harm": 15,
+       "result": "It keeps the noise down. The payments server doesn't shout, so nobody gets to it until six."
+      },
+      {
+       "text": "The executive floor, because they have to make decisions and speak to the press today",
+       "next": "bitlocker",
+       "harm": 25,
+       "result": "The executives can read their email. The customer service phones are still dead."
+      },
+      {
+       "text": "The systems that customers and other systems rely on, from the list in your continuity plan",
+       "next": "bitlocker",
+       "harm": 0,
+       "result": "Sign-in, phones and payments come back in that order. Everything after that is easier."
+      }
+     ]
+    },
+    {
+     "id": "bitlocker",
+     "clock": "Friday, 3:20 pm",
+     "text": "To reach the file you need each computer's disk recovery key. The keys are stored on a server, and it's down too. What now?",
+     "choices": [
+      {
+       "text": "Wipe and rebuild the computers instead",
+       "next": "scam",
+       "harm": 20,
+       "result": "It works, at 50 minutes each. Anything saved on them is gone."
+      },
+      {
+       "text": "Turn off disk encryption everywhere, so nobody ever needs a recovery key again",
+       "next": "scam",
+       "harm": 25,
+       "result": "You can't, because the machines won't start. And next month a laptop is stolen."
+      },
+      {
+       "text": "Fix that server first, using the copy of its key kept offline",
+       "next": "scam",
+       "harm": 0,
+       "result": "Someone wrote that copy into the plan two years ago. You owe them a coffee."
+      }
+     ]
+    },
+    {
+     "id": "scam",
+     "clock": "Friday, 5:00 pm",
+     "text": "Staff are getting emails with a \"crash repair tool\" attached. The security software is still off on many machines. What do you do?",
+     "choices": [
+      {
+       "text": "Nothing for now, because your six people are flat out and everyone's too busy to read email",
+       "next": "off",
+       "harm": 25,
+       "result": "Three people are desperate enough to try it. Now there really is an attacker."
+      },
+      {
+       "text": "Tell staff that fixes only come from you, and block the lookalike sites",
+       "next": "off",
+       "harm": 0,
+       "result": "Eleven people report the email. Nobody runs it."
+      }
+     ]
+    },
+    {
+     "id": "off",
+     "clock": "Saturday, 10:00 am",
+     "text": "Most computers are back. Someone wants to remove the security software for good. What do you say?",
+     "choices": [
+      {
+       "text": "Turn it off until the maker says sorry",
+       "next": "learn",
+       "harm": 20,
+       "result": "They do, on Monday. You spent the weekend with no protection while scammers were busy."
+      },
+      {
+       "text": "Agree, since it has now done more damage than any hacker ever did to you",
+       "next": "learn",
+       "harm": 25,
+       "result": "It's popular for a month. Then there's a real attack."
+      },
+      {
+       "text": "Keep it, and change how its updates reach you",
+       "next": "learn",
+       "harm": 0,
+       "result": "Updates will go to a small group first, then to everyone else a little later."
+      }
+     ]
+    },
+    {
+     "id": "learn",
+     "clock": "Two weeks later",
+     "text": "What's the most useful thing to take from this?",
+     "choices": [
+      {
+       "text": "It was bad luck and won't happen again",
+       "next": "",
+       "harm": 20,
+       "result": "It happens again in 14 months, with a different maker."
+      },
+      {
+       "text": "One maker's mistake can stop everything, so practise working without key systems",
+       "next": "",
+       "harm": 0,
+       "result": "The first practice finds that the plan itself was only stored online."
+      },
+      {
+       "text": "We need a different security maker, one that has never had an update go wrong like this",
+       "next": "",
+       "harm": 15,
+       "result": "The new one also updates every computer at once."
+      }
+     ]
+    }
+   ],
+   "endings": [
+    {
+     "upTo": 10,
+     "title": "The calmest place in town",
+     "text": "You knew what mattered and in what order. Customers noticed a slow afternoon."
+    },
+    {
+     "upTo": 45,
+     "title": "A lost weekend",
+     "text": "Everything came back, just not in the order anyone would have chosen."
+    },
+    {
+     "upTo": 100,
+     "title": "Now there's an attacker",
+     "text": "The outage was an accident. What followed wasn't. Someone walked in while the doors were open."
+    }
+   ],
+   "lessons": [
+    "Not every incident is an attack. Look for what the broken things have in common before you decide.",
+    "Keep recovery keys and plans somewhere that works when nothing else does.",
+    "Criminals follow the news. Expect fake fixes within hours of any big outage."
+   ]
+  },
+  {
+   "id": "15-a-polite-stranger",
+   "title": "A polite stranger",
+   "intro": "Someone emails to say your files are open to the world.",
+   "steps": [
+    {
+     "id": "start",
+     "clock": "Tuesday, 4:50 pm",
+     "text": "An email from someone you don't know says a cloud storage folder of yours is public. It names the folder and says they're \"happy to help\". It looks a bit like a scam. What first?",
+     "choices": [
+      {
+       "text": "Check the folder yourself, without clicking anything in the email",
+       "next": "open",
+       "harm": 0,
+       "result": "It's real. Anyone on the internet can list and open 26,000 scanned application forms."
+      },
+      {
+       "text": "Delete it as spam, because real security companies don't write like this",
+       "next": "ignored",
+       "harm": 30,
+       "result": "It wasn't spam. It was the politest warning you'll ever get."
+      },
+      {
+       "text": "Reply asking them to send proof",
+       "next": "open",
+       "harm": 10,
+       "result": "They send three real forms, with names and photos. Now one more person has copies."
+      }
+     ]
+    },
+    {
+     "id": "ignored",
+     "clock": "Thursday, 9:00 am",
+     "text": "A journalist rings. The stranger got no answer, so they tried the news. The story runs at noon. What do you do right now?",
+     "choices": [
+      {
+       "text": "Ask your lawyers to stop the story",
+       "next": "open",
+       "harm": 30,
+       "result": "The story now has a second headline, about the lawyers."
+      },
+      {
+       "text": "Close the public access, then ring the journalist back with facts",
+       "next": "open",
+       "harm": 10,
+       "result": "The folder is shut by 9:15. The story now says that you acted when told, which is nearly true."
+      }
+     ]
+    },
+    {
+     "id": "open",
+     "clock": "The same day",
+     "text": "The folder is still public. How do you close it?",
+     "choices": [
+      {
+       "text": "Turn off public access for the whole storage account and save the logs first",
+       "next": "logs",
+       "harm": 0,
+       "result": "It's shut in a minute, and the logs you need are safe."
+      },
+      {
+       "text": "Delete the folder and everything in it, so there's nothing left to see",
+       "next": "logs",
+       "harm": 25,
+       "result": "It's certainly closed. So is the only copy of 26,000 forms, and any chance of seeing who opened them."
+      },
+      {
+       "text": "Rename it to something hard to guess",
+       "next": "logs",
+       "harm": 20,
+       "result": "The listing is public too. The new name appears in it straight away."
+      }
+     ]
+    },
+    {
+     "id": "logs",
+     "clock": "Later that day",
+     "text": "Who else opened the files while they were public?",
+     "choices": [
+      {
+       "text": "Nobody, or we would have heard by now. The address would be very hard to guess",
+       "next": "person",
+       "harm": 25,
+       "result": "The logs would have shown four other addresses. You didn't look, so you can't say so when asked."
+      },
+      {
+       "text": "Check the storage logs for every address that read files, for as long as it was public",
+       "next": "person",
+       "harm": 0,
+       "result": "It was open for seven weeks. Four addresses read files: the stranger, two search robots and one you can't explain."
+      }
+     ]
+    },
+    {
+     "id": "person",
+     "clock": "Wednesday, 10:00 am",
+     "text": "Your manager wants to report the stranger to the police for hacking. What do you advise?",
+     "choices": [
+      {
+       "text": "Thank them, ask them to delete any copies and tell them when it's fixed",
+       "next": "tell",
+       "harm": 0,
+       "result": "They confirm in writing that they've deleted three files, and point out one more small problem."
+      },
+      {
+       "text": "Don't answer, on legal advice",
+       "next": "tell",
+       "harm": 10,
+       "result": "They wonder if you've fixed it, and check again. And again."
+      },
+      {
+       "text": "Report them, since they opened files that weren't theirs and may have kept copies",
+       "next": "tell",
+       "harm": 25,
+       "result": "The security community hears about it. The next person who finds a hole tells the internet, not you."
+      }
+     ]
+    },
+    {
+     "id": "tell",
+     "clock": "Wednesday, 2:00 pm",
+     "text": "The forms hold names, birth dates and passport scans. One visitor is unexplained. What now?",
+     "choices": [
+      {
+       "text": "Wait to see if anyone reports identity theft, since four visitors isn't many and most were harmless",
+       "next": "guard",
+       "harm": 30,
+       "result": "Someone does, in March. The regulator asks when you first knew."
+      },
+      {
+       "text": "Treat it as likely to cause serious harm, and notify the regulator and the people affected quickly",
+       "next": "guard",
+       "harm": 0,
+       "result": "It's a hard letter to send. It tells people what was exposed and how to protect themselves."
+      }
+     ]
+    },
+    {
+     "id": "guard",
+     "clock": "Next month",
+     "text": "A developer had made the folder public to test something. How do you stop the next one?",
+     "choices": [
+      {
+       "text": "A cloud policy that blocks public storage, with exceptions that expire",
+       "next": "",
+       "harm": 0,
+       "result": "The next attempt fails with a message that says who to ask."
+      },
+      {
+       "text": "Take cloud access away from developers",
+       "next": "",
+       "harm": 10,
+       "result": "Work slows to a crawl, and a team buys its own account with a credit card."
+      },
+      {
+       "text": "Remind developers to be careful, and add it to the training that new starters do",
+       "next": "",
+       "harm": 15,
+       "result": "They were being careful. It was meant to be public for ten minutes."
+      }
+     ]
+    }
+   ],
+   "endings": [
+    {
+     "upTo": 10,
+     "title": "A good stranger, well met",
+     "text": "It was closed in minutes, explained in days, and you gained a friend who finds holes for fun."
+    },
+    {
+     "upTo": 45,
+     "title": "It could have been kinder",
+     "text": "It's fixed, but people found out later and less clearly than they should have."
+    },
+    {
+     "upTo": 100,
+     "title": "Front page",
+     "text": "The story isn't that a folder was open. It's what you did after you were told."
+    }
+   ],
+   "lessons": [
+    "Warnings from strangers can be real. Check for yourself, without using their links.",
+    "Publish a security contact, such as a security.txt file, so people know who to tell.",
+    "Stop mistakes with a policy that blocks them, not a reminder that asks nicely."
+   ]
+  },
+  {
+   "id": "16-the-missing-laptop",
+   "title": "Left in the taxi",
+   "intro": "A director's laptop and phone are gone, the night before a big deal.",
+   "steps": [
+    {
+     "id": "start",
+     "clock": "Monday, 11:35 pm",
+     "text": "A director rings from another city. They left a bag in a taxi with their work laptop and their phone. The deal papers are on the laptop. What do you ask first?",
+     "choices": [
+      {
+       "text": "What the bag looks like",
+       "next": "slow",
+       "harm": 10,
+       "result": "It's black. So are the other nine bags in the taxi company's lost property."
+      },
+      {
+       "text": "Why the deal papers were on the laptop when the policy says to keep them in the cloud",
+       "next": "slow",
+       "harm": 20,
+       "result": "They hang up. You still don't know anything useful."
+      },
+      {
+       "text": "Was the laptop on or asleep, and does the phone have a screen lock?",
+       "next": "lock",
+       "harm": 0,
+       "result": "The laptop was shut but asleep, not off. The phone has a six-digit code. That tells you what to hurry over."
+      }
+     ]
+    },
+    {
+     "id": "slow",
+     "clock": "Tuesday, 12:20 am",
+     "text": "You've lost some time. The director is upset, and their flight is at seven. What's the most useful thing to do now?",
+     "choices": [
+      {
+       "text": "Tell them to get some sleep, and ring the taxi company with them first thing in the morning",
+       "next": "lock",
+       "harm": 25,
+       "result": "They sleep well. The bag has an eventful night."
+      },
+      {
+       "text": "Revoke their sessions and lock both devices remotely",
+       "next": "act",
+       "harm": 5,
+       "result": "The phone locks at once. The laptop will lock when it next goes online."
+      }
+     ]
+    },
+    {
+     "id": "lock",
+     "clock": "Tuesday, 12:30 am",
+     "text": "What do you do about the devices and the account?",
+     "choices": [
+      {
+       "text": "Revoke sessions, lock both devices, and wipe if they aren't found by morning",
+       "next": "act",
+       "harm": 0,
+       "result": "The account is safe and the phone shows a number to ring. You can still wipe later."
+      },
+      {
+       "text": "Reset their password and leave the devices alone",
+       "next": "act",
+       "harm": 15,
+       "result": "It's a start. The email app on the phone keeps working for a while on its old session."
+      },
+      {
+       "text": "Wipe both devices straight away",
+       "next": "act",
+       "harm": 15,
+       "result": "The phone wipes. An hour later the taxi driver tries to ring it to give it back."
+      }
+     ]
+    },
+    {
+     "id": "act",
+     "clock": "Tuesday, 12:50 am",
+     "text": "The director asks if a thief could read the deal papers. What decides the answer?",
+     "choices": [
+      {
+       "text": "If the laptop has a strong Windows password that isn't written down anywhere in the bag",
+       "next": "proof",
+       "harm": 20,
+       "result": "A password doesn't stop someone taking out the disk and reading it on another computer."
+      },
+      {
+       "text": "If the disk is encrypted, and you can prove that it was",
+       "next": "proof",
+       "harm": 0,
+       "result": "Intune shows BitLocker was on, and the recovery key is saved. That record matters more than anyone's memory."
+      },
+      {
+       "text": "If the papers were in a hidden folder",
+       "next": "proof",
+       "harm": 25,
+       "result": "They were. It takes about four seconds to unhide one."
+      }
+     ]
+    },
+    {
+     "id": "proof",
+     "clock": "Tuesday, 6:30 am",
+     "text": "The director needs to work before a nine o'clock meeting. They offer to use the hotel's computer. What do you say?",
+     "choices": [
+      {
+       "text": "Have a colleague email the papers to their personal account, just this once, and delete them after",
+       "next": "border",
+       "harm": 20,
+       "result": "The papers arrive. They're also there next year, when that account is hacked."
+      },
+      {
+       "text": "That's fine if they use private browsing",
+       "next": "border",
+       "harm": 25,
+       "result": "Private browsing hides nothing from a computer that's recording every key."
+      },
+      {
+       "text": "No. Courier a spare, and use a managed tablet from the local office until then",
+       "next": "border",
+       "harm": 0,
+       "result": "The tablet is set up by 8:15, and the deal papers are where they should be, in the cloud."
+      }
+     ]
+    },
+    {
+     "id": "border",
+     "clock": "Tuesday, 3:00 pm",
+     "text": "The taxi driver hands in the bag. Both devices look untouched. Are they safe to use?",
+     "choices": [
+      {
+       "text": "Wipe both and set them up again before anyone signs in",
+       "next": "later",
+       "harm": 0,
+       "result": "It takes 40 minutes, and nobody ever has to wonder."
+      },
+      {
+       "text": "Yes. They were locked the whole time, and nobody has tried to sign in",
+       "next": "later",
+       "harm": 15,
+       "result": "Probably. Then you spend a month wondering about it during every strange alert."
+      }
+     ]
+    },
+    {
+     "id": "later",
+     "clock": "Next week",
+     "text": "What would make the next lost bag boring?",
+     "choices": [
+      {
+       "text": "Make access depend on an encrypted, managed device, and keep files in the cloud",
+       "next": "",
+       "harm": 0,
+       "result": "A lost laptop becomes a bill for a laptop, and nothing else."
+      },
+      {
+       "text": "A yearly quiz about looking after devices",
+       "next": "",
+       "harm": 10,
+       "result": "Everyone passes. Two more laptops go missing before June."
+      },
+      {
+       "text": "Ban laptops from taxis",
+       "next": "",
+       "harm": 15,
+       "result": "The next one is left in a café."
+      }
+     ]
+    }
+   ],
+   "endings": [
+    {
+     "upTo": 10,
+     "title": "A lost bag, nothing more",
+     "text": "The deal went ahead, and you could prove that nobody read a thing."
+    },
+    {
+     "upTo": 45,
+     "title": "An anxious week",
+     "text": "It worked out, but there were a few things you had to hope rather than know."
+    },
+    {
+     "upTo": 100,
+     "title": "The other side knew the price",
+     "text": "Someone had read the papers. You couldn't show how, or when, or what else they saw."
+    }
+   ],
+   "lessons": [
+    "Encryption only helps if you can prove it was on. Keep that record somewhere central.",
+    "Lock first and wipe second, unless the data can't wait.",
+    "A device that was out of your hands gets wiped before it's used again, even if it looks fine."
    ]
   }
  ]

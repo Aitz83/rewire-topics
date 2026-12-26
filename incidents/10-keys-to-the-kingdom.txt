@@ -1,0 +1,31 @@
+T Keys to the kingdom
+I Someone is copying every password in the company.
+N start | Monday, 5:40 am | Defender for Identity reports a possible DCSync attack. A normal laptop asked a domain controller for password data, as if it were a domain controller itself. What first?
+O Isolate the laptop, disable the account it used and wake your team | asked | 0 | The laptop is cut off mid-copy. The account belonged to a service that nobody has reviewed in years.
+O Restart the domain controller | early | 25 | It comes back in six minutes and carries on answering the attacker's questions.
+O Check if it's a false alarm when everyone gets in at nine, since these are often scanners | early | 30 | It isn't one. The attacker gets three more hours of quiet.
+N early | Monday, 9:10 am | The same account has now signed in to 12 servers. Nobody owns it, and it has rights to copy the whole directory. What do you do?
+O Disable the account, isolate the laptop and every server it touched | asked | 10 | Some services drop out, but so does the attacker.
+O Change the account's password, leave the servers up and watch where it goes next | asked | 20 | It moves to one of the other accounts it has already copied.
+N asked | Monday, 10:30 am | The logs show the copy included krbtgt, the account that signs every Kerberos ticket in the domain. Why does that matter most?
+O It's the most powerful admin account there is, so someone could sign in with it and own everything | trust | 15 | You disable sign-in for it, which was already off. The real risk is still open.
+O With its key, an attacker can forge a ticket for anyone, so it must be reset twice | trust | 0 | You plan the two resets with a gap between them, so real tickets keep working and forged ones die.
+O It doesn't, because nobody ever signs in with it | trust | 30 | Two days later a ticket turns up for a user who doesn't exist. It has full admin rights.
+N trust | Monday, 1:00 pm | How do you treat every other password in the directory?
+O Reset the domain admins and leave the rest | path | 15 | It's a good start. The attacker comes back as a backup service account that has nearly the same power.
+O Assume all of them were copied: admins and service accounts today, everyone else this week | path | 0 | It's a hard week for the help desk. By Friday the copied data opens nothing.
+O Wait, watch the sign-in logs closely and reset only the accounts that look as if they're being misused | path | 25 | Password cracking happens on the attacker's own computer, where you can't see it.
+N path | Tuesday, 9:00 am | The laptop belonged to someone in marketing. How did it get from there to an account that could copy the directory?
+O A server admin had once signed in to that laptop, and their password was left in memory | tier | 0 | That's the path. The admin used one account for everything, on every machine.
+O The person in marketing must have been in on it, because the attack began on their laptop | tier | 20 | They weren't. You lose a day and a good colleague's trust.
+O It doesn't matter now the laptop has been wiped | tier | 20 | Four other laptops have the same leftover password on them.
+N tier | Next month | You can make one lasting change. Which breaks that path?
+O Separate admin accounts that can only sign in to the systems they look after | end | 0 | A stolen laptop now leads to other laptops, and stops there.
+O Longer passwords for admins | end | 10 | A 30-character password is copied from memory just as easily as a short one.
+O A second alerting tool | end | 15 | You already had the alert. What you needed was fewer ways up.
+X 10 | The kingdom holds | You caught it in the act, and what they copied was worthless by Friday.
+X 45 | A long month | They're out, but it took three rounds of resets to be sure, and the help desk may never forgive you.
+X 100 | Start again | You couldn't prove they were gone, so the whole directory was rebuilt from nothing. It took five weeks.
+H DCSync needs only a few rights, not a domain controller. Check who holds the directory replication rights.
+H If krbtgt was copied, reset it twice, with enough time between the resets for changes to spread and old tickets to run out.
+H Admin accounts should never sign in to everyday laptops. That one habit breaks most attack paths.

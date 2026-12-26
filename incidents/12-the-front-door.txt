@@ -1,0 +1,31 @@
+T The front door is broken
+I Your VPN gateway has a hole, and there's no fix yet.
+N start | Friday, 4:10 pm | The maker of your VPN gateway announces a flaw that's being used in attacks now. No sign-in is needed. The fix is due on Monday. 600 people work remotely. What first?
+O Apply the maker's temporary workaround now, and check the gateway for signs of a break-in | look | 0 | The workaround closes the known way in. The check has some bad news.
+O Wait for Monday's fix, watch the alerts all weekend and have someone on call | late | 30 | The gateway doesn't send alerts about itself. The weekend looks lovely and quiet.
+O Turn the gateway off and send everyone home | look | 10 | It's the safest option, and 600 people can't work. It buys you time to look properly.
+N late | Monday, 9:30 am | The fix is out and installed. Someone asks if the job's done. What do you say?
+O Yes. The fix came straight from the maker, and the version number is right | look | 25 | The hole is closed. Whoever came through it on Saturday is still inside.
+O Not yet. We need to check if anyone got in before the fix | look | 5 | You run the maker's checking tool, and it finds something.
+N look | The same day | The check finds a small file on the gateway that shouldn't be there. It would let someone back in at any time. What do you do?
+O Delete the file | inside | 20 | It's back the next morning. Something else on the gateway was putting it there.
+O Keep a copy as evidence, then rebuild the gateway from scratch | inside | 0 | The new gateway is clean, and you have what you need to work out when they came.
+O Install the maker's fix over the top, which replaces all the gateway's own files | inside | 25 | The fix closes the hole and leaves the file alone. They don't need the hole any more.
+N inside | Later that day | The gateway held the account it uses to look people up, its certificate, and the sign-ins of everyone connected. What do you do about those?
+O Replace the account's password, the certificate and all active sessions, then reset the users who connected | hunt | 0 | It's a lot of resets. Anything copied from the gateway is now useless.
+O Nothing, because the gateway has been rebuilt from scratch and whatever was on the old one is gone | hunt | 25 | The attacker signs in the normal way, with a real username and password.
+O Reset the gateway's admin password | hunt | 15 | That's one key of about 400.
+N hunt | The next day | How do you check if they went further than the gateway?
+O Look for sign-ins and connections that came from the gateway's own address | move | 0 | You find one: a file server, on Saturday night. Nothing was copied, and you clean it up.
+O Run a full virus scan on every server and laptop, and wait for the results | move | 15 | It's clean. They were using normal admin tools, which aren't viruses.
+O Ask staff if they've noticed anything odd | move | 20 | Someone says their mouse is slow. It has been slow since 2023.
+N move | Next month | This is the third urgent VPN flaw in a year. What do you propose?
+O Buy a second gateway from another maker as a spare | end | 15 | Now you have two front doors on the internet to look after.
+O Give people access to single apps through a broker, so nothing of yours listens on the internet | end | 0 | Moving everyone takes months, but each group that moves is one less reason to dread Fridays.
+O Install fixes faster | end | 5 | It's a good goal. This time, though, the attacks came before the fix did.
+X 10 | A Friday well spent | You closed the door, checked the room and changed the locks before anyone settled in.
+X 45 | A crowded house | They got further than the gateway. You found them, after a week of late nights.
+X 100 | They'd moved in | Three weeks later the files start locking. It began on the Saturday nobody looked.
+H If a flaw was attacked before the fix came out, fixing isn't enough. Check for a break-in too.
+H A hacked gateway means the passwords, certificates and sessions on it are gone. Replace them all.
+H Anything that listens on the internet will be attacked. The best fix is to have less of it.

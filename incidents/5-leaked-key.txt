@@ -2,21 +2,21 @@ T The key in the code
 I A cloud key is public, and someone has found it.
 N start | Sunday, 6:05 am | A code scanning alert says a cloud access key was pushed to a public repository nine hours ago. What first?
 O Delete the file from the repository | bill | 30 | It's still in the history, and bots copied it within minutes of the push.
-O Make the repository private | bill | 25 | Nobody new can see it. Whoever already has the key doesn't need the repository.
+O Make the repository private, then ask the developer what the key was for | bill | 25 | Nobody new can see it. Whoever already has the key doesn't need the repository.
 O Revoke the key straight away, then see what breaks | bill | 0 | The key is dead at 6:11 am. One nightly report fails, and that's a fair trade.
 N bill | Sunday, 6:30 am | The key had rights to a whole subscription. Spending is up, and there are 40 large machines nobody recognises. What do you do with them?
 O Delete all of them at once | trail | 10 | The spending stops, and so does any chance of seeing what they were doing.
 O Stop them, snapshot one for evidence and check the activity log | trail | 0 | They were mining cryptocurrency. The log shows everything the key did, minute by minute.
-O Leave them running while you investigate | trail | 25 | By 10 am they've cost another $9,000.
+O Leave them running while you investigate, so the attacker doesn't notice you | trail | 25 | By 10 am they've cost another $9,000.
 N trail | Sunday, 8:00 am | The log shows the attacker also created a new app identity with its own secret. What does that mean?
 O It's probably a normal part of making machines | data | 30 | It's their way back in. They use it that night.
 O It's a way to keep access after the key is gone, so remove it and look for more | data | 0 | You find two, and remove both. The second had been given Contributor rights.
 N data | Sunday, 9:30 am | The same subscription holds a storage account with customer files. How do you find out if they were taken?
-O Assume not, because they were only after mining | how | 25 | A month later the files are for sale. You'd stopped looking.
+O Assume not, because 40 large machines means they were only after free computing power | how | 25 | A month later the files are for sale. You'd stopped looking.
 O Check the storage logs for reads by those identities | how | 0 | There was one listing of the container and no downloads. You write that down, with the evidence.
 O Ask the storage team if they noticed anything | how | 15 | They hadn't. They don't watch reads, so that tells you nothing.
 N how | Monday, 10:00 am | The developer who pushed the key is upset. How do you run the review?
-O Name them in the report so everyone learns | end | 25 | Next time, someone hides a leaked key instead of reporting it.
+O Name them in the report, so everyone learns from it and takes more care with keys | end | 25 | Next time, someone hides a leaked key instead of reporting it.
 O Look at why a long-lived, all-powerful key existed, and why nothing stopped the push | end | 0 | The fixes are push protection, narrower rights and sign-in without stored secrets for the pipeline.
 O Skip the review, since it's fixed | end | 20 | Two more keys with the same rights are still in use. Nobody asked.
 X 10 | Six minutes to dead | It cost one failed report and a small bill. The pipeline no longer has a key to leak.

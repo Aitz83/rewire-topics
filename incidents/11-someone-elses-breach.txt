@@ -1,0 +1,29 @@
+T Someone else's breach
+I A supplier has been hacked, and it holds a key to your data.
+N start | Wednesday, 8:05 am | A chat tool your sales team uses emails to say it had "a security incident". It's connected to your customer database with an access token. What first?
+O Revoke the token now, then ask questions | logs | 0 | The connection drops. Sales grumble, and the door is shut.
+O Reply asking if you were affected | waiting | 25 | An automatic reply thanks you for your patience.
+O Reset the passwords of everyone in sales and sign them all out | waiting | 20 | The token doesn't use anyone's password. It carries on working.
+N waiting | Wednesday, 1:30 pm | Another customer of the same supplier posts online that their data was taken using the token. Yours is still live. What now?
+O Revoke it, and any other access that supplier has | logs | 10 | It's done in five minutes. It could have been done in the first five.
+O Wait for the supplier's official list, so you don't break a tool sales need for nothing | logs | 30 | You're on it. It comes out on Friday.
+N logs | Wednesday, 2:00 pm | The token is dead. How do you find out what was taken?
+O Ask the supplier for a full report, since it was their breach and they have the experts | content | 15 | They say they're "not aware of misuse". They can't see your logs, so they wouldn't be.
+O Check your own database's logs for what that connection read, and from where | content | 0 | It exported 48,000 support cases on Sunday night, from a server the supplier doesn't own.
+N content | Wednesday, 4:15 pm | They took support cases. A manager is relieved that it's only chat. Why might it be worse than it sounds?
+O It isn't, because support cases aren't sensitive | tell | 25 | Customers had pasted passwords, keys and ID photos into them. The attacker searched for exactly that.
+O People paste passwords and keys into support cases, so search them for secrets | tell | 0 | You find 73 live secrets. You replace yours, and warn the customers whose secrets were in there.
+O The attacker might reply to customers | tell | 10 | That's a fair worry. It isn't the first thing they did, though: they searched for passwords.
+N tell | Thursday, 9:00 am | Your customers' data was taken, but from your supplier's connection. Who tells the customers?
+O The supplier, because it was their fault | others | 25 | The supplier sends a vague notice that names neither you nor the data. Your customers ring you, angry.
+O You do, because they gave their data to you | others | 0 | The message is clear, and comes from someone they know. Most people take it well.
+N others | Next week | You wonder what else is connected. An export shows 212 apps with access, and nobody knows who approved most of them. What do you do?
+O Remove unused ones, cut the rest to what they need, and require approval for new ones | end | 0 | 140 go in the first week, and nobody notices.
+O Send every supplier a 200-question security form, and chase the ones who don't answer | end | 15 | Forms come back all year. Every supplier says their security is excellent.
+O Block all connected apps today | end | 15 | Payroll was one of them. It's a memorable Thursday.
+X 10 | Their breach, not yours | You shut the door first and asked questions second. Your customers heard it from you, with facts.
+X 45 | Caught in the splash | You got there, but the attacker had time to use some of what they read.
+X 100 | On the list | Your name is in the news beside the supplier's, and the secrets in those cases led to two more breaches.
+H A connected app's token works without a password or MFA. Revoking the token is the only thing that stops it.
+H Use your own logs to find out what was taken. The supplier may not be able to see it.
+H Treat support cases, chats and tickets as places where secrets end up.
