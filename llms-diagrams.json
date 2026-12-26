@@ -1,0 +1,75 @@
+{
+ "deck": "Large language models",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "From your words to the next word",
+   "body": "A language model does one thing over and over: guess the next small piece of text.",
+   "source": "Inside the transformer · LLM fundamentals",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Text becomes tokens",
+      "note": "Small pieces, often parts of words."
+     },
+     {
+      "name": "Tokens become numbers",
+      "note": "Lists that capture meaning."
+     },
+     {
+      "name": "Attention links them",
+      "note": "Each token looks at the others that matter."
+     },
+     {
+      "name": "Layers refine it",
+      "note": "Dozens of rounds build up the meaning."
+     },
+     {
+      "name": "Every possible token gets a score",
+      "note": "The likely ones score higher."
+     },
+     {
+      "name": "One is picked",
+      "note": "It's added to the text, and the whole thing runs again."
+     }
+    ]
+   },
+   "simpler": "A very good guesser who writes one piece at a time.",
+   "example": "For \"The capital of New Zealand is\", \"Wellington\" scores far above \"Auckland\"."
+  },
+  {
+   "kind": "read",
+   "title": "RAG and fine-tuning fix different problems",
+   "body": "If the model lacks facts, look them up. If it has the wrong habits, train it.",
+   "source": "RAG and fine-tuning · LLM fundamentals",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "RAG",
+      "note": "Fine-tuning"
+     },
+     {
+      "name": "Looks things up when asked",
+      "note": "Changes the model beforehand"
+     },
+     {
+      "name": "Good for facts that change",
+      "note": "Good for style and format"
+     },
+     {
+      "name": "Can show its sources",
+      "note": "Can't point to a source"
+     },
+     {
+      "name": "Update a document and it's current",
+      "note": "Train again to update it"
+     }
+    ]
+   },
+   "simpler": "An open-book exam, or months of practice.",
+   "example": "A help desk bot uses RAG for this week's policies, and fine-tuning to answer in the company's tone."
+  }
+ ]
+}

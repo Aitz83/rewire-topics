@@ -1,0 +1,42 @@
+{
+ "deck": "Purview: Data Loss Prevention",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "What happens when DLP sees a file being shared",
+   "body": "A rule is a sentence: if this data goes there, do this. Purview works through it every time.",
+   "source": "Rules and priority · Microsoft Learn",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Someone shares something",
+      "note": "By email, Teams, SharePoint, a USB stick or a browser."
+     },
+     {
+      "name": "Is the place covered?",
+      "note": "The policy only looks where you pointed it."
+     },
+     {
+      "name": "Does the content match?",
+      "note": "It checks information types, labels and how many."
+     },
+     {
+      "name": "Do any exceptions apply?",
+      "note": "Some people or partners may be left out."
+     },
+     {
+      "name": "Act",
+      "note": "Record it, show a tip, ask for a reason, or block."
+     },
+     {
+      "name": "Alert",
+      "note": "A person looks at the ones that matter."
+     }
+    ]
+   },
+   "simpler": "If this, going there, then that.",
+   "example": "An email with 40 card numbers to a Gmail address is blocked. One with a single number only shows a tip."
+  }
+ ]
+}

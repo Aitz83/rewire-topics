@@ -1,0 +1,10 @@
+D Conditional Access
+
+S How it works · Microsoft Learn
+R What Conditional Access does with a sign-in | It runs after the password or passkey is accepted. Every policy that fits is applied, and the strictest result wins.
+V flow | The first check passes: The password or passkey is right. | Signals are gathered: Who, which app, which device, where and how risky. | Policies are matched: Every one that fits applies, not only the first. | Any block wins: One blocking policy stops everything. | Conditions must be met: Such as strong MFA or a compliant device. | A token is given: Session rules can still limit what happens next.
+E Getting the password right only gets you to the bouncer. | The password is right, but the laptop isn't managed. Email opens in the browser, with downloads off.
+
+S Rolling out safely · Microsoft Learn
+O Put a safe Conditional Access rollout in order. | Set up emergency access accounts | Create the policy in report-only mode | Try it on a pilot group | Turn it on for everyone | The emergency accounts come first, because the worst mistake is locking out every admin.
+E Spare key, dress rehearsal, small crowd, big crowd. | Report-only shows that the meeting room screens would fail. They get their own policy before anyone notices.

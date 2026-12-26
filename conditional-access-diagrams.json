@@ -1,0 +1,56 @@
+{
+ "deck": "Conditional Access",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "What Conditional Access does with a sign-in",
+   "body": "It runs after the password or passkey is accepted. Every policy that fits is applied, and the strictest result wins.",
+   "source": "How it works · Microsoft Learn",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "The first check passes",
+      "note": "The password or passkey is right."
+     },
+     {
+      "name": "Signals are gathered",
+      "note": "Who, which app, which device, where and how risky."
+     },
+     {
+      "name": "Policies are matched",
+      "note": "Every one that fits applies, not only the first."
+     },
+     {
+      "name": "Any block wins",
+      "note": "One blocking policy stops everything."
+     },
+     {
+      "name": "Conditions must be met",
+      "note": "Such as strong MFA or a compliant device."
+     },
+     {
+      "name": "A token is given",
+      "note": "Session rules can still limit what happens next."
+     }
+    ]
+   },
+   "simpler": "Getting the password right only gets you to the bouncer.",
+   "example": "The password is right, but the laptop isn't managed. Email opens in the browser, with downloads off."
+  },
+  {
+   "kind": "order",
+   "title": "Put a safe Conditional Access rollout in order.",
+   "options": [
+    "Set up emergency access accounts",
+    "Create the policy in report-only mode",
+    "Try it on a pilot group",
+    "Turn it on for everyone"
+   ],
+   "body": "The emergency accounts come first, because the worst mistake is locking out every admin.",
+   "source": "Rolling out safely · Microsoft Learn",
+   "simpler": "Spare key, dress rehearsal, small crowd, big crowd.",
+   "example": "Report-only shows that the meeting room screens would fail. They get their own policy before anyone notices."
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "deck": "Incident Response",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "The stages of an incident",
+   "body": "Real incidents loop back. You often find something new while cleaning up, and return to containing it.",
+   "source": "First hours · NIST SP 800-61r3",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Prepare",
+      "note": "Plans, contacts, logs and backups, all tested."
+     },
+     {
+      "name": "Detect",
+      "note": "Work out if it's real and how big it is."
+     },
+     {
+      "name": "Contain",
+      "note": "Stop it spreading, and keep the evidence."
+     },
+     {
+      "name": "Remove",
+      "note": "Close the way in and clear out what was left."
+     },
+     {
+      "name": "Recover",
+      "note": "Bring things back in order, and watch closely."
+     },
+     {
+      "name": "Learn",
+      "note": "Fix the cause while people still remember."
+     }
+    ]
+   },
+   "simpler": "Get ready, notice, stop, clean, restart, improve.",
+   "example": "While removing malware, a team finds a second stolen account. They go back and contain that too."
+  },
+  {
+   "kind": "order",
+   "title": "A person's account has been taken over. Put the first steps in order.",
+   "options": [
+    "Block sign-in for the account",
+    "Revoke its sessions and reset the password",
+    "Check inbox rules, MFA methods and app consents",
+    "Give the account back and keep watching"
+   ],
+   "body": "Stop the attacker first, then look for the ways back in they left behind. Returning the account comes last.",
+   "source": "First hours · NIST SP 800-61r3",
+   "simpler": "Shut the door, change the lock, check the windows, then hand back the key.",
+   "example": "A reset alone looked fine. The check then found a rule forwarding every invoice outside."
+  }
+ ]
+}

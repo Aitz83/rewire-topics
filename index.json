@@ -32,23 +32,27 @@
   },
   {
    "name": "Conditional Access",
-   "cards": 50,
-   "version": "ec1130b9",
+   "cards": 52,
+   "version": "adee5f2a",
    "files": [
+    "conditional-access-diagrams.json",
     "conditional-access.json"
    ],
    "group": "Security",
-   "explained": 50
+   "pictured": 2,
+   "explained": 51
   },
   {
    "name": "Defender for Cloud",
-   "cards": 81,
-   "version": "953fa25f",
+   "cards": 82,
+   "version": "751dd906",
    "files": [
+    "defender-for-cloud-diagrams.json",
     "defender-for-cloud.json"
    ],
    "group": "Security",
-   "explained": 81
+   "pictured": 1,
+   "explained": 82
   },
   {
    "name": "Defender for Cloud Apps",
@@ -126,33 +130,39 @@
   },
   {
    "name": "Identity Governance",
-   "cards": 28,
-   "version": "0418c985",
+   "cards": 29,
+   "version": "be07b9e5",
    "files": [
+    "identity-governance-diagrams.json",
     "identity-governance.json"
    ],
    "group": "Security",
-   "explained": 28
+   "pictured": 1,
+   "explained": 29
   },
   {
    "name": "Incident Response",
-   "cards": 28,
-   "version": "eb1fb215",
+   "cards": 30,
+   "version": "d42389d8",
    "files": [
+    "incident-response-diagrams.json",
     "incident-response.json"
    ],
    "group": "Security",
-   "explained": 28
+   "pictured": 2,
+   "explained": 29
   },
   {
    "name": "Large language models",
-   "cards": 85,
-   "version": "f35bd917",
+   "cards": 87,
+   "version": "1fc8981e",
    "files": [
+    "llms-diagrams.json",
     "llms.json"
    ],
    "group": "Security",
-   "explained": 85
+   "pictured": 2,
+   "explained": 87
   },
   {
    "name": "Microsoft Defender",
@@ -176,13 +186,15 @@
   },
   {
    "name": "Microsoft Entra",
-   "cards": 45,
-   "version": "4e02f2dd",
+   "cards": 47,
+   "version": "4728bb9b",
    "files": [
+    "entra-diagrams.json",
     "entra.json"
    ],
    "group": "Security",
-   "explained": 45
+   "pictured": 2,
+   "explained": 47
   },
   {
    "name": "Microsoft Intune",
@@ -196,24 +208,28 @@
   },
   {
    "name": "Microsoft Purview",
-   "cards": 130,
-   "version": "40f21cba",
+   "cards": 134,
+   "version": "3656d51b",
    "files": [
     "purview-2.json",
+    "purview-diagrams.json",
     "purview.json"
    ],
    "group": "Security",
-   "explained": 130
+   "explained": 133,
+   "pictured": 4
   },
   {
    "name": "Microsoft Sentinel",
-   "cards": 56,
-   "version": "090175bc",
+   "cards": 57,
+   "version": "14b49def",
    "files": [
+    "sentinel-diagrams.json",
     "sentinel.json"
    ],
    "group": "Security",
-   "explained": 56
+   "pictured": 1,
+   "explained": 57
   },
   {
    "name": "Money basics",
@@ -227,13 +243,15 @@
   },
   {
    "name": "Post-quantum cryptography",
-   "cards": 34,
-   "version": "fcbc0005",
+   "cards": 36,
+   "version": "748f764d",
    "files": [
+    "pqc-diagrams.json",
     "pqc.json"
    ],
    "group": "Security",
-   "explained": 34
+   "pictured": 2,
+   "explained": 35
   },
   {
    "name": "Privacy and AI Law",
@@ -247,34 +265,40 @@
   },
   {
    "name": "Purview: Data Loss Prevention",
-   "cards": 42,
-   "version": "1c151326",
+   "cards": 43,
+   "version": "782cdd88",
    "files": [
+    "purview-dlp-diagrams.json",
     "purview-dlp.json"
    ],
    "group": "Security",
-   "explained": 42
+   "pictured": 1,
+   "explained": 43
   },
   {
    "name": "Purview: Insider Risk Management",
-   "cards": 40,
-   "version": "c4f08cb1",
+   "cards": 42,
+   "version": "3fd5f9a5",
    "files": [
+    "purview-insider-risk-diagrams.json",
     "purview-insider-risk.json"
    ],
    "group": "Security",
-   "explained": 40
+   "pictured": 2,
+   "explained": 42
   },
   {
    "name": "Securing Copilot and AI",
-   "cards": 123,
-   "version": "894dd744",
+   "cards": 126,
+   "version": "8a0d4014",
    "files": [
     "securing-ai-2.json",
+    "securing-ai-diagrams.json",
     "securing-ai.json"
    ],
    "group": "Security",
-   "explained": 123
+   "explained": 126,
+   "pictured": 3
   },
   {
    "name": "Security Architecture",
@@ -358,14 +382,16 @@
   },
   {
    "name": "Zscaler",
-   "cards": 135,
-   "version": "a5ddcf07",
+   "cards": 140,
+   "version": "dd2ce994",
    "files": [
     "zscaler-ai.json",
+    "zscaler-diagrams.json",
     "zscaler-platform.json"
    ],
    "group": "Security",
-   "explained": 135
+   "explained": 139,
+   "pictured": 5
   }
  ],
  "incidents": {

@@ -1,0 +1,38 @@
+{
+ "deck": "Defender for Cloud",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Two halves of Defender for Cloud",
+   "body": "One half finds weaknesses before an attack. The other notices the attack itself. You want both.",
+   "source": "The big picture · Microsoft Learn",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Posture (CSPM)",
+      "note": "Workload protection (CWPP)"
+     },
+     {
+      "name": "Finds weak settings",
+      "note": "Spots attacks as they happen"
+     },
+     {
+      "name": "Gives recommendations and a score",
+      "note": "Gives security alerts"
+     },
+     {
+      "name": "The basic version is free",
+      "note": "You pay for each plan"
+     },
+     {
+      "name": "\"This storage is public\"",
+      "note": "\"Someone odd is reading this storage\""
+     }
+    ]
+   },
+   "simpler": "One checks the locks. The other hears the window break.",
+   "example": "Posture says a server has an open port. A week later, Defender for Servers alerts on someone guessing its password."
+  }
+ ]
+}

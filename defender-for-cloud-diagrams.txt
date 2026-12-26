@@ -1,0 +1,6 @@
+D Defender for Cloud
+
+S The big picture · Microsoft Learn
+R Two halves of Defender for Cloud | One half finds weaknesses before an attack. The other notices the attack itself. You want both.
+V compare | Posture (CSPM): Workload protection (CWPP) | Finds weak settings: Spots attacks as they happen | Gives recommendations and a score: Gives security alerts | The basic version is free: You pay for each plan | "This storage is public": "Someone odd is reading this storage"
+E One checks the locks. The other hears the window break. | Posture says a server has an open port. A week later, Defender for Servers alerts on someone guessing its password.

@@ -1,0 +1,11 @@
+D Microsoft Entra
+
+S The big picture · Microsoft Learn
+R Entra's products, and what each one does | Entra ID is the one most people mean. The others build on the same identities.
+V hub | Entra ID: The directory that signs people and apps in. | Conditional Access: Decides if a sign-in gets through. | ID Protection: Spots risky people and sign-ins. | ID Governance: Gives access, checks it and takes it away. | Workload ID: Looks after identities for apps and services. | Global Secure Access: Brings the same rules to network traffic.
+E One address book, with several guards who all read from it. | A stolen password shows up as a risk in ID Protection, and Conditional Access asks for a safer sign-in.
+
+S Sign-in methods · Microsoft Learn
+R Sign-in methods, from strongest to weakest | They aren't equal. The top ones can't be handed to a fake website, however good the trick is.
+V layers | Passkeys and security keys: Tied to the real website, so a fake one gets nothing. | Authenticator with number matching: Good, but a fake page can still pass the number along. | Codes from an app: Can be typed into a fake page. | Text messages: Can also be taken by swapping the SIM. | Password only: One leak and it's over.
+E The best key won't turn in the wrong lock. | A fake sign-in page collects 50 passwords and codes. The two people with passkeys lose nothing.

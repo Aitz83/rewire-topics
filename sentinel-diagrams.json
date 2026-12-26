@@ -1,0 +1,42 @@
+{
+ "deck": "Microsoft Sentinel",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "How a log becomes an incident in Sentinel",
+   "body": "Each step makes the pile smaller, from millions of events to a few things a person should look at.",
+   "source": "The big picture · Microsoft Learn",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Connect",
+      "note": "Connectors bring in logs from Microsoft and others."
+     },
+     {
+      "name": "Store",
+      "note": "Busy logs go to analytics, and bulky ones to the data lake."
+     },
+     {
+      "name": "Detect",
+      "note": "Analytics rules look for patterns."
+     },
+     {
+      "name": "Group",
+      "note": "Related alerts become one incident."
+     },
+     {
+      "name": "Investigate",
+      "note": "An analyst follows the people, devices and addresses."
+     },
+     {
+      "name": "Respond",
+      "note": "Playbooks do the routine parts."
+     }
+    ]
+   },
+   "simpler": "A funnel from noise to one clear story.",
+   "example": "Six million sign-ins become 40 alerts, then two incidents, and one real attack."
+  }
+ ]
+}

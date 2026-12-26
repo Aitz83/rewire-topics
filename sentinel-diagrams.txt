@@ -1,0 +1,6 @@
+D Microsoft Sentinel
+
+S The big picture · Microsoft Learn
+R How a log becomes an incident in Sentinel | Each step makes the pile smaller, from millions of events to a few things a person should look at.
+V flow | Connect: Connectors bring in logs from Microsoft and others. | Store: Busy logs go to analytics, and bulky ones to the data lake. | Detect: Analytics rules look for patterns. | Group: Related alerts become one incident. | Investigate: An analyst follows the people, devices and addresses. | Respond: Playbooks do the routine parts.
+E A funnel from noise to one clear story. | Six million sign-ins become 40 alerts, then two incidents, and one real attack.

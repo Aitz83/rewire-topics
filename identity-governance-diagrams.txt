@@ -1,0 +1,6 @@
+D Identity Governance
+
+S Joiners, movers, leavers · Microsoft Learn
+R The life of an account | Most access problems come from the middle and the end, not the start.
+V flow | Joiner: The account and basic access are ready on day one. | Extra access: Asked for, approved and given an end date. | Mover: New access is added, and the old access is taken away. | Review: The owner confirms what's still needed. | Leaver: Sessions end and access stops on the last day.
+E Keys out, keys swapped, keys back. | Someone moves from finance to sales. A good process takes back the payment system the same day.

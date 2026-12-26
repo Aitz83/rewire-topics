@@ -1,0 +1,163 @@
+{
+ "deck": "Zscaler",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "How a request passes through Zscaler",
+   "body": "Nothing connects straight to anything else. Each request stops at the exchange, gets checked, and is then joined to one app and not to a network.",
+   "source": "Zero Trust Exchange · Zscaler Help and FAQ",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Someone opens an app",
+      "note": "Client Connector on their device sends the traffic to the nearest Zscaler data centre."
+     },
+     {
+      "name": "Zscaler checks who it is",
+      "note": "Identity comes from your sign-in provider, such as Entra ID."
+     },
+     {
+      "name": "It weighs the context",
+      "note": "Device health, location and risk all count."
+     },
+     {
+      "name": "It inspects the content",
+      "note": "Threats and sensitive data are looked for inside the traffic."
+     },
+     {
+      "name": "Policy decides",
+      "note": "Allow, block, isolate or warn."
+     },
+     {
+      "name": "One connection is made",
+      "note": "The person reaches that app and can't see anything else."
+     }
+    ]
+   },
+   "simpler": "A careful receptionist walks you to one room and never hands you a map of the building.",
+   "example": "An accountant opens payroll. Zscaler checks them and their laptop, then connects them to payroll only."
+  },
+  {
+   "kind": "read",
+   "title": "Zscaler's main parts at a glance",
+   "body": "The exchange sits in the middle. Each product covers a different kind of traffic or question, and they share one identity and one set of policies.",
+   "source": "Zero Trust Exchange · Zscaler Help and FAQ",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "Zero Trust Exchange",
+      "note": "The cloud that every connection passes through."
+     },
+     {
+      "name": "ZIA",
+      "note": "Protects people going out to the internet and SaaS apps."
+     },
+     {
+      "name": "ZPA",
+      "note": "Connects people to private apps without a VPN."
+     },
+     {
+      "name": "ZDX",
+      "note": "Shows why an app feels slow."
+     },
+     {
+      "name": "Client Connector",
+      "note": "The agent that sends a device's traffic in."
+     },
+     {
+      "name": "Data protection",
+      "note": "Finds sensitive data and stops it leaving."
+     },
+     {
+      "name": "AI security",
+      "note": "Finds AI use and guards AI apps."
+     }
+    ]
+   },
+   "simpler": "One hub, with a specialist for each job around it.",
+   "example": "Someone says the CRM is slow. ZDX shows the problem is their home Wi-Fi, not ZIA."
+  },
+  {
+   "kind": "read",
+   "title": "ZPA and a VPN solve the same problem differently",
+   "body": "A VPN puts a device on the network, then tries to limit it. ZPA never puts it on the network at all.",
+   "source": "Private Access (ZPA) · Zscaler Help",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "VPN",
+      "note": "ZPA"
+     },
+     {
+      "name": "Joins you to the network",
+      "note": "Joins you to one app"
+     },
+     {
+      "name": "Has an address on the internet to attack",
+      "note": "Apps are hidden, with no way in from outside"
+     },
+     {
+      "name": "A stolen laptop can look around",
+      "note": "A stolen laptop sees only its allowed apps"
+     },
+     {
+      "name": "Traffic often goes through one office",
+      "note": "Traffic takes a nearby Zscaler data centre"
+     }
+    ]
+   },
+   "simpler": "A VPN gives you a key to the building. ZPA brings the one thing you need to the front desk.",
+   "example": "A contractor needs one timesheet app. With ZPA, a scan from their laptop finds no other servers."
+  },
+  {
+   "kind": "order",
+   "title": "Put a ZPA connection in order.",
+   "options": [
+    "The user asks for a private app",
+    "Zscaler checks identity and policy",
+    "The App Connector is told to call out",
+    "Zscaler joins the two connections"
+   ],
+   "body": "The app checks happen before any connection. The App Connector always calls outwards, so your firewall needs no way in.",
+   "source": "Private Access (ZPA) · Zscaler Help",
+   "simpler": "Ask, check, call, connect.",
+   "example": "A nurse opens the roster app from home. The hospital's connector dials out to Zscaler, and the two halves meet there."
+  },
+  {
+   "kind": "read",
+   "title": "Where AI Guard sits",
+   "body": "It reads what goes into an AI model and what comes back, so a bad prompt or a leaking answer can be stopped on the way.",
+   "source": "AI Guard: how it works · Zscaler Help",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "A person or app sends a prompt",
+      "note": "It might be harmless, or it might try to trick the model."
+     },
+     {
+      "name": "AI Guard checks the prompt",
+      "note": "Detectors look for injection, secrets and banned topics."
+     },
+     {
+      "name": "The model answers",
+      "note": "It only sees prompts that passed."
+     },
+     {
+      "name": "AI Guard checks the answer",
+      "note": "It looks for sensitive data and harmful content."
+     },
+     {
+      "name": "The answer is delivered",
+      "note": "Or it's blocked, and the event is logged."
+     }
+    ]
+   },
+   "simpler": "A checkpoint on the way in and another on the way out.",
+   "example": "Someone pastes a customer list into a chatbot. The prompt is blocked before the model sees it."
+  }
+ ]
+}

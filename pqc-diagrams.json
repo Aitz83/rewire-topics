@@ -1,0 +1,48 @@
+{
+ "deck": "Post-quantum cryptography",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "How a hybrid key exchange works",
+   "body": "It uses an old method and a new one together. An attacker has to break both to read anything.",
+   "source": "Hybrid key exchange · IETF and Zscaler, 2026",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Both sides swap X25519 keys",
+      "note": "The fast method already used today."
+     },
+     {
+      "name": "They also use ML-KEM",
+      "note": "The new method, built to resist quantum computers."
+     },
+     {
+      "name": "The two secrets are joined",
+      "note": "Neither one is used alone."
+     },
+     {
+      "name": "One session key comes out",
+      "note": "It protects the rest of the conversation."
+     }
+    ]
+   },
+   "simpler": "Two different locks on one door.",
+   "example": "If someone finds a flaw in the newer maths, X25519 still protects the traffic from today's computers."
+  },
+  {
+   "kind": "order",
+   "title": "Put a move to post-quantum cryptography in order.",
+   "options": [
+    "List where you use cryptography",
+    "Find data that must stay secret for years",
+    "Test hybrid key exchange",
+    "Replace the rest as products support it"
+   ],
+   "body": "The list comes first, because you can't replace what you don't know about. Long-lived secrets come next, as they can be copied today and read later.",
+   "source": "Planning a migration · General practice",
+   "simpler": "Make the list, protect the old secrets, practise, then roll out.",
+   "example": "A hospital starts with patient records that must stay private for decades, not with its public website."
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "deck": "Microsoft Purview",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Purview protects data in four moves",
+   "body": "Most of Purview fits one line: know your data, protect it, stop it leaking, and keep or delete it on time.",
+   "source": "The big picture · Microsoft Learn",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Know it",
+      "note": "Sensitive information types and classifiers find what you have."
+     },
+     {
+      "name": "Protect it",
+      "note": "Sensitivity labels mark files and can encrypt them."
+     },
+     {
+      "name": "Stop it leaking",
+      "note": "DLP warns or blocks when it's shared the wrong way."
+     },
+     {
+      "name": "Govern it",
+      "note": "Retention keeps what you must and deletes what you shouldn't."
+     }
+    ]
+   },
+   "simpler": "Find it, lock it, watch the doors, clear it out.",
+   "example": "A clinic finds patient files, labels them, blocks them from personal email and deletes them when the law allows."
+  },
+  {
+   "kind": "order",
+   "title": "You're starting with Purview. Put the work in a sensible order.",
+   "options": [
+    "Find where sensitive data is",
+    "Agree on a few labels",
+    "Run DLP in simulation",
+    "Turn on blocking"
+   ],
+   "body": "Each step feeds the next. Blocking first, before you know your data, mostly blocks normal work.",
+   "source": "The big picture · Microsoft Learn",
+   "simpler": "Look before you lock.",
+   "example": "A team that turned on blocking first had 300 calls in a day. The next team ran a simulation and had nine."
+  },
+  {
+   "kind": "read",
+   "title": "Labels and retention labels do different jobs",
+   "body": "They sound alike and both sit on files. One is about who can open something, and the other is about how long it lives.",
+   "source": "Sensitivity labels · Microsoft Learn",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Sensitivity label",
+      "note": "Retention label"
+     },
+     {
+      "name": "Says how sensitive it is",
+      "note": "Says how long to keep it"
+     },
+     {
+      "name": "Can encrypt and add markings",
+      "note": "Can stop deletion, then delete on time"
+     },
+     {
+      "name": "Stays with the file when it leaves",
+      "note": "Works inside Microsoft 365"
+     },
+     {
+      "name": "One for each file",
+      "note": "Also one for each file, separate from the first"
+     }
+    ]
+   },
+   "simpler": "One is a lock. The other is a use-by date.",
+   "example": "A contract is labelled \"Confidential\" and kept for seven years. It carries both."
+  },
+  {
+   "kind": "read",
+   "title": "What stands between Copilot and a secret file",
+   "body": "Copilot works as the person asking, so several controls get a say before a file can shape an answer.",
+   "source": "DLP for Copilot · Microsoft Learn",
+   "diagram": {
+    "type": "layers",
+    "parts": [
+     {
+      "name": "Copilot's answer",
+      "note": "It carries the highest sensitivity label of the files it used."
+     },
+     {
+      "name": "DLP for Copilot",
+      "note": "Keeps files with chosen labels out of answers."
+     },
+     {
+      "name": "Label encryption",
+      "note": "Copilot needs the person to have the right to copy text out."
+     },
+     {
+      "name": "SharePoint permissions",
+      "note": "If the person can't open it, Copilot can't use it."
+     },
+     {
+      "name": "The file itself",
+      "note": "The better it's labelled and shared, the better every layer above works."
+     }
+    ]
+   },
+   "simpler": "Each layer gets a chance to say no.",
+   "example": "Someone asks about salaries. They can open the file by mistake, but DLP keeps it out of Copilot's answer."
+  }
+ ]
+}

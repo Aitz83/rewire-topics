@@ -1,0 +1,75 @@
+{
+ "deck": "Microsoft Entra",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Entra's products, and what each one does",
+   "body": "Entra ID is the one most people mean. The others build on the same identities.",
+   "source": "The big picture · Microsoft Learn",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "Entra ID",
+      "note": "The directory that signs people and apps in."
+     },
+     {
+      "name": "Conditional Access",
+      "note": "Decides if a sign-in gets through."
+     },
+     {
+      "name": "ID Protection",
+      "note": "Spots risky people and sign-ins."
+     },
+     {
+      "name": "ID Governance",
+      "note": "Gives access, checks it and takes it away."
+     },
+     {
+      "name": "Workload ID",
+      "note": "Looks after identities for apps and services."
+     },
+     {
+      "name": "Global Secure Access",
+      "note": "Brings the same rules to network traffic."
+     }
+    ]
+   },
+   "simpler": "One address book, with several guards who all read from it.",
+   "example": "A stolen password shows up as a risk in ID Protection, and Conditional Access asks for a safer sign-in."
+  },
+  {
+   "kind": "read",
+   "title": "Sign-in methods, from strongest to weakest",
+   "body": "They aren't equal. The top ones can't be handed to a fake website, however good the trick is.",
+   "source": "Sign-in methods · Microsoft Learn",
+   "diagram": {
+    "type": "layers",
+    "parts": [
+     {
+      "name": "Passkeys and security keys",
+      "note": "Tied to the real website, so a fake one gets nothing."
+     },
+     {
+      "name": "Authenticator with number matching",
+      "note": "Good, but a fake page can still pass the number along."
+     },
+     {
+      "name": "Codes from an app",
+      "note": "Can be typed into a fake page."
+     },
+     {
+      "name": "Text messages",
+      "note": "Can also be taken by swapping the SIM."
+     },
+     {
+      "name": "Password only",
+      "note": "One leak and it's over."
+     }
+    ]
+   },
+   "simpler": "The best key won't turn in the wrong lock.",
+   "example": "A fake sign-in page collects 50 passwords and codes. The two people with passkeys lose nothing."
+  }
+ ]
+}

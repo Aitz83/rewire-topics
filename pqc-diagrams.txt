@@ -1,0 +1,10 @@
+D Post-quantum cryptography
+
+S Hybrid key exchange · IETF and Zscaler, 2026
+R How a hybrid key exchange works | It uses an old method and a new one together. An attacker has to break both to read anything.
+V flow | Both sides swap X25519 keys: The fast method already used today. | They also use ML-KEM: The new method, built to resist quantum computers. | The two secrets are joined: Neither one is used alone. | One session key comes out: It protects the rest of the conversation.
+E Two different locks on one door. | If someone finds a flaw in the newer maths, X25519 still protects the traffic from today's computers.
+
+S Planning a migration · General practice
+O Put a move to post-quantum cryptography in order. | List where you use cryptography | Find data that must stay secret for years | Test hybrid key exchange | Replace the rest as products support it | The list comes first, because you can't replace what you don't know about. Long-lived secrets come next, as they can be copied today and read later.
+E Make the list, protect the old secrets, practise, then roll out. | A hospital starts with patient records that must stay private for decades, not with its public website.

@@ -1,0 +1,20 @@
+D Microsoft Purview
+
+S The big picture · Microsoft Learn
+R Purview protects data in four moves | Most of Purview fits one line: know your data, protect it, stop it leaking, and keep or delete it on time.
+V flow | Know it: Sensitive information types and classifiers find what you have. | Protect it: Sensitivity labels mark files and can encrypt them. | Stop it leaking: DLP warns or blocks when it's shared the wrong way. | Govern it: Retention keeps what you must and deletes what you shouldn't.
+E Find it, lock it, watch the doors, clear it out. | A clinic finds patient files, labels them, blocks them from personal email and deletes them when the law allows.
+
+S The big picture · Microsoft Learn
+O You're starting with Purview. Put the work in a sensible order. | Find where sensitive data is | Agree on a few labels | Run DLP in simulation | Turn on blocking | Each step feeds the next. Blocking first, before you know your data, mostly blocks normal work.
+E Look before you lock. | A team that turned on blocking first had 300 calls in a day. The next team ran a simulation and had nine.
+
+S Sensitivity labels · Microsoft Learn
+R Labels and retention labels do different jobs | They sound alike and both sit on files. One is about who can open something, and the other is about how long it lives.
+V compare | Sensitivity label: Retention label | Says how sensitive it is: Says how long to keep it | Can encrypt and add markings: Can stop deletion, then delete on time | Stays with the file when it leaves: Works inside Microsoft 365 | One for each file: Also one for each file, separate from the first
+E One is a lock. The other is a use-by date. | A contract is labelled "Confidential" and kept for seven years. It carries both.
+
+S DLP for Copilot · Microsoft Learn
+R What stands between Copilot and a secret file | Copilot works as the person asking, so several controls get a say before a file can shape an answer.
+V layers | Copilot's answer: It carries the highest sensitivity label of the files it used. | DLP for Copilot: Keeps files with chosen labels out of answers. | Label encryption: Copilot needs the person to have the right to copy text out. | SharePoint permissions: If the person can't open it, Copilot can't use it. | The file itself: The better it's labelled and shared, the better every layer above works.
+E Each layer gets a chance to say no. | Someone asks about salaries. They can open the file by mistake, but DLP keeps it out of Copilot's answer.
