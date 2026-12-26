@@ -1,0 +1,573 @@
+{
+ "deck": "Exam: AB-650",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "AB-650 covers Microsoft 365 and its AI services",
+   "body": "MS-102 was retired on 30 November 2026. This exam covers similar ground, plus a large part on Copilot and agents. These cards are original practice based on the public outline, not real exam questions.",
+   "source": "About the exam · Microsoft Learn study guide",
+   "simpler": "The old admin job, plus looking after the robots.",
+   "example": "More than a third of it is about Copilot, agents and Agent 365."
+  },
+  {
+   "kind": "quiz",
+   "title": "You add a custom domain to Microsoft 365. How do you prove you own it?",
+   "options": [
+    "Add a DNS record",
+    "Send a copy of the invoice",
+    "Ask Microsoft to call the owner"
+   ],
+   "answer": "Add a DNS record",
+   "body": "A TXT record is the usual choice.",
+   "source": "Tenants and workloads · AB-650 outline",
+   "simpler": "Put a sign only the owner could put up.",
+   "example": "The record goes in, and the domain shows as verified a few minutes later."
+  },
+  {
+   "kind": "quiz",
+   "title": "Everyone in Marketing should get the same licences automatically. What do you set up?",
+   "options": [
+    "A shared Marketing account",
+    "A bulk upload of users each Monday",
+    "Group-based licensing"
+   ],
+   "answer": "Group-based licensing",
+   "body": "Join the group, get the licence.",
+   "source": "Tenants and workloads · AB-650 outline",
+   "simpler": "The team shirt comes with joining the team.",
+   "example": "A transfer from Sales swaps one set of licences for the other."
+  },
+  {
+   "kind": "quiz",
+   "title": "Users report that Teams is slow today. Where do you check for a known problem at Microsoft?",
+   "options": [
+    "Secure Score",
+    "Service health",
+    "The audit log, filtered by Teams"
+   ],
+   "answer": "Service health",
+   "body": "It lists current incidents and planned advisories.",
+   "source": "Tenants and workloads · AB-650 outline",
+   "simpler": "Check the power company's page before you call an electrician.",
+   "example": "It shows a known issue in your region, so you tell staff and wait."
+  },
+  {
+   "kind": "quiz",
+   "title": "What is Microsoft 365 Backup best at?",
+   "options": [
+    "Restoring many sites and mailboxes quickly",
+    "Keeping legal records for ten years",
+    "Copying laptops to the cloud each night"
+   ],
+   "answer": "Restoring many sites and mailboxes quickly",
+   "body": "It's for fast recovery, such as after ransomware. Retention is for keeping records.",
+   "source": "Tenants and workloads · AB-650 outline",
+   "simpler": "A fast rewind button.",
+   "example": "400 sites are put back to how they were last night."
+  },
+  {
+   "kind": "quiz",
+   "title": "Network connectivity insights show an office with slow access to Microsoft 365. What do they often suggest?",
+   "options": [
+    "Buying faster laptops",
+    "Sending the traffic out to the internet locally",
+    "Moving the tenant to another country"
+   ],
+   "answer": "Sending the traffic out to the internet locally",
+   "body": "Sending it through a distant head office adds delay.",
+   "source": "Tenants and workloads · AB-650 outline",
+   "simpler": "Use the nearest on-ramp.",
+   "example": "The Dunedin office stops sending its traffic through Auckland."
+  },
+  {
+   "kind": "quiz",
+   "title": "A shared mailbox needs to hold more than 50 GB. What do you do?",
+   "options": [
+    "Turn it into a contact",
+    "Assign it an Exchange Online Plan 2 licence",
+    "Add more members to the mailbox"
+   ],
+   "answer": "Assign it an Exchange Online Plan 2 licence",
+   "body": "Without a licence, the limit is 50 GB.",
+   "source": "Tenants and workloads · AB-650 outline",
+   "simpler": "Small locker free, big locker costs.",
+   "example": "The support mailbox is full, so it gets a licence and grows to 100 GB."
+  },
+  {
+   "kind": "quiz",
+   "title": "Only some people should see a set of conversations inside a team. What do you create?",
+   "options": [
+    "A new tag for those people",
+    "A meeting with a hidden invite list",
+    "A private channel"
+   ],
+   "answer": "A private channel",
+   "body": "Only its members can open it and read what's inside.",
+   "source": "Tenants and workloads · AB-650 outline",
+   "simpler": "A side room off the main hall.",
+   "example": "The managers discuss pay without making a whole new team."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want Copilot in Teams meetings to work, but leave no transcript behind. Which kind of setting controls that?",
+   "options": [
+    "A sensitivity label on the calendar",
+    "A meeting policy for Copilot and transcription",
+    "The user's own language settings in Teams"
+   ],
+   "answer": "A meeting policy for Copilot and transcription",
+   "body": "Admins choose whether Copilot needs a saved transcript.",
+   "source": "Tenants and workloads · AB-650 outline",
+   "simpler": "Take notes, then throw the recording away.",
+   "example": "A legal team gets help during the call, and nothing is kept."
+  },
+  {
+   "kind": "quiz",
+   "title": "Who should have access to a SharePoint site connected to a Microsoft 365 group? How is it best managed?",
+   "options": [
+    "File by file",
+    "By sharing a link with the whole company",
+    "Through the group's owners and members"
+   ],
+   "answer": "Through the group's owners and members",
+   "body": "Add people to the group, and they get the site too.",
+   "source": "Tenants and workloads · AB-650 outline",
+   "simpler": "Manage the club list, not each chair.",
+   "example": "A new team member sees the site, mailbox and calendar at once."
+  },
+  {
+   "kind": "quiz",
+   "title": "A helpdesk should reset passwords only for the Wellington branch. What do you use?",
+   "options": [
+    "A Global Administrator with a written rule",
+    "A separate tenant for the branch",
+    "An administrative unit"
+   ],
+   "answer": "An administrative unit",
+   "body": "The role then only works on the people inside the unit.",
+   "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "simpler": "Keys for one floor.",
+   "example": "They can help Wellington staff, but not the chief executive in Auckland."
+  },
+  {
+   "kind": "quiz",
+   "title": "How many Global Administrators does Microsoft suggest?",
+   "options": [
+    "Fewer than five",
+    "As many as you have admins",
+    "Exactly one, with no backup"
+   ],
+   "answer": "Fewer than five",
+   "body": "Keep two emergency accounts, and give everyone else smaller roles.",
+   "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "simpler": "Few master keys, but never just one.",
+   "example": "Fourteen become three, and the rest get the roles they really use."
+  },
+  {
+   "kind": "quiz",
+   "title": "You need to update the job title of 2,000 users. What's the best way?",
+   "options": [
+    "Edit each one in the admin centre",
+    "Delete and make the accounts again",
+    "Use Microsoft Graph PowerShell with a CSV file"
+   ],
+   "answer": "Use Microsoft Graph PowerShell with a CSV file",
+   "body": "The older MSOnline module has been retired.",
+   "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "simpler": "A stamp, not a pen.",
+   "example": "A ten-line script finishes in a few minutes."
+  },
+  {
+   "kind": "quiz",
+   "title": "Guests can invite other guests at the moment. Where do you stop that?",
+   "options": [
+    "The sharing page in Teams",
+    "Password protection in Entra ID",
+    "External collaboration settings"
+   ],
+   "answer": "External collaboration settings",
+   "body": "You choose who is allowed to invite.",
+   "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "simpler": "Visitors can't bring visitors.",
+   "example": "Only staff in one role can invite people from now on."
+  },
+  {
+   "kind": "quiz",
+   "title": "People choose passwords such as \"Company2026\". What blocks these?",
+   "options": [
+    "A longer sign-in page",
+    "A custom banned password list",
+    "Self-service password reset, set to weekly"
+   ],
+   "answer": "A custom banned password list",
+   "body": "Entra Password Protection also blocks close variations.",
+   "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "simpler": "A list of names that aren't allowed.",
+   "example": "\"C0mpany2026!\" is refused as well."
+  },
+  {
+   "kind": "quiz",
+   "title": "Self-service password reset is on, but office PCs still want the old password. What's missing?",
+   "options": [
+    "A licence for Teams",
+    "Password writeback",
+    "A new Conditional Access policy"
+   ],
+   "answer": "Password writeback",
+   "body": "It sends the new password back to on-premises Active Directory.",
+   "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "simpler": "Tell both offices about the new key.",
+   "example": "After writeback is on, one reset works everywhere."
+  },
+  {
+   "kind": "quiz",
+   "title": "A user can't sign in and swears the password is right. Where do you look first?",
+   "options": [
+    "The Teams usage report",
+    "The sign-in logs",
+    "The mailbox's message trace"
+   ],
+   "answer": "The sign-in logs",
+   "body": "They show the reason, such as a blocked policy or failed MFA.",
+   "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "simpler": "Read the doorman's notes.",
+   "example": "It says a policy needs a compliant device, and theirs isn't."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want risky sign-ins to need MFA automatically. What do you create?",
+   "options": [
+    "A Conditional Access policy using sign-in risk",
+    "A retention policy",
+    "A weekly report for the security team"
+   ],
+   "answer": "A Conditional Access policy using sign-in risk",
+   "body": "It needs Entra ID P2.",
+   "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "simpler": "Ask for more ID when something looks off.",
+   "example": "A sign-in from an odd network is challenged. Normal ones aren't."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want Microsoft's recommended email protection with little tuning. What do you turn on?",
+   "options": [
+    "Preset security policies",
+    "A mail flow rule for each threat",
+    "The oldest custom policies you have"
+   ],
+   "answer": "Preset security policies",
+   "body": "Choose Standard or Strict, and Microsoft keeps them up to date.",
+   "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "simpler": "The set menu.",
+   "example": "Executives get Strict, and everyone else gets Standard."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want to see who would fall for a fake email, then train them. What do you use?",
+   "options": [
+    "Threat explorer",
+    "A blocked sender list for the company",
+    "Attack simulation training"
+   ],
+   "answer": "Attack simulation training",
+   "body": "It sends safe fakes and can assign lessons.",
+   "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "simpler": "A fire drill for phishing.",
+   "example": "14% click the first time, and 5% after training."
+  },
+  {
+   "kind": "quiz",
+   "title": "A mailbox is blocked from sending because it sent spam. Where do you release it?",
+   "options": [
+    "The recycle bin in Exchange",
+    "The licence page for that person",
+    "Restricted entities in the Defender portal"
+   ],
+   "answer": "Restricted entities in the Defender portal",
+   "body": "Fix the cause first, as the account may be stolen.",
+   "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "simpler": "Don't return the car keys until you know who was driving.",
+   "example": "You reset the password, remove a strange rule, then release it."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want to know if a new DLP policy would annoy people before enforcing it. What do you do?",
+   "options": [
+    "Turn it on and wait for calls",
+    "Apply it to the finance team by surprise",
+    "Run it in simulation mode"
+   ],
+   "answer": "Run it in simulation mode",
+   "body": "You see what would match, with nobody blocked.",
+   "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "simpler": "A practice run.",
+   "example": "It would have blocked 300 normal invoices, so you narrow it."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which one keeps a copy of a file for five years, even if the owner deletes it?",
+   "options": [
+    "A retention policy",
+    "A sensitivity label with encryption",
+    "A DLP policy with a policy tip"
+   ],
+   "answer": "A retention policy",
+   "body": "Labels protect, DLP stops leaks, and retention keeps or deletes.",
+   "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "simpler": "Lock, guard, archive.",
+   "example": "A deleted plan is found three years later."
+  },
+  {
+   "kind": "quiz",
+   "title": "Files need a label that stays with them and controls who can open them. What do you publish?",
+   "options": [
+    "An alert policy",
+    "A sensitivity label policy",
+    "A distribution list for each kind of file"
+   ],
+   "answer": "A sensitivity label policy",
+   "body": "The policy decides who sees the labels in their apps.",
+   "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "simpler": "Make the stamps, then hand them out.",
+   "example": "\"Confidential\" appears in Word for the people in the policy."
+  },
+  {
+   "kind": "quiz",
+   "title": "Where do you see risky use of AI tools, including sites that aren't Microsoft's?",
+   "options": [
+    "Service health",
+    "The billing page for Copilot",
+    "Purview DSPM"
+   ],
+   "answer": "Purview DSPM",
+   "body": "It shows prompts and sensitive data shared with AI apps.",
+   "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "simpler": "A view over the shoulder of your AI use.",
+   "example": "It finds customer lists being pasted into a free chatbot."
+  },
+  {
+   "kind": "quiz",
+   "title": "A user has clicked a bad link. What shows you every step of the investigation and the suggested fixes?",
+   "options": [
+    "Automated investigation in Defender",
+    "The user's profile page",
+    "A new eDiscovery case for the mailbox"
+   ],
+   "answer": "Automated investigation in Defender",
+   "body": "You approve or reject the fixes in the action centre.",
+   "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "simpler": "An assistant that gathers the evidence first.",
+   "example": "It finds the same email in six more mailboxes."
+  },
+  {
+   "kind": "quiz",
+   "title": "A project ended, and nobody knows if its guests still need access. What helps every quarter?",
+   "options": [
+    "An access review with automatic removal",
+    "A reminder in someone's calendar",
+    "A new site for each project"
+   ],
+   "answer": "An access review with automatic removal",
+   "body": "No answer can be set to mean no access.",
+   "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "simpler": "Reapply for your visitor pass.",
+   "example": "22 guests aren't confirmed, so they're removed."
+  },
+  {
+   "kind": "quiz",
+   "title": "What can Microsoft 365 Copilot show a user?",
+   "options": [
+    "Everything in the tenant",
+    "Only what that user already has access to",
+    "Only files that the user created"
+   ],
+   "answer": "Only what that user already has access to",
+   "body": "So fix oversharing before you roll it out.",
+   "source": "Copilot and agents · AB-650 outline",
+   "simpler": "It reads with your eyes.",
+   "example": "It quotes a pay file because the site was shared with everyone."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want to keep a site out of Copilot and company-wide search, without changing who can open it. What do you use?",
+   "options": [
+    "Restricted Access Control",
+    "A retention policy that deletes the files",
+    "Restricted Content Discovery"
+   ],
+   "answer": "Restricted Content Discovery",
+   "body": "Permissions stay the same. The content is just harder to stumble on.",
+   "source": "Copilot and agents · AB-650 outline",
+   "simpler": "Take the book out of the catalogue, but leave it on the shelf.",
+   "example": "The merger site stops showing up in answers, and its team can still use it."
+  },
+  {
+   "kind": "quiz",
+   "title": "Only one group should open a sensitive site, even if old sharing links still exist. What do you use?",
+   "options": [
+    "Restricted Content Discovery",
+    "Restricted Access Control",
+    "A warning banner on the home page"
+   ],
+   "answer": "Restricted Access Control",
+   "body": "People outside the group are blocked, whatever links they have.",
+   "source": "Copilot and agents · AB-650 outline",
+   "simpler": "Change the lock, so old keys don't work.",
+   "example": "A link from 2022 now shows \"access denied\"."
+  },
+  {
+   "kind": "quiz",
+   "title": "How do you find overshared sites before a Copilot rollout?",
+   "options": [
+    "Ask each site owner by email",
+    "Wait for Copilot to show you",
+    "Run data access governance reports"
+   ],
+   "answer": "Run data access governance reports",
+   "body": "They're part of SharePoint Advanced Management.",
+   "source": "Copilot and agents · AB-650 outline",
+   "simpler": "Check for unlocked doors before the guests arrive.",
+   "example": "The report lists 60 sites open to everyone in the company."
+  },
+  {
+   "kind": "quiz",
+   "title": "Copilot must not summarise files labelled Highly Confidential. What do you create?",
+   "options": [
+    "A DLP policy for the Copilot location",
+    "A second label for the same files",
+    "A Conditional Access policy for Word"
+   ],
+   "answer": "A DLP policy for the Copilot location",
+   "body": "It can stop Copilot using labelled files and emails.",
+   "source": "Copilot and agents · AB-650 outline",
+   "simpler": "\"Don't read this one out loud.\"",
+   "example": "Copilot gives a link to the file but won't summarise it."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which part of the admin centre lists every agent in your organisation?",
+   "options": [
+    "The licence page",
+    "Message centre, under new features",
+    "The agent registry"
+   ],
+   "answer": "The agent registry",
+   "body": "It covers Microsoft agents and others that have been found.",
+   "source": "Copilot and agents · AB-650 outline",
+   "simpler": "The staff list for robots.",
+   "example": "You find 90 agents, and 12 of them have no owner."
+  },
+  {
+   "kind": "quiz",
+   "title": "What's the split between Agent 365 and Entra Agent ID?",
+   "options": [
+    "Agent 365 lists and governs agents, Entra gives them identities",
+    "They're two names for one product",
+    "Agent 365 is for testing, and Entra is for real use"
+   ],
+   "answer": "Agent 365 lists and governs agents, Entra gives them identities",
+   "body": "Conditional Access for agents is set in Entra.",
+   "source": "Copilot and agents · AB-650 outline",
+   "simpler": "One is the staff list. The other issues the badges.",
+   "example": "You block an agent in one place and limit its sign-ins in the other."
+  },
+  {
+   "kind": "quiz",
+   "title": "An agent's owner has left the company. Why does it matter?",
+   "options": [
+    "Nobody is responsible for what it does",
+    "The agent stops at midnight",
+    "Its answers get shorter each week"
+   ],
+   "answer": "Nobody is responsible for what it does",
+   "body": "The admin centre shows agents without owners, so you can give them a new one.",
+   "source": "Copilot and agents · AB-650 outline",
+   "simpler": "A dog off its lead.",
+   "example": "An old agent still has access to the finance site, and nobody is checking."
+  },
+  {
+   "kind": "quiz",
+   "title": "Users ask to publish their own agents to everyone. What should happen first?",
+   "options": [
+    "An admin reviews the request",
+    "They go live straight away",
+    "Each one gets a Copilot licence"
+   ],
+   "answer": "An admin reviews the request",
+   "body": "You can approve, reject or block them.",
+   "source": "Copilot and agents · AB-650 outline",
+   "simpler": "Check the stall before it opens at the market.",
+   "example": "One agent wants to read all mail, so it's sent back."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want to know if people use Copilot after you've bought it. Where do you look?",
+   "options": [
+    "The sign-in logs",
+    "The network connectivity page",
+    "The Copilot usage report"
+   ],
+   "answer": "The Copilot usage report",
+   "body": "It shows active users for each app.",
+   "source": "Copilot and agents · AB-650 outline",
+   "simpler": "Check who's using the gym membership.",
+   "example": "Forty licences haven't been used in a month, so they move to other people."
+  },
+  {
+   "kind": "quiz",
+   "title": "Agents billed by use cost more than planned. What should you set up?",
+   "options": [
+    "A ban on all agents",
+    "More licences for every user",
+    "Budgets and alerts for pay-as-you-go"
+   ],
+   "answer": "Budgets and alerts for pay-as-you-go",
+   "body": "You can see which agents and groups spend the most.",
+   "source": "Copilot and agents · AB-650 outline",
+   "simpler": "Watch the meter.",
+   "example": "One busy agent turns out to be 70% of the bill."
+  },
+  {
+   "kind": "quiz",
+   "title": "Copilot should answer using data from a ticketing system outside Microsoft 365. What do you set up?",
+   "options": [
+    "A guest account for the system",
+    "A sensitivity label for tickets",
+    "A Copilot connector"
+   ],
+   "answer": "A Copilot connector",
+   "body": "It brings the content in and respects who can see it.",
+   "source": "Copilot and agents · AB-650 outline",
+   "simpler": "Add another bookcase to the library.",
+   "example": "\"What's open for this customer?\" now includes their tickets."
+  },
+  {
+   "kind": "quiz",
+   "title": "You don't want Copilot to use the public web in its answers. What do you change?",
+   "options": [
+    "The spam filter",
+    "The default browser on every device",
+    "The web search policy for Copilot"
+   ],
+   "answer": "The web search policy for Copilot",
+   "body": "It can be set for some users or for everyone.",
+   "source": "Copilot and agents · AB-650 outline",
+   "simpler": "Keep the windows shut.",
+   "example": "Legal staff get answers from company files only."
+  },
+  {
+   "kind": "quiz",
+   "title": "An agent needs access to a SharePoint site for three months. How do you keep it under control?",
+   "options": [
+    "Give its identity an access package that expires",
+    "Add it as a site owner for good",
+    "Share a staff member's password with it"
+   ],
+   "answer": "Give its identity an access package that expires",
+   "body": "Agent identities can use the same governance as people.",
+   "source": "Copilot and agents · AB-650 outline",
+   "simpler": "A temporary badge for a temporary worker.",
+   "example": "In April, the access goes unless its sponsor renews it."
+  }
+ ]
+}

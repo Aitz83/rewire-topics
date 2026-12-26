@@ -1,0 +1,643 @@
+{
+ "deck": "Exam: AZ-700",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "AZ-700 is all networking",
+   "body": "It leads to Azure Network Engineer Associate: addresses, routing, VPNs, ExpressRoute, load balancing and firewalls. These cards are original practice based on the public outline, not real exam questions.",
+   "source": "About the exam · Microsoft Learn study guide",
+   "simpler": "If AZ-104 is the whole house, this is the plumbing.",
+   "example": "Draw each question as a small diagram first. The answer is often where a packet gets stuck."
+  },
+  {
+   "kind": "quiz",
+   "title": "How many addresses in each Azure subnet can't you use?",
+   "options": [
+    "Five",
+    "Two",
+    "Eight, plus one for each server"
+   ],
+   "answer": "Five",
+   "body": "The first four and the last one are reserved.",
+   "source": "Core networking · AZ-700 outline",
+   "simpler": "Some seats are kept for the staff.",
+   "example": "A /29 has eight addresses, so only three are left for you."
+  },
+  {
+   "kind": "quiz",
+   "title": "What must a VPN gateway's subnet be called?",
+   "options": [
+    "GatewaySubnet",
+    "VpnSubnet",
+    "AzureGatewaySubnet, sized /30"
+   ],
+   "answer": "GatewaySubnet",
+   "body": "The name is fixed, and /27 or larger is recommended.",
+   "source": "Core networking · AZ-700 outline",
+   "simpler": "Only this parking space fits the truck.",
+   "example": "You make \"gw-subnet\", and the gateway won't deploy."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does delegating a subnet do?",
+   "options": [
+    "Lets another admin manage its rules",
+    "Moves the subnet into another virtual network",
+    "Lets a named Azure service place resources in it"
+   ],
+   "answer": "Lets a named Azure service place resources in it",
+   "body": "Some services need a subnet set aside for them.",
+   "source": "Core networking · AZ-700 outline",
+   "simpler": "Reserving a room for one supplier.",
+   "example": "A subnet is delegated to a managed database, so it can deploy there."
+  },
+  {
+   "kind": "quiz",
+   "title": "A partner wants one line in their firewall for all your outgoing addresses, now and later. What do you create?",
+   "options": [
+    "A private DNS zone",
+    "A public IP prefix",
+    "A new address each time, sent by email"
+   ],
+   "answer": "A public IP prefix",
+   "body": "It's a fixed, unbroken block that you draw addresses from.",
+   "source": "Core networking · AZ-700 outline",
+   "simpler": "Book a whole row of seats, not one at a time.",
+   "example": "You add a server next year, and the partner changes nothing."
+  },
+  {
+   "kind": "quiz",
+   "title": "Azure and your office each need to look up private names held by the other. What do you use?",
+   "options": [
+    "A public DNS zone",
+    "A hosts file that's updated each night",
+    "Azure DNS Private Resolver"
+   ],
+   "answer": "Azure DNS Private Resolver",
+   "body": "It has inbound and outbound endpoints, so there are no DNS servers to run.",
+   "source": "Core networking · AZ-700 outline",
+   "simpler": "An interpreter between two phone books.",
+   "example": "An Azure server finds files.corp.local, and a laptop finds a private endpoint."
+  },
+  {
+   "kind": "quiz",
+   "title": "You link a private DNS zone to a VNet. What does auto-registration do?",
+   "options": [
+    "Adds records for the virtual machines",
+    "Buys the domain name for you",
+    "Copies the zone to your public DNS"
+   ],
+   "answer": "Adds records for the virtual machines",
+   "body": "A VNet can have only one zone that does this.",
+   "source": "Core networking · AZ-700 outline",
+   "simpler": "New tenants are added to the building's directory.",
+   "example": "A server called web3 can be found by name a moment after it starts."
+  },
+  {
+   "kind": "quiz",
+   "title": "In a hub-and-spoke design, how do spokes use the VPN gateway in the hub?",
+   "options": [
+    "Each spoke gets its own small gateway",
+    "Give every server in the spokes a public address",
+    "Turn on gateway transit in the hub and remote gateways in the spoke"
+   ],
+   "answer": "Turn on gateway transit in the hub and remote gateways in the spoke",
+   "body": "These are settings on each side of the peering.",
+   "source": "Core networking · AZ-700 outline",
+   "simpler": "Share one driveway to the main road.",
+   "example": "Six spokes reach the office through one gateway."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want to group hundreds of VNets and connect them all in one go. What do you use?",
+   "options": [
+    "Azure Route Server",
+    "Azure Virtual Network Manager",
+    "A script that checks for new networks"
+   ],
+   "answer": "Azure Virtual Network Manager",
+   "body": "It can build a mesh or a hub and spoke for a whole group.",
+   "source": "Core networking · AZ-700 outline",
+   "simpler": "Seat the whole party at once.",
+   "example": "A new VNet with the right tag joins by itself."
+  },
+  {
+   "kind": "quiz",
+   "title": "A user-defined route and a system route have the same prefix. Which one wins?",
+   "options": [
+    "The system route",
+    "The user-defined route",
+    "The one that was created most recently"
+   ],
+   "answer": "The user-defined route",
+   "body": "First the most specific prefix wins. On a tie it's user-defined, then BGP, then system.",
+   "source": "Core networking · AZ-700 outline",
+   "simpler": "Your own sign beats the default one.",
+   "example": "Traffic goes to the firewall instead of straight out."
+  },
+  {
+   "kind": "quiz",
+   "title": "What is forced tunnelling?",
+   "options": [
+    "Encrypting traffic between two subnets",
+    "Sending internet traffic back through your office",
+    "Blocking every port except for 443"
+   ],
+   "answer": "Sending internet traffic back through your office",
+   "body": "Often done so on-site tools can inspect it.",
+   "source": "Core networking · AZ-700 outline",
+   "simpler": "Everyone leaves through the head office door.",
+   "example": "A server's web request goes over the VPN and out through the office proxy."
+  },
+  {
+   "kind": "quiz",
+   "title": "A network appliance in your VNet must share routes with Azure automatically. What helps?",
+   "options": [
+    "Azure Traffic Manager",
+    "A longer route table on each subnet",
+    "Azure Route Server"
+   ],
+   "answer": "Azure Route Server",
+   "body": "It exchanges routes with the appliance using BGP.",
+   "source": "Core networking · AZ-700 outline",
+   "simpler": "They swap maps, so you don't redraw them.",
+   "example": "The appliance learns of a new subnet without anyone editing a route."
+  },
+  {
+   "kind": "quiz",
+   "title": "A private subnet needs to reach the internet from one steady address. What's the recommended choice?",
+   "options": [
+    "Default outbound access",
+    "A NAT gateway",
+    "A public address on every server"
+   ],
+   "answer": "A NAT gateway",
+   "body": "New VNets no longer give outbound access by default, so set it up on purpose.",
+   "source": "Core networking · AZ-700 outline",
+   "simpler": "One shared exit with a known number on it.",
+   "example": "A supplier allows one address, and all 30 servers use it."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which tool shows the path a packet will take from a virtual machine?",
+   "options": [
+    "Cost analysis",
+    "The activity log of the resource group",
+    "Next hop in Network Watcher"
+   ],
+   "answer": "Next hop in Network Watcher",
+   "body": "It tells you the next stop and which route table chose it.",
+   "source": "Core networking · AZ-700 outline",
+   "simpler": "Ask for directions at the first corner.",
+   "example": "It says \"None\", so a route is dropping the traffic."
+  },
+  {
+   "kind": "quiz",
+   "title": "In a site-to-site VPN, what does the local network gateway stand for?",
+   "options": [
+    "The VPN device in Azure",
+    "A backup gateway in a second zone",
+    "Your office's VPN device and addresses"
+   ],
+   "answer": "Your office's VPN device and addresses",
+   "body": "It holds the office's public address and ranges.",
+   "source": "Connectivity · AZ-700 outline",
+   "simpler": "The contact card for the other end.",
+   "example": "The office changes its internet provider, so you update this."
+  },
+  {
+   "kind": "quiz",
+   "title": "You need two offices, point-to-site users and BGP on one gateway. Which VPN type?",
+   "options": [
+    "Route-based",
+    "Policy-based",
+    "Either one, as they work the same way"
+   ],
+   "answer": "Route-based",
+   "body": "Policy-based is limited and mainly kept for older devices.",
+   "source": "Connectivity · AZ-700 outline",
+   "simpler": "The flexible one.",
+   "example": "A second office is added without building a new gateway."
+  },
+  {
+   "kind": "quiz",
+   "title": "How do you get the most reliable VPN gateway?",
+   "options": [
+    "Use a zone-redundant SKU in active-active mode",
+    "Use the Basic SKU in two regions",
+    "Restart the gateway every month"
+   ],
+   "answer": "Use a zone-redundant SKU in active-active mode",
+   "body": "Both instances have live tunnels, in separate zones.",
+   "source": "Connectivity · AZ-700 outline",
+   "simpler": "Two bridges, both open.",
+   "example": "One instance is updated, and calls don't drop."
+  },
+  {
+   "kind": "quiz",
+   "title": "VPN users should sign in with their work account and MFA. Which setup do you need?",
+   "options": [
+    "A certificate shared by everyone",
+    "IKEv2 with a pre-shared key for each team",
+    "Entra ID authentication over OpenVPN"
+   ],
+   "answer": "Entra ID authentication over OpenVPN",
+   "body": "It uses the Azure VPN Client, and Conditional Access can apply.",
+   "source": "Connectivity · AZ-700 outline",
+   "simpler": "The VPN uses the same front desk as everything else.",
+   "example": "Someone leaves, and their VPN access ends with their account."
+  },
+  {
+   "kind": "quiz",
+   "title": "The VPN connects, but no traffic flows. What's a common cause?",
+   "options": [
+    "The address ranges don't match at each end",
+    "The gateway's name is too long",
+    "The office has too many printers"
+   ],
+   "answer": "The address ranges don't match at each end",
+   "body": "Check the ranges in the local network gateway and any route tables.",
+   "source": "Connectivity · AZ-700 outline",
+   "simpler": "The bridge is open, but the signs point the wrong way.",
+   "example": "The office added a new range that Azure was never told about."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which ExpressRoute peering reaches your virtual networks?",
+   "options": [
+    "Private peering",
+    "Microsoft peering",
+    "Public peering through the provider"
+   ],
+   "answer": "Private peering",
+   "body": "Microsoft peering is for public services, such as Microsoft 365 and Storage.",
+   "source": "Connectivity · AZ-700 outline",
+   "simpler": "One lane goes to your house, the other to the shops.",
+   "example": "Private peering carries traffic to servers in your VNets."
+  },
+  {
+   "kind": "quiz",
+   "title": "You have ExpressRoute in two cities and want the offices to talk through Microsoft's network. What do you turn on?",
+   "options": [
+    "FastPath",
+    "Global Reach",
+    "Gateway transit on both circuits"
+   ],
+   "answer": "Global Reach",
+   "body": "It links two circuits together.",
+   "source": "Connectivity · AZ-700 outline",
+   "simpler": "Join the two private roads.",
+   "example": "Auckland talks to Sydney without a separate link."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does FastPath improve?",
+   "options": [
+    "Speed, by skipping the gateway for data",
+    "Security, by encrypting the circuit",
+    "Cost, by using a smaller circuit"
+   ],
+   "answer": "Speed, by skipping the gateway for data",
+   "body": "Data goes straight to the virtual machines. The gateway still swaps routes.",
+   "source": "Connectivity · AZ-700 outline",
+   "simpler": "An express lane past the toll booth.",
+   "example": "A trading app gets a steadier, faster connection."
+  },
+  {
+   "kind": "quiz",
+   "title": "Is traffic over ExpressRoute encrypted by default?",
+   "options": [
+    "No, you add it if you need it",
+    "Yes, always",
+    "Only when it crosses to another region"
+   ],
+   "answer": "No, you add it if you need it",
+   "body": "You can run a VPN over it, or use MACsec with ExpressRoute Direct.",
+   "source": "Connectivity · AZ-700 outline",
+   "simpler": "A private road isn't an armoured truck.",
+   "example": "A bank runs IPsec over the circuit to meet its rules."
+  },
+  {
+   "kind": "quiz",
+   "title": "A failed ExpressRoute link should be noticed in under a second. What do you set up?",
+   "options": [
+    "A budget alert",
+    "Bidirectional Forwarding Detection",
+    "Connection Monitor every five minutes"
+   ],
+   "answer": "Bidirectional Forwarding Detection",
+   "body": "Without it, BGP can take minutes to notice.",
+   "source": "Connectivity · AZ-700 outline",
+   "simpler": "Tap the line constantly to check it's alive.",
+   "example": "The backup path takes over before a call drops."
+  },
+  {
+   "kind": "quiz",
+   "title": "Thirty branches need to connect to Azure and to each other, with little to manage. What do you recommend?",
+   "options": [
+    "Azure Virtual WAN",
+    "A VNet for each branch",
+    "ExpressRoute Global Reach at every branch"
+   ],
+   "answer": "Azure Virtual WAN",
+   "body": "Microsoft runs the hubs and the routing.",
+   "source": "Connectivity · AZ-700 outline",
+   "simpler": "Use the airline's hubs, don't build airports.",
+   "example": "A new branch connects to the nearest hub in an afternoon."
+  },
+  {
+   "kind": "quiz",
+   "title": "What can a Standard Virtual WAN do that a Basic one can't?",
+   "options": [
+    "Connect with a site-to-site VPN",
+    "Have a name with more than 20 letters",
+    "Use ExpressRoute and link hubs together"
+   ],
+   "answer": "Use ExpressRoute and link hubs together",
+   "body": "Basic only does site-to-site VPN.",
+   "source": "Connectivity · AZ-700 outline",
+   "simpler": "The full membership.",
+   "example": "You start with Basic, then upgrade when ExpressRoute arrives."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which load balancer works with any TCP or UDP traffic inside a region?",
+   "options": [
+    "Azure Load Balancer",
+    "Application Gateway",
+    "Azure Front Door on its Premium tier"
+   ],
+   "answer": "Azure Load Balancer",
+   "body": "It works on addresses and ports, and never looks at web pages.",
+   "source": "Application delivery · AZ-700 outline",
+   "simpler": "It sorts mail by postcode and doesn't open it.",
+   "example": "A game server and a database cluster both use it."
+  },
+  {
+   "kind": "quiz",
+   "title": "You need to send /images to one pool and /api to another, inside one region. What do you use?",
+   "options": [
+    "Azure Load Balancer",
+    "Traffic Manager with weighted routing",
+    "Application Gateway"
+   ],
+   "answer": "Application Gateway",
+   "body": "It understands web requests, including paths.",
+   "source": "Application delivery · AZ-700 outline",
+   "simpler": "A receptionist who asks what you came for.",
+   "example": "One address serves the shop, and /api goes to different servers."
+  },
+  {
+   "kind": "quiz",
+   "title": "How does Traffic Manager send people to the right region?",
+   "options": [
+    "It passes on every packet",
+    "It answers DNS lookups",
+    "It moves the servers closer to users"
+   ],
+   "answer": "It answers DNS lookups",
+   "body": "Traffic then goes straight to the endpoint, not through Traffic Manager.",
+   "source": "Application delivery · AZ-700 outline",
+   "simpler": "It gives directions, but doesn't drive you.",
+   "example": "A region fails, but some users wait for their old DNS answer to run out."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want caching, one global address and private access to your origin. Which tier of Front Door?",
+   "options": [
+    "Premium",
+    "Standard",
+    "Classic, with a custom rule"
+   ],
+   "answer": "Premium",
+   "body": "Private Link to the origin needs Premium.",
+   "source": "Application delivery · AZ-700 outline",
+   "simpler": "The tier with the hidden back entrance.",
+   "example": "The web app has no public access, and Front Door still reaches it."
+  },
+  {
+   "kind": "quiz",
+   "title": "Servers behind a Standard load balancer run out of outbound connections. What's the best fix?",
+   "options": [
+    "Restart them each night",
+    "Use a NAT gateway",
+    "Remove the health probe for now"
+   ],
+   "answer": "Use a NAT gateway",
+   "body": "It gives far more ports (SNAT) and shares them as needed.",
+   "source": "Application delivery · AZ-700 outline",
+   "simpler": "Too many calls, not enough phone lines.",
+   "example": "Errors at peak time stop once the subnet uses it."
+  },
+  {
+   "kind": "quiz",
+   "title": "Application Gateway shows a 502 error. What do you check first?",
+   "options": [
+    "Whether the domain has expired",
+    "Whether the backend is healthy",
+    "Whether the browser needs an update"
+   ],
+   "answer": "Whether the backend is healthy",
+   "body": "Often the probe path, host name or certificate is wrong.",
+   "source": "Application delivery · AZ-700 outline",
+   "simpler": "The waiter is fine, but the kitchen isn't answering.",
+   "example": "The probe checks /health, which now needs a sign-in."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want traffic encrypted from the user right through to the server. What's this called?",
+   "options": [
+    "TLS termination",
+    "Offloading to the load balancer",
+    "End-to-end TLS"
+   ],
+   "answer": "End-to-end TLS",
+   "body": "The gateway decrypts, inspects and encrypts again.",
+   "source": "Application delivery · AZ-700 outline",
+   "simpler": "Reseal the envelope after checking it.",
+   "example": "An auditor asks about traffic inside the VNet, and it's encrypted."
+  },
+  {
+   "kind": "quiz",
+   "title": "You need to reach one server behind a load balancer on its own port. What do you create?",
+   "options": [
+    "A second load balancer",
+    "An outbound rule with fixed ports",
+    "An inbound NAT rule"
+   ],
+   "answer": "An inbound NAT rule",
+   "body": "It maps one front port to one server.",
+   "source": "Application delivery · AZ-700 outline",
+   "simpler": "Dial an extension.",
+   "example": "Port 5001 goes to server 1, and 5002 goes to server 2."
+  },
+  {
+   "kind": "quiz",
+   "title": "On-site users must reach a storage account over ExpressRoute private peering. What do you use?",
+   "options": [
+    "A service endpoint",
+    "A public address with IP rules",
+    "A private endpoint"
+   ],
+   "answer": "A private endpoint",
+   "body": "It has an address in your VNet. Service endpoints don't work from on site.",
+   "source": "Private access · AZ-700 outline",
+   "simpler": "Give the service a desk in your office.",
+   "example": "A laptop in the office opens it at 10.2.0.7."
+  },
+  {
+   "kind": "quiz",
+   "title": "You made a private endpoint, but the name still resolves to a public address. What's missing?",
+   "options": [
+    "The private DNS zone or its link",
+    "A larger subnet for the endpoint",
+    "A route table on the storage account"
+   ],
+   "answer": "The private DNS zone or its link",
+   "body": "For blobs, the zone is privatelink.blob.core.windows.net.",
+   "source": "Private access · AZ-700 outline",
+   "simpler": "You moved in, but the phone book has your old address.",
+   "example": "Linking the zone to the VNet fixes it."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want customers to reach your own service privately from their VNets. What do you create?",
+   "options": [
+    "A peering with each customer",
+    "A public load balancer with a list of addresses",
+    "A Private Link service"
+   ],
+   "answer": "A Private Link service",
+   "body": "It sits behind a Standard load balancer, and customers make a private endpoint to it.",
+   "source": "Private access · AZ-700 outline",
+   "simpler": "Let them build a door into your shop.",
+   "example": "A customer with the same address range as you can still connect."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does a service endpoint policy add?",
+   "options": [
+    "A limit on which storage accounts can be reached",
+    "Encryption for each request",
+    "A private address for the storage account"
+   ],
+   "answer": "A limit on which storage accounts can be reached",
+   "body": "It helps stop data being copied to someone else's account.",
+   "source": "Private access · AZ-700 outline",
+   "simpler": "You may use the bank, but only our branch.",
+   "example": "A server can reach your storage account but not an attacker's."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does a service endpoint cost?",
+   "options": [
+    "A fee for each hour",
+    "Nothing extra",
+    "A fee for each gigabyte that you send"
+   ],
+   "answer": "Nothing extra",
+   "body": "Private endpoints charge by the hour and by the data.",
+   "source": "Private access · AZ-700 outline",
+   "simpler": "The free footpath, not the toll road.",
+   "example": "A small project picks this to lock storage to one subnet."
+  },
+  {
+   "kind": "quiz",
+   "title": "NSGs are set on both the subnet and the network card. How is incoming traffic checked?",
+   "options": [
+    "Only the subnet's NSG counts",
+    "Both must allow it",
+    "Either one is enough to let it in"
+   ],
+   "answer": "Both must allow it",
+   "body": "Inbound checks the subnet first, then the card.",
+   "source": "Network security · AZ-700 outline",
+   "simpler": "Two doors, and you need to get through both.",
+   "example": "The subnet allows 443, but the card's NSG doesn't, so it fails."
+  },
+  {
+   "kind": "quiz",
+   "title": "What replaces NSG flow logs for new setups?",
+   "options": [
+    "Virtual network flow logs",
+    "Activity logs",
+    "Packet capture that runs all day"
+   ],
+   "answer": "Virtual network flow logs",
+   "body": "They cover the whole VNet, not one NSG at a time.",
+   "source": "Network security · AZ-700 outline",
+   "simpler": "One camera for the building, not one for each door.",
+   "example": "You switch it on once, and new subnets are included."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which rules does Azure Firewall check first?",
+   "options": [
+    "Application rules",
+    "DNAT rules",
+    "Network rules, sorted by name"
+   ],
+   "answer": "DNAT rules",
+   "body": "The order is DNAT, then network, then application.",
+   "source": "Network security · AZ-700 outline",
+   "simpler": "Redirect the parcel, check the address, then check the name.",
+   "example": "A broad network rule lets traffic through before your web filter sees it."
+  },
+  {
+   "kind": "quiz",
+   "title": "Many firewalls must share one base set of rules, and teams add their own. What do you use?",
+   "options": [
+    "Copy the rules to each firewall",
+    "One firewall for each application",
+    "Parent and child policies in Firewall Manager"
+   ],
+   "answer": "Parent and child policies in Firewall Manager",
+   "body": "Children inherit the parent's rules.",
+   "source": "Network security · AZ-700 outline",
+   "simpler": "National law, with local rules on top.",
+   "example": "A blocked address is added once and applies in every region."
+  },
+  {
+   "kind": "quiz",
+   "title": "What makes a Virtual WAN hub a secured hub?",
+   "options": [
+    "A longer name for the hub",
+    "Azure Firewall or another security service in it",
+    "A VPN with a stronger shared key"
+   ],
+   "answer": "Azure Firewall or another security service in it",
+   "body": "It's managed through Firewall Manager.",
+   "source": "Network security · AZ-700 outline",
+   "simpler": "Put the guard at the main junction.",
+   "example": "Traffic between branches is checked on its way through."
+  },
+  {
+   "kind": "quiz",
+   "title": "A new WAF might block real customers. How do you start?",
+   "options": [
+    "Prevention mode, with every rule on",
+    "Detection mode, then tune it",
+    "With no rules until the first attack"
+   ],
+   "answer": "Detection mode, then tune it",
+   "body": "Detection logs matches without blocking them.",
+   "source": "Network security · AZ-700 outline",
+   "simpler": "Watch the door for a week before turning people away.",
+   "example": "You find a search box that sets off a rule, and add an exclusion."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which rule on a WAF slows down someone sending 1,000 requests a minute?",
+   "options": [
+    "A managed rule set",
+    "A rate limit rule",
+    "A redirect to another page"
+   ],
+   "answer": "A rate limit rule",
+   "body": "It's a custom rule that counts requests from each address.",
+   "source": "Network security · AZ-700 outline",
+   "simpler": "One free sample each, please.",
+   "example": "A password-guessing bot is cut off after 100 tries."
+  }
+ ]
+}

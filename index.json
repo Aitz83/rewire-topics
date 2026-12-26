@@ -85,6 +85,46 @@
    "explained": 33
   },
   {
+   "name": "Exam: AB-650",
+   "cards": 41,
+   "version": "8cc43ddd",
+   "files": [
+    "exam-ab-650.json"
+   ],
+   "group": "Security",
+   "explained": 41
+  },
+  {
+   "name": "Exam: AZ-104",
+   "cards": 46,
+   "version": "d0d26df7",
+   "files": [
+    "exam-az-104.json"
+   ],
+   "group": "Security",
+   "explained": 46
+  },
+  {
+   "name": "Exam: AZ-305",
+   "cards": 42,
+   "version": "e7313e26",
+   "files": [
+    "exam-az-305.json"
+   ],
+   "group": "Security",
+   "explained": 42
+  },
+  {
+   "name": "Exam: AZ-700",
+   "cards": 46,
+   "version": "2e72bfb0",
+   "files": [
+    "exam-az-700.json"
+   ],
+   "group": "Security",
+   "explained": 46
+  },
+  {
    "name": "Exam: CISSP",
    "cards": 68,
    "version": "4bffee9c",
@@ -107,6 +147,16 @@
    "explained": 55
   },
   {
+   "name": "Exam: SC-200",
+   "cards": 43,
+   "version": "7f572c2d",
+   "files": [
+    "exam-sc-200.json"
+   ],
+   "group": "Security",
+   "explained": 43
+  },
+  {
    "name": "Exam: SC-300",
    "cards": 57,
    "version": "4deca748",
@@ -127,6 +177,36 @@
    ],
    "group": "Security",
    "explained": 56
+  },
+  {
+   "name": "Exam: SC-500",
+   "cards": 47,
+   "version": "3e091b5e",
+   "files": [
+    "exam-sc-500.json"
+   ],
+   "group": "Security",
+   "explained": 47
+  },
+  {
+   "name": "Exam: SC-900",
+   "cards": 41,
+   "version": "1a90ef46",
+   "files": [
+    "exam-sc-900.json"
+   ],
+   "group": "Security",
+   "explained": 41
+  },
+  {
+   "name": "Exchange Online",
+   "cards": 42,
+   "version": "63951494",
+   "files": [
+    "exchange-online.json"
+   ],
+   "group": "Security",
+   "explained": 42
   },
   {
    "name": "Identity Governance",
@@ -405,5 +485,9 @@
  "attacks": {
   "version": "4a363e33",
   "count": 24
+ },
+ "exams": {
+  "version": "c254c19c",
+  "count": 12
  }
 }

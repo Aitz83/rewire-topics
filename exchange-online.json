@@ -1,0 +1,587 @@
+{
+ "deck": "Exchange Online",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "There's no Exchange exam any more",
+   "body": "Microsoft retired its messaging exam, so this is a skills check with no certificate at the end. The mock works the same way as the others.",
+   "source": "About the exam · Microsoft Learn",
+   "simpler": "The driving test closed, but you still need to drive.",
+   "example": "A Microsoft 365 admin job advert still asks for mail flow, DKIM and hybrid experience."
+  },
+  {
+   "kind": "quiz",
+   "title": "Five people need to read and answer mail sent to info@. What do you create?",
+   "options": [
+    "A shared mailbox",
+    "A user account they all share",
+    "A distribution list with one owner"
+   ],
+   "answer": "A shared mailbox",
+   "body": "It needs no licence up to 50 GB, and nobody shares a password.",
+   "source": "Recipients and mailboxes · Microsoft Learn",
+   "simpler": "A counter that any of the staff can serve.",
+   "example": "A customer writes once, and whoever is free replies as info@."
+  },
+  {
+   "kind": "quiz",
+   "title": "Someone needs to send mail that looks as if it came straight from the manager. Which permission?",
+   "options": [
+    "Full Access",
+    "Send As",
+    "Send on Behalf, with a copy to the manager"
+   ],
+   "answer": "Send As",
+   "body": "Send on Behalf shows both names.",
+   "source": "Recipients and mailboxes · Microsoft Learn",
+   "simpler": "Signing as them, not for them.",
+   "example": "The assistant's email arrives with only the manager's name on it."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does Full Access to a mailbox not include?",
+   "options": [
+    "Sending as that mailbox",
+    "Reading the mail",
+    "Opening its calendar and folders"
+   ],
+   "answer": "Sending as that mailbox",
+   "body": "Sending needs its own permission.",
+   "source": "Recipients and mailboxes · Microsoft Learn",
+   "simpler": "You may read the letters, but not sign them.",
+   "example": "A user opens the shared mailbox but gets an error when replying."
+  },
+  {
+   "kind": "quiz",
+   "title": "Should people sign in directly to a shared mailbox's account?",
+   "options": [
+    "Yes, with a strong password",
+    "Only from a computer in the office",
+    "No, block sign-in for it"
+   ],
+   "answer": "No, block sign-in for it",
+   "body": "Members open it from their own accounts, so sign-in is only a risk.",
+   "source": "Recipients and mailboxes · Microsoft Learn",
+   "simpler": "Lock the back door that nobody uses.",
+   "example": "An attacker guesses the account's password and still can't get in."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want a room that accepts bookings by itself if it's free. What do you create?",
+   "options": [
+    "A public folder with a calendar",
+    "A room mailbox",
+    "A shared mailbox for each floor"
+   ],
+   "answer": "A room mailbox",
+   "body": "It answers meeting requests using rules you set.",
+   "source": "Recipients and mailboxes · Microsoft Learn",
+   "simpler": "A room that runs its own diary.",
+   "example": "Two teams ask for 2 pm, and the second one is declined."
+  },
+  {
+   "kind": "quiz",
+   "title": "Everyone in a department should get an email, and membership should follow their job details. What fits?",
+   "options": [
+    "A shared mailbox",
+    "A dynamic distribution group",
+    "A mail contact for the department"
+   ],
+   "answer": "A dynamic distribution group",
+   "body": "Members are worked out from attributes.",
+   "source": "Recipients and mailboxes · Microsoft Learn",
+   "simpler": "An invitation to \"everyone in blue shirts\".",
+   "example": "Someone moves to Finance and starts getting Finance mail."
+  },
+  {
+   "kind": "quiz",
+   "title": "Someone outside the company should appear in your address book, with no account. What do you add?",
+   "options": [
+    "A guest with a mailbox",
+    "A mail contact",
+    "An alias on an existing user"
+   ],
+   "answer": "A mail contact",
+   "body": "It's only a name and an outside address.",
+   "source": "Recipients and mailboxes · Microsoft Learn",
+   "simpler": "A card in the address book.",
+   "example": "Staff type \"Courier\" and the outside address comes up."
+  },
+  {
+   "kind": "quiz",
+   "title": "A user leaves. Their manager needs the old mail, and you want the licence back. What do you do first?",
+   "options": [
+    "Delete the user straight away",
+    "Convert the mailbox to shared",
+    "Forward each message by hand"
+   ],
+   "answer": "Convert the mailbox to shared",
+   "body": "Then remove the licence, if it's under 50 GB and not on hold.",
+   "source": "Recipients and mailboxes · Microsoft Learn",
+   "simpler": "Turn the office into a storeroom, and hand back the parking space.",
+   "example": "The manager opens the old mailbox beside their own."
+  },
+  {
+   "kind": "quiz",
+   "title": "You deleted a user by mistake last week. Can you get the mailbox back?",
+   "options": [
+    "No, it's gone at once",
+    "Yes, restore the user within 30 days",
+    "Only if you had an outside backup"
+   ],
+   "answer": "Yes, restore the user within 30 days",
+   "body": "After that, it's deleted for good unless a hold applies.",
+   "source": "Recipients and mailboxes · Microsoft Learn",
+   "simpler": "The bin is emptied monthly.",
+   "example": "You restore the account, and the mail comes with it."
+  },
+  {
+   "kind": "quiz",
+   "title": "A user's mailbox is nearly full, and they want to keep everything. What do you turn on?",
+   "options": [
+    "A second mailbox with a new address",
+    "A rule that deletes attachments",
+    "The archive mailbox"
+   ],
+   "answer": "The archive mailbox",
+   "body": "Old mail moves there by policy, and it can grow automatically on the right plan.",
+   "source": "Recipients and mailboxes · Microsoft Learn",
+   "simpler": "Move old boxes to the garage.",
+   "example": "Mail over two years old moves across by itself."
+  },
+  {
+   "kind": "quiz",
+   "title": "What is a mail user?",
+   "options": [
+    "Someone with a sign-in here and mail elsewhere",
+    "Any person with a licence",
+    "A mailbox shared by several people"
+   ],
+   "answer": "Someone with a sign-in here and mail elsewhere",
+   "body": "A mail contact has no sign-in at all.",
+   "source": "Recipients and mailboxes · Microsoft Learn",
+   "simpler": "They work here, but their letters go home.",
+   "example": "A contractor uses your apps but gets mail at their own company."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which tool do you use for changes to 500 mailboxes?",
+   "options": [
+    "Outlook on the web",
+    "Exchange Online PowerShell",
+    "The Microsoft 365 mobile app"
+   ],
+   "answer": "Exchange Online PowerShell",
+   "body": "Connect-ExchangeOnline signs in with modern authentication.",
+   "source": "Recipients and mailboxes · Microsoft Learn",
+   "simpler": "Power tools for a big job.",
+   "example": "One line turns off POP and IMAP for everyone."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which DNS record tells the world where to deliver your mail?",
+   "options": [
+    "CNAME",
+    "MX",
+    "SPF, stored as a TXT record"
+   ],
+   "answer": "MX",
+   "body": "SPF says who may send as you. MX says where mail comes in.",
+   "source": "Mail flow · Microsoft Learn",
+   "simpler": "The address on your letterbox.",
+   "example": "The MX still points to the old provider, so new mail never arrives."
+  },
+  {
+   "kind": "quiz",
+   "title": "A user says an email never arrived. What do you use first?",
+   "options": [
+    "Message trace",
+    "The sign-in logs",
+    "A new inbox rule for the sender"
+   ],
+   "answer": "Message trace",
+   "body": "It shows whether mail was delivered, blocked or sent elsewhere.",
+   "source": "Mail flow · Microsoft Learn",
+   "simpler": "Track the parcel.",
+   "example": "The trace shows it was delivered, then moved by a rule."
+  },
+  {
+   "kind": "quiz",
+   "title": "Every outgoing email needs a legal note at the bottom. What do you create?",
+   "options": [
+    "A mail flow rule",
+    "A signature on each computer",
+    "A retention tag for sent mail"
+   ],
+   "answer": "A mail flow rule",
+   "body": "Rules act while a message is on its way.",
+   "source": "Mail flow · Microsoft Learn",
+   "simpler": "A stamp at the mail room door.",
+   "example": "Mail from phones gets the note too."
+  },
+  {
+   "kind": "quiz",
+   "title": "Mail to one partner must always use TLS with a checked certificate. What do you set up?",
+   "options": [
+    "A connector that requires it",
+    "A DKIM key for the partner",
+    "A shared mailbox for each side"
+   ],
+   "answer": "A connector that requires it",
+   "body": "By default, TLS is used if the other side offers it.",
+   "source": "Mail flow · Microsoft Learn",
+   "simpler": "An armoured van for one customer.",
+   "example": "If the partner's certificate fails, mail waits rather than going unprotected."
+  },
+  {
+   "kind": "quiz",
+   "title": "Two mail flow rules apply to the same message. What decides which one goes first?",
+   "options": [
+    "The date each was made",
+    "The length of their names",
+    "Their priority number"
+   ],
+   "answer": "Their priority number",
+   "body": "Lower numbers run first, and a rule can stop the rest.",
+   "source": "Mail flow · Microsoft Learn",
+   "simpler": "Work down the list from the top.",
+   "example": "A \"stop processing\" setting keeps the second footer off."
+  },
+  {
+   "kind": "quiz",
+   "title": "Half your mailboxes are still on an old server that shares the same domain. How should you set that domain?",
+   "options": [
+    "Internal relay",
+    "Authoritative",
+    "Remote, with sending turned off"
+   ],
+   "answer": "Internal relay",
+   "body": "Exchange Online then passes on mail for people it doesn't know.",
+   "source": "Mail flow · Microsoft Learn",
+   "simpler": "\"Not here? Try next door.\"",
+   "example": "Mail for someone on the old server is forwarded, not bounced."
+  },
+  {
+   "kind": "quiz",
+   "title": "By default, can users set automatic forwarding to outside addresses?",
+   "options": [
+    "No, outbound spam policy blocks it",
+    "Yes, to any address",
+    "Only on mobile phones"
+   ],
+   "answer": "No, outbound spam policy blocks it",
+   "body": "Attackers often use forwarding to steal mail.",
+   "source": "Mail flow · Microsoft Learn",
+   "simpler": "The mail room won't redirect post to a stranger's house.",
+   "example": "A stolen account's forwarding rule fails, and you get an alert."
+  },
+  {
+   "kind": "quiz",
+   "title": "A printer needs to send scans to people inside and outside. Which option avoids storing a user's password?",
+   "options": [
+    "SMTP AUTH with a basic sign-in",
+    "A mailbox with its password on a sticker",
+    "A connector for SMTP relay"
+   ],
+   "answer": "A connector for SMTP relay",
+   "body": "The connector recognises your office by address or certificate.",
+   "source": "Mail flow · Microsoft Learn",
+   "simpler": "The guard knows the building, not a password.",
+   "example": "A printer is stolen, and there's no password in it."
+  },
+  {
+   "kind": "quiz",
+   "title": "An app uses Exchange Web Services with Exchange Online. What should you plan?",
+   "options": [
+    "Nothing, as it's still being improved",
+    "Move it to Microsoft Graph before April 2027",
+    "Give the app a longer password"
+   ],
+   "answer": "Move it to Microsoft Graph before April 2027",
+   "body": "Microsoft began turning EWS off in October 2026.",
+   "source": "Mail flow · Microsoft Learn",
+   "simpler": "The old bridge is closing.",
+   "example": "The room-booking app is updated in January, not on the day it breaks."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does a bounce with code 5.7.1 usually mean?",
+   "options": [
+    "The sender isn't allowed",
+    "The mailbox is full",
+    "The server is busy, so it'll try again"
+   ],
+   "answer": "The sender isn't allowed",
+   "body": "5 means it failed for good. 4 means it will try again.",
+   "source": "Mail flow · Microsoft Learn",
+   "simpler": "\"You're not on the list.\"",
+   "example": "The group only accepts mail from staff."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want mail to all staff to need approval. What do you set?",
+   "options": [
+    "A lower size limit",
+    "A retention policy on the group",
+    "Moderation on the group"
+   ],
+   "answer": "Moderation on the group",
+   "body": "Named people approve or reject each message.",
+   "source": "Mail flow · Microsoft Learn",
+   "simpler": "Someone checks the notice before it goes on the board.",
+   "example": "A \"reply all\" storm stops at the moderator."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which kind of connector takes mail from an outside filtering service into Exchange Online?",
+   "options": [
+    "An outbound one",
+    "An inbound one",
+    "Neither, as filters can't be used"
+   ],
+   "answer": "An inbound one",
+   "body": "Lock it to the filter's addresses or certificate, so nobody can go around it.",
+   "source": "Mail flow · Microsoft Learn",
+   "simpler": "A side door that only the courier can use.",
+   "example": "An attacker tries to deliver straight to Microsoft 365 and is refused."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does SPF check?",
+   "options": [
+    "Whether an attachment is safe",
+    "Whether the message was changed on the way",
+    "Whether the sending server is allowed for the domain"
+   ],
+   "answer": "Whether the sending server is allowed for the domain",
+   "body": "It's a list of approved senders in DNS.",
+   "source": "Email security · Microsoft Learn",
+   "simpler": "A list of couriers who may carry your parcels.",
+   "example": "A new newsletter tool lands in junk because nobody added it."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does DKIM add to a message?",
+   "options": [
+    "A signature that shows it wasn't changed",
+    "A read receipt",
+    "A password needed to open it"
+   ],
+   "answer": "A signature that shows it wasn't changed",
+   "body": "The public key is in your DNS.",
+   "source": "Email security · Microsoft Learn",
+   "simpler": "A wax seal.",
+   "example": "A forwarded message still passes, although SPF fails."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does DMARC do?",
+   "options": [
+    "Encrypts mail between two servers",
+    "Tells others what to do when checks fail",
+    "Scans links at the time of a click"
+   ],
+   "answer": "Tells others what to do when checks fail",
+   "body": "It also needs the visible From address to match.",
+   "source": "Email security · Microsoft Learn",
+   "simpler": "Instructions for the guard, and a report back to you.",
+   "example": "Reports show a stranger sending invoices in your name."
+  },
+  {
+   "kind": "quiz",
+   "title": "You're starting with DMARC. Which policy comes first?",
+   "options": [
+    "p=none",
+    "p=reject",
+    "p=quarantine, for half of the mail"
+   ],
+   "answer": "p=none",
+   "body": "Watch the reports, fix real senders, then tighten it.",
+   "source": "Email security · Microsoft Learn",
+   "simpler": "Watch before you lock.",
+   "example": "You find the payroll provider was never set up properly."
+  },
+  {
+   "kind": "quiz",
+   "title": "An email looks like it's from your chief executive, but comes from a lookalike domain. Which protection is made for this?",
+   "options": [
+    "Impersonation protection",
+    "Anti-malware policy",
+    "A connection filter with allowed addresses"
+   ],
+   "answer": "Impersonation protection",
+   "body": "It's in Defender for Office 365 anti-phishing policies.",
+   "source": "Email security · Microsoft Learn",
+   "simpler": "Spotting a good fake moustache.",
+   "example": "\"rnicrosoft.com\" is caught where \"microsoft.com\" was expected."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does zero-hour auto purge do?",
+   "options": [
+    "Removes bad mail that's already been delivered",
+    "Empties the deleted items folder",
+    "Deletes accounts that aren't used"
+   ],
+   "answer": "Removes bad mail that's already been delivered",
+   "body": "Microsoft learns that a message is bad and pulls it back.",
+   "source": "Email security · Microsoft Learn",
+   "simpler": "A product recall for email.",
+   "example": "A message arrives at 9:00 and disappears from inboxes at 9:20."
+  },
+  {
+   "kind": "quiz",
+   "title": "A supplier's good mail keeps going to quarantine. What's the safest fix?",
+   "options": [
+    "Add their domain to the allowed list for good",
+    "Submit it to Microsoft, with a temporary allow entry",
+    "Turn off spam filtering for that user"
+   ],
+   "answer": "Submit it to Microsoft, with a temporary allow entry",
+   "body": "Broad allow lists let fakes through too.",
+   "source": "Email security · Microsoft Learn",
+   "simpler": "Fix the guard's list, don't send the guard home.",
+   "example": "The entry ends by itself once filtering has learnt."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why turn off POP and IMAP for users who don't need them?",
+   "options": [
+    "They use up mailbox space",
+    "They stop Outlook from working",
+    "Fewer ways in for an attacker"
+   ],
+   "answer": "Fewer ways in for an attacker",
+   "body": "Turn them off by default, and allow only the exceptions.",
+   "source": "Email security · Microsoft Learn",
+   "simpler": "Brick up the doors nobody uses.",
+   "example": "Password-guessing bots find nothing to try."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which roles should a helpdesk get to run message traces, but not change mail flow?",
+   "options": [
+    "Global Administrator",
+    "Organization Management, for a trial month",
+    "Only a role group with the few roles they need"
+   ],
+   "answer": "Only a role group with the few roles they need",
+   "body": "Exchange has its own role groups, and you can make custom ones.",
+   "source": "Email security · Microsoft Learn",
+   "simpler": "A key for the reading room only.",
+   "example": "They can trace mail but can't create a rule by mistake."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does Safe Links do when someone clicks?",
+   "options": [
+    "Opens the page in a new language",
+    "Checks the address at that moment",
+    "Saves the page to their mailbox"
+   ],
+   "answer": "Checks the address at that moment",
+   "body": "A link that was safe on Monday can turn bad on Tuesday.",
+   "source": "Email security · Microsoft Learn",
+   "simpler": "Check the bridge each time you cross.",
+   "example": "The site turns bad overnight, and the morning's clicks are blocked."
+  },
+  {
+   "kind": "quiz",
+   "title": "A court case means one person's mail must be kept, including anything they delete. What do you apply?",
+   "options": [
+    "Litigation hold",
+    "A bigger mailbox",
+    "An inbox rule that copies mail to a manager"
+   ],
+   "answer": "Litigation hold",
+   "body": "It keeps deleted and changed items without the user having to do anything.",
+   "source": "Compliance and hybrid · Microsoft Learn",
+   "simpler": "Put a freeze on the filing cabinet.",
+   "example": "They empty the bin, and the lawyers can still find it all."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which licence does a mailbox need for litigation hold?",
+   "options": [
+    "Exchange Online Plan 2, or Plan 1 with Archiving",
+    "None at all",
+    "A Teams Premium licence for the user"
+   ],
+   "answer": "Exchange Online Plan 2, or Plan 1 with Archiving",
+   "body": "This applies to shared mailboxes too.",
+   "source": "Compliance and hybrid · Microsoft Learn",
+   "simpler": "The freeze comes with the bigger plan.",
+   "example": "A shared mailbox is given a licence before the hold is set."
+  },
+  {
+   "kind": "quiz",
+   "title": "An outside party must get a separate copy of every message for the record. What sends it?",
+   "options": [
+    "A retention label",
+    "Auto-forwarding by each user",
+    "Journaling"
+   ],
+   "answer": "Journaling",
+   "body": "It sends a report with the original message to one address.",
+   "source": "Compliance and hybrid · Microsoft Learn",
+   "simpler": "A carbon copy to the archive company.",
+   "example": "A finance firm meets a rule to store mail elsewhere."
+  },
+  {
+   "kind": "quiz",
+   "title": "You're moving 5,000 mailboxes from on-premises Exchange over a year, with shared calendars throughout. Which method?",
+   "options": [
+    "Hybrid with remote moves",
+    "Cutover migration",
+    "IMAP migration in one weekend"
+   ],
+   "answer": "Hybrid with remote moves",
+   "body": "People see each other's free time while the move goes on.",
+   "source": "Compliance and hybrid · Microsoft Learn",
+   "simpler": "Move room by room, with the hallway open.",
+   "example": "Half of the company has moved, and meetings still work."
+  },
+  {
+   "kind": "quiz",
+   "title": "A small firm wants to leave a mail system that isn't Exchange. Which method moves only the mail?",
+   "options": [
+    "A hybrid move",
+    "IMAP migration",
+    "Cutover, with calendars included"
+   ],
+   "answer": "IMAP migration",
+   "body": "Contacts and calendars aren't included.",
+   "source": "Compliance and hybrid · Microsoft Learn",
+   "simpler": "The letters move, but not the diary.",
+   "example": "Staff export their contacts themselves."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which tool sets up a hybrid link between on-premises Exchange and Exchange Online?",
+   "options": [
+    "Azure Migrate",
+    "Message trace in the admin centre",
+    "The Hybrid Configuration Wizard"
+   ],
+   "answer": "The Hybrid Configuration Wizard",
+   "body": "It creates the connectors and sharing for you.",
+   "source": "Compliance and hybrid · Microsoft Learn",
+   "simpler": "The installer, not a box of parts.",
+   "example": "After it runs, mail flows both ways over TLS."
+  },
+  {
+   "kind": "quiz",
+   "title": "A user in a hybrid setup needs a new email alias. The account is synced from on-premises. Where do you usually change it?",
+   "options": [
+    "On premises, then let it sync",
+    "In the cloud, as always",
+    "In Outlook, by the user"
+   ],
+   "answer": "On premises, then let it sync",
+   "body": "The cloud copy of a synced user is mostly read-only.",
+   "source": "Compliance and hybrid · Microsoft Learn",
+   "simpler": "Edit the master copy, not the photocopy.",
+   "example": "The cloud page is greyed out until you change it on site."
+  }
+ ]
+}

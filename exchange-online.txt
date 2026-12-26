@@ -1,0 +1,95 @@
+D Exchange Online
+
+S About the exam · Microsoft Learn
+R There's no Exchange exam any more | Microsoft retired its messaging exam, so this is a skills check with no certificate at the end. The mock works the same way as the others.
+E The driving test closed, but you still need to drive. | A Microsoft 365 admin job advert still asks for mail flow, DKIM and hybrid experience.
+
+S Recipients and mailboxes · Microsoft Learn
+Q Five people need to read and answer mail sent to info@. What do you create? | A user account they all share | *A shared mailbox | A distribution list with one owner | It needs no licence up to 50 GB, and nobody shares a password.
+E A counter that any of the staff can serve. | A customer writes once, and whoever is free replies as info@.
+Q Someone needs to send mail that looks as if it came straight from the manager. Which permission? | Full Access | *Send As | Send on Behalf, with a copy to the manager | Send on Behalf shows both names.
+E Signing as them, not for them. | The assistant's email arrives with only the manager's name on it.
+Q What does Full Access to a mailbox not include? | Reading the mail | *Sending as that mailbox | Opening its calendar and folders | Sending needs its own permission.
+E You may read the letters, but not sign them. | A user opens the shared mailbox but gets an error when replying.
+Q Should people sign in directly to a shared mailbox's account? | Yes, with a strong password | *No, block sign-in for it | Only from a computer in the office | Members open it from their own accounts, so sign-in is only a risk.
+E Lock the back door that nobody uses. | An attacker guesses the account's password and still can't get in.
+Q You want a room that accepts bookings by itself if it's free. What do you create? | *A room mailbox | A public folder with a calendar | A shared mailbox for each floor | It answers meeting requests using rules you set.
+E A room that runs its own diary. | Two teams ask for 2 pm, and the second one is declined.
+Q Everyone in a department should get an email, and membership should follow their job details. What fits? | A shared mailbox | *A dynamic distribution group | A mail contact for the department | Members are worked out from attributes.
+E An invitation to "everyone in blue shirts". | Someone moves to Finance and starts getting Finance mail.
+Q Someone outside the company should appear in your address book, with no account. What do you add? | A guest with a mailbox | *A mail contact | An alias on an existing user | It's only a name and an outside address.
+E A card in the address book. | Staff type "Courier" and the outside address comes up.
+Q A user leaves. Their manager needs the old mail, and you want the licence back. What do you do first? | Delete the user straight away | *Convert the mailbox to shared | Forward each message by hand | Then remove the licence, if it's under 50 GB and not on hold.
+E Turn the office into a storeroom, and hand back the parking space. | The manager opens the old mailbox beside their own.
+Q You deleted a user by mistake last week. Can you get the mailbox back? | No, it's gone at once | *Yes, restore the user within 30 days | Only if you had an outside backup | After that, it's deleted for good unless a hold applies.
+E The bin is emptied monthly. | You restore the account, and the mail comes with it.
+Q A user's mailbox is nearly full, and they want to keep everything. What do you turn on? | A second mailbox with a new address | *The archive mailbox | A rule that deletes attachments | Old mail moves there by policy, and it can grow automatically on the right plan.
+E Move old boxes to the garage. | Mail over two years old moves across by itself.
+Q What is a mail user? | Any person with a licence | *Someone with a sign-in here and mail elsewhere | A mailbox shared by several people | A mail contact has no sign-in at all.
+E They work here, but their letters go home. | A contractor uses your apps but gets mail at their own company.
+Q Which tool do you use for changes to 500 mailboxes? | Outlook on the web | *Exchange Online PowerShell | The Microsoft 365 mobile app | Connect-ExchangeOnline signs in with modern authentication.
+E Power tools for a big job. | One line turns off POP and IMAP for everyone.
+
+S Mail flow · Microsoft Learn
+Q Which DNS record tells the world where to deliver your mail? | CNAME | *MX | SPF, stored as a TXT record | SPF says who may send as you. MX says where mail comes in.
+E The address on your letterbox. | The MX still points to the old provider, so new mail never arrives.
+Q A user says an email never arrived. What do you use first? | *Message trace | The sign-in logs | A new inbox rule for the sender | It shows whether mail was delivered, blocked or sent elsewhere.
+E Track the parcel. | The trace shows it was delivered, then moved by a rule.
+Q Every outgoing email needs a legal note at the bottom. What do you create? | A signature on each computer | *A mail flow rule | A retention tag for sent mail | Rules act while a message is on its way.
+E A stamp at the mail room door. | Mail from phones gets the note too.
+Q Mail to one partner must always use TLS with a checked certificate. What do you set up? | A DKIM key for the partner | *A connector that requires it | A shared mailbox for each side | By default, TLS is used if the other side offers it.
+E An armoured van for one customer. | If the partner's certificate fails, mail waits rather than going unprotected.
+Q Two mail flow rules apply to the same message. What decides which one goes first? | The date each was made | *Their priority number | The length of their names | Lower numbers run first, and a rule can stop the rest.
+E Work down the list from the top. | A "stop processing" setting keeps the second footer off.
+Q Half your mailboxes are still on an old server that shares the same domain. How should you set that domain? | Authoritative | *Internal relay | Remote, with sending turned off | Exchange Online then passes on mail for people it doesn't know.
+E "Not here? Try next door." | Mail for someone on the old server is forwarded, not bounced.
+Q By default, can users set automatic forwarding to outside addresses? | Yes, to any address | *No, outbound spam policy blocks it | Only on mobile phones | Attackers often use forwarding to steal mail.
+E The mail room won't redirect post to a stranger's house. | A stolen account's forwarding rule fails, and you get an alert.
+Q A printer needs to send scans to people inside and outside. Which option avoids storing a user's password? | SMTP AUTH with a basic sign-in | *A connector for SMTP relay | A mailbox with its password on a sticker | The connector recognises your office by address or certificate.
+E The guard knows the building, not a password. | A printer is stolen, and there's no password in it.
+Q An app uses Exchange Web Services with Exchange Online. What should you plan? | Nothing, as it's still being improved | *Move it to Microsoft Graph before April 2027 | Give the app a longer password | Microsoft began turning EWS off in October 2026.
+E The old bridge is closing. | The room-booking app is updated in January, not on the day it breaks.
+Q What does a bounce with code 5.7.1 usually mean? | The mailbox is full | *The sender isn't allowed | The server is busy, so it'll try again | 5 means it failed for good. 4 means it will try again.
+E "You're not on the list." | The group only accepts mail from staff.
+Q You want mail to all staff to need approval. What do you set? | *Moderation on the group | A lower size limit | A retention policy on the group | Named people approve or reject each message.
+E Someone checks the notice before it goes on the board. | A "reply all" storm stops at the moderator.
+Q Which kind of connector takes mail from an outside filtering service into Exchange Online? | *An inbound one | An outbound one | Neither, as filters can't be used | Lock it to the filter's addresses or certificate, so nobody can go around it.
+E A side door that only the courier can use. | An attacker tries to deliver straight to Microsoft 365 and is refused.
+
+S Email security · Microsoft Learn
+Q What does SPF check? | Whether an attachment is safe | *Whether the sending server is allowed for the domain | Whether the message was changed on the way | It's a list of approved senders in DNS.
+E A list of couriers who may carry your parcels. | A new newsletter tool lands in junk because nobody added it.
+Q What does DKIM add to a message? | A read receipt | *A signature that shows it wasn't changed | A password needed to open it | The public key is in your DNS.
+E A wax seal. | A forwarded message still passes, although SPF fails.
+Q What does DMARC do? | *Tells others what to do when checks fail | Encrypts mail between two servers | Scans links at the time of a click | It also needs the visible From address to match.
+E Instructions for the guard, and a report back to you. | Reports show a stranger sending invoices in your name.
+Q You're starting with DMARC. Which policy comes first? | p=reject | *p=none | p=quarantine, for half of the mail | Watch the reports, fix real senders, then tighten it.
+E Watch before you lock. | You find the payroll provider was never set up properly.
+Q An email looks like it's from your chief executive, but comes from a lookalike domain. Which protection is made for this? | Anti-malware policy | *Impersonation protection | A connection filter with allowed addresses | It's in Defender for Office 365 anti-phishing policies.
+E Spotting a good fake moustache. | "rnicrosoft.com" is caught where "microsoft.com" was expected.
+Q What does zero-hour auto purge do? | Empties the deleted items folder | *Removes bad mail that's already been delivered | Deletes accounts that aren't used | Microsoft learns that a message is bad and pulls it back.
+E A product recall for email. | A message arrives at 9:00 and disappears from inboxes at 9:20.
+Q A supplier's good mail keeps going to quarantine. What's the safest fix? | Add their domain to the allowed list for good | *Submit it to Microsoft, with a temporary allow entry | Turn off spam filtering for that user | Broad allow lists let fakes through too.
+E Fix the guard's list, don't send the guard home. | The entry ends by itself once filtering has learnt.
+Q Why turn off POP and IMAP for users who don't need them? | They use up mailbox space | *Fewer ways in for an attacker | They stop Outlook from working | Turn them off by default, and allow only the exceptions.
+E Brick up the doors nobody uses. | Password-guessing bots find nothing to try.
+Q Which roles should a helpdesk get to run message traces, but not change mail flow? | Global Administrator | *Only a role group with the few roles they need | Organization Management, for a trial month | Exchange has its own role groups, and you can make custom ones.
+E A key for the reading room only. | They can trace mail but can't create a rule by mistake.
+Q What does Safe Links do when someone clicks? | Opens the page in a new language | *Checks the address at that moment | Saves the page to their mailbox | A link that was safe on Monday can turn bad on Tuesday.
+E Check the bridge each time you cross. | The site turns bad overnight, and the morning's clicks are blocked.
+
+S Compliance and hybrid · Microsoft Learn
+Q A court case means one person's mail must be kept, including anything they delete. What do you apply? | A bigger mailbox | *Litigation hold | An inbox rule that copies mail to a manager | It keeps deleted and changed items without the user having to do anything.
+E Put a freeze on the filing cabinet. | They empty the bin, and the lawyers can still find it all.
+Q Which licence does a mailbox need for litigation hold? | None at all | *Exchange Online Plan 2, or Plan 1 with Archiving | A Teams Premium licence for the user | This applies to shared mailboxes too.
+E The freeze comes with the bigger plan. | A shared mailbox is given a licence before the hold is set.
+Q An outside party must get a separate copy of every message for the record. What sends it? | *Journaling | A retention label | Auto-forwarding by each user | It sends a report with the original message to one address.
+E A carbon copy to the archive company. | A finance firm meets a rule to store mail elsewhere.
+Q You're moving 5,000 mailboxes from on-premises Exchange over a year, with shared calendars throughout. Which method? | Cutover migration | *Hybrid with remote moves | IMAP migration in one weekend | People see each other's free time while the move goes on.
+E Move room by room, with the hallway open. | Half of the company has moved, and meetings still work.
+Q A small firm wants to leave a mail system that isn't Exchange. Which method moves only the mail? | A hybrid move | *IMAP migration | Cutover, with calendars included | Contacts and calendars aren't included.
+E The letters move, but not the diary. | Staff export their contacts themselves.
+Q Which tool sets up a hybrid link between on-premises Exchange and Exchange Online? | Azure Migrate | *The Hybrid Configuration Wizard | Message trace in the admin centre | It creates the connectors and sharing for you.
+E The installer, not a box of parts. | After it runs, mail flows both ways over TLS.
+Q A user in a hybrid setup needs a new email alias. The account is synced from on-premises. Where do you usually change it? | In the cloud, as always | *On premises, then let it sync | In Outlook, by the user | The cloud copy of a synced user is mostly read-only.
+E Edit the master copy, not the photocopy. | The cloud page is greyed out until you change it on site.

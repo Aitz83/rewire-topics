@@ -1,0 +1,695 @@
+{
+ "exams": [
+  {
+   "name": "SC-900",
+   "title": "Security, Compliance and Identity Fundamentals",
+   "note": "The starting point. It asks what each product is for, not how to set it up.",
+   "areas": [
+    {
+     "name": "Security and identity ideas",
+     "weight": 12,
+     "extra": [
+      "Security Frameworks and NZISM › Zero trust",
+      "Security Frameworks and NZISM › What frameworks are for"
+     ]
+    },
+    {
+     "name": "Microsoft Entra",
+     "weight": 28,
+     "extra": [
+      "Microsoft Entra › The big picture",
+      "Microsoft Entra › Sign-in methods",
+      "Microsoft Entra › Roles and admin accounts",
+      "Conditional Access › How it works"
+     ]
+    },
+    {
+     "name": "Security solutions",
+     "weight": 38,
+     "extra": [
+      "Microsoft Defender › The Defender family",
+      "Defender for Cloud › The big picture",
+      "Microsoft Sentinel › The big picture",
+      "Azure Network and Platform Security › Network basics"
+     ]
+    },
+    {
+     "name": "Compliance solutions",
+     "weight": 22,
+     "extra": [
+      "Microsoft Purview › The big picture",
+      "Microsoft Purview › Sensitivity labels",
+      "Microsoft Purview › Retention",
+      "Microsoft Purview › Compliance Manager"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-200",
+   "title": "Security Operations Analyst",
+   "areas": [
+    {
+     "name": "Running a security operations centre",
+     "weight": 42,
+     "extra": [
+      "Microsoft Sentinel › Access and design",
+      "Microsoft Sentinel › Collecting data",
+      "Microsoft Sentinel › Analytics rules",
+      "Microsoft Sentinel › Automation",
+      "Microsoft Sentinel › Tiers and storage",
+      "Microsoft Defender › Attack surface reduction",
+      "Microsoft Defender › Attack disruption"
+     ]
+    },
+    {
+     "name": "Responding to incidents",
+     "weight": 37,
+     "extra": [
+      "Incident Response",
+      "Microsoft Defender › Defender for Endpoint",
+      "Microsoft Defender › Incidents and hunting",
+      "Defender for Office 365 › Investigate and respond"
+     ]
+    },
+    {
+     "name": "Threat hunting",
+     "weight": 21,
+     "extra": [
+      "Detection Engineering and KQL",
+      "Microsoft Sentinel › KQL"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-300",
+   "title": "Identity and Access Administrator",
+   "areas": [
+    {
+     "name": "User identities",
+     "weight": 23,
+     "extra": [
+      "Microsoft Entra › External users and devices",
+      "Microsoft Entra › Hybrid identity",
+      "Microsoft Entra › Roles and admin accounts"
+     ]
+    },
+    {
+     "name": "Authentication and access",
+     "weight": 30,
+     "extra": [
+      "Conditional Access",
+      "Microsoft Entra › Sign-in methods",
+      "Microsoft Entra › Risk and protection",
+      "Microsoft Entra › Network access and logs"
+     ]
+    },
+    {
+     "name": "Workload identities",
+     "weight": 23,
+     "extra": [
+      "Microsoft Entra › Apps and consent",
+      "Identity Governance › Azure access and machines"
+     ]
+    },
+    {
+     "name": "Identity governance",
+     "weight": 24,
+     "extra": [
+      "Identity Governance › Access reviews and packages",
+      "Identity Governance › Joiners, movers, leavers",
+      "Identity Governance › Privileged Identity Management"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-401",
+   "title": "Information Security Administrator",
+   "areas": [
+    {
+     "name": "Information protection",
+     "weight": 33,
+     "extra": [
+      "Microsoft Purview › Sensitive information types",
+      "Microsoft Purview › Sensitivity labels",
+      "Microsoft Purview › Auto-labelling",
+      "Microsoft Purview › Label rollout",
+      "Microsoft Purview › Labels in depth",
+      "Microsoft Purview › Encryption and keys",
+      "Microsoft Purview › Encryption in practice",
+      "Microsoft Purview › On-premises scanner"
+     ]
+    },
+    {
+     "name": "DLP and retention",
+     "weight": 34,
+     "extra": [
+      "Purview: Data Loss Prevention",
+      "Microsoft Purview › Data loss prevention",
+      "Microsoft Purview › Endpoint DLP",
+      "Microsoft Purview › Retention",
+      "Microsoft Purview › Records Management",
+      "Microsoft Purview › Adaptive scopes"
+     ]
+    },
+    {
+     "name": "Risks, alerts and activities",
+     "weight": 33,
+     "extra": [
+      "Purview: Insider Risk Management",
+      "Microsoft Purview › Insider Risk Management",
+      "Microsoft Purview › Adaptive Protection",
+      "Microsoft Purview › Audit",
+      "Microsoft Purview › eDiscovery",
+      "Microsoft Purview › DSPM",
+      "Microsoft Purview › DLP for Copilot",
+      "Microsoft Purview › Running an investigation"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-500",
+   "title": "Cloud and AI Security Engineer",
+   "note": "This replaced AZ-500, which Microsoft retired in August 2026.",
+   "areas": [
+    {
+     "name": "Identity, access and governance",
+     "weight": 23,
+     "extra": [
+      "Microsoft Entra › Apps and consent",
+      "Microsoft Entra › Sign-in methods",
+      "Identity Governance › Privileged Identity Management",
+      "Identity Governance › Azure access and machines",
+      "Azure Network and Platform Security › Governance and platform"
+     ]
+    },
+    {
+     "name": "Storage, databases and networking",
+     "weight": 28,
+     "extra": [
+      "Azure Network and Platform Security › Network basics",
+      "Azure Network and Platform Security › Private access and secrets",
+      "Azure Network and Platform Security › Firewalls and web protection",
+      "Defender for Cloud › Storage, databases and other plans"
+     ]
+    },
+    {
+     "name": "Compute and AI",
+     "weight": 25,
+     "extra": [
+      "Defender for Cloud › Defender for Servers",
+      "Defender for Cloud › Defender for Containers",
+      "Securing Copilot and AI › Defender for AI Services",
+      "Securing Copilot and AI › Foundry guardrails",
+      "Securing Copilot and AI › Governing agents"
+     ]
+    },
+    {
+     "name": "Security posture",
+     "weight": 24,
+     "extra": [
+      "Defender for Cloud › CSPM plans",
+      "Defender for Cloud › Risk and attack paths",
+      "Defender for Cloud › AWS, Google Cloud and Arc",
+      "Microsoft Sentinel › Collecting data",
+      "Security Copilot"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-100",
+   "title": "Cybersecurity Architect",
+   "note": "You also need an associate certification, such as SC-200 or SC-300, to earn this one.",
+   "areas": [
+    {
+     "name": "Best practices and priorities",
+     "weight": 22,
+     "extra": [
+      "Security Architecture",
+      "Security Frameworks and NZISM"
+     ]
+    },
+    {
+     "name": "Operations, identity and compliance",
+     "weight": 28,
+     "extra": [
+      "Microsoft Sentinel",
+      "Conditional Access",
+      "Identity Governance"
+     ]
+    },
+    {
+     "name": "Infrastructure",
+     "weight": 28,
+     "extra": [
+      "Azure Network and Platform Security",
+      "Defender for Cloud"
+     ]
+    },
+    {
+     "name": "Applications and data",
+     "weight": 22,
+     "extra": [
+      "Securing Copilot and AI",
+      "Architect scenarios"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "CISSP",
+   "title": "Security professional, from ISC2",
+   "note": "ISC2 also asks for work experience before you can call yourself a CISSP.",
+   "areas": [
+    {
+     "name": "Risk, governance and assets",
+     "weight": 26,
+     "extra": [
+      "Security Frameworks and NZISM",
+      "Privacy and AI Law"
+     ]
+    },
+    {
+     "name": "Engineering and networks",
+     "weight": 26,
+     "extra": [
+      "Security Architecture",
+      "Post-quantum cryptography"
+     ]
+    },
+    {
+     "name": "Identity, testing and operations",
+     "weight": 38,
+     "extra": [
+      "Incident Response",
+      "Vulnerability Management"
+     ]
+    },
+    {
+     "name": "Secure software and mindset",
+     "weight": 10,
+     "extra": []
+    }
+   ]
+  },
+  {
+   "name": "AZ-104",
+   "title": "Azure Administrator",
+   "areas": [
+    {
+     "name": "Identities and governance",
+     "weight": 24,
+     "extra": [
+      "Microsoft Entra › The big picture",
+      "Microsoft Entra › Roles and admin accounts",
+      "Azure Network and Platform Security › Governance and platform"
+     ]
+    },
+    {
+     "name": "Storage",
+     "weight": 19,
+     "extra": []
+    },
+    {
+     "name": "Compute",
+     "weight": 24,
+     "extra": []
+    },
+    {
+     "name": "Virtual networking",
+     "weight": 19,
+     "extra": [
+      "Azure Network and Platform Security › Network basics",
+      "Azure Network and Platform Security › Private access and secrets"
+     ]
+    },
+    {
+     "name": "Monitoring and recovery",
+     "weight": 14,
+     "extra": []
+    }
+   ]
+  },
+  {
+   "name": "AZ-305",
+   "title": "Azure Solutions Architect",
+   "note": "You also need AZ-104 to earn this one.",
+   "areas": [
+    {
+     "name": "Identity, governance and monitoring",
+     "weight": 28,
+     "extra": [
+      "Identity Governance › Azure access and machines",
+      "Azure Network and Platform Security › Governance and platform"
+     ]
+    },
+    {
+     "name": "Data storage",
+     "weight": 22,
+     "extra": []
+    },
+    {
+     "name": "Business continuity",
+     "weight": 18,
+     "extra": []
+    },
+    {
+     "name": "Infrastructure design",
+     "weight": 32,
+     "extra": [
+      "Azure Network and Platform Security › Network basics",
+      "Azure Network and Platform Security › Firewalls and web protection"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AZ-700",
+   "title": "Azure Network Engineer",
+   "areas": [
+    {
+     "name": "Core networking",
+     "weight": 30,
+     "extra": [
+      "Azure Network and Platform Security › Network basics"
+     ]
+    },
+    {
+     "name": "Connectivity",
+     "weight": 25,
+     "extra": []
+    },
+    {
+     "name": "Application delivery",
+     "weight": 19,
+     "extra": []
+    },
+    {
+     "name": "Private access",
+     "weight": 10,
+     "extra": [
+      "Azure Network and Platform Security › Private access and secrets"
+     ]
+    },
+    {
+     "name": "Network security",
+     "weight": 16,
+     "extra": [
+      "Azure Network and Platform Security › Firewalls and web protection"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AB-650",
+   "title": "Microsoft 365 and AI Services Administrator",
+   "note": "The Microsoft 365 administrator exam to take now that MS-102 has been retired.",
+   "areas": [
+    {
+     "name": "Tenants and workloads",
+     "weight": 22,
+     "extra": [
+      "Exchange Online"
+     ]
+    },
+    {
+     "name": "Governing and securing Microsoft 365",
+     "weight": 42,
+     "extra": [
+      "Microsoft Entra › Roles and admin accounts",
+      "Microsoft Entra › Sign-in methods",
+      "Defender for Office 365 › Policies",
+      "Defender for Office 365 › Investigate and respond",
+      "Microsoft Purview › Data loss prevention",
+      "Microsoft Purview › Retention"
+     ]
+    },
+    {
+     "name": "Copilot and agents",
+     "weight": 36,
+     "extra": [
+      "Securing Copilot and AI › SharePoint controls for Copilot",
+      "Securing Copilot and AI › How Copilot reaches data",
+      "Securing Copilot and AI › Governing agents",
+      "Microsoft Purview › DLP for Copilot"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Exchange Online",
+   "title": "Skills check",
+   "note": "Microsoft no longer has an Exchange exam. This tests the same skills, but there's no certificate at the end.",
+   "deck": "Exchange Online",
+   "areas": [
+    {
+     "name": "Recipients and mailboxes",
+     "weight": 30,
+     "extra": []
+    },
+    {
+     "name": "Mail flow",
+     "weight": 30,
+     "extra": []
+    },
+    {
+     "name": "Email security",
+     "weight": 25,
+     "extra": [
+      "Defender for Office 365",
+      "Security Frameworks and NZISM › Email trust"
+     ]
+    },
+    {
+     "name": "Compliance and hybrid",
+     "weight": 15,
+     "extra": []
+    }
+   ]
+  }
+ ],
+ "jobs": [
+  {
+   "name": "Security architect",
+   "about": "Designs how an organisation protects itself, then helps others build it.",
+   "steps": [
+    {
+     "exam": "SC-300",
+     "why": "Most designs start with who gets in. It also counts towards SC-100."
+    },
+    {
+     "exam": "SC-500",
+     "why": "Know the cloud and AI controls you'll be asking for."
+    },
+    {
+     "exam": "SC-100",
+     "why": "The architect exam itself."
+    },
+    {
+     "exam": "CISSP",
+     "why": "Well known outside Microsoft, and often asked for in senior roles."
+    }
+   ]
+  },
+  {
+   "name": "Security engineer",
+   "about": "Builds and runs the controls.",
+   "steps": [
+    {
+     "exam": "AZ-104",
+     "why": "Learn to run Azure before you lock it down."
+    },
+    {
+     "exam": "SC-500",
+     "why": "The main exam for this job."
+    },
+    {
+     "exam": "SC-300",
+     "why": "Identity settings are part of the work every week."
+    },
+    {
+     "exam": "SC-200",
+     "why": "See how your controls look to the people watching the alerts."
+    }
+   ]
+  },
+  {
+   "name": "Security consultant",
+   "about": "Advises many organisations, so breadth matters as much as depth.",
+   "steps": [
+    {
+     "exam": "SC-900",
+     "why": "A quick tour of everything a client might own."
+    },
+    {
+     "exam": "SC-500",
+     "why": "Hands-on depth in cloud and AI security."
+    },
+    {
+     "exam": "SC-401",
+     "why": "Data protection comes up with almost every client."
+    },
+    {
+     "exam": "SC-100",
+     "why": "Turns findings into a design."
+    },
+    {
+     "exam": "CISSP",
+     "why": "Gives clients confidence, whatever they run."
+    }
+   ]
+  },
+  {
+   "name": "Security analyst",
+   "about": "Watches for attacks, investigates them and stops them.",
+   "steps": [
+    {
+     "exam": "SC-900",
+     "why": "Learn what each product does."
+    },
+    {
+     "exam": "SC-200",
+     "why": "The main exam for this job."
+    },
+    {
+     "exam": "SC-300",
+     "why": "Many incidents turn out to be a stolen sign-in."
+    }
+   ]
+  },
+  {
+   "name": "Security manager",
+   "about": "Sets priorities, manages risk and answers to leadership.",
+   "steps": [
+    {
+     "exam": "SC-900",
+     "why": "Enough to talk with your team about the tools."
+    },
+    {
+     "exam": "CISSP",
+     "why": "Covers risk, governance and every security field."
+    },
+    {
+     "exam": "SC-100",
+     "why": "Links business goals to a security plan."
+    }
+   ]
+  },
+  {
+   "name": "Identity specialist",
+   "about": "Looks after sign-ins, access and admin rights.",
+   "steps": [
+    {
+     "exam": "SC-900",
+     "why": "Start with the ideas."
+    },
+    {
+     "exam": "SC-300",
+     "why": "The main exam for this job."
+    },
+    {
+     "exam": "SC-100",
+     "why": "The next step, if you want to design it."
+    }
+   ]
+  },
+  {
+   "name": "Data protection specialist",
+   "about": "Finds, labels and protects sensitive information.",
+   "steps": [
+    {
+     "exam": "SC-900",
+     "why": "Start with the ideas."
+    },
+    {
+     "exam": "SC-401",
+     "why": "The main exam for this job."
+    },
+    {
+     "exam": "AB-650",
+     "why": "Shows how Copilot and agents reach the data you protect."
+    }
+   ]
+  },
+  {
+   "name": "Azure administrator",
+   "about": "Runs servers, storage and networks in Azure.",
+   "steps": [
+    {
+     "exam": "AZ-104",
+     "why": "The main exam for this job."
+    },
+    {
+     "exam": "AZ-700",
+     "why": "Go deeper on networks."
+    },
+    {
+     "exam": "SC-500",
+     "why": "Learn to secure what you run."
+    }
+   ]
+  },
+  {
+   "name": "Azure architect",
+   "about": "Designs systems in Azure and explains the trade-offs.",
+   "steps": [
+    {
+     "exam": "AZ-104",
+     "why": "You need this one before AZ-305 counts."
+    },
+    {
+     "exam": "AZ-305",
+     "why": "The architect exam itself."
+    },
+    {
+     "exam": "AZ-700",
+     "why": "Networks are where many designs go wrong."
+    }
+   ]
+  },
+  {
+   "name": "Network engineer",
+   "about": "Connects offices, clouds and apps.",
+   "steps": [
+    {
+     "exam": "AZ-104",
+     "why": "The Azure basics."
+    },
+    {
+     "exam": "AZ-700",
+     "why": "The main exam for this job."
+    },
+    {
+     "exam": "SC-500",
+     "why": "Adds the security side."
+    }
+   ]
+  },
+  {
+   "name": "Microsoft 365 administrator",
+   "about": "Runs mail, files, Teams and Copilot.",
+   "steps": [
+    {
+     "exam": "AB-650",
+     "why": "The main exam for this job."
+    },
+    {
+     "exam": "Exchange Online",
+     "why": "Mail skills the exam only touches on."
+    },
+    {
+     "exam": "SC-300",
+     "why": "Go deeper on accounts and access."
+    },
+    {
+     "exam": "SC-401",
+     "why": "Go deeper on protecting data."
+    }
+   ]
+  }
+ ]
+}

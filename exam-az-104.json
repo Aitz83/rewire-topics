@@ -1,0 +1,643 @@
+{
+ "deck": "Exam: AZ-104",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "AZ-104 is hands-on Azure administration",
+   "body": "It leads to Azure Administrator Associate, and you need it before AZ-305 counts. These cards are original practice based on the public outline, not real exam questions.",
+   "source": "About the exam · Microsoft Learn study guide",
+   "simpler": "It asks you to run the place, not design it.",
+   "example": "You may be shown a template and asked what it creates, so build a few things in a free account."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which role lets someone manage all resources but not give access to others?",
+   "options": [
+    "Owner",
+    "User Access Administrator",
+    "Contributor"
+   ],
+   "answer": "Contributor",
+   "body": "Owner can do both. Contributor can't assign roles.",
+   "source": "Identities and governance · AZ-104 outline",
+   "simpler": "They can rearrange the furniture but not hand out keys.",
+   "example": "A project lead can build servers, but asks you to add a teammate."
+  },
+  {
+   "kind": "quiz",
+   "title": "Someone is a Reader on a subscription and a Contributor on one resource group in it. What can they do in that group?",
+   "options": [
+    "Read and change resources",
+    "Read only, since the higher level wins",
+    "Nothing, because the two roles conflict"
+   ],
+   "answer": "Read and change resources",
+   "body": "Role assignments add together and are inherited from above.",
+   "source": "Identities and governance · AZ-104 outline",
+   "simpler": "Two keys open more doors than one.",
+   "example": "They can look around the subscription but only change things in that group."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want a rule to apply to 20 subscriptions at once. What do you put them in?",
+   "options": [
+    "A resource group",
+    "A management group",
+    "An administrative unit in Entra ID"
+   ],
+   "answer": "A management group",
+   "body": "Policies and roles set there pass down to everything inside.",
+   "source": "Identities and governance · AZ-104 outline",
+   "simpler": "Put a notice in the lobby, not on every door.",
+   "example": "One policy on the group limits where all 20 can create resources."
+  },
+  {
+   "kind": "quiz",
+   "title": "New resources must be created in New Zealand North only. What enforces it?",
+   "options": [
+    "An Azure Policy for allowed locations",
+    "A tag called \"region\"",
+    "A budget with an alert at 80%"
+   ],
+   "answer": "An Azure Policy for allowed locations",
+   "body": "The request is refused if the location isn't on the list.",
+   "source": "Identities and governance · AZ-104 outline",
+   "simpler": "The form won't accept another answer.",
+   "example": "Someone picks Australia East by habit, and the deployment fails."
+  },
+  {
+   "kind": "quiz",
+   "title": "A resource has a read-only lock. What can an Owner do to it?",
+   "options": [
+    "View it, but not change it",
+    "Change it, but not delete it",
+    "Anything, as locks don't apply to owners"
+   ],
+   "answer": "View it, but not change it",
+   "body": "They'd have to remove the lock first.",
+   "source": "Identities and governance · AZ-104 outline",
+   "simpler": "The cabinet is glass and locked.",
+   "example": "Even changing a setting fails until the lock comes off."
+  },
+  {
+   "kind": "quiz",
+   "title": "Tags on a resource group: do the resources inside get them?",
+   "options": [
+    "Yes, always",
+    "Only virtual machines and their disks",
+    "Not by default"
+   ],
+   "answer": "Not by default",
+   "body": "A policy can copy tags down if you need that.",
+   "source": "Identities and governance · AZ-104 outline",
+   "simpler": "A label on the box isn't a label on each book.",
+   "example": "The cost report shows gaps until a policy adds the tag to each resource."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want an email when spending reaches 80% of the monthly plan. What do you create?",
+   "options": [
+    "A spending lock",
+    "A budget with an alert",
+    "An Advisor recommendation for each resource"
+   ],
+   "answer": "A budget with an alert",
+   "body": "It warns you. It doesn't stop anything by itself.",
+   "source": "Identities and governance · AZ-104 outline",
+   "simpler": "The fuel light, not the brake.",
+   "example": "On the 19th the team gets an email and finds a forgotten test server."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does Azure Advisor do?",
+   "options": [
+    "Suggests savings and improvements",
+    "Approves changes before they go live",
+    "Assigns roles to new members of staff"
+   ],
+   "answer": "Suggests savings and improvements",
+   "body": "It covers cost, security, reliability, performance and operations.",
+   "source": "Identities and governance · AZ-104 outline",
+   "simpler": "A free second opinion.",
+   "example": "It points out a server that has used 3% of its CPU all month."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want licences given out by department without doing it by hand. What do you use?",
+   "options": [
+    "Group-based licensing",
+    "A custom Azure role",
+    "A shared account for each department"
+   ],
+   "answer": "Group-based licensing",
+   "body": "People get the licence when they join the group and lose it when they leave.",
+   "source": "Identities and governance · AZ-104 outline",
+   "simpler": "The uniform comes with the team.",
+   "example": "A new hire joins the Sales group, and mail is ready in minutes."
+  },
+  {
+   "kind": "quiz",
+   "title": "You need to let a partner's consultant into one resource group. What's the right first step?",
+   "options": [
+    "Create a normal user and share the password",
+    "Invite them as a guest, then assign a role",
+    "Move the resource group into their tenant"
+   ],
+   "answer": "Invite them as a guest, then assign a role",
+   "body": "They sign in with their own work account.",
+   "source": "Identities and governance · AZ-104 outline",
+   "simpler": "A visitor pass, not a staff card.",
+   "example": "When the job ends, you remove one guest account."
+  },
+  {
+   "kind": "quiz",
+   "title": "Data must survive the loss of a whole region, and be readable from the second one at any time. Which redundancy?",
+   "options": [
+    "Zone-redundant (ZRS)",
+    "Read-access geo-redundant (RA-GRS)",
+    "Geo-redundant (GRS), after a call to support"
+   ],
+   "answer": "Read-access geo-redundant (RA-GRS)",
+   "body": "GRS copies to a second region, but you can't read it there until a failover.",
+   "source": "Storage · AZ-104 outline",
+   "simpler": "A spare copy you're allowed to open.",
+   "example": "The main region is down, and the website still shows its images."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does zone-redundant storage protect against?",
+   "options": [
+    "Losing one data centre in the region",
+    "Losing the whole region",
+    "Someone deleting the files by mistake"
+   ],
+   "answer": "Losing one data centre in the region",
+   "body": "It keeps three copies in separate zones of one region.",
+   "source": "Storage · AZ-104 outline",
+   "simpler": "Three buildings in the same town.",
+   "example": "One building loses power, and nobody notices."
+  },
+  {
+   "kind": "quiz",
+   "title": "Files are rarely read, but must open straight away when needed. Which tier is cheapest to store them in?",
+   "options": [
+    "Hot",
+    "Archive, with high priority",
+    "Cold"
+   ],
+   "answer": "Cold",
+   "body": "Archive is cheaper, but takes hours to bring back.",
+   "source": "Storage · AZ-104 outline",
+   "simpler": "The shelf in the garage, not the unit across town.",
+   "example": "An old report opens at once, for a small reading fee."
+  },
+  {
+   "kind": "quiz",
+   "title": "Logs should move to a cheaper tier after 30 days and be deleted after a year. What does that?",
+   "options": [
+    "Object replication",
+    "A lifecycle management policy",
+    "A script that an admin runs each month"
+   ],
+   "answer": "A lifecycle management policy",
+   "body": "Rules act on a blob's age or last use.",
+   "source": "Storage · AZ-104 outline",
+   "simpler": "A filing clerk who never forgets.",
+   "example": "The storage bill falls without anyone touching it."
+  },
+  {
+   "kind": "quiz",
+   "title": "You gave out a SAS link and need to cancel it early. What makes that easy?",
+   "options": [
+    "A longer expiry date",
+    "A stored access policy",
+    "Blob versioning on the container"
+   ],
+   "answer": "A stored access policy",
+   "body": "Change or delete the policy, and the links that use it stop working.",
+   "source": "Storage · AZ-104 outline",
+   "simpler": "Cancel the guest list, not each ticket.",
+   "example": "A link was forwarded by mistake. You delete the policy, and it's dead."
+  },
+  {
+   "kind": "quiz",
+   "title": "You must change a storage account key without breaking the app. How?",
+   "options": [
+    "Move the app to key 2, then regenerate key 1",
+    "Regenerate both keys at the same time",
+    "Delete the storage account and restore it from backup"
+   ],
+   "answer": "Move the app to key 2, then regenerate key 1",
+   "body": "That's why there are two keys.",
+   "source": "Storage · AZ-104 outline",
+   "simpler": "Cut the new key before changing the lock.",
+   "example": "The app never notices, and the old key is useless."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which tool copies a large amount of data to blob storage from the command line?",
+   "options": [
+    "Azure Bastion",
+    "Azure Resource Graph Explorer",
+    "AzCopy"
+   ],
+   "answer": "AzCopy",
+   "body": "It's built for fast transfers and can carry on after a break.",
+   "source": "Storage · AZ-104 outline",
+   "simpler": "A removal truck, not a shopping bag.",
+   "example": "Two terabytes copy overnight, and a dropped connection doesn't start it again."
+  },
+  {
+   "kind": "quiz",
+   "title": "Someone deleted a file from an Azure file share an hour ago. What's the quickest way to get it back?",
+   "options": [
+    "Fail over the storage account",
+    "Ask Microsoft support to undo the change",
+    "Restore it from a share snapshot"
+   ],
+   "answer": "Restore it from a share snapshot",
+   "body": "Snapshots are read-only copies from a point in time.",
+   "source": "Storage · AZ-104 outline",
+   "simpler": "Yesterday's photo of the shelf.",
+   "example": "The user finds it under Previous Versions and copies it back."
+  },
+  {
+   "kind": "quiz",
+   "title": "Two servers run the same app. How do you protect it from the loss of a data centre in the region?",
+   "options": [
+    "Put both in one availability set",
+    "Give both servers a larger size",
+    "Put them in different availability zones"
+   ],
+   "answer": "Put them in different availability zones",
+   "body": "An availability set only spreads them across racks in one place.",
+   "source": "Compute · AZ-104 outline",
+   "simpler": "Two shops in different streets, not two tills in one shop.",
+   "example": "Zone 1 loses power, and the site runs from zone 2."
+  },
+  {
+   "kind": "quiz",
+   "title": "You resize a running virtual machine. What should you expect?",
+   "options": [
+    "It restarts",
+    "Its disks are wiped",
+    "It moves to another region on its own"
+   ],
+   "answer": "It restarts",
+   "body": "If the size isn't available on its current hardware, you must stop it first.",
+   "source": "Compute · AZ-104 outline",
+   "simpler": "Changing the engine means a short stop.",
+   "example": "You do it at lunch, and it's back in a few minutes."
+  },
+  {
+   "kind": "quiz",
+   "title": "A server has been shut down from inside Windows. Are you still paying for its compute?",
+   "options": [
+    "No, because it's turned off",
+    "Only on weekdays, at the standard rate",
+    "Yes, until it's deallocated"
+   ],
+   "answer": "Yes, until it's deallocated",
+   "body": "Stop it from Azure to release the hardware. Disks still cost money either way.",
+   "source": "Compute · AZ-104 outline",
+   "simpler": "The meter runs while the taxi waits.",
+   "example": "A test server \"off\" since March has cost hundreds."
+  },
+  {
+   "kind": "quiz",
+   "title": "Demand rises and falls through the day. What adds and removes identical servers for you?",
+   "options": [
+    "An availability set",
+    "A Virtual Machine Scale Set",
+    "Azure Site Recovery with a second region"
+   ],
+   "answer": "A Virtual Machine Scale Set",
+   "body": "It scales on a rule or a timetable.",
+   "source": "Compute · AZ-104 outline",
+   "simpler": "More tills open when the queue grows.",
+   "example": "It runs two servers at night and ten at noon."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does encryption at host add?",
+   "options": [
+    "A password prompt when the server starts",
+    "Encryption of temp disks and caches too",
+    "A second copy of the data in another zone"
+   ],
+   "answer": "Encryption of temp disks and caches too",
+   "body": "Data is encrypted on the machine that hosts your VM, before it reaches storage.",
+   "source": "Compute · AZ-104 outline",
+   "simpler": "Lock the desk drawers, not only the filing room.",
+   "example": "An audit asks about temporary data, and it's covered."
+  },
+  {
+   "kind": "quiz",
+   "title": "In a Bicep file, what is a parameter for?",
+   "options": [
+    "Listing the resources that already exist",
+    "Storing the result of the last deployment",
+    "Passing in a value at deployment"
+   ],
+   "answer": "Passing in a value at deployment",
+   "body": "One file can then build test and production.",
+   "source": "Compute · AZ-104 outline",
+   "simpler": "Blanks on a form.",
+   "example": "The same file makes a small server for testing and a large one for real."
+  },
+  {
+   "kind": "quiz",
+   "title": "You deploy an ARM template in complete mode. What happens to resources in the group that aren't in the template?",
+   "options": [
+    "They're left alone",
+    "They're deleted",
+    "They're moved to a new resource group"
+   ],
+   "answer": "They're deleted",
+   "body": "Incremental, the default, leaves them alone.",
+   "source": "Compute · AZ-104 outline",
+   "simpler": "\"Only these things belong in this room.\"",
+   "example": "Someone uses it without thinking, and a storage account disappears."
+  },
+  {
+   "kind": "quiz",
+   "title": "What shows the effect of a template before you deploy it?",
+   "options": [
+    "What-if",
+    "Export template",
+    "The activity log for the resource group"
+   ],
+   "answer": "What-if",
+   "body": "It lists what would be created, changed or deleted.",
+   "source": "Compute · AZ-104 outline",
+   "simpler": "Measure twice, cut once.",
+   "example": "It shows a delete you didn't expect, so you stop."
+  },
+  {
+   "kind": "quiz",
+   "title": "You need to run one container for ten minutes, with nothing to manage. What's simplest?",
+   "options": [
+    "An AKS cluster with one node",
+    "A virtual machine with Docker installed",
+    "Azure Container Instances"
+   ],
+   "answer": "Azure Container Instances",
+   "body": "You pay for the seconds it runs.",
+   "source": "Compute · AZ-104 outline",
+   "simpler": "Hire a van for the hour, don't buy one.",
+   "example": "A nightly job starts, converts some files and disappears."
+  },
+  {
+   "kind": "quiz",
+   "title": "Your containers should scale to zero when idle, without you running Kubernetes. What fits?",
+   "options": [
+    "Azure Container Registry",
+    "App Service on the Free plan",
+    "Azure Container Apps"
+   ],
+   "answer": "Azure Container Apps",
+   "body": "It scales on web traffic or events. The registry only stores images.",
+   "source": "Compute · AZ-104 outline",
+   "simpler": "The lights go off when the room is empty.",
+   "example": "An app used on Mondays costs almost nothing for the rest of the week."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want to test a new version of a web app live, then switch with no downtime. What do you use?",
+   "options": [
+    "Deployment slots",
+    "A second App Service plan",
+    "A backup taken just before the change"
+   ],
+   "answer": "Deployment slots",
+   "body": "Swap staging with production, and swap back if it goes wrong.",
+   "source": "Compute · AZ-104 outline",
+   "simpler": "Change the set behind the curtain.",
+   "example": "The new version fails, and one click brings the old one back."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which change to an App Service plan is scaling out?",
+   "options": [
+    "Moving to a plan with more memory",
+    "Adding a custom domain and certificate",
+    "Adding more instances"
+   ],
+   "answer": "Adding more instances",
+   "body": "Up means bigger. Out means more.",
+   "source": "Compute · AZ-104 outline",
+   "simpler": "Hire more waiters, not a stronger one.",
+   "example": "Three instances share the load on sale day."
+  },
+  {
+   "kind": "quiz",
+   "title": "You add a custom domain to a web app. How does Azure check you own it?",
+   "options": [
+    "A phone call to the owner",
+    "A copy of your company registration",
+    "A DNS record you create"
+   ],
+   "answer": "A DNS record you create",
+   "body": "You add the record it gives you, and then it maps the name.",
+   "source": "Compute · AZ-104 outline",
+   "simpler": "Prove it's your letterbox by putting up a sign.",
+   "example": "You add a TXT record, and it verifies in a few minutes."
+  },
+  {
+   "kind": "quiz",
+   "title": "VNet A is peered with B, and B is peered with C. Can A reach C?",
+   "options": [
+    "Yes, automatically",
+    "Only if they're in the same region",
+    "Not without extra setup"
+   ],
+   "answer": "Not without extra setup",
+   "body": "Peering doesn't pass along. Peer them directly, or route through a hub.",
+   "source": "Virtual networking · AZ-104 outline",
+   "simpler": "Your friend's friend isn't your friend yet.",
+   "example": "A test server in A can't reach C until a third peering is added."
+  },
+  {
+   "kind": "quiz",
+   "title": "Two virtual networks use the same address range. Can they be peered?",
+   "options": [
+    "Yes, if they're in different regions",
+    "No, the ranges can't overlap",
+    "Yes, but only one direction will work"
+   ],
+   "answer": "No, the ranges can't overlap",
+   "body": "Plan addresses before you build.",
+   "source": "Virtual networking · AZ-104 outline",
+   "simpler": "Two houses with the same address confuse the post.",
+   "example": "A company uses 10.0.0.0/16 everywhere, then can't connect anything."
+  },
+  {
+   "kind": "quiz",
+   "title": "An NSG has a rule at priority 100 that allows a port and one at 200 that denies it. What happens?",
+   "options": [
+    "The port is allowed",
+    "The port is denied",
+    "Traffic is allowed half of the time"
+   ],
+   "answer": "The port is allowed",
+   "body": "The lowest number is checked first, and then it stops.",
+   "source": "Virtual networking · AZ-104 outline",
+   "simpler": "First matching line on the list wins.",
+   "example": "A deny rule does nothing because an older allow rule sits above it."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want traffic from a subnet to go through a firewall. What do you create?",
+   "options": [
+    "A route table with a user-defined route",
+    "A service endpoint",
+    "A second NSG on each network card"
+   ],
+   "answer": "A route table with a user-defined route",
+   "body": "Send 0.0.0.0/0 to the firewall's address.",
+   "source": "Virtual networking · AZ-104 outline",
+   "simpler": "Put up a detour sign.",
+   "example": "Every server's internet traffic now appears in the firewall's log."
+  },
+  {
+   "kind": "quiz",
+   "title": "A storage account should have a private address inside your VNet. What do you use?",
+   "options": [
+    "A service endpoint",
+    "A private endpoint",
+    "A public address with a firewall rule"
+   ],
+   "answer": "A private endpoint",
+   "body": "A service endpoint gives a better route, but the storage keeps its public address.",
+   "source": "Virtual networking · AZ-104 outline",
+   "simpler": "Bring the shop into your building.",
+   "example": "The name now resolves to 10.1.2.5, and public access is turned off."
+  },
+  {
+   "kind": "quiz",
+   "title": "You need names such as db1.corp.local to work inside your VNets. What do you set up?",
+   "options": [
+    "A public DNS zone",
+    "A private DNS zone linked to them",
+    "A hosts file copied to each server"
+   ],
+   "answer": "A private DNS zone linked to them",
+   "body": "Auto-registration can add your servers for you.",
+   "source": "Virtual networking · AZ-104 outline",
+   "simpler": "An internal phone book.",
+   "example": "A server is rebuilt with a new address, and its name still works."
+  },
+  {
+   "kind": "quiz",
+   "title": "Your load balancer sends no traffic to one healthy-looking server. What do you check first?",
+   "options": [
+    "Its health probe",
+    "Its operating system licence",
+    "The size of its disk and memory"
+   ],
+   "answer": "Its health probe",
+   "body": "If the probe fails, the server gets no traffic.",
+   "source": "Virtual networking · AZ-104 outline",
+   "simpler": "No answer at roll call means no work.",
+   "example": "The probe checks a page that was renamed last week."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which subnet name does Azure Bastion need?",
+   "options": [
+    "AzureBastionSubnet",
+    "GatewaySubnet",
+    "BastionHostSubnet, sized /30"
+   ],
+   "answer": "AzureBastionSubnet",
+   "body": "It must have that exact name, and be /26 or larger.",
+   "source": "Virtual networking · AZ-104 outline",
+   "simpler": "Some parking spaces are marked.",
+   "example": "The deployment fails until the subnet is renamed."
+  },
+  {
+   "kind": "quiz",
+   "title": "You need to send a text and an email when an alert fires. What holds those contacts?",
+   "options": [
+    "An action group",
+    "A workbook",
+    "An alert processing rule"
+   ],
+   "answer": "An action group",
+   "body": "One group can be used by many alerts.",
+   "source": "Monitoring and recovery · AZ-104 outline",
+   "simpler": "The call list on the fridge.",
+   "example": "The on-call number changes, and you update it in one place."
+  },
+  {
+   "kind": "quiz",
+   "title": "Alerts should stay quiet during a planned upgrade on Sunday. What do you use?",
+   "options": [
+    "Delete the alerts and make them again",
+    "An alert processing rule",
+    "A lower severity for each alert"
+   ],
+   "answer": "An alert processing rule",
+   "body": "It can hold back notifications on a timetable.",
+   "source": "Monitoring and recovery · AZ-104 outline",
+   "simpler": "A \"do not disturb\" sign with an end time.",
+   "example": "The upgrade sets off 50 alerts, and nobody's phone buzzes."
+  },
+  {
+   "kind": "quiz",
+   "title": "Who deleted a virtual machine yesterday? Where do you look?",
+   "options": [
+    "The activity log",
+    "VM Insights",
+    "Metrics for the resource group"
+   ],
+   "answer": "The activity log",
+   "body": "It records changes made to resources, and by whom.",
+   "source": "Monitoring and recovery · AZ-104 outline",
+   "simpler": "The sign-out sheet.",
+   "example": "It shows an account, a time and the delete action."
+  },
+  {
+   "kind": "quiz",
+   "title": "Your virtual machines need daily backups. Where are they kept?",
+   "options": [
+    "On the same disk as the server",
+    "In the archive tier of a file share",
+    "In a Recovery Services vault"
+   ],
+   "answer": "In a Recovery Services vault",
+   "body": "A policy sets how often, and how long to keep them.",
+   "source": "Monitoring and recovery · AZ-104 outline",
+   "simpler": "A bank's safe, not a drawer at home.",
+   "example": "A bad update breaks a server, and you restore last night's copy."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which service keeps a copy of your servers ready in another region?",
+   "options": [
+    "Azure Backup",
+    "Azure Site Recovery",
+    "Azure Monitor with an alert"
+   ],
+   "answer": "Azure Site Recovery",
+   "body": "Backup brings back old data. Site Recovery keeps running copies ready to start.",
+   "source": "Monitoring and recovery · AZ-104 outline",
+   "simpler": "A spare office, not a photo of the old one.",
+   "example": "The region fails, and the servers start in the other one within the hour."
+  },
+  {
+   "kind": "quiz",
+   "title": "How do you practise a failover without affecting users?",
+   "options": [
+    "Turn the main region off for an hour",
+    "Run a test failover in a separate network",
+    "Restore a backup over the live server"
+   ],
+   "answer": "Run a test failover in a separate network",
+   "body": "Clean up the test when you're done.",
+   "source": "Monitoring and recovery · AZ-104 outline",
+   "simpler": "A fire drill, not a fire.",
+   "example": "The test shows the app needs a DNS change that nobody had written down."
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+D Exam: SC-200
+
+S About the exam · Microsoft Learn study guide
+R SC-200 is about running a security operations centre | Nearly half of it is setting up Sentinel and Defender, and the rest is responding and hunting. A small update takes effect on 19 January 2027. These cards are original practice based on the public outline, not real exam questions.
+E You set the traps, answer the alarms, then go looking for what the alarms missed. | Expect to be shown a KQL query and asked what it finds, so practise reading them.
+
+S Running a security operations centre · SC-200 outline
+Q You need logs for alerts today, and want older copies kept cheaply for years. How do Sentinel's tiers handle this? | Keep everything in the analytics tier for 12 years | *Keep recent data in the analytics tier and longer retention in the data lake | Send all of it to the data lake tier only, and write the alert rules there | The analytics tier runs alerts and hunting. The data lake holds data for up to 12 years at a lower cost.
+E Recent papers on the desk, old ones in the basement. | Firewall logs stay fast for 90 days, then sit in the lake in case an old breach comes to light.
+Q A table is moved to the data lake tier only. What stops working on it? | KQL queries | *Analytics rules | Every kind of scheduled job | Real-time features need the analytics tier. You can still query the lake and run jobs.
+E You can visit the archive, but no alarm is wired to it. | A team saves money by moving proxy logs, then finds its proxy rule has gone quiet.
+Q Who can close incidents in Sentinel but not change analytics rules? | Microsoft Sentinel Reader | *Microsoft Sentinel Responder | Microsoft Sentinel Contributor | Reader looks, Responder works incidents, and Contributor changes the setup.
+E Look, act, build. | A new analyst gets Responder, so they can work alerts without breaking a rule.
+Q Which connector suits Windows security events today? | The old Log Analytics agent (MMA) | *Windows Security Events via AMA | Syslog via AMA, with a Windows filter | It uses the Azure Monitor Agent and data collection rules.
+E The new meter reader, with a list of what to read. | A rule collects only sign-in and account events, which cuts the bill.
+Q What decides which Windows events the Azure Monitor Agent collects? | *A data collection rule | An automation rule | A workbook linked to the workspace | It can filter before the data is stored, so you don't pay for noise.
+E Tell the courier which parcels to pick up. | Event 4624 for service accounts is left out, and the volume drops by half.
+Q A firewall sends logs in Common Event Format. How do they reach Sentinel? | Straight from the firewall to a playbook | *Through a Linux log forwarder running the Azure Monitor Agent | By email to a shared mailbox that Sentinel reads every hour | The forwarder receives syslog messages and sends them on.
+E A translator who stands between two people. | The firewall points at one Linux server, which passes everything to the workspace.
+Q Hundreds of PCs can't have an agent, but you need their security events. What do you set up? | A Conditional Access policy | *Windows Event Forwarding to a collector | A separate Sentinel workspace for each PC | The PCs send events to one server, which has the agent.
+E Everyone drops letters in one box, and one courier collects them. | A factory's machines forward to a collector, and nothing new is installed on them.
+Q You want Azure activity logs collected from every current and future subscription. What's the best way? | Turn it on by hand in each one | *Assign an Azure Policy that sets up the diagnostic settings | Export the logs to a spreadsheet once a month | A policy also covers subscriptions created later.
+E A house rule, not a reminder. | A new project subscription appears on Friday and is already sending logs.
+Q Which analytics rule type runs every minute for the fastest detection? | Scheduled | *Near-real-time (NRT) | Anomaly, with its default settings | NRT rules check about once a minute, with a few limits on the query.
+E A guard who never sits down. | Turning off MFA for an admin raises an alert within about a minute.
+Q An automation rule and a playbook: which does what? | *The rule decides when, and the playbook does the steps | The playbook decides when, and the rule sends emails | They're two names for the same feature in Sentinel | Automation rules can also do simple things alone, such as assigning an incident.
+E The rule is the trigger. The playbook is the recipe. | Every high incident is assigned to the on-call person, and a playbook posts in Teams.
+Q A playbook fails because it can't disable a user. What's the likely cause? | The incident has already been closed | *Its identity lacks permission in Entra ID | Playbooks can only send messages, not make changes | A playbook acts as its own identity, so that identity needs the right role.
+E The robot has the instructions but not the key. | Granting its managed identity a user role fixes it.
+Q A known test server keeps raising the same alert. What's the best response in Defender XDR? | Turn off the detection for everyone | *Create a tuning rule limited to that server | Close each alert by hand as it arrives | Narrow tuning removes noise and keeps the detection for everything else.
+E Tell the smoke alarm about the toaster, not the whole house. | The rule hides one scanner's activity, and real attacks still show.
+Q What does automatic attack disruption do? | Restores files from last night's backup | *Contains devices and accounts during an attack | Sends every alert to Microsoft for a decision | It acts at machine speed when Defender is very confident.
+E It shuts the fire doors while you're still running down the hall. | Ransomware starts on one PC, and the stolen account is disabled within minutes.
+Q You want to see the effect of an attack surface reduction rule before enforcing it. Which mode do you pick? | Block | *Audit | Warn, for the whole company | Audit records what would have been blocked.
+E A dress rehearsal. | Audit shows that a finance macro would break, so it gets an exclusion first.
+Q In Defender for Endpoint, what does the automation level of a device group control? | How often its devices scan | *Whether fixes need approval | Who is allowed to sign in to them | Full automation fixes threats at once. Other levels wait for a person.
+E Self-driving, or hands on the wheel. | Laptops are set to full, and servers wait for an analyst.
+Q Which view shows gaps in your detections against known attacker techniques? | The incident queue | *The MITRE ATT&CK page in Sentinel | The list of data connectors, sorted by volume | It maps your rules to techniques so you can see what isn't covered.
+E A map with the unguarded streets left blank. | You have ten rules for initial access and none for exfiltration.
+Q You have a list of known bad IP addresses to match against logs. Where does it go? | *Threat intelligence indicators | A sensitivity label | A new workbook for each address | Built-in rules can then match the indicators to your data.
+E Wanted posters that the guards check automatically. | An address from a partner's report matches an old firewall log.
+Q SOC optimisation in Sentinel mainly suggests what? | New staff rosters for the team | *Better use of your data and wider coverage | Which laptops to replace next | It points to data you pay for but don't use, and to missing detections.
+E An efficiency check on your alarm system. | One table costs hundreds a month, and no rule has ever read it.
+
+S Responding to incidents · SC-200 outline
+P An alert says a laptop is running ransomware. It's still encrypting files. | What do you do first? | Collect an investigation package for the report | *Isolate the device from the network | Email the user and ask what they opened this morning | Containment comes first. The device can still talk to Defender while isolated.
+E Shut the door on the fire, then look for the cause. | Isolation stops it reaching the file server while you investigate.
+Q You need to run commands on a device from the Defender portal. What do you use? | Advanced hunting | *Live response | Device isolation with a custom message | It opens a remote shell for collecting files and running scripts.
+E Reaching into the room without walking there. | An analyst pulls a suspicious file from a laptop in another city.
+Q What does an investigation package contain? | *Forensic details such as processes and connections | A full copy of the hard drive | The user's emails from the last 90 days | It's a zip of system information to look at offline.
+E Photos of the scene, not the whole house. | It shows a scheduled task that keeps restarting the malware.
+Q Which view shows events on one device in order? | The incident graph | *The device timeline | The software inventory for that device | You can filter it and jump to the moment of an alert.
+E Security camera footage for a single room. | At 10:02 a document opens, and at 10:03 PowerShell runs.
+P A user approved an MFA prompt they didn't start, and the attacker is now signed in. | Which step ends the attacker's access soonest? | Ask the user to pick a longer password next week | *Revoke the sessions and reset the credentials | Delete the phishing email from every mailbox | A password change alone can leave existing sessions alive.
+E Change the locks and also ask everyone to leave. | The attacker's browser is signed out, and the old password no longer works.
+Q After a mailbox is broken into, what should you always check for? | A nearly full mailbox | *New inbox and forwarding rules | Old calendar meetings with no attendees | Attackers use rules to hide replies and copy mail out.
+E Check whether they left a window open. | A rule sends anything with "invoice" to a hidden folder.
+Q A phishing email reached 300 people. How do you remove it from all the mailboxes? | *Use threat explorer to delete it | Ask everyone to delete it themselves | Block the sender and leave the emails where they are | Explorer finds every copy and can soft or hard delete them.
+E A product recall, done from one desk. | All 300 copies are gone in minutes, and it lists the four people who clicked.
+Q Defender for Identity reports a possible DCSync attack. What's happening? | Someone is guessing one user's password | *Someone is asking for password data as if they were a domain controller | Two domain controllers have lost contact with each other | It's a way to steal password hashes for the whole domain.
+E A stranger in a uniform asks for the master key list. | The request comes from a workstation, which should never ask.
+Q Which source shows who opened or deleted a file in SharePoint? | The device timeline | *Microsoft Purview Audit | Defender Vulnerability Management reports | The unified audit log covers activity across Microsoft 365.
+E The visitor book for your files. | It shows an account downloaded 400 files at 2 am.
+Q You suspect an app is reading mail through Microsoft Graph. Which logs show its requests? | *Microsoft Graph activity logs | Windows security events | Azure Firewall network rule logs | They record calls to Graph, including which app made them.
+E The phone records for your cloud. | One app read every mailbox in an hour, although it was meant to manage calendars.
+Q How does Security Copilot help with an incident? | It closes incidents without anyone looking | *It summarises the incident and suggests next steps | It replaces the need for logs or detections | You still check its answer against the evidence.
+E A quick colleague whose work you still read. | It turns 40 alerts into one paragraph, and the analyst confirms two key facts.
+P Defender for Cloud alerts that a virtual machine is contacting a crypto-mining pool. | What's the most useful first step? | Buy a larger machine so the app keeps running | *Isolate it, then find how the attacker got in | Dismiss it, since mining doesn't steal data | Mining proves someone can run code there, which matters more than the mining.
+E The free-loader on your power still broke in somehow. | An open management port turns out to be the way in.
+Q An OAuth app with wide permissions looks malicious. What do you do in Defender for Cloud Apps? | *Disable it and revoke its permissions | Lower its risk score by hand | Add it to the approved list while you wait | A password reset doesn't remove an app's access.
+E Take back the key you gave the fake tradesperson. | The app had asked 12 users for mailbox access.
+Q What is case management in the Defender portal for? | Buying support from Microsoft | *Tracking work that covers several incidents | Storing spare laptops for the team | A case holds tasks, notes and linked incidents.
+E A folder for the whole investigation, not one alert. | Three incidents turn out to be one campaign, so they share a case.
+Q During an investigation, what does the evidence tab let you do? | Change which licences users have | *Review and approve actions on files and other items | Edit the logs so that they match your report | Each item has a verdict and a pending or finished action.
+E Exhibits on a table, each with a tag. | Two files are marked malicious, and one waits for approval to be quarantined.
+
+S Threat hunting · SC-200 outline
+Q Which table do you query for processes started on devices? | DeviceNetworkEvents | *DeviceProcessEvents | IdentityLogonEvents, joined to itself | Table names tell you what's inside.
+E Look in the right drawer first. | You search it for PowerShell started by Word.
+Q You want every sign-in to Entra ID in a Sentinel workspace. Which table? | *SigninLogs | SecurityEvent | DeviceLogonEvents for all devices | SecurityEvent holds Windows events, not cloud sign-ins.
+E Cloud door, cloud visitor book. | You count failed sign-ins by country over a week.
+Q What does this do: `where Timestamp > ago(1h)`? | Sorts the newest rows to the top | *Keeps rows from the last hour | Waits an hour before the query starts | Put the time filter first, because it makes the rest faster.
+E Only look at this hour's footage. | The query finishes in two seconds instead of two minutes.
+Q Which operator counts events for each user? | project | *summarize | extend, with a new column | For example, `summarize count() by AccountName`.
+E Sort the coins into piles and count each pile. | One account has 900 failures, and everyone else has fewer than five.
+Q You wrote a good hunting query in Defender XDR and want it to alert you. What do you create? | A workbook | *A custom detection rule | A tuning rule for the same table | It runs your query on a schedule and can also take action.
+E Turn a one-off search into a standing guard. | Your query for odd remote tools now runs every hour.
+Q What does a hunting graph with blast radius show? | How loud an alert was compared with others | *What an attacker could reach from one place | Which country an attack came from | It follows the links between accounts, devices and data.
+E If this domino falls, which others go too? | One helpdesk account leads to an admin server in two steps.
+Q You need to search two years of data in the data lake and use the results in analytics rules. What fits? | An NRT rule | *A KQL job | A watchlist that you update by hand | Jobs can look back as far as 12 years and save results to the analytics tier.
+E Send someone to the archive and have them bring back a summary. | A job finds an old connection to an address that was only named as bad this week.
+Q Why use summary rules? | *To store small totals from very large tables | To summarise incidents for managers in plain English | To delete rows older than a week | Queries on the summary are quick and cheap.
+E Keep the monthly statement, not every receipt. | Billions of firewall rows become one line per address per hour.
+Q When would you hunt with a notebook rather than KQL alone? | To see today's incident count | *To combine data with Python analysis | To block a file hash on all devices | Notebooks add code, charts and machine learning to your queries.
+E A workshop instead of a single tool. | A hunter clusters sign-in times to find accounts that behave like bots.

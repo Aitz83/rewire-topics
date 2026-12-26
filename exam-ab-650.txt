@@ -1,0 +1,91 @@
+D Exam: AB-650
+
+S About the exam · Microsoft Learn study guide
+R AB-650 covers Microsoft 365 and its AI services | MS-102 was retired on 30 November 2026. This exam covers similar ground, plus a large part on Copilot and agents. These cards are original practice based on the public outline, not real exam questions.
+E The old admin job, plus looking after the robots. | More than a third of it is about Copilot, agents and Agent 365.
+
+S Tenants and workloads · AB-650 outline
+Q You add a custom domain to Microsoft 365. How do you prove you own it? | Send a copy of the invoice | *Add a DNS record | Ask Microsoft to call the owner | A TXT record is the usual choice.
+E Put a sign only the owner could put up. | The record goes in, and the domain shows as verified a few minutes later.
+Q Everyone in Marketing should get the same licences automatically. What do you set up? | A shared Marketing account | *Group-based licensing | A bulk upload of users each Monday | Join the group, get the licence.
+E The team shirt comes with joining the team. | A transfer from Sales swaps one set of licences for the other.
+Q Users report that Teams is slow today. Where do you check for a known problem at Microsoft? | Secure Score | *Service health | The audit log, filtered by Teams | It lists current incidents and planned advisories.
+E Check the power company's page before you call an electrician. | It shows a known issue in your region, so you tell staff and wait.
+Q What is Microsoft 365 Backup best at? | Keeping legal records for ten years | *Restoring many sites and mailboxes quickly | Copying laptops to the cloud each night | It's for fast recovery, such as after ransomware. Retention is for keeping records.
+E A fast rewind button. | 400 sites are put back to how they were last night.
+Q Network connectivity insights show an office with slow access to Microsoft 365. What do they often suggest? | Buying faster laptops | *Sending the traffic out to the internet locally | Moving the tenant to another country | Sending it through a distant head office adds delay.
+E Use the nearest on-ramp. | The Dunedin office stops sending its traffic through Auckland.
+Q A shared mailbox needs to hold more than 50 GB. What do you do? | Turn it into a contact | *Assign it an Exchange Online Plan 2 licence | Add more members to the mailbox | Without a licence, the limit is 50 GB.
+E Small locker free, big locker costs. | The support mailbox is full, so it gets a licence and grows to 100 GB.
+Q Only some people should see a set of conversations inside a team. What do you create? | *A private channel | A new tag for those people | A meeting with a hidden invite list | Only its members can open it and read what's inside.
+E A side room off the main hall. | The managers discuss pay without making a whole new team.
+Q You want Copilot in Teams meetings to work, but leave no transcript behind. Which kind of setting controls that? | *A meeting policy for Copilot and transcription | A sensitivity label on the calendar | The user's own language settings in Teams | Admins choose whether Copilot needs a saved transcript.
+E Take notes, then throw the recording away. | A legal team gets help during the call, and nothing is kept.
+Q Who should have access to a SharePoint site connected to a Microsoft 365 group? How is it best managed? | File by file | *Through the group's owners and members | By sharing a link with the whole company | Add people to the group, and they get the site too.
+E Manage the club list, not each chair. | A new team member sees the site, mailbox and calendar at once.
+
+S Governing and securing Microsoft 365 · AB-650 outline
+Q A helpdesk should reset passwords only for the Wellington branch. What do you use? | A Global Administrator with a written rule | *An administrative unit | A separate tenant for the branch | The role then only works on the people inside the unit.
+E Keys for one floor. | They can help Wellington staff, but not the chief executive in Auckland.
+Q How many Global Administrators does Microsoft suggest? | As many as you have admins | *Fewer than five | Exactly one, with no backup | Keep two emergency accounts, and give everyone else smaller roles.
+E Few master keys, but never just one. | Fourteen become three, and the rest get the roles they really use.
+Q You need to update the job title of 2,000 users. What's the best way? | Edit each one in the admin centre | *Use Microsoft Graph PowerShell with a CSV file | Delete and make the accounts again | The older MSOnline module has been retired.
+E A stamp, not a pen. | A ten-line script finishes in a few minutes.
+Q Guests can invite other guests at the moment. Where do you stop that? | *External collaboration settings | The sharing page in Teams | Password protection in Entra ID | You choose who is allowed to invite.
+E Visitors can't bring visitors. | Only staff in one role can invite people from now on.
+Q People choose passwords such as "Company2026". What blocks these? | A longer sign-in page | *A custom banned password list | Self-service password reset, set to weekly | Entra Password Protection also blocks close variations.
+E A list of names that aren't allowed. | "C0mpany2026!" is refused as well.
+Q Self-service password reset is on, but office PCs still want the old password. What's missing? | A licence for Teams | *Password writeback | A new Conditional Access policy | It sends the new password back to on-premises Active Directory.
+E Tell both offices about the new key. | After writeback is on, one reset works everywhere.
+Q A user can't sign in and swears the password is right. Where do you look first? | *The sign-in logs | The Teams usage report | The mailbox's message trace | They show the reason, such as a blocked policy or failed MFA.
+E Read the doorman's notes. | It says a policy needs a compliant device, and theirs isn't.
+Q You want risky sign-ins to need MFA automatically. What do you create? | A retention policy | *A Conditional Access policy using sign-in risk | A weekly report for the security team | It needs Entra ID P2.
+E Ask for more ID when something looks off. | A sign-in from an odd network is challenged. Normal ones aren't.
+Q You want Microsoft's recommended email protection with little tuning. What do you turn on? | A mail flow rule for each threat | *Preset security policies | The oldest custom policies you have | Choose Standard or Strict, and Microsoft keeps them up to date.
+E The set menu. | Executives get Strict, and everyone else gets Standard.
+Q You want to see who would fall for a fake email, then train them. What do you use? | Threat explorer | *Attack simulation training | A blocked sender list for the company | It sends safe fakes and can assign lessons.
+E A fire drill for phishing. | 14% click the first time, and 5% after training.
+Q A mailbox is blocked from sending because it sent spam. Where do you release it? | *Restricted entities in the Defender portal | The recycle bin in Exchange | The licence page for that person | Fix the cause first, as the account may be stolen.
+E Don't return the car keys until you know who was driving. | You reset the password, remove a strange rule, then release it.
+Q You want to know if a new DLP policy would annoy people before enforcing it. What do you do? | Turn it on and wait for calls | *Run it in simulation mode | Apply it to the finance team by surprise | You see what would match, with nobody blocked.
+E A practice run. | It would have blocked 300 normal invoices, so you narrow it.
+Q Which one keeps a copy of a file for five years, even if the owner deletes it? | A sensitivity label with encryption | *A retention policy | A DLP policy with a policy tip | Labels protect, DLP stops leaks, and retention keeps or deletes.
+E Lock, guard, archive. | A deleted plan is found three years later.
+Q Files need a label that stays with them and controls who can open them. What do you publish? | *A sensitivity label policy | An alert policy | A distribution list for each kind of file | The policy decides who sees the labels in their apps.
+E Make the stamps, then hand them out. | "Confidential" appears in Word for the people in the policy.
+Q Where do you see risky use of AI tools, including sites that aren't Microsoft's? | Service health | *Purview DSPM | The billing page for Copilot | It shows prompts and sensitive data shared with AI apps.
+E A view over the shoulder of your AI use. | It finds customer lists being pasted into a free chatbot.
+Q A user has clicked a bad link. What shows you every step of the investigation and the suggested fixes? | *Automated investigation in Defender | The user's profile page | A new eDiscovery case for the mailbox | You approve or reject the fixes in the action centre.
+E An assistant that gathers the evidence first. | It finds the same email in six more mailboxes.
+Q A project ended, and nobody knows if its guests still need access. What helps every quarter? | A reminder in someone's calendar | *An access review with automatic removal | A new site for each project | No answer can be set to mean no access.
+E Reapply for your visitor pass. | 22 guests aren't confirmed, so they're removed.
+
+S Copilot and agents · AB-650 outline
+Q What can Microsoft 365 Copilot show a user? | Everything in the tenant | *Only what that user already has access to | Only files that the user created | So fix oversharing before you roll it out.
+E It reads with your eyes. | It quotes a pay file because the site was shared with everyone.
+Q You want to keep a site out of Copilot and company-wide search, without changing who can open it. What do you use? | Restricted Access Control | *Restricted Content Discovery | A retention policy that deletes the files | Permissions stay the same. The content is just harder to stumble on.
+E Take the book out of the catalogue, but leave it on the shelf. | The merger site stops showing up in answers, and its team can still use it.
+Q Only one group should open a sensitive site, even if old sharing links still exist. What do you use? | *Restricted Access Control | Restricted Content Discovery | A warning banner on the home page | People outside the group are blocked, whatever links they have.
+E Change the lock, so old keys don't work. | A link from 2022 now shows "access denied".
+Q How do you find overshared sites before a Copilot rollout? | Ask each site owner by email | *Run data access governance reports | Wait for Copilot to show you | They're part of SharePoint Advanced Management.
+E Check for unlocked doors before the guests arrive. | The report lists 60 sites open to everyone in the company.
+Q Copilot must not summarise files labelled Highly Confidential. What do you create? | A second label for the same files | *A DLP policy for the Copilot location | A Conditional Access policy for Word | It can stop Copilot using labelled files and emails.
+E "Don't read this one out loud." | Copilot gives a link to the file but won't summarise it.
+Q Which part of the admin centre lists every agent in your organisation? | The licence page | *The agent registry | Message centre, under new features | It covers Microsoft agents and others that have been found.
+E The staff list for robots. | You find 90 agents, and 12 of them have no owner.
+Q What's the split between Agent 365 and Entra Agent ID? | They're two names for one product | *Agent 365 lists and governs agents, Entra gives them identities | Agent 365 is for testing, and Entra is for real use | Conditional Access for agents is set in Entra.
+E One is the staff list. The other issues the badges. | You block an agent in one place and limit its sign-ins in the other.
+Q An agent's owner has left the company. Why does it matter? | The agent stops at midnight | *Nobody is responsible for what it does | Its answers get shorter each week | The admin centre shows agents without owners, so you can give them a new one.
+E A dog off its lead. | An old agent still has access to the finance site, and nobody is checking.
+Q Users ask to publish their own agents to everyone. What should happen first? | They go live straight away | *An admin reviews the request | Each one gets a Copilot licence | You can approve, reject or block them.
+E Check the stall before it opens at the market. | One agent wants to read all mail, so it's sent back.
+Q You want to know if people use Copilot after you've bought it. Where do you look? | *The Copilot usage report | The sign-in logs | The network connectivity page | It shows active users for each app.
+E Check who's using the gym membership. | Forty licences haven't been used in a month, so they move to other people.
+Q Agents billed by use cost more than planned. What should you set up? | A ban on all agents | *Budgets and alerts for pay-as-you-go | More licences for every user | You can see which agents and groups spend the most.
+E Watch the meter. | One busy agent turns out to be 70% of the bill.
+Q Copilot should answer using data from a ticketing system outside Microsoft 365. What do you set up? | A guest account for the system | *A Copilot connector | A sensitivity label for tickets | It brings the content in and respects who can see it.
+E Add another bookcase to the library. | "What's open for this customer?" now includes their tickets.
+Q You don't want Copilot to use the public web in its answers. What do you change? | *The web search policy for Copilot | The spam filter | The default browser on every device | It can be set for some users or for everyone.
+E Keep the windows shut. | Legal staff get answers from company files only.
+Q An agent needs access to a SharePoint site for three months. How do you keep it under control? | Add it as a site owner for good | *Give its identity an access package that expires | Share a staff member's password with it | Agent identities can use the same governance as people.
+E A temporary badge for a temporary worker. | In April, the access goes unless its sponsor renews it.

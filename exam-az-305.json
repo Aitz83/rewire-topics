@@ -1,0 +1,587 @@
+{
+ "deck": "Exam: AZ-305",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "AZ-305 is about choosing, not clicking",
+   "body": "It leads to Azure Solutions Architect Expert, and you need AZ-104 to earn that. These cards are original practice based on the public outline, not real exam questions.",
+   "source": "About the exam · Microsoft Learn study guide",
+   "simpler": "AZ-104 asks how to build it. AZ-305 asks which one to build, and why.",
+   "example": "Several answers often work. The right one meets every requirement for the least cost and effort."
+  },
+  {
+   "kind": "quiz",
+   "title": "Several teams need to search logs from many apps, but each should only see its own. What do you recommend?",
+   "options": [
+    "A separate tenant for each team",
+    "One Log Analytics workspace with resource-based access",
+    "A storage account that every team can read"
+   ],
+   "answer": "One Log Analytics workspace with resource-based access",
+   "body": "People see logs for the resources they already have rights to.",
+   "source": "Identity, governance and monitoring · AZ-305 outline",
+   "simpler": "One library where your card opens your shelves.",
+   "example": "The security team sees everything, and the web team sees only its own app."
+  },
+  {
+   "kind": "quiz",
+   "title": "Logs must go to a third-party security tool as they happen. Where do you send them?",
+   "options": [
+    "A storage account",
+    "A Log Analytics workspace with long retention",
+    "Event Hubs"
+   ],
+   "answer": "Event Hubs",
+   "body": "Event Hubs streams data out. Storage suits cheap long-term keeping.",
+   "source": "Identity, governance and monitoring · AZ-305 outline",
+   "simpler": "A pipe, not a tank.",
+   "example": "Diagnostic settings send events to a hub, and the other tool reads from it."
+  },
+  {
+   "kind": "quiz",
+   "title": "Developers want to see slow requests and failures inside their web app. What do you recommend?",
+   "options": [
+    "Network Watcher",
+    "Application Insights",
+    "Azure Advisor, with weekly reports"
+   ],
+   "answer": "Application Insights",
+   "body": "It traces requests, dependencies and errors.",
+   "source": "Identity, governance and monitoring · AZ-305 outline",
+   "simpler": "A heart monitor for the app.",
+   "example": "It shows one slow database call behind every late page."
+  },
+  {
+   "kind": "quiz",
+   "title": "An app on Azure servers must read secrets with no stored credentials. What do you design?",
+   "options": [
+    "A service principal with a yearly secret",
+    "A configuration file that only admins can read",
+    "A managed identity with access to Key Vault"
+   ],
+   "answer": "A managed identity with access to Key Vault",
+   "body": "Nothing to store means nothing to leak.",
+   "source": "Identity, governance and monitoring · AZ-305 outline",
+   "simpler": "The app shows its own face, not a borrowed key.",
+   "example": "A copied config file tells an attacker nothing."
+  },
+  {
+   "kind": "quiz",
+   "title": "Customers need to sign up for your app with an email or a social account. What fits?",
+   "options": [
+    "Guest accounts made by the helpdesk",
+    "Entra Domain Services with a trust",
+    "Microsoft Entra External ID"
+   ],
+   "answer": "Microsoft Entra External ID",
+   "body": "It keeps customers apart from staff.",
+   "source": "Identity, governance and monitoring · AZ-305 outline",
+   "simpler": "A public entrance, separate from the staff door.",
+   "example": "A shopper signs up with Google, and never appears in the staff directory."
+  },
+  {
+   "kind": "quiz",
+   "title": "An old app in Azure needs Kerberos and LDAP, and nobody wants to run domain controllers. What do you recommend?",
+   "options": [
+    "Entra Domain Services",
+    "Entra ID on its own",
+    "A managed identity for each user of the app"
+   ],
+   "answer": "Entra Domain Services",
+   "body": "It gives you a managed domain with the older protocols.",
+   "source": "Identity, governance and monitoring · AZ-305 outline",
+   "simpler": "Rent the old machinery without looking after it.",
+   "example": "The app joins the managed domain, and no code changes."
+  },
+  {
+   "kind": "quiz",
+   "title": "A company has separate rules for production and testing across 30 subscriptions. How do you organise them?",
+   "options": [
+    "By the age of each subscription",
+    "One resource group that holds everything",
+    "Management groups for each set of rules"
+   ],
+   "answer": "Management groups for each set of rules",
+   "body": "Policies pass down, so each side gets its own.",
+   "source": "Identity, governance and monitoring · AZ-305 outline",
+   "simpler": "Two floors, each with its own house rules.",
+   "example": "Production denies public addresses. Testing only reports them."
+  },
+  {
+   "kind": "quiz",
+   "title": "Finance wants costs split by department, but resources are mixed together. What's the simplest design?",
+   "options": [
+    "Tags for department, required by policy",
+    "One subscription for each person",
+    "A different region for each department"
+   ],
+   "answer": "Tags for department, required by policy",
+   "body": "A policy stops people forgetting, and cost reports can group by tag.",
+   "source": "Identity, governance and monitoring · AZ-305 outline",
+   "simpler": "Name labels on the lunches in a shared fridge.",
+   "example": "The monthly report splits one bill into six."
+  },
+  {
+   "kind": "quiz",
+   "title": "New subscriptions should arrive with networking, policy and logging already in place. What do you recommend?",
+   "options": [
+    "A checklist for project managers",
+    "An Azure landing zone",
+    "A larger budget for each new team"
+   ],
+   "answer": "An Azure landing zone",
+   "body": "It's a tested starting design that you can deploy as code.",
+   "source": "Identity, governance and monitoring · AZ-305 outline",
+   "simpler": "Move into a flat with power and locks already working.",
+   "example": "A new team starts building on day one, inside the rules."
+  },
+  {
+   "kind": "quiz",
+   "title": "Contractors need access to a set of apps for 60 days, with approval. What do you design?",
+   "options": [
+    "Permanent guest accounts",
+    "A shared account with a new password each month",
+    "An access package with an expiry date"
+   ],
+   "answer": "An access package with an expiry date",
+   "body": "It bundles access, approval and an end date.",
+   "source": "Identity, governance and monitoring · AZ-305 outline",
+   "simpler": "A visitor pack that expires.",
+   "example": "On day 61, all of the access goes at once."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want to manage on-site servers with Azure roles and policies. What brings them in?",
+   "options": [
+    "Azure Bastion",
+    "Azure Arc",
+    "Azure Migrate, with an assessment"
+   ],
+   "answer": "Azure Arc",
+   "body": "They can then use Azure roles, policy and monitoring.",
+   "source": "Identity, governance and monitoring · AZ-305 outline",
+   "simpler": "One keyring for both buildings.",
+   "example": "An on-site Linux server follows the same policy as the cloud ones."
+  },
+  {
+   "kind": "quiz",
+   "title": "You're moving an old SQL Server app that uses SQL Agent jobs and queries across databases. What needs the fewest changes?",
+   "options": [
+    "Azure SQL Database",
+    "Azure SQL Managed Instance",
+    "Azure Cosmos DB with a new data model"
+   ],
+   "answer": "Azure SQL Managed Instance",
+   "body": "It's nearly the same as SQL Server, but managed for you.",
+   "source": "Data storage · AZ-305 outline",
+   "simpler": "Move the furniture, don't rebuild it.",
+   "example": "The jobs run on the first night after the move."
+  },
+  {
+   "kind": "quiz",
+   "title": "Fifty small databases are each busy at different times. What saves money?",
+   "options": [
+    "One large database for each customer",
+    "A separate server for each database",
+    "An elastic pool"
+   ],
+   "answer": "An elastic pool",
+   "body": "They share one set of resources.",
+   "source": "Data storage · AZ-305 outline",
+   "simpler": "A shared pot instead of fifty small ones.",
+   "example": "One shop's lunch rush uses what another shop leaves idle."
+  },
+  {
+   "kind": "quiz",
+   "title": "A database is used for a few hours a day, at random times. Which compute choice fits?",
+   "options": [
+    "Serverless, which pauses when idle",
+    "Provisioned, sized for the peak",
+    "Business Critical with a readable copy"
+   ],
+   "answer": "Serverless, which pauses when idle",
+   "body": "You pay for what's used while it's awake.",
+   "source": "Data storage · AZ-305 outline",
+   "simpler": "A light with a motion sensor.",
+   "example": "A test database costs almost nothing at the weekend."
+  },
+  {
+   "kind": "quiz",
+   "title": "One database will grow to 60 TB. Which Azure SQL Database tier is made for that?",
+   "options": [
+    "General Purpose",
+    "Basic, with extra storage added",
+    "Hyperscale"
+   ],
+   "answer": "Hyperscale",
+   "body": "It splits storage from compute and grows as needed.",
+   "source": "Data storage · AZ-305 outline",
+   "simpler": "A warehouse that adds shelves by itself.",
+   "example": "Backups stay quick even as it passes 20 TB."
+  },
+  {
+   "kind": "quiz",
+   "title": "An app needs millisecond reads and writes in several regions at once. Which database do you recommend?",
+   "options": [
+    "Azure SQL Database with a failover group",
+    "Azure Files shared across the regions",
+    "Azure Cosmos DB with multi-region writes"
+   ],
+   "answer": "Azure Cosmos DB with multi-region writes",
+   "body": "It copies data worldwide, and lets you choose how strict the consistency is.",
+   "source": "Data storage · AZ-305 outline",
+   "simpler": "A branch in every city that can also take deposits.",
+   "example": "Shoppers in Auckland and London both write to a nearby copy."
+  },
+  {
+   "kind": "quiz",
+   "title": "What matters most when you choose a Cosmos DB partition key?",
+   "options": [
+    "Many values that spread the load evenly",
+    "A short and memorable name",
+    "Using the date, so new items stay together"
+   ],
+   "answer": "Many values that spread the load evenly",
+   "body": "A poor key sends everyone to one partition.",
+   "source": "Data storage · AZ-305 outline",
+   "simpler": "Don't make everyone queue at one till.",
+   "example": "Customer ID spreads orders well. \"Country\" puts most of them in one place."
+  },
+  {
+   "kind": "quiz",
+   "title": "Analysts want to query huge amounts of raw files, with folder-level permissions. What storage do you recommend?",
+   "options": [
+    "Azure Files on the premium tier",
+    "Data Lake Storage",
+    "Table storage with one row for each file"
+   ],
+   "answer": "Data Lake Storage",
+   "body": "It's blob storage with real folders and fine-grained access.",
+   "source": "Data storage · AZ-305 outline",
+   "simpler": "A filing room with locks on each drawer.",
+   "example": "The sales folder opens for sales analysts only."
+  },
+  {
+   "kind": "quiz",
+   "title": "You need to copy data each night from 12 different sources and reshape it. What do you recommend?",
+   "options": [
+    "Azure Data Factory",
+    "Azure Queue Storage",
+    "Azure Front Door with caching"
+   ],
+   "answer": "Azure Data Factory",
+   "body": "It connects to many sources and runs pipelines on a timetable.",
+   "source": "Data storage · AZ-305 outline",
+   "simpler": "A conveyor belt with a timetable.",
+   "example": "By 6 am, last night's sales are clean and ready."
+  },
+  {
+   "kind": "quiz",
+   "title": "Several servers need to share files using normal Windows paths. What do you recommend?",
+   "options": [
+    "Blob storage in the archive tier",
+    "One managed disk attached to all of them",
+    "Azure Files"
+   ],
+   "answer": "Azure Files",
+   "body": "It works over SMB, so apps see a normal file share.",
+   "source": "Data storage · AZ-305 outline",
+   "simpler": "The office shared drive, without the office server.",
+   "example": "An old app opens its Z: drive just as before."
+  },
+  {
+   "kind": "quiz",
+   "title": "The business can lose at most five minutes of data. Which target is that?",
+   "options": [
+    "RPO",
+    "RTO",
+    "SLA, measured over a month"
+   ],
+   "answer": "RPO",
+   "body": "RPO is how much data you can lose. RTO is how long you can be down.",
+   "source": "Business continuity · AZ-305 outline",
+   "simpler": "How far back does the last save go?",
+   "example": "A daily backup can't meet it, but continuous copying can."
+  },
+  {
+   "kind": "quiz",
+   "title": "Servers must be running in another region within an hour of a disaster. What do you recommend?",
+   "options": [
+    "Azure Site Recovery",
+    "Azure Backup with daily copies",
+    "Availability zones in the main region"
+   ],
+   "answer": "Azure Site Recovery",
+   "body": "It keeps copies ready and starts them in order.",
+   "source": "Business continuity · AZ-305 outline",
+   "simpler": "A spare car with the engine warm.",
+   "example": "The database starts first, then the app, then the website."
+  },
+  {
+   "kind": "quiz",
+   "title": "An Azure SQL database must fail over to another region without changing the connection string. What do you design?",
+   "options": [
+    "A failover group",
+    "A nightly copy to storage",
+    "Zone redundancy, turned on in the main region"
+   ],
+   "answer": "A failover group",
+   "body": "The app uses one name that always points to the live side.",
+   "source": "Business continuity · AZ-305 outline",
+   "simpler": "Call forwarding for your database.",
+   "example": "The region goes down, and the app reconnects to the same name."
+  },
+  {
+   "kind": "quiz",
+   "title": "Attackers often try to delete backups. What do you add to the design?",
+   "options": [
+    "More frequent backups",
+    "Backups kept on the same servers for speed",
+    "Immutable vaults and multi-user approval"
+   ],
+   "answer": "Immutable vaults and multi-user approval",
+   "body": "Backups can't be deleted early, and risky changes need a second person.",
+   "source": "Business continuity · AZ-305 outline",
+   "simpler": "A safe with a timer and two keys.",
+   "example": "A stolen admin account can't wipe the recovery points."
+  },
+  {
+   "kind": "quiz",
+   "title": "An app must stay up if one data centre in the region fails. What's the simplest design?",
+   "options": [
+    "Keep a copy in another country",
+    "Take a backup every 15 minutes",
+    "Spread it over availability zones"
+   ],
+   "answer": "Spread it over availability zones",
+   "body": "Zones are separate buildings with their own power and network.",
+   "source": "Business continuity · AZ-305 outline",
+   "simpler": "Don't put every egg in one building.",
+   "example": "Zone 2 floods, and users don't notice."
+  },
+  {
+   "kind": "quiz",
+   "title": "Users overwrite files in blob storage by accident. What should the design include?",
+   "options": [
+    "A read-only lock on the storage account",
+    "Versioning and soft delete",
+    "A copy in the archive tier each month"
+   ],
+   "answer": "Versioning and soft delete",
+   "body": "You can go back to an earlier version or undo a delete.",
+   "source": "Business continuity · AZ-305 outline",
+   "simpler": "Track changes for your files.",
+   "example": "Yesterday's price list comes back in a minute."
+  },
+  {
+   "kind": "quiz",
+   "title": "A database must be recoverable as it was at 2:14 pm, before a bad script ran. What provides that?",
+   "options": [
+    "Geo-replication",
+    "Point-in-time restore",
+    "A failover group in a second region"
+   ],
+   "answer": "Point-in-time restore",
+   "body": "Replication would copy the mistake too.",
+   "source": "Business continuity · AZ-305 outline",
+   "simpler": "Rewind to just before the spill.",
+   "example": "You restore to 2:13 and copy the missing rows back."
+  },
+  {
+   "kind": "quiz",
+   "title": "Reports must be kept for ten years, but the database only keeps short-term backups. What do you add?",
+   "options": [
+    "A larger service tier",
+    "An extra readable copy in the region",
+    "A long-term retention policy"
+   ],
+   "answer": "A long-term retention policy",
+   "body": "It keeps weekly, monthly or yearly backups for up to ten years.",
+   "source": "Business continuity · AZ-305 outline",
+   "simpler": "Put one yearly photo in the album.",
+   "example": "The auditor asks about 2027, and there's a backup."
+  },
+  {
+   "kind": "quiz",
+   "title": "A team wants containers with full control of Kubernetes. Which service do you recommend?",
+   "options": [
+    "Azure Container Instances",
+    "Azure Kubernetes Service",
+    "Azure Functions on the Consumption plan"
+   ],
+   "answer": "Azure Kubernetes Service",
+   "body": "Container Apps is simpler, but hides the Kubernetes API.",
+   "source": "Infrastructure design · AZ-305 outline",
+   "simpler": "Buy the whole kitchen, not a ready meal.",
+   "example": "They need special controllers that only a real cluster allows."
+  },
+  {
+   "kind": "quiz",
+   "title": "Code should run for a second or two when a file arrives. What's the cheapest fit?",
+   "options": [
+    "A virtual machine that checks a folder",
+    "Azure Functions",
+    "An App Service plan that's always on"
+   ],
+   "answer": "Azure Functions",
+   "body": "You pay for each run, and nothing in between.",
+   "source": "Infrastructure design · AZ-305 outline",
+   "simpler": "A light that turns on when you walk in.",
+   "example": "Ten files a day cost less than a cent."
+  },
+  {
+   "kind": "quiz",
+   "title": "A bank must run 5,000 simulations overnight, each on its own. What do you recommend?",
+   "options": [
+    "Azure Logic Apps",
+    "Azure Batch",
+    "One very large virtual machine"
+   ],
+   "answer": "Azure Batch",
+   "body": "It creates a pool of machines, runs the jobs and removes the machines.",
+   "source": "Infrastructure design · AZ-305 outline",
+   "simpler": "Hire a crowd for one night.",
+   "example": "By morning the results are in, and the machines are gone."
+  },
+  {
+   "kind": "quiz",
+   "title": "Orders must be handled in order, exactly as they came in for each customer. Which service?",
+   "options": [
+    "Event Grid",
+    "Queue Storage with many readers",
+    "Service Bus with sessions"
+   ],
+   "answer": "Service Bus with sessions",
+   "body": "Sessions keep related messages together and in order.",
+   "source": "Infrastructure design · AZ-305 outline",
+   "simpler": "A numbered queue for each family.",
+   "example": "\"Cancel\" never arrives before \"order\"."
+  },
+  {
+   "kind": "quiz",
+   "title": "Many small apps should react when a blob is created. What passes on that news?",
+   "options": [
+    "Event Grid",
+    "Event Hubs",
+    "Service Bus with one queue for each file"
+   ],
+   "answer": "Event Grid",
+   "body": "Event Grid announces that something happened. Event Hubs takes in huge streams of data.",
+   "source": "Infrastructure design · AZ-305 outline",
+   "simpler": "A tap on the shoulder, not a parcel.",
+   "example": "One upload triggers a thumbnail, a scan and an index update."
+  },
+  {
+   "kind": "quiz",
+   "title": "Millions of sensor readings arrive every minute. What takes them in?",
+   "options": [
+    "Event Hubs",
+    "Event Grid",
+    "A Logic App for each sensor"
+   ],
+   "answer": "Event Hubs",
+   "body": "It's built for very large streams, and several readers can use the same data.",
+   "source": "Infrastructure design · AZ-305 outline",
+   "simpler": "A motorway, not a side street.",
+   "example": "One reader draws a live chart while another saves the raw data."
+  },
+  {
+   "kind": "quiz",
+   "title": "Partners need to call your APIs with limits, keys and one front address. What do you recommend?",
+   "options": [
+    "Azure Load Balancer",
+    "A public address for each API",
+    "API Management"
+   ],
+   "answer": "API Management",
+   "body": "It checks, limits and publishes APIs in one place.",
+   "source": "Infrastructure design · AZ-305 outline",
+   "simpler": "A receptionist for all of your services.",
+   "example": "One partner sends too many calls and is slowed, while others aren't."
+  },
+  {
+   "kind": "quiz",
+   "title": "The same product details are read thousands of times a minute. How do you take the load off the database?",
+   "options": [
+    "Add more indexes to every table",
+    "Cache them in Azure Managed Redis",
+    "Move the database to another region"
+   ],
+   "answer": "Cache them in Azure Managed Redis",
+   "body": "Memory is much faster than going back to the database.",
+   "source": "Infrastructure design · AZ-305 outline",
+   "simpler": "Keep the popular items on the counter.",
+   "example": "Page loads drop, and so does the size of database you need."
+  },
+  {
+   "kind": "quiz",
+   "title": "Settings for 20 services should live in one place, with switches to turn features on. What do you recommend?",
+   "options": [
+    "Environment variables on each server",
+    "A shared spreadsheet with version numbers",
+    "Azure App Configuration"
+   ],
+   "answer": "Azure App Configuration",
+   "body": "Keep secrets in Key Vault and link to them.",
+   "source": "Infrastructure design · AZ-305 outline",
+   "simpler": "One control panel for the whole house.",
+   "example": "A new feature is turned on for 5% of users, then for all."
+  },
+  {
+   "kind": "quiz",
+   "title": "Before a move to Azure, you need to know what servers exist and what they'd cost. Which tool?",
+   "options": [
+    "Azure Monitor",
+    "Azure Advisor, after the move is finished",
+    "Azure Migrate"
+   ],
+   "answer": "Azure Migrate",
+   "body": "It finds servers, suggests sizes and estimates cost.",
+   "source": "Infrastructure design · AZ-305 outline",
+   "simpler": "Count the boxes before you book the truck.",
+   "example": "It finds 30 servers that nobody uses, so they aren't moved."
+  },
+  {
+   "kind": "quiz",
+   "title": "You must move 200 TB, but the office has a slow connection. What do you recommend?",
+   "options": [
+    "AzCopy, running at night",
+    "A second VPN tunnel to the same region",
+    "Azure Data Box"
+   ],
+   "answer": "Azure Data Box",
+   "body": "Microsoft ships you a device, you fill it and send it back.",
+   "source": "Infrastructure design · AZ-305 outline",
+   "simpler": "A truck full of disks beats a thin wire.",
+   "example": "It takes two weeks instead of most of a year."
+  },
+  {
+   "kind": "quiz",
+   "title": "A web app runs in two regions and needs one address, fast delivery and a WAF. What fits?",
+   "options": [
+    "Azure Load Balancer",
+    "Azure Front Door",
+    "Application Gateway in just one region"
+   ],
+   "answer": "Azure Front Door",
+   "body": "It works worldwide at the edge. Application Gateway belongs to one region.",
+   "source": "Infrastructure design · AZ-305 outline",
+   "simpler": "One front door that opens onto the nearest shop.",
+   "example": "A region fails, and visitors land in the other one."
+  },
+  {
+   "kind": "quiz",
+   "title": "A head office needs a private link to Azure with steady speed, not over the internet. What do you recommend?",
+   "options": [
+    "A point-to-site VPN",
+    "VNet peering with the office network",
+    "ExpressRoute"
+   ],
+   "answer": "ExpressRoute",
+   "body": "A site-to-site VPN is cheaper, but it runs over the internet.",
+   "source": "Infrastructure design · AZ-305 outline",
+   "simpler": "Your own lane, not the public motorway.",
+   "example": "Backups finish on time even when the internet is busy."
+  }
+ ]
+}
