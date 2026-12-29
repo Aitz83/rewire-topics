@@ -209,6 +209,28 @@
    "explained": 42
   },
   {
+   "name": "Fa‘a Sāmoa: the Samoan way",
+   "cards": 19,
+   "version": "f08e9151",
+   "files": [
+    "samoa-culture.json"
+   ],
+   "group": "Samoan",
+   "pictured": 3,
+   "explained": 18
+  },
+  {
+   "name": "Fa‘amatai: the chiefly system",
+   "cards": 20,
+   "version": "deac0069",
+   "files": [
+    "samoa-faamatai.json"
+   ],
+   "group": "Samoan",
+   "pictured": 5,
+   "explained": 19
+  },
+  {
    "name": "Identity Governance",
    "cards": 29,
    "version": "c9da4b50",
@@ -368,6 +390,50 @@
    "explained": 42
   },
   {
+   "name": "Samoa: History",
+   "cards": 25,
+   "version": "42cc1b08",
+   "files": [
+    "samoa-history.json"
+   ],
+   "group": "Samoan",
+   "pictured": 3,
+   "explained": 24
+  },
+  {
+   "name": "Samoa: How it all ties together",
+   "cards": 9,
+   "version": "524b90df",
+   "files": [
+    "samoa-connections.json"
+   ],
+   "group": "Samoan",
+   "pictured": 4,
+   "explained": 8
+  },
+  {
+   "name": "Samoan: First words",
+   "cards": 23,
+   "version": "590a38ca",
+   "files": [
+    "samoan-first-words.json"
+   ],
+   "group": "Samoan",
+   "pictured": 2,
+   "explained": 22
+  },
+  {
+   "name": "Samoan: Respect and proverbs",
+   "cards": 11,
+   "version": "f81b2bbe",
+   "files": [
+    "samoan-respect.json"
+   ],
+   "group": "Samoan",
+   "pictured": 2,
+   "explained": 11
+  },
+  {
    "name": "Securing Copilot and AI",
    "cards": 126,
    "version": "2731c647",
@@ -479,8 +545,8 @@
   "count": 16
  },
  "designs": {
-  "version": "e664e1b2",
-  "count": 6
+  "version": "7cd8e444",
+  "count": 14
  },
  "attacks": {
   "version": "4a363e33",

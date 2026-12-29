@@ -1,0 +1,32 @@
+T Two companies, one Monday
+I A merger, 400 new people and a network nobody has seen.
+P A freight company has bought a smaller rival with 400 staff. The deal closes on Monday, and everyone wants shared email, files and calendars. The rival has its own Microsoft 365, no security team and a server room nobody has checked.
+B 11
+C apart | Keep the two networks apart for now | 1 | No direct link between the networks until the new one is checked. Some printing and old apps stay awkward.
+C link | Join the networks on day one | 2 | Everything can reach everything from Monday. It's quick, and people love it.
+C guests | Trusted access between the two tenants | 2 | People use their own account to reach chosen apps and files on the other side. Someone has to choose which.
+C mfa | MFA for everyone in the new company | 2 | All 400 people set it up in a fortnight. Expect a busy help desk.
+C hunt | Search the new company for intruders | 3 | Two weeks looking for signs that someone is already in there. It's slow and costs real money.
+C edr | Your endpoint protection on their computers | 2 | Every new laptop and server reports to your team. Old software may complain.
+C admins | Remove their old admin accounts | 1 | Only named people keep admin rights. A few surprised suppliers will ring you.
+C labels | Labels on the deal and staff files | 2 | Sensitive files stay locked wherever they go. Someone has to label them.
+C payments | Call back before changing bank details | 1 | Finance rings a known number before any change. Each one takes ten minutes.
+C training | A welcome course on security | 1 | An hour online for the new staff. It helps, but people forget.
+C migrate | Move everyone into one tenant this month | 3 | One place for everything, done in a hurry. Old mistakes come along too.
+N Shared files and calendars work on Monday | Staff set up their own sharing with personal accounts, and you're still finding the files. | guests, link, migrate | -
+N Trouble in one company doesn't spread to the other | One bad laptop in the new company stopped freight in both. | apart | link
+N You know who the admins are | Nobody could say who had the keys. One account belonged to a supplier that closed in 2021. | admins | -
+A Already inside | Someone broke into the smaller company three months ago and has been waiting for the deal. | hunt | edr, apart | You find them in the first week, before the two companies share anything. | They're kept to the smaller company, though you only notice them in spring. | They walk across the new link on Monday morning, with everyone else.
+A The password from an old leak | A driver's password turns up in an old leak, and someone tries it on their email. | mfa | edr, training | The password works. The second step doesn't. | An odd sign-in is noticed two days later, after they've read some email. | They're in the mailbox for weeks, learning how both companies talk.
+A The supplier who still has keys | A former IT supplier's admin account gets stolen. It still works. | admins | mfa, hunt | The account was removed on day one. There's nothing left to steal. | It's caught, but it should never have been there. | They make themselves three new admin accounts, and one of them looks like yours.
+A Our bank has changed | An email that mentions the merger asks finance to pay suppliers into a new account. | payments | training, mfa | Finance rings the supplier, who hasn't changed anything. | Somebody thinks it looks odd and asks around. The first payment has gone. | Four payments go out before a real supplier asks where the money is.
+A The server under the stairs | Ransomware starts on a server that nobody had written down. | apart, edr | hunt | It has nowhere to go, or gets stopped where it started. | You'd found the server and planned to fix it next week. It's a bad day, not a bad month. | It reaches both companies in under an hour.
+Q - | The chief executive | We've bought them. Why can't we just join the networks on Monday? | It would be fine, as long as both companies already have a good firewall in place | *Because we'd take on every problem they have before we've looked for any | Because the cabling and network addresses will take several months to plan and change | A link carries trouble as easily as it carries files. Check first, then connect only what's needed.
+Q - | The head of finance | Why would criminals care about our merger? | They'd like to buy the company themselves, or sell the news of it to a rival bidder | They don't. Attacks are random, so the timing of a deal makes no real difference to us | *Everyone expects new names, new accounts and odd requests, so tricks blend in | Change is good cover. That's why the check on bank details matters most in the first few weeks.
+Q hunt | The new IT manager | You're searching us for intruders. Don't you trust us? | *It isn't about you. Any company could have a guest it hasn't noticed | We trust the staff, but the contract says we have to search every company that we buy | Not yet. Once your team has passed the security course, we'll be able to stop searching | People who feel accused hide things. Explain that it's normal, and they'll tell you where to look.
+Q !hunt | The new IT manager | How do you know we haven't already been broken into? | We asked your team during the sale, and they told us that nothing had ever happened | *We don't. That's why we're treating your network as untrusted for now | Your antivirus would've warned somebody by now if there had been anything to find | Not knowing is a fair answer if the design allows for it. Keep the two sides apart until you do.
+M apart, guests, mfa, edr, admins, payments, labels
+W The two companies share files and calendars through chosen access between tenants, without joining the networks. That buys time to check the new side. Removing old admins and turning on MFA close the easy ways in, and endpoint protection shows you what's there. A full search for intruders is the thing to add next, because slowing someone who's already inside isn't the same as finding them.
+H Connect people to what they need, not networks to networks.
+H Treat a company you've just bought as untrusted until you've checked it.
+H A merger makes strange requests look normal, so checks on payments matter more than usual.

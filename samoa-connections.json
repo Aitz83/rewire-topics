@@ -1,0 +1,178 @@
+{
+ "deck": "Samoa: How it all ties together",
+ "group": "Samoan",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Everything starts with service",
+   "body": "Tautua connects the family, the title and the village. Serving leads to trust, and trust leads to a title, which brings more serving.",
+   "source": "Service and leadership · Ministry for Pacific Peoples",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "‘Āiga",
+      "note": "you grow up helping your family"
+     },
+     {
+      "name": "Tautua",
+      "note": "years of service build trust"
+     },
+     {
+      "name": "Matai",
+      "note": "the family gives you a title"
+     },
+     {
+      "name": "Fono",
+      "note": "you speak for them in the village"
+     },
+     {
+      "name": "Tautua again",
+      "note": "a title means serving more people"
+     }
+    ]
+   },
+   "simpler": "It's a circle, not a ladder.",
+   "example": "\"‘O le ala i le pule ‘o le tautua\" says it in one line: the path to leadership is through service."
+  },
+  {
+   "kind": "recall",
+   "title": "How do the words you use tie in with the chiefly system?",
+   "body": "Respectful speech, gagana fa‘aaloalo, changes with a person's role. You say afio mai to an ali‘i and maliu mai to a tulāfale, so the titles are built into the language.",
+   "source": "Service and leadership · Ministry for Pacific Peoples",
+   "simpler": "Knowing who someone is tells you which words to use.",
+   "example": "You can't fully learn the greetings without learning who the matai are."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why do a family's gafa and its titles go together?",
+   "options": [
+    "The government sets both of them at birth",
+    "Both are chosen by the church minister",
+    "The family line shows where a title comes from"
+   ],
+   "answer": "The family line shows where a title comes from",
+   "body": "Gafa is genealogy. A title belongs to a family line, so knowing the line shows who can claim it.",
+   "source": "Service and leadership · Ministry for Pacific Peoples",
+   "simpler": "Your family tree is the proof behind the name.",
+   "example": "Orators recite these lines from memory at a saofa‘i."
+  },
+  {
+   "kind": "read",
+   "title": "Fa‘amatai carried the Mau",
+   "body": "The movement spread through matai, their families and their villages. The system New Zealand had tried to weaken was the one that organised the protest.",
+   "source": "Past and present · History of Samoa, Wikipedia",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Banishment",
+      "note": "New Zealand strips titles from chiefs who resist"
+     },
+     {
+      "name": "Matai unite",
+      "note": "old ties between districts are called on"
+     },
+     {
+      "name": "Villages follow",
+      "note": "families refuse to cooperate"
+     },
+     {
+      "name": "Independence",
+      "note": "Samoa governs itself in 1962"
+     }
+    ]
+   },
+   "simpler": "The old system turned out to be the strongest tool they had.",
+   "example": "Orators from Upolu sailed to Savai‘i to ask for support, reminding them of an older favour."
+  },
+  {
+   "kind": "recall",
+   "title": "How did history shape Samoa's parliament?",
+   "body": "Independence joined two systems. Samoa has an elected parliament on the British model, but only matai can stand for it.",
+   "source": "Past and present · History of Samoa, Wikipedia",
+   "simpler": "It's a Westminster house with Samoan foundations.",
+   "example": "The first prime minister was himself a holder of high titles."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which event links 1918 to 1962?",
+   "options": [
+    "The rise of the Mau",
+    "The 1889 storm in Apia",
+    "The arrival of John Williams"
+   ],
+   "answer": "The rise of the Mau",
+   "body": "Anger over the epidemic fed the Mau, and the Mau's long protest led towards independence.",
+   "source": "Past and present · History of Samoa, Wikipedia",
+   "simpler": "The Mau is the bridge between the loss and the freedom.",
+   "example": "A child who lost grandparents in 1918 could have marched with the Mau at 20 and seen independence at 53."
+  },
+  {
+   "kind": "read",
+   "title": "A saofa‘i brings the whole culture into one room",
+   "body": "If you want to see how it all fits, watch a title ceremony. Nearly every part of fa‘a Sāmoa has a job to do.",
+   "source": "One ceremony, every part · Samoan culture overviews, Wikipedia",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "Saofa‘i",
+      "note": "the title ceremony"
+     },
+     {
+      "name": "Gagana",
+      "note": "orators use formal language"
+     },
+     {
+      "name": "Gafa",
+      "note": "family lines are recited"
+     },
+     {
+      "name": "‘Ava",
+      "note": "served in order of rank"
+     },
+     {
+      "name": "‘Ie tōga",
+      "note": "fine mats are given"
+     },
+     {
+      "name": "Fale",
+      "note": "the posts show who sits where"
+     }
+    ]
+   },
+   "simpler": "One event uses the language, family, art, building and history together.",
+   "example": "A cousin at their first saofa‘i could spot all five in a morning."
+  },
+  {
+   "kind": "scenario",
+   "setup": "You're at a saofa‘i. An orator is speaking, a bowl of ‘ava is ready at the back, and fine mats are stacked beside the family.",
+   "title": "What are the fine mats there for?",
+   "options": [
+    "For guests to sit on during the speeches",
+    "To give, honouring people and ties",
+    "To mark where the ‘ava will be served"
+   ],
+   "answer": "To give, honouring people and ties",
+   "body": "‘Ie tōga are presented as gifts at ceremonies. Giving them honours people and strengthens the ties between families.",
+   "source": "One ceremony, every part · Samoan culture overviews, Wikipedia",
+   "simpler": "They carry respect from one family to another.",
+   "example": "The same mat may have passed through many families' weddings and funerals."
+  },
+  {
+   "kind": "order",
+   "title": "Trace the thread from childhood to the village council",
+   "options": [
+    "Learn respect at home",
+    "Serve the family",
+    "Receive a title",
+    "Sit in the fono"
+   ],
+   "body": "Respect, or fa‘aaloalo, comes first, then service. Leadership grows out of both.",
+   "source": "One ceremony, every part · Samoan culture overviews, Wikipedia",
+   "simpler": "Respect, service, title, council.",
+   "example": "A teenager handing round food at a gathering is already on the first two steps."
+  }
+ ]
+}

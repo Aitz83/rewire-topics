@@ -1,0 +1,161 @@
+{
+ "deck": "Samoan: Respect and proverbs",
+ "group": "Samoan",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Samoan has a second set of words for showing respect",
+   "body": "Gagana fa‘aaloalo is respectful language. Some everyday words are swapped for respectful ones when you speak to, or about, someone of standing.",
+   "source": "Respectful words · Samoan Language Resources",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "Fa‘aaloalo",
+      "note": "respect, shown in how you speak"
+     },
+     {
+      "name": "Ali‘i and ministers",
+      "note": "addressed as afioga"
+     },
+     {
+      "name": "Tulāfale",
+      "note": "addressed as tōfā"
+     },
+     {
+      "name": "Teachers and doctors",
+      "note": "addressed as susuga"
+     }
+    ]
+   },
+   "simpler": "It's a bit like switching from \"grub's up\" to \"dinner is served\".",
+   "example": "You'd ask a friend about their ma‘i (sickness), but ask an elder about their gasegase."
+  },
+  {
+   "kind": "read",
+   "title": "Many everyday words have a respectful twin",
+   "body": "They mean the same thing, but the respectful one honours the person you're talking to, or about.",
+   "source": "Respectful words · Samoan Language Resources",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Everyday word",
+      "note": "Respectful word"
+     },
+     {
+      "name": "ma‘i (sickness)",
+      "note": "gasegase"
+     },
+     {
+      "name": "ola (to live)",
+      "note": "soifua"
+     },
+     {
+      "name": "sau (come)",
+      "note": "afio, susu or maliu"
+     }
+    ]
+   },
+   "simpler": "The meaning stays the same. The respect goes up.",
+   "example": "\"Are your parents alive?\" is gentler with soifua than with ola."
+  },
+  {
+   "kind": "quiz",
+   "title": "You're welcoming a high chief (ali‘i) into your home. What do you say?",
+   "options": [
+    "Sau",
+    "Afio mai",
+    "Maliu mai"
+   ],
+   "answer": "Afio mai",
+   "body": "Afio mai welcomes ali‘i and ministers. Maliu mai is for orators, and a plain sau would be quite rude here.",
+   "source": "Respectful words · Samoan Language Resources",
+   "simpler": "Pick the \"come in\" that fits the person at the door.",
+   "example": "For a teacher or doctor it would be susu mai."
+  },
+  {
+   "kind": "scenario",
+   "setup": "You're opening a family event. There are high chiefs, orators, a doctor and other guests in the room.",
+   "title": "How do you welcome them all?",
+   "options": [
+    "Say sau to everyone, as it's simplest",
+    "Welcome only the highest chief by name",
+    "Say afio mai, susu mai, maliu mai"
+   ],
+   "answer": "Say afio mai, susu mai, maliu mai",
+   "body": "Using all three together welcomes people of different standing at once, and afio comes first.",
+   "source": "Respectful words · Samoan Language Resources",
+   "simpler": "Three welcomes in a row cover everyone.",
+   "example": "You'll hear this at the start of many speeches and church services."
+  },
+  {
+   "kind": "recall",
+   "title": "When do you leave respectful words out?",
+   "body": "When you're talking to children, and when you're talking about yourself. They lift up other people.",
+   "source": "Respectful words · Samoan Language Resources",
+   "simpler": "You don't bow to yourself, and you don't use grand words for a toddler.",
+   "example": "You'd say afio mai to the minister and sau to your little cousin a moment later."
+  },
+  {
+   "kind": "read",
+   "title": "In casual speech, T often sounds like K",
+   "body": "Formal Samoan, used in sermons and news broadcasts, keeps T and N. In everyday talk T is often said as K, and N sounds like G (\"ng\").",
+   "source": "Two ways of speaking · Linguistics overview, Wikipedia",
+   "simpler": "The spelling stays the same but the sound changes with the setting.",
+   "example": "At home you may hear fa‘afetai said more like \"fa‘afekai\". In a sermon the T stays a T."
+  },
+  {
+   "kind": "quiz",
+   "title": "You're giving a speech at church. Which style of Samoan fits?",
+   "options": [
+    "The K style",
+    "The T style",
+    "Either one, as nobody notices"
+   ],
+   "answer": "The T style",
+   "body": "The T style is used for formal settings such as church, speeches and broadcasts. The K style belongs to relaxed talk.",
+   "source": "Two ways of speaking · Linguistics overview, Wikipedia",
+   "simpler": "Think of T as your good clothes.",
+   "example": "Written Samoan, including the Bible, uses the T style."
+  },
+  {
+   "kind": "read",
+   "title": "‘O le ala i le pule ‘o le tautua",
+   "body": "The path to leadership is through service. Authority is earned by putting others first.",
+   "source": "Proverbs · Ministry for Pacific Peoples",
+   "simpler": "Serve first, then lead.",
+   "example": "Someone who has spent years cooking, giving and turning up for the family is trusted to hold its title."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"‘O le tele o sulu e maua ai figota\" teach?",
+   "body": "With many torches, the catch is good. People who work together do better than one person alone.",
+   "source": "Proverbs · Ministry for Pacific Peoples",
+   "simpler": "More lights on the reef means more shellfish in the basket.",
+   "example": "Ten relatives each bringing a little can put on a big family event."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which proverb says your turn will come?",
+   "options": [
+    "‘O a‘u nei, ‘ae ‘o oe taeao",
+    "‘O le tele o sulu e maua ai figota",
+    "‘O le ala i le pule ‘o le tautua"
+   ],
+   "answer": "‘O a‘u nei, ‘ae ‘o oe taeao",
+   "body": "It means \"me today, you tomorrow\". Someone who gets help now will be the one giving it later.",
+   "source": "Proverbs · Ministry for Pacific Peoples",
+   "simpler": "What goes around comes around, in a good way.",
+   "example": "You help with a cousin's funeral costs this year, and they stand beside you another year."
+  },
+  {
+   "kind": "read",
+   "title": "E felelei manu, ae ma‘au i o latou ofaga",
+   "body": "Birds fly far, but they return to their nests. It was the theme of Samoan Language Week in New Zealand in 2016.",
+   "source": "Proverbs · Te Papa",
+   "simpler": "Wherever you go, you still have a home to come back to.",
+   "example": "A grandchild raised in Auckland learning Samoan is a bird finding its nest."
+  }
+ ]
+}

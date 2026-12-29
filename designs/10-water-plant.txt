@@ -1,0 +1,32 @@
+T The water must keep running
+I Four treatment plants, 20-year-old controllers and one shared password.
+P A water company runs four plants with controllers that are 20 years old and can't be updated. Three suppliers connect from home to fix them, with one shared password. The company wants it safer without ever stopping the water.
+B 11
+C split | Separate the plant from the office network | 3 | Only a few listed connections can cross. It takes a planned night at each plant.
+C gate | One guarded way in for suppliers | 2 | Each supplier gets their own account, MFA and a time limit. A recording is kept.
+C shared | A longer shared password | 1 | It's much harder to guess. Everyone still shares it.
+C watch | Quiet monitoring inside the plant | 2 | It listens and never sends anything, so it can't upset a controller. Someone reads the alerts.
+C scan | Weekly security scans of the controllers | 1 | It finds weak spots by poking at everything. Old controllers don't always survive that.
+C patch | Update every controller this year | 4 | It fixes known holes. Most of these can't be updated, so it means new equipment.
+C limits | Safety limits that software can't change | 2 | A separate device stops unsafe chemical levels, whatever the controller says.
+C manual | Practise running the plant by hand | 1 | Two days a year for each team. Older staff remember how.
+C spares | Offline copies of every controller's settings | 1 | You can rebuild a controller in hours. Someone has to keep them up to date.
+C usb | One checked laptop for USB sticks | 1 | Every stick gets checked before it goes near the plant.
+C cloud | Send plant data to a new cloud dashboard | 2 | The managers would love it. It's one more connection to the plant.
+N The water never stops for security work | A scan froze a controller. 6,000 homes had no water for a morning. | - | scan
+N Suppliers can still help at 3 am | A pump failed at night, and the only person who knew it couldn't get in. | gate, shared | -
+N You can tell who changed what | Someone changed a setting in March. There were 14 people it could've been. | gate | -
+A The email in the office | Someone in accounts opens a bad attachment. The attacker looks for a way to the plant. | split | watch | The office has a bad week. The plant doesn't notice. | Strange traffic is spotted near the pumps, and somebody pulls a cable in time. | From accounts, they can see the control screens. They take a picture.
+A The supplier's laptop | A supplier's laptop is stolen, along with the password everyone shares. | gate | watch, split | The password isn't enough, and that supplier's account is off by lunch. | Someone notices a connection at an odd hour and asks who it is. Nobody knows. | They sign in as "supplier". So does everyone else, so it looks normal.
+A More chemical, please | An attacker reaches a control screen and raises a chemical dose to 100 times normal. | limits | manual, watch | The separate device refuses. The dose doesn't change, and an alarm sounds. | An operator sees the number move and turns it back by hand. | The screen says everything's fine. It takes a phone call from the public to find out.
+A The update on a stick | A technician brings a settings file on a USB stick that has been in a home computer. | usb | split, spares | The checking laptop finds something, and the stick goes in a drawer. | One controller is affected, and it stays at that plant. | It copies itself to every machine the technician visits that week.
+A The blank screens | Ransomware locks the control room computers at two plants. | manual+spares | manual, spares, split | The team runs the plant by hand while the controllers are rebuilt from the copies. | It's hard work, but the water keeps running. | Nobody is sure what the settings were, and the person who knew retired in May.
+Q - | The plant manager | Why not just patch the controllers, like we do with laptops? | They're too old for anyone to attack, so there's no real need to update them | *Many can't be patched, and a restart can stop the water, so we protect what's around them | We can, if we do it on a weekend when people are using a little less water | In a plant, staying up and staying safe come first. Protect the old device by controlling what can reach it.
+Q - | The board chair | What's the worst thing that could happen here? | *Someone gets hurt. Unsafe water matters more than lost data | Customers' names and addresses are stolen, and we're fined for it | The website goes down, and nobody can pay their bill for a few days | Office security usually starts with keeping data private. Here it starts with keeping people safe.
+Q watch | An operator | Could this monitoring upset my pumps? | A little, so we'll only run it at night, when less water is being used | Yes, but only for a moment, and the controllers start again by themselves | *No. It only listens to a copy of the traffic and never sends anything | Passive monitoring takes a copy of the traffic. Prove it at one plant first, and the operators will trust it.
+Q !watch | An operator | How will we know if somebody's in the control network? | The controllers would show an error if they were given a wrong instruction | *We might not, so what gets in has to be tightly limited until we add monitoring | Our antivirus covers the office, and it'd see anything that came from there | Old controllers do as they're told and keep few records. Without monitoring, the ways in matter even more.
+M split, gate, limits, manual, spares, usb
+W The plant is cut off from the office, and suppliers come through one guarded door with their own names. That stops most ways in. The separate safety limit matters most of all, because it holds even if everything else has failed. Practice and offline settings mean the water keeps running on a bad day. Monitoring is the next thing to add.
+H In a plant, safety comes first, then staying up, then secrecy.
+H If you can't fix the old thing, control what can reach it.
+H Keep one safety limit that no software can change.

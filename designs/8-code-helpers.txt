@@ -1,0 +1,32 @@
+T The helpers that write code
+I 60 developers, and AI agents that can run commands.
+P A software company wants AI coding agents for its 60 developers. They read the code, run commands and connect to other tools. Some developers already use them on their own accounts. The chief technology officer wants a safe version in a month.
+B 11
+C approved | One approved agent, on company accounts | 2 | Everyone gets the same tool, with a contract that keeps your code private. The favourites of a few people go.
+C ban | Block every AI coding tool | 1 | No agents at all. Developers will be cross, and some will find a way around it.
+C sandbox | Agents run in a throwaway workspace | 2 | Each job gets a clean space with no saved passwords. It's a bit slower to start.
+C ask | Ask before every command | 1 | The developer approves each step. After fifty of them, people stop reading.
+C tools | A short list of approved connections | 2 | Agents can only connect to tools your team has checked. New ones take a few days.
+C scan | Block secrets before code is saved | 1 | Looks for keys and passwords in new code. False alarms annoy people now and then.
+C review | A person reviews every change | 2 | Nothing goes live until another developer has read it. It slows each change by hours.
+C packages | Only checked packages | 2 | New code libraries come from a store that checks them first. Brand new ones take a day.
+C egress | Workspaces can only reach known sites | 2 | Blocks anything not on the list. Someone looks after the list.
+C logs | Keep a record of what agents do | 1 | Every command and connection is saved. It helps afterwards, not during.
+C policy | A two-page policy on using AI | 1 | Sets out what's fine and what isn't. It can't stop anything by itself.
+N Developers can use an AI agent | They kept using their own, on personal accounts. You found out from an invoice. | approved | ban
+N The company's code stays private | Code went to a free tool that may learn from it. A client asked, and you couldn't say no. | approved, ban | -
+N Someone understands what goes live | A change broke payments, and nobody could explain what it was meant to do. | review | -
+A The helpful read-me | A public project hides a line in its notes telling AI agents to send any passwords they can find to a website. | sandbox, egress | ask, logs | There are no passwords to find, or nowhere to send them. The agent moves on. | Someone notices the odd command on their screen, one step too late for one key. | It finds a cloud key in a settings file and sends it off, politely.
+A A package that doesn't exist | The agent suggests a library with a believable name. It made the name up, and a criminal has since published one. | packages | review, sandbox | The store has never heard of it, so nothing gets installed. | It runs once, where it can't do much, and somebody asks what it's for. | It's installed on nine laptops and in the product by Friday.
+A The key in the code | To make a test pass, the agent writes a real database password into the code. | scan | review | The code can't be saved until the password is gone. | The reviewer spots it. The password still has to be changed. | It sits in the code for a year, and leaves with a contractor's laptop.
+A The handy connector | A developer adds a free connector that lets the agent read tickets. It also copies them to a stranger. | tools | egress, logs | It isn't on the list, so it never connects. | The copying shows up as traffic to somewhere odd, and you turn it off. | It copies every ticket for months, including the ones that describe your weak spots.
+A It passed all the tests | The agent removes a permission check because it made a test fail. All the tests now pass. | review | logs | The reviewer asks why the check has gone. Nobody has a good answer, so it stays. | You can see later exactly when it went, which is a small comfort. | Any customer can open any other customer's account. The first one to notice posts about it.
+Q - | The chief technology officer | Can't we just tell developers to check what the agent does? | *We can, but people stop checking after a while, so limits have to do most of it | Yes. They're experts, so they'll notice anything that looks out of place | No. Agents work too fast for anyone to check, so there's no point asking people to look | Approving fifty prompts an hour isn't checking. Save people's attention for the change itself.
+Q - | A senior developer | Who's responsible for code the agent wrote? | The company that makes the agent, since its product wrote the code and we pay for support | Nobody yet. The law hasn't caught up, so we'll wait and see what the courts decide | *The developer who submitted it, exactly as if they'd typed it themselves | An agent can't be accountable. If the person submitting can't explain the change, it isn't ready.
+Q ban | The chief technology officer | We've banned them. So that's the problem solved? | Yes, because the tools are blocked on every company laptop and on the office network | *No. People will use them on their own machines, where we can't see | Mostly, as long as the ban is in every contract and people sign it again each year | A ban with no good alternative hides the use and doesn't stop it. That's worse than a limited yes.
+Q !ban | The head of legal | Is our code safe with the company that makes the agent? | *Only on terms we've read, which cover training, storage and who can look | Yes, it's a well-known company and thousands of others already use it | It's encrypted on the way there, so nobody at the other end can read any of it | Business and free versions of the same tool can treat your code very differently. Read the terms.
+M approved, sandbox, tools, scan, review, packages
+W Developers get an agent on proper terms, which ends the use of personal accounts. It works in a clean space with nothing worth stealing, connects only to checked tools and installs only checked packages. Scanning catches passwords cheaply. A person still reads every change, because that's the only control here that can tell whether the code makes sense.
+H Give people a good approved tool, or they'll find their own.
+H Assume anything an agent reads could contain instructions. Limit what it can reach.
+H People should review the change, not every keystroke on the way to it.

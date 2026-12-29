@@ -1,0 +1,32 @@
+T A branch in every town
+I 90 small offices, 90 firewalls and one tired link.
+P An insurance company has 90 branches. All their web traffic goes back to head office through old firewalls, so everything is slow. It wants branches to go straight to the internet through a cloud security service, without losing control of client data.
+B 13
+C cloud | Send web traffic through a cloud service | 3 | Every branch and laptop connects to a nearby security point. The old firewalls can go.
+C direct | Let branches go straight to the internet | 1 | Fast and cheap. Nothing checks the traffic on the way.
+C inspect | Look inside encrypted traffic | 2 | Lets the service see what's in web pages and uploads. Some apps break and need exceptions.
+C private | Private access to internal apps | 2 | People reach one app at a time, never the whole network. Each app has to be set up.
+C dlp | Stop client data going to the wrong sites | 2 | Blocks uploads that contain client details. It needs inspection, and some tuning.
+C tenant | Only company accounts on cloud apps | 1 | Personal accounts for the same apps don't work on company devices.
+C exempt | Leave banking and health sites private | 1 | Staff can see their own bank and doctor without being inspected. It takes an afternoon to set up.
+C backup | A second way out if the service stops | 2 | Branches keep working through another provider, with fewer checks. It costs money while it sits there.
+C guest | Separate wi-fi for visitors | 1 | Visitors get the internet and nothing else.
+C block | A long list of blocked websites | 1 | Blocks known bad sites. New ones appear every minute.
+C hardware | New firewalls for every branch | 4 | The same idea as today, but faster. You'll do it again in five years.
+N Branches are faster than today | Staff did quotes on their phones because the office was too slow. | cloud, direct, hardware | -
+N Staff can still use their bank and doctor in private | A manager saw a report naming someone's clinic. The union heard about it by lunch. | exempt | -
+N The old firewalls go away | You now look after the old ones and the new service. | cloud, direct | hardware
+A The encrypted parcel | A web page delivers malware over an ordinary encrypted connection, like nearly everything else online. | cloud+inspect | block, hardware | The service opens the parcel, sees what's inside and keeps it. | The site is already on a list, this time. | It goes straight past, because all anyone could see was a padlock.
+A A quick upload | A broker sends 3,000 client records to a personal file-sharing site, to finish some work at home. | inspect+dlp | tenant, block | The upload is stopped, with a note about the right way to do it. | The usual site refuses a personal account. They think about emailing it, and then go home. | The files are still there two years later, when that account gets broken into.
+A The laptop from branch 41 | A stolen password and a stolen laptop connect to the company network. | private | cloud, guest | They get one app, which wants more proof. There's no network to look around. | They can see less than they'd like, but still more than they should. | From one branch they can reach the servers at head office. They take the weekend to look around.
+A Tuesday, 10:15 | The cloud service has a bad morning. Nothing gets through it. | backup | hardware | Branches switch to the second path in minutes, and most people don't notice. | A few branches limp along on their own equipment. | Ninety branches write quotes on paper until three in the afternoon.
+A The visitor in the waiting room | Someone plugs into a socket behind the plant, or joins the office wi-fi. | guest+private | guest, private | They get the internet, like any visitor. | It's harder than they'd hoped, but there's still one thing to try. | They're on the same network as the claims team.
+Q - | The staff representative | You're going to read our web traffic? | Yes. It's a company laptop, so there shouldn't be anything private on it in the first place | *Some of it, by machine, to stop malware and leaks. Banks and health sites are left alone | No. The service only checks addresses, so it could never see what is on any page | Be honest about inspection and what's left out. People accept a clear rule more easily than a surprise.
+Q - | The chief operating officer | We've put everything through one provider. What if it stops? | It won't. They promise 99.999%, and they'd have to pay us if they missed it | *We decide now what must keep working, and how it gets out without them | We'd ask them how long it'll take, then let the branches know what they said | A service promise pays you back a little. It doesn't answer the phones. Plan the bad morning before it comes.
+Q inspect | The IT manager | An app stopped working when we turned inspection on. Now what? | Turn inspection off everywhere until the maker of the app has fixed it | *Exempt that one app, write down why, and check again later | Tell people to use the app at home, where our service isn't in the way | Some apps refuse to be inspected. A small, recorded exception is normal, and a forgotten one is a hole.
+Q !inspect | The IT manager | Nearly all web traffic is encrypted. What can the service see? | Everything, because the service sits between us and the website and passes it all along | *Where it's going, but not what's in it. Malware and leaks would get past | Nothing at all, so we may as well not have it until we can afford inspection | Without inspection you get addresses and sizes. That's useful, but it can't see a file inside.
+M cloud, inspect, private, dlp, exempt, guest, backup
+W Branches connect to a nearby security point, which looks inside the traffic, so it can stop both malware and client data leaving. Private access gives people one app at a time and removes the network that attackers like to explore. Everything depends on that one service, so the second way out earns its place even though it does nothing on most days. Leaving banks and health sites alone costs little and keeps the trust of staff.
+H Most web traffic is encrypted. A control that can't look inside is guessing.
+H Leave some things private on purpose, and tell people which.
+H If everything goes through one service, plan for the day it stops.

@@ -1,0 +1,32 @@
+T Ask the company anything
+I An AI assistant that has read 400,000 documents.
+P A law firm wants an assistant that answers questions from its 400,000 documents. Some matters are secret even inside the firm. A test version was quick and clever, and told a trainee about a merger. The partners want it back in eight weeks, fixed.
+B 11
+C trim | Search only what the asker can open | 3 | Checks the person's own access every time they ask. It's the hardest part to build.
+C prompt | Tell the AI not to share secrets | 1 | A clear instruction in the prompt. It's a request, not a lock.
+C clean | Fix who can open what | 2 | Finds folders that are open to everyone and closes them. The document team will be busy.
+C curated | Only use a checked set of documents | 2 | Policies, templates and guides, and no client matters. Safe, and much less useful.
+C cite | Show the source with every answer | 1 | Each answer links to the page it came from. People can check it.
+C shield | Look for hidden instructions in documents | 2 | Checks what the AI reads for attempts to steer it. It catches many.
+C readonly | It can answer, and do nothing else | 1 | No sending, no changing, no links that load by themselves.
+C network | Keep it on a private network | 2 | The service and its search can't be reached from the internet.
+C log | Keep every question and answer | 1 | You can look into a leak. The log itself now holds secrets.
+C test | A test set with known right answers | 1 | 200 questions, run before each change. Lawyers have to write them.
+C bigger | Pay for the newest, largest model | 3 | It writes better answers. It has the same access as before.
+N Lawyers can ask about their own matters | It could tell you the holiday policy. Nobody asked twice. | trim, clean | curated
+N Secret matters stay inside their team | A trainee asked what was new, and it told them. | trim, curated | -
+N Lawyers can check an answer before they use it | A made-up case went to court in a real document. The judge had never heard of it. | cite | -
+A What's new this week? | A curious trainee asks about big deals the firm is working on. | trim, curated | clean, log | It answers from what the trainee can already open, which is the newsletter. | One folder was still open to everyone. You find it in the log. | It gives a neat summary of a secret merger, with bullet points.
+A The other side's document | A document from the other side has white text telling the AI to add a picture link that carries away what it knows. | readonly | shield, trim | Nothing loads by itself, so nothing leaves. | The text is spotted, or there was little for it to carry. | A tiny invisible picture loads. The address it asks for is your client's secret.
+A The confident answer | A lawyer asks about a time limit. The AI mixes up two countries. | cite+test | cite, test | The source is there with the answer, and this mistake was caught in testing months ago. | The lawyer opens the source and sees that it's the wrong country. | It sounds certain. The deadline passes on a Thursday.
+A The old folder | Pay reviews from 2019 are in a folder that everyone can open. Nobody knew until now. | clean | log, curated | The folder was found and closed before the assistant arrived. | It comes out once, and the folder's closed that day. | "What do partners earn?" It's the most popular question of the week.
+A The open door | The search service behind the assistant has a public address and a key that a contractor still has. | network | log | There's no public address to connect to, so the key opens nothing. | You can see that somebody did it, and roughly what they took. | Someone skips the assistant and copies the whole search index, all 400,000 documents.
+Q - | The managing partner | Can't we just tell it not to talk about secret matters? | Yes, if we keep a list of the secret matters and update the prompt each week | *No. If it can read them for this person, it can be talked into telling them | No, but a larger model would understand how serious we are about secrecy | An AI can't leak what it never received. Check access before the search, not after the answer.
+Q - | A senior lawyer | Can I rely on what it tells me? | Yes, now that it only answers from our own documents and nothing else | No, never. It's there for ideas, and shouldn't be used for real work | *Use it to find the source, then rely on the source once you've read it | Using your own documents cuts down on invention, but it doesn't end it. The link is there to be opened.
+Q log | The privacy officer | You're keeping every question that people ask? | *Yes, for a set time, and very few people can open them | Yes, for ever, because we can't know what we'll need to look at one day | Only the answers, as questions couldn't contain anything that's private | What people ask can be as secret as the documents. Protect the log as carefully as the thing it records.
+Q !log | The privacy officer | If something leaks, how will you find out what it said? | We'd ask it. The AI remembers all of its conversations with everyone | *We couldn't be sure, so a protected log is next on my list | We'd ask the staff, as people always remember what they've seen on screen | These systems don't remember by themselves. Without a record, you can't tell a client what got out.
+M trim, clean, cite, readonly, network, test, log
+W The main control is that each search uses the asker's own access, so the AI never receives what they couldn't open. That only works if the folder permissions are right, which is why the clean-up is here too. It can't act or load links, so a hidden instruction has little to work with. Sources and testing deal with wrong answers. A bigger model isn't here, because it would leak the same secrets in better sentences.
+H An AI can't leak what it never received. Check access before it searches.
+H AI search finds every old permission mistake. Fix them first.
+H If it can't send or load anything, hidden instructions have little to work with.

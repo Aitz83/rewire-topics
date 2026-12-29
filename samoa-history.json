@@ -1,0 +1,302 @@
+{
+ "deck": "Samoa: History",
+ "group": "Samoan",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "People have lived in Samoa for about 3,000 years",
+   "body": "Pieces of Lapita pottery found at Mulifanua, on Upolu, show people had settled by roughly 2,900 to 3,500 years ago.",
+   "source": "Beginnings · History of Samoa, Wikipedia",
+   "simpler": "Broken pots are the oldest evidence of the first families.",
+   "example": "That's many centuries before people settled Aotearoa."
+  },
+  {
+   "kind": "recall",
+   "title": "What did early Samoa share with Tonga and Fiji?",
+   "body": "Family ties, trade, marriages between leading families and plenty of battles. Those old links are still named at important gatherings.",
+   "source": "Beginnings · History of Samoa, Wikipedia",
+   "simpler": "They were neighbours, in-laws and sometimes enemies.",
+   "example": "Salamāsina, one of Samoa's most famous rulers, had a mother from Tonga's royal family."
+  },
+  {
+   "kind": "read",
+   "title": "Nafanua fought for peace, then shared out power",
+   "body": "Oral histories tell of Nafanua, a warrior from Savai‘i who won a war and gained the four great district titles. Later people honoured her as a goddess of war.",
+   "source": "Beginnings · History of Samoa, Wikipedia",
+   "simpler": "She is part history and part legend.",
+   "example": "Her weapons were said to be carved from toa, a very hard wood."
+  },
+  {
+   "kind": "quiz",
+   "title": "What was special about Salamāsina, in the 1500s?",
+   "options": [
+    "She led the first voyage to Samoa",
+    "She signed a treaty with Germany",
+    "She held all four top district titles"
+   ],
+   "answer": "She held all four top district titles",
+   "body": "Holding all four gave her the rank of Tafa‘ifā. Two of today's four highest titles trace back to her.",
+   "source": "Beginnings · History of Samoa, Wikipedia",
+   "simpler": "She stood above the districts, not only one of them.",
+   "example": "The titles Tupua Tamasese and Mata‘afa both look back to her."
+  },
+  {
+   "kind": "read",
+   "title": "Christianity took hold quickly",
+   "body": "Missionaries led by John Williams arrived around 1830. The high chief Malietoa Vainu‘upō helped them, and church became central to Samoan life.",
+   "source": "Newcomers · History of Samoa, Wikipedia",
+   "simpler": "Support from a leading chief opened the door.",
+   "example": "The mission grew into today's Congregational Christian Church of Samoa."
+  },
+  {
+   "kind": "recall",
+   "title": "Why did three big powers want Samoa in the 1800s?",
+   "body": "Germany, Britain and the United States wanted its harbours and trade. German firms ran large coconut and cocoa plantations on Upolu.",
+   "source": "Newcomers · History of Samoa, Wikipedia",
+   "simpler": "It was in a handy spot and there was money to be made.",
+   "example": "Each power backed different Samoan leaders, which fed the fighting between them."
+  },
+  {
+   "kind": "quiz",
+   "title": "What ended the warship standoff in Apia harbour in March 1889?",
+   "options": [
+    "A peace treaty",
+    "A massive storm",
+    "A German victory"
+   ],
+   "answer": "A massive storm",
+   "body": "Warships from all three powers were facing off when a storm wrecked or damaged them.",
+   "source": "Newcomers · History of Samoa, Wikipedia",
+   "simpler": "The weather stopped a war before the leaders did.",
+   "example": "Some of the ships sank where they were anchored."
+  },
+  {
+   "kind": "read",
+   "title": "In 1899 outsiders split Samoa in two",
+   "body": "Germany took the western islands and the United States the eastern ones. Britain gave up its claim in return for territory elsewhere. It seems no Samoans were asked.",
+   "source": "Newcomers · History of Samoa, Wikipedia",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "West",
+      "note": "East"
+     },
+     {
+      "name": "Upolu and Savai‘i",
+      "note": "Tutuila and Manu‘a"
+     },
+     {
+      "name": "German Samoa from 1900",
+      "note": "a US territory from 1900"
+     },
+     {
+      "name": "Independent since 1962",
+      "note": "still a US territory"
+     }
+    ]
+   },
+   "simpler": "A line was drawn through families by people from far away.",
+   "example": "It's why there is still a separate American Samoa today."
+  },
+  {
+   "kind": "recall",
+   "title": "How did New Zealand come to rule Samoa?",
+   "body": "At Britain's request, New Zealand troops landed in August 1914 and took Samoa from Germany. Nobody fought back. In 1920 the League of Nations made it official.",
+   "source": "New Zealand rule · Ministry of Foreign Affairs and Trade",
+   "simpler": "It began as a wartime landing and lasted almost 50 years.",
+   "example": "The Union Jack went up at the Apia courthouse on 30 August 1914."
+  },
+  {
+   "kind": "read",
+   "title": "One ship brought a catastrophe",
+   "body": "The Talune reached Apia from Auckland on 7 November 1918 with influenza on board. It had been quarantined in Fiji, but not in Samoa.",
+   "source": "The influenza disaster · NZHistory",
+   "simpler": "The danger was known, and the ship was let in anyway.",
+   "example": "Whole families fell ill within days."
+  },
+  {
+   "kind": "quiz",
+   "title": "About how much of Samoa's population died in the 1918 epidemic?",
+   "options": [
+    "2 per cent",
+    "22 per cent",
+    "8 per cent"
+   ],
+   "answer": "22 per cent",
+   "body": "About 8,500 people died, more than one in five. It was one of the worst death rates in the world.",
+   "source": "The influenza disaster · NZHistory",
+   "simpler": "Picture a village of 100 people losing 22.",
+   "example": "Many families lost several matai and elders, and the knowledge they carried."
+  },
+  {
+   "kind": "recall",
+   "title": "Why did American Samoa escape the 1918 epidemic?",
+   "body": "Its governor quarantined ships straight away. NZHistory records that no outbreak followed.",
+   "source": "The influenza disaster · NZHistory",
+   "simpler": "They kept the sick ship away from the people.",
+   "example": "An offer of medical help from there was turned down by New Zealand's administrator, Robert Logan."
+  },
+  {
+   "kind": "read",
+   "title": "The Mau stood for Samoa mo Samoa",
+   "body": "It means \"Samoa for the Samoans\". The Mau was a peaceful movement for self-government that spread widely in the late 1920s.",
+   "source": "The Mau · Mau movement, Wikipedia",
+   "simpler": "They wanted to run their own country, and refused to use violence to get it.",
+   "example": "Supporters wore a navy lavalava with a white stripe."
+  },
+  {
+   "kind": "recall",
+   "title": "What was the Mau a Pule?",
+   "body": "An earlier protest that began on Savai‘i in 1908, led by the orator Lauaki Namulau‘ulu Mamoe. In 1909 Germany exiled him and other leaders to islands far to the north.",
+   "source": "The Mau · Mau movement, Wikipedia",
+   "simpler": "It was the first wave, 20 years before the better-known one.",
+   "example": "Lauaki died on his way home in 1915."
+  },
+  {
+   "kind": "quiz",
+   "title": "How did the Mau mostly resist New Zealand's rule?",
+   "options": [
+    "Raids on government stores",
+    "Refusing to cooperate",
+    "Asking Germany to return"
+   ],
+   "answer": "Refusing to cooperate",
+   "body": "People ignored the administration's orders, boycotted and refused to pay taxes. Family and matai networks held the movement together.",
+   "source": "The Mau · Mau movement, Wikipedia",
+   "simpler": "They simply stopped going along with it.",
+   "example": "Tupua Tamasese Lealofi III was jailed in New Zealand after refusing to pay tax."
+  },
+  {
+   "kind": "read",
+   "title": "Black Saturday, 28 December 1929",
+   "body": "New Zealand police fired on a peaceful Mau march in Apia. Up to 11 Samoans died, including the high chief Tupua Tamasese Lealofi III. A New Zealand constable was also killed.",
+   "source": "The Mau · Mau movement, Wikipedia",
+   "simpler": "A march turned deadly when police tried to arrest someone in it.",
+   "example": "Tamasese was shot while calling for peace, and died the next day."
+  },
+  {
+   "kind": "recall",
+   "title": "What did Tupua Tamasese Lealofi III ask for as he was dying?",
+   "body": "That nobody avenge him. He said his blood was spilt for Samoa, and that peace must be kept at any price.",
+   "source": "The Mau · Mau movement, Wikipedia",
+   "simpler": "He asked for no revenge.",
+   "example": "The movement stayed peaceful and Samoa won independence 32 years later."
+  },
+  {
+   "kind": "scenario",
+   "setup": "It's 1930. You're a matai in the Mau and your friends are angry after Black Saturday. Some want to fight back.",
+   "title": "Which path did the movement's leaders hold to?",
+   "options": [
+    "Keep resisting, but peacefully",
+    "Attack the police station in Apia",
+    "Ask American Samoa to send troops"
+   ],
+   "answer": "Keep resisting, but peacefully",
+   "body": "They kept to non-violence, as Tamasese had asked. After New Zealand's government changed in 1935, the Mau was recognised and exiles could come home.",
+   "source": "The Mau · Mau movement, Wikipedia",
+   "simpler": "They kept the pressure on without weapons.",
+   "example": "Leaders in hiding were supported by villages and by a women's Mau."
+  },
+  {
+   "kind": "quiz",
+   "title": "When did Samoa become independent?",
+   "options": [
+    "1 January 1962",
+    "1 January 1950",
+    "1 January 1970"
+   ],
+   "answer": "1 January 1962",
+   "body": "It was the first Pacific island nation to regain its independence. Its first prime minister was Fiamē Mata‘afa Faumuina Mulinu‘u II.",
+   "source": "Independence · History of Samoa, Wikipedia",
+   "simpler": "It led the way for the rest of the Pacific.",
+   "example": "Fiamē's daughter, Fiamē Naomi Mata‘afa, became prime minister in 2021."
+  },
+  {
+   "kind": "order",
+   "title": "Put these in order",
+   "options": [
+    "Germany takes the western islands",
+    "New Zealand lands in Apia",
+    "Influenza arrives on the Talune",
+    "Black Saturday",
+    "Independence"
+   ],
+   "body": "They run 1900, 1914, 1918, 1929 and 1962. Each one helps to explain the next.",
+   "source": "Independence · History of Samoa, Wikipedia",
+   "simpler": "German rule, New Zealand rule, epidemic, protest, freedom.",
+   "example": "Anger over the epidemic helped the Mau grow, and the Mau led towards independence."
+  },
+  {
+   "kind": "read",
+   "title": "Four events lead to one flag",
+   "body": "Each one built the case for Samoans governing themselves.",
+   "source": "Independence · History of Samoa, Wikipedia",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "1918 epidemic",
+      "note": "trust in New Zealand's rule collapses"
+     },
+     {
+      "name": "The Mau",
+      "note": "matai and families unite in peaceful protest"
+     },
+     {
+      "name": "Black Saturday",
+      "note": "the shooting shocks people"
+     },
+     {
+      "name": "1935",
+      "note": "a new government in Wellington recognises the Mau"
+     },
+     {
+      "name": "1962",
+      "note": "Samoa is independent"
+     }
+    ]
+   },
+   "simpler": "Loss led to protest, and protest led to freedom.",
+   "example": "It took 44 years to get from the Talune to independence."
+  },
+  {
+   "kind": "recall",
+   "title": "When did Western Samoa become just Samoa?",
+   "body": "In 1997, when its parliament dropped \"Western\" from the name. Some people in American Samoa objected.",
+   "source": "Independence · History of Samoa, Wikipedia",
+   "simpler": "Same country, shorter name.",
+   "example": "Older maps and passports still say Western Samoa."
+  },
+  {
+   "kind": "read",
+   "title": "New Zealand said sorry in 2002",
+   "body": "Prime Minister Helen Clark formally apologised to Samoa for the 1918 epidemic, the Black Saturday shooting and other wrongs under New Zealand's rule.",
+   "source": "Samoa and New Zealand · New Zealand Government and RNZ",
+   "simpler": "The apology came 40 years after independence.",
+   "example": "It named the failure to quarantine the Talune."
+  },
+  {
+   "kind": "recall",
+   "title": "What were the dawn raids?",
+   "body": "Police raids in the 1970s that hunted for people who had overstayed visas. They mostly targeted Pacific people, though most overstayers came from elsewhere. New Zealand apologised in 2021.",
+   "source": "Samoa and New Zealand · New Zealand Government and RNZ",
+   "simpler": "Pacific families were singled out for something many others were doing.",
+   "example": "Pacific people were about a third of overstayers but 86 per cent of those prosecuted."
+  },
+  {
+   "kind": "quiz",
+   "title": "What did Falema‘i Lesa's court case show in 1982?",
+   "options": [
+    "Samoa still belonged to New Zealand",
+    "Many Samoans were NZ citizens",
+    "The dawn raids had been legal"
+   ],
+   "answer": "Many Samoans were NZ citizens",
+   "body": "The Privy Council found that people born in Western Samoa from 1924 to 1948 were citizens. New Zealand's parliament passed a law that same year taking it away.",
+   "source": "Samoa and New Zealand · New Zealand Government and RNZ",
+   "simpler": "She won, and then the law was changed.",
+   "example": "A 2024 law, passed unanimously, let that group claim citizenship again."
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "deck": "Samoan: First words",
+ "group": "Samoan",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "The core Samoan alphabet has 14 letters",
+   "body": "Five vowels (a, e, i, o, u) and nine consonants (f, g, l, m, n, p, s, t, v). H, K and R turn up too, mostly in words borrowed from other languages and in casual speech.",
+   "source": "Sounds · Ministry for Pacific Peoples",
+   "simpler": "Learn 14 letters and you can read almost any Samoan word out loud.",
+   "example": "Kirikiti, the word for cricket, uses a borrowed K and R."
+  },
+  {
+   "kind": "quiz",
+   "title": "How do you say the letter G in Samoan?",
+   "options": [
+    "Like the \"g\" in \"garden\"",
+    "Like the \"ng\" in \"song\"",
+    "Like the \"j\" in \"jungle\""
+   ],
+   "answer": "Like the \"ng\" in \"song\"",
+   "body": "The G makes a soft \"ng\" sound, the same as \"ng\" in te reo Māori.",
+   "source": "Sounds · Ministry for Pacific Peoples",
+   "simpler": "Hum the end of \"sing\". That's your G.",
+   "example": "Gagana, meaning language, sounds like \"nga-nga-na\"."
+  },
+  {
+   "kind": "read",
+   "title": "The ‘ mark is a letter you can hear",
+   "body": "The inverted comma is a glottal stop, and it counts as a consonant. It's the little catch in the middle of \"uh-oh\".",
+   "source": "Sounds · Ministry for Pacific Peoples",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Without the mark",
+      "note": "With the mark"
+     },
+     {
+      "name": "fai (to do)",
+      "note": "fa‘i (banana)"
+     },
+     {
+      "name": "ulu (head)",
+      "note": "‘ulu (breadfruit)"
+     },
+     {
+      "name": "mai (from)",
+      "note": "ma‘i (sickness)"
+     }
+    ]
+   },
+   "simpler": "Two words can look the same until you notice the small mark.",
+   "example": "Tell someone your ulu hurts and it's your head. Your ‘ulu would be your breadfruit."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does a line over a vowel, as in ā, tell you?",
+   "options": [
+    "Say it louder",
+    "Say it with a rising tone",
+    "Hold the sound for longer"
+   ],
+   "answer": "Hold the sound for longer",
+   "body": "The line is called a macron. A long vowel is slightly drawn out, and it can change what a word means.",
+   "source": "Sounds · Ministry for Pacific Peoples",
+   "simpler": "A line means stretch the sound.",
+   "example": "Ava means respect, while āvā means wife."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between tama and tamā?",
+   "body": "Tama is a boy or child. Tamā, with a long last vowel, is father.",
+   "source": "Sounds · Ministry for Pacific Peoples",
+   "simpler": "Stretch the end and the child becomes the dad.",
+   "example": "\"‘O lo‘u tamā\" is \"my father\". Keep that last vowel long so nobody mistakes the word."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which greeting is the more formal one?",
+   "options": [
+    "Mālō le soifua",
+    "Mālō, uō!",
+    "Tālofa"
+   ],
+   "answer": "Mālō le soifua",
+   "body": "Mālō, uō (\"hi, friend\") and a plain tālofa are fine between friends. Mālō le soifua, or tālofa lava, suits someone you want to show respect to.",
+   "source": "Greetings · Ministry for Pacific Peoples",
+   "simpler": "It's the difference between \"hi\" and \"a warm hello to you\".",
+   "example": "You'd say mālō to a cousin, and mālō le soifua to their grandparents."
+  },
+  {
+   "kind": "recall",
+   "title": "How do you ask one person how they are?",
+   "body": "‘O ā mai oe? For two people it's ‘O ā mai oulua? For three or more it's ‘O ā mai outou?",
+   "source": "Greetings · Ministry for Pacific Peoples",
+   "simpler": "Samoan has a different \"you\" for one person, a pair, and a group.",
+   "example": "Walk in on two aunties and you'd ask \"‘O ā mai oulua?\""
+  },
+  {
+   "kind": "quiz",
+   "title": "Someone asks \"‘O ā mai oe?\" Which reply means \"well, thank you\"?",
+   "options": [
+    "‘Ua ou lelavā",
+    "Manuia, fa‘afetai",
+    "‘O ai lou igoa?"
+   ],
+   "answer": "Manuia, fa‘afetai",
+   "body": "Manuia is about being well, and fa‘afetai is thank you. The first option means \"I am tired\", and the last asks someone's name.",
+   "source": "Greetings · Ministry for Pacific Peoples",
+   "simpler": "Manuia is a good word to know, as it's in lots of well-wishes.",
+   "example": "Turn it back with \"‘Ae ā oe?\", which means \"and you?\""
+  },
+  {
+   "kind": "recall",
+   "title": "How do you say goodbye?",
+   "body": "Tōfā, or fā for short. Tōfā soifua is the more respectful way to say it.",
+   "source": "Greetings · Ministry for Pacific Peoples",
+   "simpler": "Fā is \"bye\", tōfā is \"goodbye\", and tōfā soifua is \"farewell, and be well\".",
+   "example": "You might call fā to your mates and say tōfā soifua to your minister."
+  },
+  {
+   "kind": "read",
+   "title": "Manuia opens up a whole set of good wishes",
+   "body": "Manuia le taeao is good morning, manuia le afiafi is good evening, manuia le pō is goodnight, and manuia le aso is have a good day.",
+   "source": "Greetings · Ministry for Pacific Peoples",
+   "simpler": "Learn one word, then swap the end for the time of day.",
+   "example": "Finish a Friday call with \"manuia le fa‘a‘i‘uga o le vaiaso\", have a good weekend."
+  },
+  {
+   "kind": "quiz",
+   "title": "You need to walk in front of people who are sitting and talking. What do you say?",
+   "options": [
+    "Mālō lava",
+    "Fa‘afetai",
+    "Tulou"
+   ],
+   "answer": "Tulou",
+   "body": "Tulou means excuse me. Mālō lava is well done, and fa‘afetai is thank you.",
+   "source": "Manners · Ministry for Pacific Peoples",
+   "simpler": "It's how you ask pardon for crossing someone's space.",
+   "example": "Someone passing between seated elders and the TV would say tulou, usually with a lowered head."
+  },
+  {
+   "kind": "recall",
+   "title": "What are \"please\", \"thank you\" and \"sorry\"?",
+   "body": "Fa‘amolemole is please. Fa‘afetai is thank you, and fa‘afetai tele lava is thank you very much. Fa‘amalie atu is sorry.",
+   "source": "Manners · Ministry for Pacific Peoples",
+   "simpler": "All three start with fa‘a, so listen to the part that follows.",
+   "example": "\"Vili mai, fa‘amolemole\" means \"call me, please\"."
+  },
+  {
+   "kind": "recall",
+   "title": "How do you say yes and no?",
+   "body": "‘Ioe is yes. Leai is no.",
+   "source": "Manners · Ministry for Pacific Peoples",
+   "simpler": "Two short words that will get you through a lot.",
+   "example": "\"‘Ua ē ‘ai?\" (have you eaten?) can be answered with leai, and you may well end up fed."
+  },
+  {
+   "kind": "read",
+   "title": "Asking if you've eaten is a kindness",
+   "body": "‘Ua ē ‘ai? means \"have you eaten?\" Sau tā ‘a‘ai means \"come and eat with me\".",
+   "source": "Manners · Ministry for Pacific Peoples",
+   "simpler": "Sharing food is a way of showing care.",
+   "example": "Drop in on a relative and you may hear both within a minute."
+  },
+  {
+   "kind": "recall",
+   "title": "How do you ask someone's name, and give yours?",
+   "body": "‘O ai lou igoa? is \"what is your name?\" Answer with ‘O lo‘u igoa ‘o, then your name.",
+   "source": "Meeting people · Ministry for Pacific Peoples",
+   "simpler": "Igoa is name. Lou is your, and lo‘u is my.",
+   "example": "\"‘O lo‘u igoa ‘o Sina\" is \"my name is Sina\"."
+  },
+  {
+   "kind": "quiz",
+   "title": "What is \"‘O fea e te sau ai?\" asking?",
+   "options": [
+    "Where you are from",
+    "Where you work",
+    "What your name is"
+   ],
+   "answer": "Where you are from",
+   "body": "Fea is where, and sau is come. You can answer with \"‘Ou te sau mai\" and the place.",
+   "source": "Meeting people · Ministry for Pacific Peoples",
+   "simpler": "Word for word, it's close to \"where do you come from?\"",
+   "example": "\"‘Ou te sau mai Niu Sila\" is \"I am from New Zealand\"."
+  },
+  {
+   "kind": "recall",
+   "title": "Who are tamā, tinā and uō?",
+   "body": "Tamā is father, tinā is mother and uō is friend.",
+   "source": "Meeting people · Ministry for Pacific Peoples",
+   "simpler": "Watch the long vowels at the end of each one.",
+   "example": "A child might introduce \"lo‘u tinā\", my mother."
+  },
+  {
+   "kind": "scenario",
+   "setup": "You're a man talking about your sister. A cousin says the word depends on who is speaking.",
+   "title": "Which word do you use for your sister?",
+   "options": [
+    "Uso",
+    "Tuafafine",
+    "Tuagane"
+   ],
+   "answer": "Tuafafine",
+   "body": "Tuafafine is a man's sister. Uso is a sibling of the same sex, so two sisters are uso to each other. Tuagane is a woman's brother.",
+   "source": "Meeting people · Ministry for Pacific Peoples",
+   "simpler": "The word depends on both people, not only on the one you're talking about.",
+   "example": "Two brothers call each other uso. Their sister calls each of them her tuagane."
+  },
+  {
+   "kind": "order",
+   "title": "Put these numbers in order from one to five",
+   "options": [
+    "tasi",
+    "lua",
+    "tolu",
+    "fā",
+    "lima"
+   ],
+   "body": "Counting in order out loud is the quickest way to make them stick. The next five are ono, fitu, valu, iva and sefulu.",
+   "source": "Numbers · Ministry for Pacific Peoples",
+   "simpler": "One to five: tasi, lua, tolu, fā, lima.",
+   "example": "Lima is also the word for hand, and a hand has five fingers."
+  },
+  {
+   "kind": "quiz",
+   "title": "What is sefulu ma le tolu?",
+   "options": [
+    "13",
+    "30",
+    "3"
+   ],
+   "answer": "13",
+   "body": "Sefulu is ten and tolu is three, so it's \"ten and three\". You can leave out \"ma le\" when speaking quickly.",
+   "source": "Numbers · Ministry for Pacific Peoples",
+   "simpler": "Say ten, then add the small number.",
+   "example": "Sefulu ma le lua is 12, like a dozen eggs."
+  },
+  {
+   "kind": "recall",
+   "title": "How do you say 20?",
+   "body": "Lua sefulu, which is \"two tens\".",
+   "source": "Numbers · Ministry for Pacific Peoples",
+   "simpler": "Put the small number first to count the tens.",
+   "example": "Tolu sefulu is 30, built the same way."
+  },
+  {
+   "kind": "read",
+   "title": "Mālō does more than say hello",
+   "body": "Mālō lava is well done. Mālō le galue is great work, and mālō le taumafai praises someone's effort.",
+   "source": "Cheering people on · Ministry for Pacific Peoples",
+   "simpler": "One word covers hello, well done and thanks for trying.",
+   "example": "Call out \"mālō lava!\" when your niece finishes her speech."
+  },
+  {
+   "kind": "recall",
+   "title": "What does fa‘amālosi pea mean?",
+   "body": "Keep going, or stay strong. Mālosi is strong.",
+   "source": "Cheering people on · Ministry for Pacific Peoples",
+   "simpler": "It's what you'd shout from the sideline.",
+   "example": "Send it to a friend halfway through their exams."
+  }
+ ]
+}

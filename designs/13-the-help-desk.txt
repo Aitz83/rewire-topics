@@ -1,0 +1,32 @@
+T Hello, I've lost my phone
+I 9,000 staff, and a help desk that likes to help.
+P An airline's help desk resets 400 passwords and phones a week. Callers prove who they are with a staff number and a birthday. Another airline was broken into this way last month. Yours wants it fixed before the holidays, when flight crews call at all hours.
+B 11
+C video | Check a face and photo ID on video | 2 | A short call that compares the person with their ID. It takes five minutes, and fakes are getting better.
+C manager | Their manager confirms by a known route | 1 | A message to the manager on file. It's slow when the manager is asleep.
+C self | Reset it yourself with a verified ID app | 3 | People prove who they are with a government ID and a face check on their phone. Most calls go away.
+C questions | More secret questions | 1 | Mother's maiden name, first pet. Much of it is online already.
+C passkeys | Passkeys for all staff | 3 | Nothing to phish, and fewer resets. Everyone needs help once to set up.
+C admins | A separate desk for powerful accounts | 1 | Admins can only be reset in person or by two people. There are 40 of them.
+C wait | A day's limited access after a reset | 1 | A reset account can't add devices or reach sensitive systems for a day.
+C notice | Tell the person whenever they're reset | 1 | A message to their old phone, their email and their manager.
+C codes | Text message codes for everyone | 1 | Better than nothing. A stolen phone number gets them too.
+C record | Record calls and check a few each week | 1 | Useful for coaching. It doesn't stop a call while it's happening.
+C close | Close the help desk outside office hours | 1 | No calls at night, from criminals or crew.
+N Crew can get help at any hour | A flight left four hours late because a pilot couldn't open the flight plan. | - | close
+N Every reset needs real proof of who's asking | The proof was a birthday. It was on the caller's public profile, with a cake. | video, manager, self | -
+N Losing an admin account takes more than a phone call | The call lasted six minutes. It was very friendly. | admins | -
+A The friendly caller | Someone rings as a cabin crew member. They know the staff number and the birthday, and there's a baby crying. | self, video | manager, record, questions | They can't show the right face and ID. They say they'll ring back, and don't. | The manager says it wasn't their crew member, forty minutes later. | They're in within six minutes. The help desk gets five stars.
+A Can you reset the admin? | The same voice rings about an IT manager's account. | admins | video, wait, notice | That account can't be reset by phone. The person at the desk doesn't have to decide anything. | It's found and closed the same day. It's a very long day. | They now own the system that owns every other system.
+A The first hour | A reset has gone to the wrong person. They hurry to add their own phone and look for more. | wait | notice, passkeys | The account can't do much for a day, and by then the real owner has called. | The real owner gets a message they didn't expect and rings you. | They've added two phones and copied the staff list before the tea has gone cold.
+A The page that looks like yours | A fake sign-in page goes out to crew by text, asking for a password and a code. | passkeys | wait, codes, notice | A passkey only works on the real site, so there's nothing to type in. | A few people are caught, and most of the damage is stopped. | Thirty crew sign in to it from a hotel in one evening.
+A A new face | The caller uses software to wear someone else's face on a video call. | self, manager | wait, notice | A live check, or a message to somebody who knows them, isn't fooled. | It works, and then the limits and the warning catch up with them. | It's a good likeness. The picture freezes for a second, and everyone blames the wi-fi.
+Q - | The head of the help desk | My team is good at spotting liars. Isn't that enough? | *No. Nobody can do it on every call, and they shouldn't have to | Yes, if we send them on a course about body language and tone of voice | Yes, since they know most of the staff, and they'd recognise a strange voice | A good process takes the decision off a kind person under pressure. The answer's the same however nice the caller is.
+Q - | The head of cabin crew | You're making it harder for my crew. Why? | Because the rules for airlines changed, and we don't have any choice about it | Crew are the most careless group, so they need stricter checks than others | *One easy reset can stop every flight. We've made the real way quicker too | People accept a check when it's fair, quick and explained. Fix the honest person's wait as well as the hole.
+Q questions | The privacy officer | Where do the answers to those secret questions live? | They're in the help desk system, so only the help desk can ever see them | *In one more list worth stealing. I'd rather use proof that can't be copied | They're safe, since nobody would think of attacking the help desk system | Secrets that people tell you can be told to someone else. They also tend to leak all at once.
+Q !questions | The privacy officer | You've dropped the birthday question. Why? | Because asking people for their birthday is against privacy law everywhere | *It isn't a secret. Anyone can find it, so it proves nothing | Because too many crew were getting it wrong, and it made the calls longer | Knowing facts about someone doesn't prove that you're them. Most of those facts are online.
+M self, passkeys, admins, wait, notice, manager
+W Most people reset themselves, with a live check against real ID, so there are few calls left to trick. For the rest, a message to a known manager is cheap and works. Powerful accounts are handled separately, which protects the help desk staff as well. The limits after a reset assume that one day a check will fail. Passkeys cost the most, and they stop the fake pages that would've been next.
+H A birthday isn't proof. Nor is anything else that people can look up.
+H Take the decision away from a kind person under pressure.
+H Limit what a reset account can do for a while, in case the check was wrong.

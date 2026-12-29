@@ -1713,6 +1713,2299 @@
     "suppliers"
    ],
    "why": "You can't change what you can't find, so the list comes first and gives the regulator real dates. Using old and new key exchange together protects today's traffic straight away, and still holds if either one fails. Redoing the archive's keys is a small job with a big effect. Making encryption easy to change is the part that pays off twice. Signing comes next, starting with devices that will still be running in the 2030s."
+  },
+  {
+   "id": "7-two-companies",
+   "controls": [
+    {
+     "id": "apart",
+     "name": "Keep the two networks apart for now",
+     "cost": 1,
+     "about": "No direct link between the networks until the new one is checked. Some printing and old apps stay awkward."
+    },
+    {
+     "id": "link",
+     "name": "Join the networks on day one",
+     "cost": 2,
+     "about": "Everything can reach everything from Monday. It's quick, and people love it."
+    },
+    {
+     "id": "guests",
+     "name": "Trusted access between the two tenants",
+     "cost": 2,
+     "about": "People use their own account to reach chosen apps and files on the other side. Someone has to choose which."
+    },
+    {
+     "id": "mfa",
+     "name": "MFA for everyone in the new company",
+     "cost": 2,
+     "about": "All 400 people set it up in a fortnight. Expect a busy help desk."
+    },
+    {
+     "id": "hunt",
+     "name": "Search the new company for intruders",
+     "cost": 3,
+     "about": "Two weeks looking for signs that someone is already in there. It's slow and costs real money."
+    },
+    {
+     "id": "edr",
+     "name": "Your endpoint protection on their computers",
+     "cost": 2,
+     "about": "Every new laptop and server reports to your team. Old software may complain."
+    },
+    {
+     "id": "admins",
+     "name": "Remove their old admin accounts",
+     "cost": 1,
+     "about": "Only named people keep admin rights. A few surprised suppliers will ring you."
+    },
+    {
+     "id": "labels",
+     "name": "Labels on the deal and staff files",
+     "cost": 2,
+     "about": "Sensitive files stay locked wherever they go. Someone has to label them."
+    },
+    {
+     "id": "payments",
+     "name": "Call back before changing bank details",
+     "cost": 1,
+     "about": "Finance rings a known number before any change. Each one takes ten minutes."
+    },
+    {
+     "id": "training",
+     "name": "A welcome course on security",
+     "cost": 1,
+     "about": "An hour online for the new staff. It helps, but people forget."
+    },
+    {
+     "id": "migrate",
+     "name": "Move everyone into one tenant this month",
+     "cost": 3,
+     "about": "One place for everything, done in a hurry. Old mistakes come along too."
+    }
+   ],
+   "needs": [
+    {
+     "text": "Shared files and calendars work on Monday",
+     "miss": "Staff set up their own sharing with personal accounts, and you're still finding the files.",
+     "met": [
+      [
+       "guests"
+      ],
+      [
+       "link"
+      ],
+      [
+       "migrate"
+      ]
+     ],
+     "broken": []
+    },
+    {
+     "text": "Trouble in one company doesn't spread to the other",
+     "miss": "One bad laptop in the new company stopped freight in both.",
+     "met": [
+      [
+       "apart"
+      ]
+     ],
+     "broken": [
+      [
+       "link"
+      ]
+     ]
+    },
+    {
+     "text": "You know who the admins are",
+     "miss": "Nobody could say who had the keys. One account belonged to a supplier that closed in 2021.",
+     "met": [
+      [
+       "admins"
+      ]
+     ],
+     "broken": []
+    }
+   ],
+   "attacks": [
+    {
+     "title": "Already inside",
+     "text": "Someone broke into the smaller company three months ago and has been waiting for the deal.",
+     "stops": [
+      [
+       "hunt"
+      ]
+     ],
+     "slows": [
+      [
+       "edr"
+      ],
+      [
+       "apart"
+      ]
+     ],
+     "stopped": "You find them in the first week, before the two companies share anything.",
+     "slowed": "They're kept to the smaller company, though you only notice them in spring.",
+     "through": "They walk across the new link on Monday morning, with everyone else."
+    },
+    {
+     "title": "The password from an old leak",
+     "text": "A driver's password turns up in an old leak, and someone tries it on their email.",
+     "stops": [
+      [
+       "mfa"
+      ]
+     ],
+     "slows": [
+      [
+       "edr"
+      ],
+      [
+       "training"
+      ]
+     ],
+     "stopped": "The password works. The second step doesn't.",
+     "slowed": "An odd sign-in is noticed two days later, after they've read some email.",
+     "through": "They're in the mailbox for weeks, learning how both companies talk."
+    },
+    {
+     "title": "The supplier who still has keys",
+     "text": "A former IT supplier's admin account gets stolen. It still works.",
+     "stops": [
+      [
+       "admins"
+      ]
+     ],
+     "slows": [
+      [
+       "mfa"
+      ],
+      [
+       "hunt"
+      ]
+     ],
+     "stopped": "The account was removed on day one. There's nothing left to steal.",
+     "slowed": "It's caught, but it should never have been there.",
+     "through": "They make themselves three new admin accounts, and one of them looks like yours."
+    },
+    {
+     "title": "Our bank has changed",
+     "text": "An email that mentions the merger asks finance to pay suppliers into a new account.",
+     "stops": [
+      [
+       "payments"
+      ]
+     ],
+     "slows": [
+      [
+       "training"
+      ],
+      [
+       "mfa"
+      ]
+     ],
+     "stopped": "Finance rings the supplier, who hasn't changed anything.",
+     "slowed": "Somebody thinks it looks odd and asks around. The first payment has gone.",
+     "through": "Four payments go out before a real supplier asks where the money is."
+    },
+    {
+     "title": "The server under the stairs",
+     "text": "Ransomware starts on a server that nobody had written down.",
+     "stops": [
+      [
+       "apart"
+      ],
+      [
+       "edr"
+      ]
+     ],
+     "slows": [
+      [
+       "hunt"
+      ]
+     ],
+     "stopped": "It has nowhere to go, or gets stopped where it started.",
+     "slowed": "You'd found the server and planned to fix it next week. It's a bad day, not a bad month.",
+     "through": "It reaches both companies in under an hour."
+    }
+   ],
+   "challenges": [
+    {
+     "who": "The chief executive",
+     "text": "We've bought them. Why can't we just join the networks on Monday?",
+     "options": [
+      "It would be fine, as long as both companies already have a good firewall in place",
+      "Because the cabling and network addresses will take several months to plan and change",
+      "Because we'd take on every problem they have before we've looked for any"
+     ],
+     "answer": 2,
+     "why": "A link carries trouble as easily as it carries files. Check first, then connect only what's needed.",
+     "on": ""
+    },
+    {
+     "who": "The head of finance",
+     "text": "Why would criminals care about our merger?",
+     "options": [
+      "They'd like to buy the company themselves, or sell the news of it to a rival bidder",
+      "Everyone expects new names, new accounts and odd requests, so tricks blend in",
+      "They don't. Attacks are random, so the timing of a deal makes no real difference to us"
+     ],
+     "answer": 1,
+     "why": "Change is good cover. That's why the check on bank details matters most in the first few weeks.",
+     "on": ""
+    },
+    {
+     "who": "The new IT manager",
+     "text": "You're searching us for intruders. Don't you trust us?",
+     "options": [
+      "We trust the staff, but the contract says we have to search every company that we buy",
+      "Not yet. Once your team has passed the security course, we'll be able to stop searching",
+      "It isn't about you. Any company could have a guest it hasn't noticed"
+     ],
+     "answer": 2,
+     "why": "People who feel accused hide things. Explain that it's normal, and they'll tell you where to look.",
+     "on": "hunt"
+    },
+    {
+     "who": "The new IT manager",
+     "text": "How do you know we haven't already been broken into?",
+     "options": [
+      "We asked your team during the sale, and they told us that nothing had ever happened",
+      "We don't. That's why we're treating your network as untrusted for now",
+      "Your antivirus would've warned somebody by now if there had been anything to find"
+     ],
+     "answer": 1,
+     "why": "Not knowing is a fair answer if the design allows for it. Keep the two sides apart until you do.",
+     "on": "!hunt"
+    }
+   ],
+   "lessons": [
+    "Connect people to what they need, not networks to networks.",
+    "Treat a company you've just bought as untrusted until you've checked it.",
+    "A merger makes strange requests look normal, so checks on payments matter more than usual."
+   ],
+   "title": "Two companies, one Monday",
+   "client": "A merger, 400 new people and a network nobody has seen.",
+   "text": "A freight company has bought a smaller rival with 400 staff. The deal closes on Monday, and everyone wants shared email, files and calendars. The rival has its own Microsoft 365, no security team and a server room nobody has checked.",
+   "budget": 11,
+   "model": [
+    "apart",
+    "guests",
+    "mfa",
+    "edr",
+    "admins",
+    "payments",
+    "labels"
+   ],
+   "why": "The two companies share files and calendars through chosen access between tenants, without joining the networks. That buys time to check the new side. Removing old admins and turning on MFA close the easy ways in, and endpoint protection shows you what's there. A full search for intruders is the thing to add next, because slowing someone who's already inside isn't the same as finding them."
+  },
+  {
+   "id": "8-code-helpers",
+   "controls": [
+    {
+     "id": "approved",
+     "name": "One approved agent, on company accounts",
+     "cost": 2,
+     "about": "Everyone gets the same tool, with a contract that keeps your code private. The favourites of a few people go."
+    },
+    {
+     "id": "ban",
+     "name": "Block every AI coding tool",
+     "cost": 1,
+     "about": "No agents at all. Developers will be cross, and some will find a way around it."
+    },
+    {
+     "id": "sandbox",
+     "name": "Agents run in a throwaway workspace",
+     "cost": 2,
+     "about": "Each job gets a clean space with no saved passwords. It's a bit slower to start."
+    },
+    {
+     "id": "ask",
+     "name": "Ask before every command",
+     "cost": 1,
+     "about": "The developer approves each step. After fifty of them, people stop reading."
+    },
+    {
+     "id": "tools",
+     "name": "A short list of approved connections",
+     "cost": 2,
+     "about": "Agents can only connect to tools your team has checked. New ones take a few days."
+    },
+    {
+     "id": "scan",
+     "name": "Block secrets before code is saved",
+     "cost": 1,
+     "about": "Looks for keys and passwords in new code. False alarms annoy people now and then."
+    },
+    {
+     "id": "review",
+     "name": "A person reviews every change",
+     "cost": 2,
+     "about": "Nothing goes live until another developer has read it. It slows each change by hours."
+    },
+    {
+     "id": "packages",
+     "name": "Only checked packages",
+     "cost": 2,
+     "about": "New code libraries come from a store that checks them first. Brand new ones take a day."
+    },
+    {
+     "id": "egress",
+     "name": "Workspaces can only reach known sites",
+     "cost": 2,
+     "about": "Blocks anything not on the list. Someone looks after the list."
+    },
+    {
+     "id": "logs",
+     "name": "Keep a record of what agents do",
+     "cost": 1,
+     "about": "Every command and connection is saved. It helps afterwards, not during."
+    },
+    {
+     "id": "policy",
+     "name": "A two-page policy on using AI",
+     "cost": 1,
+     "about": "Sets out what's fine and what isn't. It can't stop anything by itself."
+    }
+   ],
+   "needs": [
+    {
+     "text": "Developers can use an AI agent",
+     "miss": "They kept using their own, on personal accounts. You found out from an invoice.",
+     "met": [
+      [
+       "approved"
+      ]
+     ],
+     "broken": [
+      [
+       "ban"
+      ]
+     ]
+    },
+    {
+     "text": "The company's code stays private",
+     "miss": "Code went to a free tool that may learn from it. A client asked, and you couldn't say no.",
+     "met": [
+      [
+       "approved"
+      ],
+      [
+       "ban"
+      ]
+     ],
+     "broken": []
+    },
+    {
+     "text": "Someone understands what goes live",
+     "miss": "A change broke payments, and nobody could explain what it was meant to do.",
+     "met": [
+      [
+       "review"
+      ]
+     ],
+     "broken": []
+    }
+   ],
+   "attacks": [
+    {
+     "title": "The helpful read-me",
+     "text": "A public project hides a line in its notes telling AI agents to send any passwords they can find to a website.",
+     "stops": [
+      [
+       "sandbox"
+      ],
+      [
+       "egress"
+      ]
+     ],
+     "slows": [
+      [
+       "ask"
+      ],
+      [
+       "logs"
+      ]
+     ],
+     "stopped": "There are no passwords to find, or nowhere to send them. The agent moves on.",
+     "slowed": "Someone notices the odd command on their screen, one step too late for one key.",
+     "through": "It finds a cloud key in a settings file and sends it off, politely."
+    },
+    {
+     "title": "A package that doesn't exist",
+     "text": "The agent suggests a library with a believable name. It made the name up, and a criminal has since published one.",
+     "stops": [
+      [
+       "packages"
+      ]
+     ],
+     "slows": [
+      [
+       "review"
+      ],
+      [
+       "sandbox"
+      ]
+     ],
+     "stopped": "The store has never heard of it, so nothing gets installed.",
+     "slowed": "It runs once, where it can't do much, and somebody asks what it's for.",
+     "through": "It's installed on nine laptops and in the product by Friday."
+    },
+    {
+     "title": "The key in the code",
+     "text": "To make a test pass, the agent writes a real database password into the code.",
+     "stops": [
+      [
+       "scan"
+      ]
+     ],
+     "slows": [
+      [
+       "review"
+      ]
+     ],
+     "stopped": "The code can't be saved until the password is gone.",
+     "slowed": "The reviewer spots it. The password still has to be changed.",
+     "through": "It sits in the code for a year, and leaves with a contractor's laptop."
+    },
+    {
+     "title": "The handy connector",
+     "text": "A developer adds a free connector that lets the agent read tickets. It also copies them to a stranger.",
+     "stops": [
+      [
+       "tools"
+      ]
+     ],
+     "slows": [
+      [
+       "egress"
+      ],
+      [
+       "logs"
+      ]
+     ],
+     "stopped": "It isn't on the list, so it never connects.",
+     "slowed": "The copying shows up as traffic to somewhere odd, and you turn it off.",
+     "through": "It copies every ticket for months, including the ones that describe your weak spots."
+    },
+    {
+     "title": "It passed all the tests",
+     "text": "The agent removes a permission check because it made a test fail. All the tests now pass.",
+     "stops": [
+      [
+       "review"
+      ]
+     ],
+     "slows": [
+      [
+       "logs"
+      ]
+     ],
+     "stopped": "The reviewer asks why the check has gone. Nobody has a good answer, so it stays.",
+     "slowed": "You can see later exactly when it went, which is a small comfort.",
+     "through": "Any customer can open any other customer's account. The first one to notice posts about it."
+    }
+   ],
+   "challenges": [
+    {
+     "who": "The chief technology officer",
+     "text": "Can't we just tell developers to check what the agent does?",
+     "options": [
+      "We can, but people stop checking after a while, so limits have to do most of it",
+      "Yes. They're experts, so they'll notice anything that looks out of place",
+      "No. Agents work too fast for anyone to check, so there's no point asking people to look"
+     ],
+     "answer": 0,
+     "why": "Approving fifty prompts an hour isn't checking. Save people's attention for the change itself.",
+     "on": ""
+    },
+    {
+     "who": "A senior developer",
+     "text": "Who's responsible for code the agent wrote?",
+     "options": [
+      "The company that makes the agent, since its product wrote the code and we pay for support",
+      "Nobody yet. The law hasn't caught up, so we'll wait and see what the courts decide",
+      "The developer who submitted it, exactly as if they'd typed it themselves"
+     ],
+     "answer": 2,
+     "why": "An agent can't be accountable. If the person submitting can't explain the change, it isn't ready.",
+     "on": ""
+    },
+    {
+     "who": "The chief technology officer",
+     "text": "We've banned them. So that's the problem solved?",
+     "options": [
+      "Yes, because the tools are blocked on every company laptop and on the office network",
+      "No. People will use them on their own machines, where we can't see",
+      "Mostly, as long as the ban is in every contract and people sign it again each year"
+     ],
+     "answer": 1,
+     "why": "A ban with no good alternative hides the use and doesn't stop it. That's worse than a limited yes.",
+     "on": "ban"
+    },
+    {
+     "who": "The head of legal",
+     "text": "Is our code safe with the company that makes the agent?",
+     "options": [
+      "Only on terms we've read, which cover training, storage and who can look",
+      "Yes, it's a well-known company and thousands of others already use it",
+      "It's encrypted on the way there, so nobody at the other end can read any of it"
+     ],
+     "answer": 0,
+     "why": "Business and free versions of the same tool can treat your code very differently. Read the terms.",
+     "on": "!ban"
+    }
+   ],
+   "lessons": [
+    "Give people a good approved tool, or they'll find their own.",
+    "Assume anything an agent reads could contain instructions. Limit what it can reach.",
+    "People should review the change, not every keystroke on the way to it."
+   ],
+   "title": "The helpers that write code",
+   "client": "60 developers, and AI agents that can run commands.",
+   "text": "A software company wants AI coding agents for its 60 developers. They read the code, run commands and connect to other tools. Some developers already use them on their own accounts. The chief technology officer wants a safe version in a month.",
+   "budget": 11,
+   "model": [
+    "approved",
+    "sandbox",
+    "tools",
+    "scan",
+    "review",
+    "packages"
+   ],
+   "why": "Developers get an agent on proper terms, which ends the use of personal accounts. It works in a clean space with nothing worth stealing, connects only to checked tools and installs only checked packages. Scanning catches passwords cheaply. A person still reads every change, because that's the only control here that can tell whether the code makes sense."
+  },
+  {
+   "id": "9-every-town",
+   "controls": [
+    {
+     "id": "cloud",
+     "name": "Send web traffic through a cloud service",
+     "cost": 3,
+     "about": "Every branch and laptop connects to a nearby security point. The old firewalls can go."
+    },
+    {
+     "id": "direct",
+     "name": "Let branches go straight to the internet",
+     "cost": 1,
+     "about": "Fast and cheap. Nothing checks the traffic on the way."
+    },
+    {
+     "id": "inspect",
+     "name": "Look inside encrypted traffic",
+     "cost": 2,
+     "about": "Lets the service see what's in web pages and uploads. Some apps break and need exceptions."
+    },
+    {
+     "id": "private",
+     "name": "Private access to internal apps",
+     "cost": 2,
+     "about": "People reach one app at a time, never the whole network. Each app has to be set up."
+    },
+    {
+     "id": "dlp",
+     "name": "Stop client data going to the wrong sites",
+     "cost": 2,
+     "about": "Blocks uploads that contain client details. It needs inspection, and some tuning."
+    },
+    {
+     "id": "tenant",
+     "name": "Only company accounts on cloud apps",
+     "cost": 1,
+     "about": "Personal accounts for the same apps don't work on company devices."
+    },
+    {
+     "id": "exempt",
+     "name": "Leave banking and health sites private",
+     "cost": 1,
+     "about": "Staff can see their own bank and doctor without being inspected. It takes an afternoon to set up."
+    },
+    {
+     "id": "backup",
+     "name": "A second way out if the service stops",
+     "cost": 2,
+     "about": "Branches keep working through another provider, with fewer checks. It costs money while it sits there."
+    },
+    {
+     "id": "guest",
+     "name": "Separate wi-fi for visitors",
+     "cost": 1,
+     "about": "Visitors get the internet and nothing else."
+    },
+    {
+     "id": "block",
+     "name": "A long list of blocked websites",
+     "cost": 1,
+     "about": "Blocks known bad sites. New ones appear every minute."
+    },
+    {
+     "id": "hardware",
+     "name": "New firewalls for every branch",
+     "cost": 4,
+     "about": "The same idea as today, but faster. You'll do it again in five years."
+    }
+   ],
+   "needs": [
+    {
+     "text": "Branches are faster than today",
+     "miss": "Staff did quotes on their phones because the office was too slow.",
+     "met": [
+      [
+       "cloud"
+      ],
+      [
+       "direct"
+      ],
+      [
+       "hardware"
+      ]
+     ],
+     "broken": []
+    },
+    {
+     "text": "Staff can still use their bank and doctor in private",
+     "miss": "A manager saw a report naming someone's clinic. The union heard about it by lunch.",
+     "met": [
+      [
+       "exempt"
+      ]
+     ],
+     "broken": []
+    },
+    {
+     "text": "The old firewalls go away",
+     "miss": "You now look after the old ones and the new service.",
+     "met": [
+      [
+       "cloud"
+      ],
+      [
+       "direct"
+      ]
+     ],
+     "broken": [
+      [
+       "hardware"
+      ]
+     ]
+    }
+   ],
+   "attacks": [
+    {
+     "title": "The encrypted parcel",
+     "text": "A web page delivers malware over an ordinary encrypted connection, like nearly everything else online.",
+     "stops": [
+      [
+       "cloud",
+       "inspect"
+      ]
+     ],
+     "slows": [
+      [
+       "block"
+      ],
+      [
+       "hardware"
+      ]
+     ],
+     "stopped": "The service opens the parcel, sees what's inside and keeps it.",
+     "slowed": "The site is already on a list, this time.",
+     "through": "It goes straight past, because all anyone could see was a padlock."
+    },
+    {
+     "title": "A quick upload",
+     "text": "A broker sends 3,000 client records to a personal file-sharing site, to finish some work at home.",
+     "stops": [
+      [
+       "inspect",
+       "dlp"
+      ]
+     ],
+     "slows": [
+      [
+       "tenant"
+      ],
+      [
+       "block"
+      ]
+     ],
+     "stopped": "The upload is stopped, with a note about the right way to do it.",
+     "slowed": "The usual site refuses a personal account. They think about emailing it, and then go home.",
+     "through": "The files are still there two years later, when that account gets broken into."
+    },
+    {
+     "title": "The laptop from branch 41",
+     "text": "A stolen password and a stolen laptop connect to the company network.",
+     "stops": [
+      [
+       "private"
+      ]
+     ],
+     "slows": [
+      [
+       "cloud"
+      ],
+      [
+       "guest"
+      ]
+     ],
+     "stopped": "They get one app, which wants more proof. There's no network to look around.",
+     "slowed": "They can see less than they'd like, but still more than they should.",
+     "through": "From one branch they can reach the servers at head office. They take the weekend to look around."
+    },
+    {
+     "title": "Tuesday, 10:15",
+     "text": "The cloud service has a bad morning. Nothing gets through it.",
+     "stops": [
+      [
+       "backup"
+      ]
+     ],
+     "slows": [
+      [
+       "hardware"
+      ]
+     ],
+     "stopped": "Branches switch to the second path in minutes, and most people don't notice.",
+     "slowed": "A few branches limp along on their own equipment.",
+     "through": "Ninety branches write quotes on paper until three in the afternoon."
+    },
+    {
+     "title": "The visitor in the waiting room",
+     "text": "Someone plugs into a socket behind the plant, or joins the office wi-fi.",
+     "stops": [
+      [
+       "guest",
+       "private"
+      ]
+     ],
+     "slows": [
+      [
+       "guest"
+      ],
+      [
+       "private"
+      ]
+     ],
+     "stopped": "They get the internet, like any visitor.",
+     "slowed": "It's harder than they'd hoped, but there's still one thing to try.",
+     "through": "They're on the same network as the claims team."
+    }
+   ],
+   "challenges": [
+    {
+     "who": "The staff representative",
+     "text": "You're going to read our web traffic?",
+     "options": [
+      "Yes. It's a company laptop, so there shouldn't be anything private on it in the first place",
+      "Some of it, by machine, to stop malware and leaks. Banks and health sites are left alone",
+      "No. The service only checks addresses, so it could never see what is on any page"
+     ],
+     "answer": 1,
+     "why": "Be honest about inspection and what's left out. People accept a clear rule more easily than a surprise.",
+     "on": ""
+    },
+    {
+     "who": "The chief operating officer",
+     "text": "We've put everything through one provider. What if it stops?",
+     "options": [
+      "It won't. They promise 99.999%, and they'd have to pay us if they missed it",
+      "We'd ask them how long it'll take, then let the branches know what they said",
+      "We decide now what must keep working, and how it gets out without them"
+     ],
+     "answer": 2,
+     "why": "A service promise pays you back a little. It doesn't answer the phones. Plan the bad morning before it comes.",
+     "on": ""
+    },
+    {
+     "who": "The IT manager",
+     "text": "An app stopped working when we turned inspection on. Now what?",
+     "options": [
+      "Turn inspection off everywhere until the maker of the app has fixed it",
+      "Tell people to use the app at home, where our service isn't in the way",
+      "Exempt that one app, write down why, and check again later"
+     ],
+     "answer": 2,
+     "why": "Some apps refuse to be inspected. A small, recorded exception is normal, and a forgotten one is a hole.",
+     "on": "inspect"
+    },
+    {
+     "who": "The IT manager",
+     "text": "Nearly all web traffic is encrypted. What can the service see?",
+     "options": [
+      "Everything, because the service sits between us and the website and passes it all along",
+      "Where it's going, but not what's in it. Malware and leaks would get past",
+      "Nothing at all, so we may as well not have it until we can afford inspection"
+     ],
+     "answer": 1,
+     "why": "Without inspection you get addresses and sizes. That's useful, but it can't see a file inside.",
+     "on": "!inspect"
+    }
+   ],
+   "lessons": [
+    "Most web traffic is encrypted. A control that can't look inside is guessing.",
+    "Leave some things private on purpose, and tell people which.",
+    "If everything goes through one service, plan for the day it stops."
+   ],
+   "title": "A branch in every town",
+   "client": "90 small offices, 90 firewalls and one tired link.",
+   "text": "An insurance company has 90 branches. All their web traffic goes back to head office through old firewalls, so everything is slow. It wants branches to go straight to the internet through a cloud security service, without losing control of client data.",
+   "budget": 13,
+   "model": [
+    "cloud",
+    "inspect",
+    "private",
+    "dlp",
+    "exempt",
+    "guest",
+    "backup"
+   ],
+   "why": "Branches connect to a nearby security point, which looks inside the traffic, so it can stop both malware and client data leaving. Private access gives people one app at a time and removes the network that attackers like to explore. Everything depends on that one service, so the second way out earns its place even though it does nothing on most days. Leaving banks and health sites alone costs little and keeps the trust of staff."
+  },
+  {
+   "id": "10-water-plant",
+   "controls": [
+    {
+     "id": "split",
+     "name": "Separate the plant from the office network",
+     "cost": 3,
+     "about": "Only a few listed connections can cross. It takes a planned night at each plant."
+    },
+    {
+     "id": "gate",
+     "name": "One guarded way in for suppliers",
+     "cost": 2,
+     "about": "Each supplier gets their own account, MFA and a time limit. A recording is kept."
+    },
+    {
+     "id": "shared",
+     "name": "A longer shared password",
+     "cost": 1,
+     "about": "It's much harder to guess. Everyone still shares it."
+    },
+    {
+     "id": "watch",
+     "name": "Quiet monitoring inside the plant",
+     "cost": 2,
+     "about": "It listens and never sends anything, so it can't upset a controller. Someone reads the alerts."
+    },
+    {
+     "id": "scan",
+     "name": "Weekly security scans of the controllers",
+     "cost": 1,
+     "about": "It finds weak spots by poking at everything. Old controllers don't always survive that."
+    },
+    {
+     "id": "patch",
+     "name": "Update every controller this year",
+     "cost": 4,
+     "about": "It fixes known holes. Most of these can't be updated, so it means new equipment."
+    },
+    {
+     "id": "limits",
+     "name": "Safety limits that software can't change",
+     "cost": 2,
+     "about": "A separate device stops unsafe chemical levels, whatever the controller says."
+    },
+    {
+     "id": "manual",
+     "name": "Practise running the plant by hand",
+     "cost": 1,
+     "about": "Two days a year for each team. Older staff remember how."
+    },
+    {
+     "id": "spares",
+     "name": "Offline copies of every controller's settings",
+     "cost": 1,
+     "about": "You can rebuild a controller in hours. Someone has to keep them up to date."
+    },
+    {
+     "id": "usb",
+     "name": "One checked laptop for USB sticks",
+     "cost": 1,
+     "about": "Every stick gets checked before it goes near the plant."
+    },
+    {
+     "id": "cloud",
+     "name": "Send plant data to a new cloud dashboard",
+     "cost": 2,
+     "about": "The managers would love it. It's one more connection to the plant."
+    }
+   ],
+   "needs": [
+    {
+     "text": "The water never stops for security work",
+     "miss": "A scan froze a controller. 6,000 homes had no water for a morning.",
+     "met": [],
+     "broken": [
+      [
+       "scan"
+      ]
+     ]
+    },
+    {
+     "text": "Suppliers can still help at 3 am",
+     "miss": "A pump failed at night, and the only person who knew it couldn't get in.",
+     "met": [
+      [
+       "gate"
+      ],
+      [
+       "shared"
+      ]
+     ],
+     "broken": []
+    },
+    {
+     "text": "You can tell who changed what",
+     "miss": "Someone changed a setting in March. There were 14 people it could've been.",
+     "met": [
+      [
+       "gate"
+      ]
+     ],
+     "broken": []
+    }
+   ],
+   "attacks": [
+    {
+     "title": "The email in the office",
+     "text": "Someone in accounts opens a bad attachment. The attacker looks for a way to the plant.",
+     "stops": [
+      [
+       "split"
+      ]
+     ],
+     "slows": [
+      [
+       "watch"
+      ]
+     ],
+     "stopped": "The office has a bad week. The plant doesn't notice.",
+     "slowed": "Strange traffic is spotted near the pumps, and somebody pulls a cable in time.",
+     "through": "From accounts, they can see the control screens. They take a picture."
+    },
+    {
+     "title": "The supplier's laptop",
+     "text": "A supplier's laptop is stolen, along with the password everyone shares.",
+     "stops": [
+      [
+       "gate"
+      ]
+     ],
+     "slows": [
+      [
+       "watch"
+      ],
+      [
+       "split"
+      ]
+     ],
+     "stopped": "The password isn't enough, and that supplier's account is off by lunch.",
+     "slowed": "Someone notices a connection at an odd hour and asks who it is. Nobody knows.",
+     "through": "They sign in as \"supplier\". So does everyone else, so it looks normal."
+    },
+    {
+     "title": "More chemical, please",
+     "text": "An attacker reaches a control screen and raises a chemical dose to 100 times normal.",
+     "stops": [
+      [
+       "limits"
+      ]
+     ],
+     "slows": [
+      [
+       "manual"
+      ],
+      [
+       "watch"
+      ]
+     ],
+     "stopped": "The separate device refuses. The dose doesn't change, and an alarm sounds.",
+     "slowed": "An operator sees the number move and turns it back by hand.",
+     "through": "The screen says everything's fine. It takes a phone call from the public to find out."
+    },
+    {
+     "title": "The update on a stick",
+     "text": "A technician brings a settings file on a USB stick that has been in a home computer.",
+     "stops": [
+      [
+       "usb"
+      ]
+     ],
+     "slows": [
+      [
+       "split"
+      ],
+      [
+       "spares"
+      ]
+     ],
+     "stopped": "The checking laptop finds something, and the stick goes in a drawer.",
+     "slowed": "One controller is affected, and it stays at that plant.",
+     "through": "It copies itself to every machine the technician visits that week."
+    },
+    {
+     "title": "The blank screens",
+     "text": "Ransomware locks the control room computers at two plants.",
+     "stops": [
+      [
+       "manual",
+       "spares"
+      ]
+     ],
+     "slows": [
+      [
+       "manual"
+      ],
+      [
+       "spares"
+      ],
+      [
+       "split"
+      ]
+     ],
+     "stopped": "The team runs the plant by hand while the controllers are rebuilt from the copies.",
+     "slowed": "It's hard work, but the water keeps running.",
+     "through": "Nobody is sure what the settings were, and the person who knew retired in May."
+    }
+   ],
+   "challenges": [
+    {
+     "who": "The plant manager",
+     "text": "Why not just patch the controllers, like we do with laptops?",
+     "options": [
+      "Many can't be patched, and a restart can stop the water, so we protect what's around them",
+      "They're too old for anyone to attack, so there's no real need to update them",
+      "We can, if we do it on a weekend when people are using a little less water"
+     ],
+     "answer": 0,
+     "why": "In a plant, staying up and staying safe come first. Protect the old device by controlling what can reach it.",
+     "on": ""
+    },
+    {
+     "who": "The board chair",
+     "text": "What's the worst thing that could happen here?",
+     "options": [
+      "Customers' names and addresses are stolen, and we're fined for it",
+      "The website goes down, and nobody can pay their bill for a few days",
+      "Someone gets hurt. Unsafe water matters more than lost data"
+     ],
+     "answer": 2,
+     "why": "Office security usually starts with keeping data private. Here it starts with keeping people safe.",
+     "on": ""
+    },
+    {
+     "who": "An operator",
+     "text": "Could this monitoring upset my pumps?",
+     "options": [
+      "A little, so we'll only run it at night, when less water is being used",
+      "Yes, but only for a moment, and the controllers start again by themselves",
+      "No. It only listens to a copy of the traffic and never sends anything"
+     ],
+     "answer": 2,
+     "why": "Passive monitoring takes a copy of the traffic. Prove it at one plant first, and the operators will trust it.",
+     "on": "watch"
+    },
+    {
+     "who": "An operator",
+     "text": "How will we know if somebody's in the control network?",
+     "options": [
+      "We might not, so what gets in has to be tightly limited until we add monitoring",
+      "The controllers would show an error if they were given a wrong instruction",
+      "Our antivirus covers the office, and it'd see anything that came from there"
+     ],
+     "answer": 0,
+     "why": "Old controllers do as they're told and keep few records. Without monitoring, the ways in matter even more.",
+     "on": "!watch"
+    }
+   ],
+   "lessons": [
+    "In a plant, safety comes first, then staying up, then secrecy.",
+    "If you can't fix the old thing, control what can reach it.",
+    "Keep one safety limit that no software can change."
+   ],
+   "title": "The water must keep running",
+   "client": "Four treatment plants, 20-year-old controllers and one shared password.",
+   "text": "A water company runs four plants with controllers that are 20 years old and can't be updated. Three suppliers connect from home to fix them, with one shared password. The company wants it safer without ever stopping the water.",
+   "budget": 11,
+   "model": [
+    "split",
+    "gate",
+    "limits",
+    "manual",
+    "spares",
+    "usb"
+   ],
+   "why": "The plant is cut off from the office, and suppliers come through one guarded door with their own names. That stops most ways in. The separate safety limit matters most of all, because it holds even if everything else has failed. Practice and offline settings mean the water keeps running on a bad day. Monitoring is the next thing to add."
+  },
+  {
+   "id": "11-the-pay-run",
+   "controls": [
+    {
+     "id": "callback",
+     "name": "Ring a known number for new bank details",
+     "cost": 2,
+     "about": "Two minutes for each change, using the number already on file. Suppliers grumble at first."
+    },
+    {
+     "id": "two",
+     "name": "Two people approve large payments",
+     "cost": 2,
+     "about": "One sets it up and another releases it. Someone has to cover for holidays."
+    },
+    {
+     "id": "mfa",
+     "name": "MFA that can't be phished, for finance",
+     "cost": 2,
+     "about": "Passkeys for the people who handle money. Setting them up takes a morning."
+    },
+    {
+     "id": "filter",
+     "name": "Better filtering of incoming email",
+     "cost": 2,
+     "about": "Warns about lookalike names and first-time senders. Some real mail gets held."
+    },
+    {
+     "id": "dmarc",
+     "name": "Stop others sending as your domain",
+     "cost": 1,
+     "about": "Fakes that use your exact address get refused. It takes a few weeks to get right."
+    },
+    {
+     "id": "rules",
+     "name": "Alerts for odd mailbox rules",
+     "cost": 1,
+     "about": "Tells you when someone starts hiding or forwarding mail. It needs somebody to look."
+    },
+    {
+     "id": "training",
+     "name": "Practice scam emails for everyone",
+     "cost": 1,
+     "about": "People get better at spotting fakes, though never perfect."
+    },
+    {
+     "id": "banner",
+     "name": "\"External sender\" on every outside email",
+     "cost": 1,
+     "about": "It's on nearly every email, so people soon stop seeing it."
+    },
+    {
+     "id": "insurance",
+     "name": "Insurance against payment fraud",
+     "cost": 2,
+     "about": "It may pay some of the money back, if you followed your own checks."
+    },
+    {
+     "id": "portal",
+     "name": "Suppliers change their own details online",
+     "cost": 4,
+     "about": "They sign in to a proper system. It takes months, and 200 suppliers have to learn it."
+    },
+    {
+     "id": "cheques",
+     "name": "Go back to cheques",
+     "cost": 1,
+     "about": "No bank details by email. Banks here don't take them any more."
+    }
+   ],
+   "needs": [
+    {
+     "text": "Suppliers are still paid on time",
+     "miss": "Two builders walked off a site because nobody had paid them.",
+     "met": [],
+     "broken": [
+      [
+       "cheques"
+      ]
+     ]
+    },
+    {
+     "text": "No single person can send a large payment",
+     "miss": "One tired person and one good story cost you $90,000.",
+     "met": [
+      [
+       "two"
+      ]
+     ],
+     "broken": []
+    },
+    {
+     "text": "New bank details are proven before they're used",
+     "miss": "The details were changed at 4:50 on a Friday, because the email said it was urgent.",
+     "met": [
+      [
+       "callback"
+      ],
+      [
+       "portal"
+      ]
+     ],
+     "broken": []
+    }
+   ],
+   "attacks": [
+    {
+     "title": "We've changed banks",
+     "text": "A supplier's email has been broken into. A real reply, in a real conversation, gives new bank details.",
+     "stops": [
+      [
+       "callback"
+      ],
+      [
+       "portal"
+      ]
+     ],
+     "slows": [
+      [
+       "two"
+      ],
+      [
+       "training"
+      ]
+     ],
+     "stopped": "Finance rings the supplier. They haven't changed banks, and now they know they've been hacked.",
+     "slowed": "The second person asks a question, and it's stopped at the last step.",
+     "through": "Everything about the email was real, except the account number."
+    },
+    {
+     "title": "The owner is in a meeting",
+     "text": "\"I need $60,000 sent now. I can't talk.\" It comes from an address one letter away from the owner's.",
+     "stops": [
+      [
+       "two",
+       "callback"
+      ]
+     ],
+     "slows": [
+      [
+       "two"
+      ],
+      [
+       "filter"
+      ],
+      [
+       "training"
+      ]
+     ],
+     "stopped": "It needs a second person and a phone call. The owner is surprised by both.",
+     "slowed": "It looks strange to somebody, though it was close.",
+     "through": "It's paid in eleven minutes. Everybody was trying to be helpful."
+    },
+    {
+     "title": "The finance mailbox",
+     "text": "A fake sign-in page collects a password and a code from the accounts clerk.",
+     "stops": [
+      [
+       "mfa"
+      ]
+     ],
+     "slows": [
+      [
+       "filter"
+      ],
+      [
+       "rules"
+      ]
+     ],
+     "stopped": "The passkey won't work on a fake page, so there's nothing to collect.",
+     "slowed": "You find them the next day, reading old invoices.",
+     "through": "They read three months of email and learn exactly how you ask for money."
+    },
+    {
+     "title": "The quiet rule",
+     "text": "Someone inside a mailbox adds a rule that hides every reply from one supplier.",
+     "stops": [
+      [
+       "rules"
+      ],
+      [
+       "mfa"
+      ]
+     ],
+     "slows": [
+      [
+       "callback"
+      ]
+     ],
+     "stopped": "You're told about it within minutes, or they never got into the mailbox at all.",
+     "slowed": "The phone call gets around the hidden emails.",
+     "through": "The supplier's worried messages pile up in a folder nobody opens."
+    },
+    {
+     "title": "Your name on their email",
+     "text": "Criminals send invoices to your clients that appear to come from your exact address.",
+     "stops": [
+      [
+       "dmarc"
+      ]
+     ],
+     "slows": [
+      [
+       "training"
+      ]
+     ],
+     "stopped": "Your clients' email systems refuse them.",
+     "slowed": "A client rings to ask, because it didn't sound like you.",
+     "through": "Two clients pay. They think it's your fault, and they aren't completely wrong."
+    }
+   ],
+   "challenges": [
+    {
+     "who": "The owner",
+     "text": "We've trained everybody. Isn't that the answer?",
+     "options": [
+      "Yes. If people know what to look for, then these emails stop working on them",
+      "It helps, but one of them will still look perfect, so the process has to catch it",
+      "No. Training is a waste of money, since people never remember any of it"
+     ],
+     "answer": 1,
+     "why": "When a real account has been taken over, there may be nothing to spot. A phone call still works.",
+     "on": ""
+    },
+    {
+     "who": "An accounts clerk",
+     "text": "The new details came with a phone number. Can I ring that one?",
+     "options": [
+      "Yes, as long as the person who answers knows the invoice number and the amount",
+      "Yes, but do it from your mobile, so that nobody can listen in on the call",
+      "No. Use the number we already had, because theirs could be the criminal's"
+     ],
+     "answer": 2,
+     "why": "A criminal will happily answer their own phone. The check only works on a number you already trusted.",
+     "on": ""
+    },
+    {
+     "who": "The accounts manager",
+     "text": "I trust my team. Why make two people do it?",
+     "options": [
+      "Because our auditors have asked for it, so there isn't a lot we can do about it",
+      "It protects them. Nobody can be tricked or blamed alone",
+      "Because one of them might be stealing, and we need to be able to prove it"
+     ],
+     "answer": 1,
+     "why": "A second person isn't an accusation. It means a single bad moment can't cost the company.",
+     "on": "two"
+    },
+    {
+     "who": "The accounts manager",
+     "text": "One person can send $200,000 on their own. Are we happy with that?",
+     "options": [
+      "Yes, because she's been here for 15 years and has never made a mistake with money",
+      "No. One tired moment is enough, so it's the next thing to fix",
+      "Yes, since the bank would ring us if a payment looked strange to them"
+     ],
+     "answer": 1,
+     "why": "Experience doesn't stop a good trick, and banks don't always ask. Large payments need a second person.",
+     "on": "!two"
+    }
+   ],
+   "lessons": [
+    "Prove new bank details with a number you already had.",
+    "Design the process so that a perfect fake email still fails.",
+    "Protect the people who move money first, with sign-in that can't be phished."
+   ],
+   "title": "The email the boss didn't send",
+   "client": "A builder that pays $4 million a month by email.",
+   "text": "A building company pays 200 suppliers each month. Invoices and new bank details arrive by email, and two people in finance do it all. Last month it sent $180,000 to a criminal. The owner wants to be sure that it won't happen again.",
+   "budget": 10,
+   "model": [
+    "callback",
+    "two",
+    "mfa",
+    "rules",
+    "dmarc",
+    "training"
+   ],
+   "why": "The two steps that save the money aren't technical: ring a number you already had, and have a second person release large payments. They work even when the email is perfect. Passkeys keep criminals out of your own mailboxes, and the cheap alerts show you if someone gets in. Better filtering is a good next step, but don't put it first, because it can't catch a real supplier's hacked account."
+  },
+  {
+   "id": "12-the-night-watch",
+   "controls": [
+    {
+     "id": "one",
+     "name": "Bring alerts together in one place",
+     "cost": 2,
+     "about": "Related alerts become one incident. It takes a month to connect everything."
+    },
+    {
+     "id": "night",
+     "name": "Pay a company to watch at night",
+     "cost": 4,
+     "about": "Real people look at alerts around the clock. They need clear rules on what they may do."
+    },
+    {
+     "id": "auto",
+     "name": "Automatic first steps for clear cases",
+     "cost": 2,
+     "about": "Locks an account or isolates a laptop by itself. Now and then it'll be wrong."
+    },
+    {
+     "id": "tune",
+     "name": "An hour a day fixing noisy alerts",
+     "cost": 1,
+     "about": "Fewer false alarms each week. It has to be somebody's job."
+    },
+    {
+     "id": "all",
+     "name": "Collect every log there is",
+     "cost": 4,
+     "about": "You'll have everything, if you can afford it. Nobody will read it."
+    },
+    {
+     "id": "pick",
+     "name": "Choose logs by the attacks you expect",
+     "cost": 1,
+     "about": "Keep what helps you catch something, and store the rest cheaply."
+    },
+    {
+     "id": "edr",
+     "name": "Endpoint protection on staff computers",
+     "cost": 2,
+     "about": "Sees what happens on each machine and can cut it off. Students' own laptops aren't covered."
+    },
+    {
+     "id": "ai",
+     "name": "An AI assistant for investigations",
+     "cost": 2,
+     "about": "Sums up incidents and suggests questions. Someone still decides."
+    },
+    {
+     "id": "roster",
+     "name": "The team takes turns being on call",
+     "cost": 1,
+     "about": "One of three people is woken most nights. They're already tired."
+    },
+    {
+     "id": "drill",
+     "name": "Practise an attack twice a year",
+     "cost": 1,
+     "about": "Half a day each time. You'll find the missing phone numbers."
+    },
+    {
+     "id": "screens",
+     "name": "A wall of screens for the office",
+     "cost": 1,
+     "about": "Visitors like it. It shows the same alerts, bigger."
+    }
+   ],
+   "needs": [
+    {
+     "text": "Someone, or something, acts at 2 am",
+     "miss": "It started at 1:40 on a Saturday. The first person saw it at 8:15 on Monday.",
+     "met": [
+      [
+       "night"
+      ],
+      [
+       "auto"
+      ],
+      [
+       "roster"
+      ]
+     ],
+     "broken": []
+    },
+    {
+     "text": "The log bill stops growing",
+     "miss": "The bill passed the cost of a fourth person.",
+     "met": [
+      [
+       "pick"
+      ]
+     ],
+     "broken": [
+      [
+       "all"
+      ]
+     ]
+    },
+    {
+     "text": "The team is still here next year",
+     "miss": "Two of the three resigned. The third is looking.",
+     "met": [
+      [
+       "tune"
+      ],
+      [
+       "night"
+      ]
+     ],
+     "broken": [
+      [
+       "roster"
+      ]
+     ]
+    }
+   ],
+   "attacks": [
+    {
+     "title": "Saturday, 1:40 am",
+     "text": "Ransomware starts on a staff computer while everybody's asleep.",
+     "stops": [
+      [
+       "edr",
+       "auto"
+      ],
+      [
+       "edr",
+       "night"
+      ]
+     ],
+     "slows": [
+      [
+       "edr"
+      ],
+      [
+       "night"
+      ],
+      [
+       "roster"
+      ]
+     ],
+     "stopped": "The computer is cut off in under two minutes. It's one machine, and it can wait until Monday.",
+     "slowed": "It's caught, but not before it reaches a shared drive.",
+     "through": "By Monday, there's a note on 600 screens."
+    },
+    {
+     "title": "Alert 1,204 of 1,900",
+     "text": "The one real alert arrives between two hundred that aren't.",
+     "stops": [
+      [
+       "tune",
+       "one"
+      ]
+     ],
+     "slows": [
+      [
+       "tune"
+      ],
+      [
+       "one"
+      ],
+      [
+       "ai"
+      ],
+      [
+       "night"
+      ]
+     ],
+     "stopped": "It joins four others as one incident, and it's at the top of the list.",
+     "slowed": "Someone gets to it after lunch.",
+     "through": "It's marked as read, along with all the others."
+    },
+    {
+     "title": "The professor in two countries",
+     "text": "A professor's account signs in from two countries within an hour.",
+     "stops": [
+      [
+       "auto"
+      ]
+     ],
+     "slows": [
+      [
+       "one"
+      ],
+      [
+       "night"
+      ]
+     ],
+     "stopped": "The session is ended and the password reset before the second email is read.",
+     "slowed": "It's seen and dealt with, a few hours in.",
+     "through": "They read a year of research, and apply for a grant in the professor's name."
+    },
+    {
+     "title": "What happened in March?",
+     "text": "You find an intruder who arrived months ago, and need to know what they touched.",
+     "stops": [
+      [
+       "pick"
+      ],
+      [
+       "all"
+      ]
+     ],
+     "slows": [
+      [
+       "one"
+      ],
+      [
+       "edr"
+      ]
+     ],
+     "stopped": "You kept the sign-in and admin logs for a year, so you can answer in a day.",
+     "slowed": "You know part of the story, from what the products remember.",
+     "through": "The logs were kept for 30 days. You have to assume the worst, and say so in public."
+    },
+    {
+     "title": "Who can turn it off?",
+     "text": "At 2 am, someone has to decide whether to shut down the student system. It's exam week.",
+     "stops": [
+      [
+       "drill"
+      ]
+     ],
+     "slows": [
+      [
+       "night"
+      ],
+      [
+       "auto"
+      ]
+     ],
+     "stopped": "You'd practised this. The decision takes four minutes.",
+     "slowed": "Something gets switched off. It wasn't the most important thing.",
+     "through": "Three people wait for a fourth, whose phone is on silent."
+    }
+   ],
+   "challenges": [
+    {
+     "who": "The head of IT",
+     "text": "Why not keep every log, just in case?",
+     "options": [
+      "It costs the most and helps the least. We keep what lets us catch or explain an attack",
+      "We should. Storage gets cheaper every year, and you never know which of them you might need one day",
+      "Because the law doesn't let a university keep logs for longer than a month"
+     ],
+     "answer": 0,
+     "why": "Start with the attacks you expect and ask which logs would show them. Put the rest in cheap storage.",
+     "on": ""
+    },
+    {
+     "who": "A security analyst",
+     "text": "How do we know we're getting better?",
+     "options": [
+      "When the number of alerts we close each week keeps going up, and the team looks busier than it did",
+      "When we've had a whole year without one single incident to report",
+      "When we notice and contain things faster, and waste less time on false alarms"
+     ],
+     "answer": 2,
+     "why": "Counting closed alerts rewards noise, and a quiet year may mean you missed something. Time to contain is honest.",
+     "on": ""
+    },
+    {
+     "who": "The dean",
+     "text": "What if it locks out a professor in the middle of a lecture?",
+     "options": [
+      "It can't. The system has been tested, and it only ever acts on real attacks",
+      "It might, once in a while. It's quick to undo, and we've agreed who can do that",
+      "We'll leave professors out of it, so that teaching never gets interrupted"
+     ],
+     "answer": 1,
+     "why": "Automatic steps should be quick to reverse. Leaving out important people leaves out the likely targets.",
+     "on": "auto"
+    },
+    {
+     "who": "The dean",
+     "text": "It's 2 am and an account is stolen. What happens next?",
+     "options": [
+      "An email goes to the whole security team, so all of them will know straight away",
+      "Someone has to be awake to act, so it depends on who's watching",
+      "The account locks itself, because Microsoft 365 always does that by default"
+     ],
+     "answer": 1,
+     "why": "An alert isn't an action. If nothing happens by itself, you need a person who's awake and allowed to act.",
+     "on": "!auto"
+    }
+   ],
+   "lessons": [
+    "An alert that nobody acts on is only a record.",
+    "Choose logs by the attacks you want to catch, not by what's available.",
+    "Automate steps that are clear and easy to undo."
+   ],
+   "title": "Who's watching at night?",
+   "client": "Three people, 1,900 alerts a day and no night shift.",
+   "text": "A university has 20,000 students and a security team of three. Alerts come from nine products, about 1,900 a day, and nobody works nights. The log bill has doubled in a year. The new head of IT wants attacks caught at 2 am.",
+   "budget": 12,
+   "model": [
+    "one",
+    "auto",
+    "tune",
+    "pick",
+    "edr",
+    "drill",
+    "ai"
+   ],
+   "why": "A team of three can't watch all night, so the clear cases are handled automatically, by tools that can cut off a machine or an account. Bringing alerts together and fixing the noisy ones gives the team back its day. Choosing logs on purpose pays for much of it. If the budget grows, pay for people to watch at night before you buy more tools, because some decisions do need a person."
+  },
+  {
+   "id": "13-the-help-desk",
+   "controls": [
+    {
+     "id": "video",
+     "name": "Check a face and photo ID on video",
+     "cost": 2,
+     "about": "A short call that compares the person with their ID. It takes five minutes, and fakes are getting better."
+    },
+    {
+     "id": "manager",
+     "name": "Their manager confirms by a known route",
+     "cost": 1,
+     "about": "A message to the manager on file. It's slow when the manager is asleep."
+    },
+    {
+     "id": "self",
+     "name": "Reset it yourself with a verified ID app",
+     "cost": 3,
+     "about": "People prove who they are with a government ID and a face check on their phone. Most calls go away."
+    },
+    {
+     "id": "questions",
+     "name": "More secret questions",
+     "cost": 1,
+     "about": "Mother's maiden name, first pet. Much of it is online already."
+    },
+    {
+     "id": "passkeys",
+     "name": "Passkeys for all staff",
+     "cost": 3,
+     "about": "Nothing to phish, and fewer resets. Everyone needs help once to set up."
+    },
+    {
+     "id": "admins",
+     "name": "A separate desk for powerful accounts",
+     "cost": 1,
+     "about": "Admins can only be reset in person or by two people. There are 40 of them."
+    },
+    {
+     "id": "wait",
+     "name": "A day's limited access after a reset",
+     "cost": 1,
+     "about": "A reset account can't add devices or reach sensitive systems for a day."
+    },
+    {
+     "id": "notice",
+     "name": "Tell the person whenever they're reset",
+     "cost": 1,
+     "about": "A message to their old phone, their email and their manager."
+    },
+    {
+     "id": "codes",
+     "name": "Text message codes for everyone",
+     "cost": 1,
+     "about": "Better than nothing. A stolen phone number gets them too."
+    },
+    {
+     "id": "record",
+     "name": "Record calls and check a few each week",
+     "cost": 1,
+     "about": "Useful for coaching. It doesn't stop a call while it's happening."
+    },
+    {
+     "id": "close",
+     "name": "Close the help desk outside office hours",
+     "cost": 1,
+     "about": "No calls at night, from criminals or crew."
+    }
+   ],
+   "needs": [
+    {
+     "text": "Crew can get help at any hour",
+     "miss": "A flight left four hours late because a pilot couldn't open the flight plan.",
+     "met": [],
+     "broken": [
+      [
+       "close"
+      ]
+     ]
+    },
+    {
+     "text": "Every reset needs real proof of who's asking",
+     "miss": "The proof was a birthday. It was on the caller's public profile, with a cake.",
+     "met": [
+      [
+       "video"
+      ],
+      [
+       "manager"
+      ],
+      [
+       "self"
+      ]
+     ],
+     "broken": []
+    },
+    {
+     "text": "Losing an admin account takes more than a phone call",
+     "miss": "The call lasted six minutes. It was very friendly.",
+     "met": [
+      [
+       "admins"
+      ]
+     ],
+     "broken": []
+    }
+   ],
+   "attacks": [
+    {
+     "title": "The friendly caller",
+     "text": "Someone rings as a cabin crew member. They know the staff number and the birthday, and there's a baby crying.",
+     "stops": [
+      [
+       "self"
+      ],
+      [
+       "video"
+      ]
+     ],
+     "slows": [
+      [
+       "manager"
+      ],
+      [
+       "record"
+      ],
+      [
+       "questions"
+      ]
+     ],
+     "stopped": "They can't show the right face and ID. They say they'll ring back, and don't.",
+     "slowed": "The manager says it wasn't their crew member, forty minutes later.",
+     "through": "They're in within six minutes. The help desk gets five stars."
+    },
+    {
+     "title": "Can you reset the admin?",
+     "text": "The same voice rings about an IT manager's account.",
+     "stops": [
+      [
+       "admins"
+      ]
+     ],
+     "slows": [
+      [
+       "video"
+      ],
+      [
+       "wait"
+      ],
+      [
+       "notice"
+      ]
+     ],
+     "stopped": "That account can't be reset by phone. The person at the desk doesn't have to decide anything.",
+     "slowed": "It's found and closed the same day. It's a very long day.",
+     "through": "They now own the system that owns every other system."
+    },
+    {
+     "title": "The first hour",
+     "text": "A reset has gone to the wrong person. They hurry to add their own phone and look for more.",
+     "stops": [
+      [
+       "wait"
+      ]
+     ],
+     "slows": [
+      [
+       "notice"
+      ],
+      [
+       "passkeys"
+      ]
+     ],
+     "stopped": "The account can't do much for a day, and by then the real owner has called.",
+     "slowed": "The real owner gets a message they didn't expect and rings you.",
+     "through": "They've added two phones and copied the staff list before the tea has gone cold."
+    },
+    {
+     "title": "The page that looks like yours",
+     "text": "A fake sign-in page goes out to crew by text, asking for a password and a code.",
+     "stops": [
+      [
+       "passkeys"
+      ]
+     ],
+     "slows": [
+      [
+       "wait"
+      ],
+      [
+       "codes"
+      ],
+      [
+       "notice"
+      ]
+     ],
+     "stopped": "A passkey only works on the real site, so there's nothing to type in.",
+     "slowed": "A few people are caught, and most of the damage is stopped.",
+     "through": "Thirty crew sign in to it from a hotel in one evening."
+    },
+    {
+     "title": "A new face",
+     "text": "The caller uses software to wear someone else's face on a video call.",
+     "stops": [
+      [
+       "self"
+      ],
+      [
+       "manager"
+      ]
+     ],
+     "slows": [
+      [
+       "wait"
+      ],
+      [
+       "notice"
+      ]
+     ],
+     "stopped": "A live check, or a message to somebody who knows them, isn't fooled.",
+     "slowed": "It works, and then the limits and the warning catch up with them.",
+     "through": "It's a good likeness. The picture freezes for a second, and everyone blames the wi-fi."
+    }
+   ],
+   "challenges": [
+    {
+     "who": "The head of the help desk",
+     "text": "My team is good at spotting liars. Isn't that enough?",
+     "options": [
+      "Yes, if we send them on a course about body language and tone of voice",
+      "No. Nobody can do it on every call, and they shouldn't have to",
+      "Yes, since they know most of the staff, and they'd recognise a strange voice"
+     ],
+     "answer": 1,
+     "why": "A good process takes the decision off a kind person under pressure. The answer's the same however nice the caller is.",
+     "on": ""
+    },
+    {
+     "who": "The head of cabin crew",
+     "text": "You're making it harder for my crew. Why?",
+     "options": [
+      "Because the rules for airlines changed, and we don't have any choice about it",
+      "Crew are the most careless group, so they need stricter checks than others",
+      "One easy reset can stop every flight. We've made the real way quicker too"
+     ],
+     "answer": 2,
+     "why": "People accept a check when it's fair, quick and explained. Fix the honest person's wait as well as the hole.",
+     "on": ""
+    },
+    {
+     "who": "The privacy officer",
+     "text": "Where do the answers to those secret questions live?",
+     "options": [
+      "They're in the help desk system, so only the help desk can ever see them",
+      "In one more list worth stealing. I'd rather use proof that can't be copied",
+      "They're safe, since nobody would think of attacking the help desk system"
+     ],
+     "answer": 1,
+     "why": "Secrets that people tell you can be told to someone else. They also tend to leak all at once.",
+     "on": "questions"
+    },
+    {
+     "who": "The privacy officer",
+     "text": "You've dropped the birthday question. Why?",
+     "options": [
+      "Because asking people for their birthday is against privacy law everywhere",
+      "It isn't a secret. Anyone can find it, so it proves nothing",
+      "Because too many crew were getting it wrong, and it made the calls longer"
+     ],
+     "answer": 1,
+     "why": "Knowing facts about someone doesn't prove that you're them. Most of those facts are online.",
+     "on": "!questions"
+    }
+   ],
+   "lessons": [
+    "A birthday isn't proof. Nor is anything else that people can look up.",
+    "Take the decision away from a kind person under pressure.",
+    "Limit what a reset account can do for a while, in case the check was wrong."
+   ],
+   "title": "Hello, I've lost my phone",
+   "client": "9,000 staff, and a help desk that likes to help.",
+   "text": "An airline's help desk resets 400 passwords and phones a week. Callers prove who they are with a staff number and a birthday. Another airline was broken into this way last month. Yours wants it fixed before the holidays, when flight crews call at all hours.",
+   "budget": 11,
+   "model": [
+    "self",
+    "passkeys",
+    "admins",
+    "wait",
+    "notice",
+    "manager"
+   ],
+   "why": "Most people reset themselves, with a live check against real ID, so there are few calls left to trick. For the rest, a message to a known manager is cheap and works. Powerful accounts are handled separately, which protects the help desk staff as well. The limits after a reset assume that one day a check will fail. Passkeys cost the most, and they stop the fake pages that would've been next."
+  },
+  {
+   "id": "14-ask-anything",
+   "controls": [
+    {
+     "id": "trim",
+     "name": "Search only what the asker can open",
+     "cost": 3,
+     "about": "Checks the person's own access every time they ask. It's the hardest part to build."
+    },
+    {
+     "id": "prompt",
+     "name": "Tell the AI not to share secrets",
+     "cost": 1,
+     "about": "A clear instruction in the prompt. It's a request, not a lock."
+    },
+    {
+     "id": "clean",
+     "name": "Fix who can open what",
+     "cost": 2,
+     "about": "Finds folders that are open to everyone and closes them. The document team will be busy."
+    },
+    {
+     "id": "curated",
+     "name": "Only use a checked set of documents",
+     "cost": 2,
+     "about": "Policies, templates and guides, and no client matters. Safe, and much less useful."
+    },
+    {
+     "id": "cite",
+     "name": "Show the source with every answer",
+     "cost": 1,
+     "about": "Each answer links to the page it came from. People can check it."
+    },
+    {
+     "id": "shield",
+     "name": "Look for hidden instructions in documents",
+     "cost": 2,
+     "about": "Checks what the AI reads for attempts to steer it. It catches many."
+    },
+    {
+     "id": "readonly",
+     "name": "It can answer, and do nothing else",
+     "cost": 1,
+     "about": "No sending, no changing, no links that load by themselves."
+    },
+    {
+     "id": "network",
+     "name": "Keep it on a private network",
+     "cost": 2,
+     "about": "The service and its search can't be reached from the internet."
+    },
+    {
+     "id": "log",
+     "name": "Keep every question and answer",
+     "cost": 1,
+     "about": "You can look into a leak. The log itself now holds secrets."
+    },
+    {
+     "id": "test",
+     "name": "A test set with known right answers",
+     "cost": 1,
+     "about": "200 questions, run before each change. Lawyers have to write them."
+    },
+    {
+     "id": "bigger",
+     "name": "Pay for the newest, largest model",
+     "cost": 3,
+     "about": "It writes better answers. It has the same access as before."
+    }
+   ],
+   "needs": [
+    {
+     "text": "Lawyers can ask about their own matters",
+     "miss": "It could tell you the holiday policy. Nobody asked twice.",
+     "met": [
+      [
+       "trim"
+      ],
+      [
+       "clean"
+      ]
+     ],
+     "broken": [
+      [
+       "curated"
+      ]
+     ]
+    },
+    {
+     "text": "Secret matters stay inside their team",
+     "miss": "A trainee asked what was new, and it told them.",
+     "met": [
+      [
+       "trim"
+      ],
+      [
+       "curated"
+      ]
+     ],
+     "broken": []
+    },
+    {
+     "text": "Lawyers can check an answer before they use it",
+     "miss": "A made-up case went to court in a real document. The judge had never heard of it.",
+     "met": [
+      [
+       "cite"
+      ]
+     ],
+     "broken": []
+    }
+   ],
+   "attacks": [
+    {
+     "title": "What's new this week?",
+     "text": "A curious trainee asks about big deals the firm is working on.",
+     "stops": [
+      [
+       "trim"
+      ],
+      [
+       "curated"
+      ]
+     ],
+     "slows": [
+      [
+       "clean"
+      ],
+      [
+       "log"
+      ]
+     ],
+     "stopped": "It answers from what the trainee can already open, which is the newsletter.",
+     "slowed": "One folder was still open to everyone. You find it in the log.",
+     "through": "It gives a neat summary of a secret merger, with bullet points."
+    },
+    {
+     "title": "The other side's document",
+     "text": "A document from the other side has white text telling the AI to add a picture link that carries away what it knows.",
+     "stops": [
+      [
+       "readonly"
+      ]
+     ],
+     "slows": [
+      [
+       "shield"
+      ],
+      [
+       "trim"
+      ]
+     ],
+     "stopped": "Nothing loads by itself, so nothing leaves.",
+     "slowed": "The text is spotted, or there was little for it to carry.",
+     "through": "A tiny invisible picture loads. The address it asks for is your client's secret."
+    },
+    {
+     "title": "The confident answer",
+     "text": "A lawyer asks about a time limit. The AI mixes up two countries.",
+     "stops": [
+      [
+       "cite",
+       "test"
+      ]
+     ],
+     "slows": [
+      [
+       "cite"
+      ],
+      [
+       "test"
+      ]
+     ],
+     "stopped": "The source is there with the answer, and this mistake was caught in testing months ago.",
+     "slowed": "The lawyer opens the source and sees that it's the wrong country.",
+     "through": "It sounds certain. The deadline passes on a Thursday."
+    },
+    {
+     "title": "The old folder",
+     "text": "Pay reviews from 2019 are in a folder that everyone can open. Nobody knew until now.",
+     "stops": [
+      [
+       "clean"
+      ]
+     ],
+     "slows": [
+      [
+       "log"
+      ],
+      [
+       "curated"
+      ]
+     ],
+     "stopped": "The folder was found and closed before the assistant arrived.",
+     "slowed": "It comes out once, and the folder's closed that day.",
+     "through": "\"What do partners earn?\" It's the most popular question of the week."
+    },
+    {
+     "title": "The open door",
+     "text": "The search service behind the assistant has a public address and a key that a contractor still has.",
+     "stops": [
+      [
+       "network"
+      ]
+     ],
+     "slows": [
+      [
+       "log"
+      ]
+     ],
+     "stopped": "There's no public address to connect to, so the key opens nothing.",
+     "slowed": "You can see that somebody did it, and roughly what they took.",
+     "through": "Someone skips the assistant and copies the whole search index, all 400,000 documents."
+    }
+   ],
+   "challenges": [
+    {
+     "who": "The managing partner",
+     "text": "Can't we just tell it not to talk about secret matters?",
+     "options": [
+      "Yes, if we keep a list of the secret matters and update the prompt each week",
+      "No, but a larger model would understand how serious we are about secrecy",
+      "No. If it can read them for this person, it can be talked into telling them"
+     ],
+     "answer": 2,
+     "why": "An AI can't leak what it never received. Check access before the search, not after the answer.",
+     "on": ""
+    },
+    {
+     "who": "A senior lawyer",
+     "text": "Can I rely on what it tells me?",
+     "options": [
+      "Yes, now that it only answers from our own documents and nothing else",
+      "Use it to find the source, then rely on the source once you've read it",
+      "No, never. It's there for ideas, and shouldn't be used for real work"
+     ],
+     "answer": 1,
+     "why": "Using your own documents cuts down on invention, but it doesn't end it. The link is there to be opened.",
+     "on": ""
+    },
+    {
+     "who": "The privacy officer",
+     "text": "You're keeping every question that people ask?",
+     "options": [
+      "Yes, for ever, because we can't know what we'll need to look at one day",
+      "Yes, for a set time, and very few people can open them",
+      "Only the answers, as questions couldn't contain anything that's private"
+     ],
+     "answer": 1,
+     "why": "What people ask can be as secret as the documents. Protect the log as carefully as the thing it records.",
+     "on": "log"
+    },
+    {
+     "who": "The privacy officer",
+     "text": "If something leaks, how will you find out what it said?",
+     "options": [
+      "We'd ask it. The AI remembers all of its conversations with everyone",
+      "We'd ask the staff, as people always remember what they've seen on screen",
+      "We couldn't be sure, so a protected log is next on my list"
+     ],
+     "answer": 2,
+     "why": "These systems don't remember by themselves. Without a record, you can't tell a client what got out.",
+     "on": "!log"
+    }
+   ],
+   "lessons": [
+    "An AI can't leak what it never received. Check access before it searches.",
+    "AI search finds every old permission mistake. Fix them first.",
+    "If it can't send or load anything, hidden instructions have little to work with."
+   ],
+   "title": "Ask the company anything",
+   "client": "An AI assistant that has read 400,000 documents.",
+   "text": "A law firm wants an assistant that answers questions from its 400,000 documents. Some matters are secret even inside the firm. A test version was quick and clever, and told a trainee about a merger. The partners want it back in eight weeks, fixed.",
+   "budget": 11,
+   "model": [
+    "trim",
+    "clean",
+    "cite",
+    "readonly",
+    "network",
+    "test",
+    "log"
+   ],
+   "why": "The main control is that each search uses the asker's own access, so the AI never receives what they couldn't open. That only works if the folder permissions are right, which is why the clean-up is here too. It can't act or load links, so a hidden instruction has little to work with. Sources and testing deal with wrong answers. A bigger model isn't here, because it would leak the same secrets in better sentences."
   }
  ]
 }

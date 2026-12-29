@@ -1,0 +1,32 @@
+T The email the boss didn't send
+I A builder that pays $4 million a month by email.
+P A building company pays 200 suppliers each month. Invoices and new bank details arrive by email, and two people in finance do it all. Last month it sent $180,000 to a criminal. The owner wants to be sure that it won't happen again.
+B 10
+C callback | Ring a known number for new bank details | 2 | Two minutes for each change, using the number already on file. Suppliers grumble at first.
+C two | Two people approve large payments | 2 | One sets it up and another releases it. Someone has to cover for holidays.
+C mfa | MFA that can't be phished, for finance | 2 | Passkeys for the people who handle money. Setting them up takes a morning.
+C filter | Better filtering of incoming email | 2 | Warns about lookalike names and first-time senders. Some real mail gets held.
+C dmarc | Stop others sending as your domain | 1 | Fakes that use your exact address get refused. It takes a few weeks to get right.
+C rules | Alerts for odd mailbox rules | 1 | Tells you when someone starts hiding or forwarding mail. It needs somebody to look.
+C training | Practice scam emails for everyone | 1 | People get better at spotting fakes, though never perfect.
+C banner | "External sender" on every outside email | 1 | It's on nearly every email, so people soon stop seeing it.
+C insurance | Insurance against payment fraud | 2 | It may pay some of the money back, if you followed your own checks.
+C portal | Suppliers change their own details online | 4 | They sign in to a proper system. It takes months, and 200 suppliers have to learn it.
+C cheques | Go back to cheques | 1 | No bank details by email. Banks here don't take them any more.
+N Suppliers are still paid on time | Two builders walked off a site because nobody had paid them. | - | cheques
+N No single person can send a large payment | One tired person and one good story cost you $90,000. | two | -
+N New bank details are proven before they're used | The details were changed at 4:50 on a Friday, because the email said it was urgent. | callback, portal | -
+A We've changed banks | A supplier's email has been broken into. A real reply, in a real conversation, gives new bank details. | callback, portal | two, training | Finance rings the supplier. They haven't changed banks, and now they know they've been hacked. | The second person asks a question, and it's stopped at the last step. | Everything about the email was real, except the account number.
+A The owner is in a meeting | "I need $60,000 sent now. I can't talk." It comes from an address one letter away from the owner's. | two+callback | two, filter, training | It needs a second person and a phone call. The owner is surprised by both. | It looks strange to somebody, though it was close. | It's paid in eleven minutes. Everybody was trying to be helpful.
+A The finance mailbox | A fake sign-in page collects a password and a code from the accounts clerk. | mfa | filter, rules | The passkey won't work on a fake page, so there's nothing to collect. | You find them the next day, reading old invoices. | They read three months of email and learn exactly how you ask for money.
+A The quiet rule | Someone inside a mailbox adds a rule that hides every reply from one supplier. | rules, mfa | callback | You're told about it within minutes, or they never got into the mailbox at all. | The phone call gets around the hidden emails. | The supplier's worried messages pile up in a folder nobody opens.
+A Your name on their email | Criminals send invoices to your clients that appear to come from your exact address. | dmarc | training | Your clients' email systems refuse them. | A client rings to ask, because it didn't sound like you. | Two clients pay. They think it's your fault, and they aren't completely wrong.
+Q - | The owner | We've trained everybody. Isn't that the answer? | Yes. If people know what to look for, then these emails stop working on them | *It helps, but one of them will still look perfect, so the process has to catch it | No. Training is a waste of money, since people never remember any of it | When a real account has been taken over, there may be nothing to spot. A phone call still works.
+Q - | An accounts clerk | The new details came with a phone number. Can I ring that one? | Yes, as long as the person who answers knows the invoice number and the amount | *No. Use the number we already had, because theirs could be the criminal's | Yes, but do it from your mobile, so that nobody can listen in on the call | A criminal will happily answer their own phone. The check only works on a number you already trusted.
+Q two | The accounts manager | I trust my team. Why make two people do it? | *It protects them. Nobody can be tricked or blamed alone | Because our auditors have asked for it, so there isn't a lot we can do about it | Because one of them might be stealing, and we need to be able to prove it | A second person isn't an accusation. It means a single bad moment can't cost the company.
+Q !two | The accounts manager | One person can send $200,000 on their own. Are we happy with that? | Yes, because she's been here for 15 years and has never made a mistake with money | *No. One tired moment is enough, so it's the next thing to fix | Yes, since the bank would ring us if a payment looked strange to them | Experience doesn't stop a good trick, and banks don't always ask. Large payments need a second person.
+M callback, two, mfa, rules, dmarc, training
+W The two steps that save the money aren't technical: ring a number you already had, and have a second person release large payments. They work even when the email is perfect. Passkeys keep criminals out of your own mailboxes, and the cheap alerts show you if someone gets in. Better filtering is a good next step, but don't put it first, because it can't catch a real supplier's hacked account.
+H Prove new bank details with a number you already had.
+H Design the process so that a perfect fake email still fails.
+H Protect the people who move money first, with sign-in that can't be phished.

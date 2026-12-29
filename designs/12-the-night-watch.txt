@@ -1,0 +1,32 @@
+T Who's watching at night?
+I Three people, 1,900 alerts a day and no night shift.
+P A university has 20,000 students and a security team of three. Alerts come from nine products, about 1,900 a day, and nobody works nights. The log bill has doubled in a year. The new head of IT wants attacks caught at 2 am.
+B 12
+C one | Bring alerts together in one place | 2 | Related alerts become one incident. It takes a month to connect everything.
+C night | Pay a company to watch at night | 4 | Real people look at alerts around the clock. They need clear rules on what they may do.
+C auto | Automatic first steps for clear cases | 2 | Locks an account or isolates a laptop by itself. Now and then it'll be wrong.
+C tune | An hour a day fixing noisy alerts | 1 | Fewer false alarms each week. It has to be somebody's job.
+C all | Collect every log there is | 4 | You'll have everything, if you can afford it. Nobody will read it.
+C pick | Choose logs by the attacks you expect | 1 | Keep what helps you catch something, and store the rest cheaply.
+C edr | Endpoint protection on staff computers | 2 | Sees what happens on each machine and can cut it off. Students' own laptops aren't covered.
+C ai | An AI assistant for investigations | 2 | Sums up incidents and suggests questions. Someone still decides.
+C roster | The team takes turns being on call | 1 | One of three people is woken most nights. They're already tired.
+C drill | Practise an attack twice a year | 1 | Half a day each time. You'll find the missing phone numbers.
+C screens | A wall of screens for the office | 1 | Visitors like it. It shows the same alerts, bigger.
+N Someone, or something, acts at 2 am | It started at 1:40 on a Saturday. The first person saw it at 8:15 on Monday. | night, auto, roster | -
+N The log bill stops growing | The bill passed the cost of a fourth person. | pick | all
+N The team is still here next year | Two of the three resigned. The third is looking. | tune, night | roster
+A Saturday, 1:40 am | Ransomware starts on a staff computer while everybody's asleep. | edr+auto, edr+night | edr, night, roster | The computer is cut off in under two minutes. It's one machine, and it can wait until Monday. | It's caught, but not before it reaches a shared drive. | By Monday, there's a note on 600 screens.
+A Alert 1,204 of 1,900 | The one real alert arrives between two hundred that aren't. | tune+one | tune, one, ai, night | It joins four others as one incident, and it's at the top of the list. | Someone gets to it after lunch. | It's marked as read, along with all the others.
+A The professor in two countries | A professor's account signs in from two countries within an hour. | auto | one, night | The session is ended and the password reset before the second email is read. | It's seen and dealt with, a few hours in. | They read a year of research, and apply for a grant in the professor's name.
+A What happened in March? | You find an intruder who arrived months ago, and need to know what they touched. | pick, all | one, edr | You kept the sign-in and admin logs for a year, so you can answer in a day. | You know part of the story, from what the products remember. | The logs were kept for 30 days. You have to assume the worst, and say so in public.
+A Who can turn it off? | At 2 am, someone has to decide whether to shut down the student system. It's exam week. | drill | night, auto | You'd practised this. The decision takes four minutes. | Something gets switched off. It wasn't the most important thing. | Three people wait for a fourth, whose phone is on silent.
+Q - | The head of IT | Why not keep every log, just in case? | *It costs the most and helps the least. We keep what lets us catch or explain an attack | We should. Storage gets cheaper every year, and you never know which of them you might need one day | Because the law doesn't let a university keep logs for longer than a month | Start with the attacks you expect and ask which logs would show them. Put the rest in cheap storage.
+Q - | A security analyst | How do we know we're getting better? | When the number of alerts we close each week keeps going up, and the team looks busier than it did | When we've had a whole year without one single incident to report | *When we notice and contain things faster, and waste less time on false alarms | Counting closed alerts rewards noise, and a quiet year may mean you missed something. Time to contain is honest.
+Q auto | The dean | What if it locks out a professor in the middle of a lecture? | It can't. The system has been tested, and it only ever acts on real attacks | *It might, once in a while. It's quick to undo, and we've agreed who can do that | We'll leave professors out of it, so that teaching never gets interrupted | Automatic steps should be quick to reverse. Leaving out important people leaves out the likely targets.
+Q !auto | The dean | It's 2 am and an account is stolen. What happens next? | An email goes to the whole security team, so all of them will know straight away | *Someone has to be awake to act, so it depends on who's watching | The account locks itself, because Microsoft 365 always does that by default | An alert isn't an action. If nothing happens by itself, you need a person who's awake and allowed to act.
+M one, auto, tune, pick, edr, drill, ai
+W A team of three can't watch all night, so the clear cases are handled automatically, by tools that can cut off a machine or an account. Bringing alerts together and fixing the noisy ones gives the team back its day. Choosing logs on purpose pays for much of it. If the budget grows, pay for people to watch at night before you buy more tools, because some decisions do need a person.
+H An alert that nobody acts on is only a record.
+H Choose logs by the attacks you want to catch, not by what's available.
+H Automate steps that are clear and easy to undo.
