@@ -1,0 +1,377 @@
+{
+ "deck": "Samoa: Origins and legends",
+ "group": "Samoan",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "There's more than one creation story",
+   "body": "Tagaloa, god of the heavens, is in most of them, but families and districts tell the details differently. Missionary George Turner wrote down several versions side by side in the 1800s.",
+   "source": "How the world began · George Turner, Samoa (1884)",
+   "simpler": "Different tellings aren't mistakes. Each belongs to someone.",
+   "example": "If your family tells a story another way, that version is worth writing down."
+  },
+  {
+   "kind": "read",
+   "title": "Tagaloa rolled down stones to make the islands",
+   "body": "In one telling he wanted a place to stand under the heavens, so he rolled down a rock that became Savai‘i, then another that became Upolu. Others say the islands were fished up from the sea.",
+   "source": "How the world began · George Turner, Samoa (1884)",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Only heavens",
+      "note": "Tagaloa lives in space above the sea"
+     },
+     {
+      "name": "A stone falls",
+      "note": "it becomes Savai‘i"
+     },
+     {
+      "name": "A second stone",
+      "note": "it becomes Upolu"
+     },
+     {
+      "name": "The octopus, or fe‘e",
+      "note": "sent below, it brings forth the rocks"
+     }
+    ]
+   },
+   "simpler": "The islands are pieces of heaven dropped into the sea.",
+   "example": "Fishing up islands is told across the Pacific. In Aotearoa it's Māui who pulls up the North Island."
+  },
+  {
+   "kind": "recall",
+   "title": "Which bird did Tagaloa send to look for land?",
+   "body": "The turī, a small shore bird, which was his daughter in that form. She found only ocean at first, then later a dry place to rest.",
+   "source": "How the world began · George Turner, Samoa (1884)",
+   "simpler": "She was the scout who found the first dry spot.",
+   "example": "The turī is thought to be the golden plover, a bird that really does fly thousands of kilometres across the Pacific."
+  },
+  {
+   "kind": "order",
+   "title": "Put the turī's story in order",
+   "options": [
+    "She finds only ocean",
+    "She finds a dry place to rest",
+    "She plants a creeping vine",
+    "People appear from the rotting vine"
+   ],
+   "body": "Tagaloa sent her back down each time she reported. The vine withered, swarmed with worms, and those became men and women.",
+   "source": "How the world began · George Turner, Samoa (1884)",
+   "simpler": "Sea, land, plant, people.",
+   "example": "It follows what really happens on a new island: land first, then plants, then people."
+  },
+  {
+   "kind": "quiz",
+   "title": "In the story of the gods' meeting, why do people die for good?",
+   "options": [
+    "Tagaloa was angry with people",
+    "A god called Supa proposed it",
+    "People broke a sacred promise"
+   ],
+   "answer": "A god called Supa proposed it",
+   "body": "One god wanted life to flare up again like a coconut-leaf torch. Supa, or Paralysis, wanted it to go out like a candlenut torch. Rain broke up the meeting and the gods chose Supa's plan.",
+   "source": "How the world began · George Turner, Samoa (1884)",
+   "simpler": "The gods held a fono about death, and the rain hurried the decision.",
+   "example": "Even the gods settle things by speeches in a meeting, just as matai do."
+  },
+  {
+   "kind": "read",
+   "title": "Manu‘a comes first in many traditions",
+   "body": "The small eastern group of Manu‘a is remembered as the first land, and Tui Manu‘a as the oldest great title. Later power moved west to Upolu and Savai‘i.",
+   "source": "First places and families · History of Samoa, Wikipedia",
+   "simpler": "The smallest islands hold the oldest honour.",
+   "example": "The last Tui Manu‘a, Elisala, died in 1909. Manu‘a is part of American Samoa today."
+  },
+  {
+   "kind": "read",
+   "title": "Pili shared Upolu among his children",
+   "body": "Pili came from Manu‘a and married the daughter of the Tui Ā‘ana. The districts of Upolu are named after their sons, and each son was given a tool and a skill.",
+   "source": "First places and families · History of Samoa, Wikipedia",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Child",
+      "note": "What they were given"
+     },
+     {
+      "name": "Tua, of Ātua",
+      "note": "the digging stick, for growing food"
+     },
+     {
+      "name": "‘Ana, of Ā‘ana",
+      "note": "the spear, for war"
+     },
+     {
+      "name": "Saga, of Tuamāsaga",
+      "note": "the whisk and staff, for oratory"
+     },
+     {
+      "name": "Tolufale, of Manono and Savai‘i",
+      "note": "no tool, but the job of making peace"
+     }
+    ]
+   },
+   "simpler": "Food, defence, speech and peace: a country needs all four.",
+   "example": "When an orator holds a fue and to‘oto‘o, they carry the tools given to Saga."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which district is linked with the whisk and the staff?",
+   "options": [
+    "Ātua, in the east of Upolu",
+    "Tuamāsaga, in the middle of Upolu",
+    "Ā‘ana, in the west of Upolu"
+   ],
+   "answer": "Tuamāsaga, in the middle of Upolu",
+   "body": "Saga was given Tuamāsaga, between his brothers. His tools were the fue and to‘oto‘o, and his people's skill was speaking.",
+   "source": "First places and families · History of Samoa, Wikipedia",
+   "simpler": "The brother in the middle got the speaking tools.",
+   "example": "Apia, the capital, sits in Tuamāsaga."
+  },
+  {
+   "kind": "recall",
+   "title": "What happened to the peace between Pili's children?",
+   "body": "It didn't last. The brothers were soon fighting, and Tolufale was drawn in to help one side. Later history has many wars between the same districts.",
+   "source": "First places and families · History of Samoa, Wikipedia",
+   "simpler": "Sharing power fairly didn't stop the arguments.",
+   "example": "The same district names turn up again in the wars of the 1800s."
+  },
+  {
+   "kind": "read",
+   "title": "The Pulemelei mound is one of Polynesia's biggest",
+   "body": "On the Letolo plantation in Palauli, Savai‘i, stands a stone platform about 65 by 60 metres and up to 12 metres high. It was built around 1100 to 1400 and had fallen out of use by the 1700s or 1800s.",
+   "source": "First places and families · History of Samoa, Wikipedia",
+   "simpler": "It's a flat-topped stone hill, made by hand.",
+   "example": "Its base covers about half a rugby field."
+  },
+  {
+   "kind": "read",
+   "title": "Sina ma le Tuna explains the coconut",
+   "body": "The Tui Fiti, old and in love, turned himself into an eel to be near Sina. When he was dying he asked her to plant his head, and the first coconut tree grew from it.",
+   "source": "Legends to know · Samoan mythology overviews, Wikipedia",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "The eel arrives",
+      "note": "the Tui Fiti comes to Sina's pool"
+     },
+     {
+      "name": "He grows old",
+      "note": "his magic fades"
+     },
+     {
+      "name": "He asks a favour",
+      "note": "plant my head in the ground"
+     },
+     {
+      "name": "The tree grows",
+      "note": "the first coconut"
+     }
+    ]
+   },
+   "simpler": "Every coconut has the eel's face: two eyes and a mouth.",
+   "example": "When you drink from the soft hole, the story says Sina is kissing the eel."
+  },
+  {
+   "kind": "recall",
+   "title": "Where can you visit the pool from Sina ma le Tuna?",
+   "body": "Mata o le Alelo, in Matavai, Safune, on Savai‘i. Its name comes from Sina's angry words to the staring eel. Other villages have their own version of the story.",
+   "source": "Legends to know · Samoan mythology overviews, Wikipedia",
+   "simpler": "The legend has an address.",
+   "example": "One version says Sina came from Laloata, on Upolu."
+  },
+  {
+   "kind": "read",
+   "title": "Leutogi was saved by bats",
+   "body": "She was sent to marry the Tu‘i Tonga, then condemned to burn in the fork of a fetau tree after a child's death. Flying foxes put out the fire, and later brought her food on a desert island.",
+   "source": "Legends to know · Samoan mythology overviews, Wikipedia",
+   "simpler": "The bats were her family's guardians when nobody else would help.",
+   "example": "The great title Tonumaipe‘a comes from this story. Pe‘a is the word for flying fox."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does \"Ua tātou fetaia‘i i magafetau soifua\" celebrate?",
+   "options": [
+    "Meeting again, alive and well",
+    "Winning a war against Tonga",
+    "Building a new family house"
+   ],
+   "answer": "Meeting again, alive and well",
+   "body": "It means \"we meet alive in the fork of the fetau tree\", after Leutogi's escape. It's a joyful thing to say when you meet friends and family.",
+   "source": "Legends to know · Samoan mythology overviews, Wikipedia",
+   "simpler": "We made it, and here we are together.",
+   "example": "It suits a family reunion after a hard few years."
+  },
+  {
+   "kind": "read",
+   "title": "Samoa broke free from Tongan rule",
+   "body": "Tradition says the brothers Tuna and Fata led the fight against the Tu‘i Tonga, Talakaifaiki. As he sailed away he praised the warriors, and his words became a title.",
+   "source": "Tonga, Malietoa and Nafanua · AUT thesis on Samoan history, and Wikipedia",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Tongan rule",
+      "note": "the Tu‘i Tonga holds power in Samoa"
+     },
+     {
+      "name": "The fight back",
+      "note": "Tuna and Fata lead the warriors"
+     },
+     {
+      "name": "The farewell",
+      "note": "\"Mālie toa, mālie tau\""
+     },
+     {
+      "name": "A new title",
+      "note": "Savea becomes the first Malietoa"
+     }
+    ]
+   },
+   "simpler": "A compliment from the losing side became one of Samoa's great names.",
+   "example": "Mālie toa, mālie tau means \"brave warriors, bravely fought\"."
+  },
+  {
+   "kind": "recall",
+   "title": "What did the Tu‘i Tonga promise as he left?",
+   "body": "That if he ever came back, it would be on a friendly visit and not for war.",
+   "source": "Tonga, Malietoa and Nafanua · AUT thesis on Samoan history, and Wikipedia",
+   "simpler": "The war ended with respect, not bitterness.",
+   "example": "Tonga and Samoa kept marrying into each other's leading families for centuries after."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Tuna and Fata have beaten Tonga, but now they fight each other over who should be the first Malietoa. Both lie dying. You're their brother Savea.",
+   "title": "What does the story say you do?",
+   "options": [
+    "Take Fata's side, as he fought harder",
+    "Call the Tongans back to be the judge",
+    "Pray over both of them until they recover"
+   ],
+   "answer": "Pray over both of them until they recover",
+   "body": "Savea stood over both brothers and prayed for the two of them. The saying \"Talo lua Tuna ma Fata\", to pray for both, comes from this.",
+   "source": "Tonga, Malietoa and Nafanua · AUT thesis on Samoan history, and Wikipedia",
+   "simpler": "Care for both sides, not just your favourite.",
+   "example": "It fits a parent whose two children have fallen out."
+  },
+  {
+   "kind": "read",
+   "title": "Nafanua freed her people, then stopped",
+   "body": "She was the daughter of Saveasi‘uleo, ruler of the spirit world Pulotu. She came to free the people of Falealupo, who were forced to climb coconut trees feet first, and she led them to victory.",
+   "source": "Tonga, Malietoa and Nafanua · AUT thesis on Samoan history, and Wikipedia",
+   "simpler": "She fought to end cruelty, not to conquer everyone.",
+   "example": "Her father told her to stop the war at the boundary of Fualaga, and she did."
+  },
+  {
+   "kind": "quiz",
+   "title": "How did Nafanua keep the enemy from seeing she was a woman?",
+   "options": [
+    "She fought only during the night",
+    "She covered her chest with leaves",
+    "She sent her brother out in front"
+   ],
+   "answer": "She covered her chest with leaves",
+   "body": "Turner's version says she wore coconut leaflets. In the story, a breeze lifted her covering at the end, and the warriors were ashamed to learn who had beaten them.",
+   "source": "Tonga, Malietoa and Nafanua · AUT thesis on Samoan history, and Wikipedia",
+   "simpler": "The secret came out only once the battle was won.",
+   "example": "The village green there is remembered as Malaemā, the malae of shame."
+  },
+  {
+   "kind": "recall",
+   "title": "What does a strip of coconut leaf tied round a tree mean?",
+   "body": "That the tree is claimed for a special purpose, so leave its nuts alone. Turner says the custom goes back to Nafanua marking trees as hers.",
+   "source": "Tonga, Malietoa and Nafanua · AUT thesis on Samoan history, and Wikipedia",
+   "simpler": "It's an old \"please don't touch\" sign.",
+   "example": "A family might mark trees to save the nuts for a coming wedding."
+  },
+  {
+   "kind": "read",
+   "title": "Nafanua's prophecy linked her to Christianity",
+   "body": "When a Malietoa asked her for a share of power, she's said to have told him to wait for a kingdom from heaven. Many Samoans saw that come true when missionaries arrived in 1830.",
+   "source": "Tonga, Malietoa and Nafanua · AUT thesis on Samoan history, and Wikipedia",
+   "simpler": "An old goddess is remembered as pointing to the new faith.",
+   "example": "Orators still tell this story to join the time before the church with the time after it."
+  },
+  {
+   "kind": "read",
+   "title": "Whoever held all four pāpā was Tafa‘ifā",
+   "body": "Four great titles, the pāpā, came from different districts and families. Holding all four made someone Tafa‘ifā, \"four sided\", the highest standing in the land.",
+   "source": "The four great titles · Salamāsina and Nafanua overviews, Wikipedia",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "Tafa‘ifā",
+      "note": "holder of all four titles"
+     },
+     {
+      "name": "Tui Ātua",
+      "note": "from eastern Upolu"
+     },
+     {
+      "name": "Tui Ā‘ana",
+      "note": "from western Upolu"
+     },
+     {
+      "name": "Gato‘aitele",
+      "note": "from Tuamāsaga"
+     },
+     {
+      "name": "Tamasoāli‘i",
+      "note": "also from Tuamāsaga"
+     }
+    ]
+   },
+   "simpler": "It takes four keys to open one door.",
+   "example": "Orator groups controlled who got each title, so nobody could simply take all four."
+  },
+  {
+   "kind": "read",
+   "title": "Salamāsina held all four in the 1500s",
+   "body": "Her father was the Tui Ā‘ana Tamaalelagi and her mother Vaetoefaga was from Tonga. She was raised by Levalasi, who put her forward for the titles. Her time is remembered as peaceful.",
+   "source": "The four great titles · Salamāsina and Nafanua overviews, Wikipedia",
+   "simpler": "She ruled by family ties instead of war.",
+   "example": "Many families, titled and not, still trace their line back to her."
+  },
+  {
+   "kind": "recall",
+   "title": "What did Salamāsina do with the uncle who plotted to kidnap her?",
+   "body": "She spared him. The plot by Ulualofaigā failed, and she let him live.",
+   "source": "The four great titles · Salamāsina and Nafanua overviews, Wikipedia",
+   "simpler": "Mercy was part of how she kept the peace.",
+   "example": "It's one reason speakers hold her up as a model leader."
+  },
+  {
+   "kind": "quiz",
+   "title": "Sources disagree on one point about Salamāsina. Which?",
+   "options": [
+    "Whether she was a real person",
+    "Whether she had any children",
+    "Whether she was the first Tafa‘ifā"
+   ],
+   "answer": "Whether she was the first Tafa‘ifā",
+   "body": "Some say the titles first came together under Nafanua, who passed them on. Others call Salamāsina the first person to hold all four.",
+   "source": "The four great titles · Salamāsina and Nafanua overviews, Wikipedia",
+   "simpler": "It depends if you count the goddess or start with the queen.",
+   "example": "In a speech, \"she held all four titles\" is safe with any audience."
+  },
+  {
+   "kind": "order",
+   "title": "Put these traditions in order",
+   "options": [
+    "Tagaloa makes the islands",
+    "Pili's children share the land",
+    "Tonga is driven out",
+    "Salamāsina holds all four titles",
+    "John Williams arrives"
+   ],
+   "body": "The first four come from oral tradition, so nobody can date them exactly. Williams landed in August 1830.",
+   "source": "The four great titles · Salamāsina and Nafanua overviews, Wikipedia",
+   "simpler": "Creation, districts, freedom, unity, church.",
+   "example": "Much of the history in a formal speech comes from these five moments."
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "deck": "Samoan: Proverbs (alagā‘upu)",
+ "group": "Samoan",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Alagā‘upu carry a story in one line",
+   "body": "They come from fishing, pigeon catching, weather, wars and legends. Speakers use them to teach, praise or warn without being blunt.",
+   "source": "Using proverbs · Oratia Books and Samoan proverbs, Wikipedia",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "Alagā‘upu",
+      "note": "short sayings with a story behind them"
+     },
+     {
+      "name": "Sea",
+      "note": "canoes, reefs, nets and winds"
+     },
+     {
+      "name": "Bush",
+      "note": "birds, trees and planting"
+     },
+     {
+      "name": "Legends",
+      "note": "Nafanua, Pili, Tuna and Fata"
+     },
+     {
+      "name": "Family",
+      "note": "children, elders and home"
+     }
+    ]
+   },
+   "simpler": "Know the story and you'll know when to use it.",
+   "example": "Many of these were written down by George Pratt in his 1862 dictionary."
+  },
+  {
+   "kind": "recall",
+   "title": "Why might you see the same proverb written in different ways?",
+   "body": "Older books leave out the macrons, families say things differently, and villages keep their own versions. Use the wording your elders use.",
+   "source": "Using proverbs · Oratia Books and Samoan proverbs, Wikipedia",
+   "simpler": "Different spelling, same wisdom.",
+   "example": "\"E lele le toloa\" and \"A lele le toloa\" both start the saying about the duck and the water."
+  },
+  {
+   "kind": "read",
+   "title": "E so‘o le fau i le fau",
+   "body": "Join fibre to fibre. One strip of hibiscus bark snaps, but strips tied together make a strong rope. It's used to say our strength is in unity.",
+   "source": "Unity and helping · Pratt's dictionary (1862), Seiuli (2017) and common sayings",
+   "simpler": "Tie us together and we hold.",
+   "example": "Good for a team, or two families joining at a wedding."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"Ua aofia i le futiafu e tasi\" mean?",
+   "body": "Gathered in one pool. When a river dries up, the only water left is in the basin under the waterfall. It describes people who are of one mind.",
+   "source": "Unity and helping · Pratt's dictionary (1862), Seiuli (2017) and common sayings",
+   "simpler": "Everyone has ended up in the same place.",
+   "example": "Use it when a long family meeting finally agrees."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"‘O le fogāva‘a e tasi\" mean?",
+   "body": "One canoe deck: one family. Everyone on board shares the same trip.",
+   "source": "Unity and helping · Pratt's dictionary (1862), Seiuli (2017) and common sayings",
+   "simpler": "We're all in the same boat, literally.",
+   "example": "It suits a reunion of cousins who hardly know each other."
+  },
+  {
+   "kind": "quiz",
+   "title": "Your cousin says \"A e iloa a‘u i Togamau, ‘ou te iloa fo‘i ‘oe i Siulepa.\" What do they mean?",
+   "options": [
+    "Help me now and I'll help you later",
+    "We should visit both of those places",
+    "You and I have never agreed on much"
+   ],
+   "answer": "Help me now and I'll help you later",
+   "body": "If you do right by me in Togamau, I'll do right by you in Siulepa. It's about returning kindness.",
+   "source": "Unity and helping · Pratt's dictionary (1862), Seiuli (2017) and common sayings",
+   "simpler": "Your kindness will come back to you.",
+   "example": "It's a good line when you're thanking people for a funeral gift."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"E lē sili le tā‘i i lo le tapua‘i\" teach?",
+   "body": "Doing the work isn't greater than praying and wishing for its success. Those who support from behind matter as much as those out front.",
+   "source": "Unity and helping · Pratt's dictionary (1862), Seiuli (2017) and common sayings",
+   "simpler": "The people cheering are part of the win.",
+   "example": "Elders on shore prayed while others drove the fish into the net."
+  },
+  {
+   "kind": "read",
+   "title": "Ia lafoia i le alogalu",
+   "body": "May my words be thrown onto the face of the wave, where swimming is easy. A speaker uses it to ask for kindness.",
+   "source": "Humility and care with words · Pratt's dictionary (1862), and Oratia Books",
+   "simpler": "Please go easy on me.",
+   "example": "Good near the start of your first speech."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"E pala le ma‘a, ‘ae lē pala ‘upu\" warn about?",
+   "body": "Stones rot, but words don't. Once you've said something, it can outlive you.",
+   "source": "Humility and care with words · Pratt's dictionary (1862), and Oratia Books",
+   "simpler": "Think before you speak, and before you post.",
+   "example": "It works for a family argument and for social media."
+  },
+  {
+   "kind": "recall",
+   "title": "What are the white staff and the black staff?",
+   "body": "\"‘O le to‘oto‘o sinasina\", the white staff, is a new speaker. \"‘O le to‘oto‘o uliuli\", the black staff, is an experienced one.",
+   "source": "Humility and care with words · Pratt's dictionary (1862), and Oratia Books",
+   "simpler": "New wood is pale. Years of handling turn it dark.",
+   "example": "You could call yourself a to‘oto‘o sinasina and get a smile."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"Ia natia i Fatualavai\" ask for?",
+   "body": "That our faults be hidden in Fatualavai, or in other words, that we be forgiven.",
+   "source": "Humility and care with words · Pratt's dictionary (1862), and Oratia Books",
+   "simpler": "Please bury our mistakes.",
+   "example": "It suits the end of an event you hosted, in case anyone was overlooked."
+  },
+  {
+   "kind": "quiz",
+   "title": "\"E poto le tautai, ‘ae sesē lana atu i ama.\" Who is it about?",
+   "options": [
+    "A skilled person who still slips up",
+    "A lazy fisherman who never goes out",
+    "A young person who won't listen"
+   ],
+   "answer": "A skilled person who still slips up",
+   "body": "Even a master fisherman can miss a bonito on the outrigger side. It's kind to say when an expert makes a mistake.",
+   "source": "Humility and care with words · Pratt's dictionary (1862), and Oratia Books",
+   "simpler": "Everyone misses one sometimes.",
+   "example": "Say it to a colleague who's hard on themselves after an error."
+  },
+  {
+   "kind": "read",
+   "title": "Se‘i lua‘i lou le ‘ulu taumamao",
+   "body": "Pick the breadfruit on the far branches first. Do the hardest part while you're fresh, and leave the easy ones for later.",
+   "source": "Wisdom and leadership · Pratt's dictionary (1862), and AUT thesis",
+   "simpler": "Hard thing first.",
+   "example": "It works for study, for chores and for a difficult phone call."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"Se‘i moe le toa\" advise?",
+   "body": "Let the ironwood sleep. Tuna, Fata and Ulumasui couldn't agree how to cut up an anchor made of toa wood, so they left it on the beach until the next day.",
+   "source": "Wisdom and leadership · Pratt's dictionary (1862), and AUT thesis",
+   "simpler": "Sleep on it.",
+   "example": "Good advice before you reply to an angry message."
+  },
+  {
+   "kind": "recall",
+   "title": "When would you say \"Talisoa le i‘a a Nafanua\"?",
+   "body": "When people are impatient. It means wait for Nafanua's fish, where the fish stands for war. Her side had to hold back until she gave the word.",
+   "source": "Wisdom and leadership · Pratt's dictionary (1862), and AUT thesis",
+   "simpler": "Wait for the right moment.",
+   "example": "It fits a team that wants to act before the plan is ready."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"Ua tonu mai ai Matuna\" say about leaders?",
+   "body": "Matuna has given the orders. It's used to say that those in charge have decided, so follow it.",
+   "source": "Wisdom and leadership · Pratt's dictionary (1862), and AUT thesis",
+   "simpler": "The decision's been made.",
+   "example": "An uncle may use it to end a debate about who brings what."
+  },
+  {
+   "kind": "quiz",
+   "title": "\"E lē fono le pa‘a ma ona vae.\" Who does this describe?",
+   "options": [
+    "Leaders who hold too many meetings",
+    "Young people who act without asking",
+    "Workers who never finish a job"
+   ],
+   "answer": "Young people who act without asking",
+   "body": "The crab doesn't hold a meeting with its legs. They pinch by themselves. It's about young ones who get into trouble because they didn't check with their elders.",
+   "source": "Wisdom and leadership · Pratt's dictionary (1862), and AUT thesis",
+   "simpler": "The legs ran off without the crab.",
+   "example": "A cousin who books the hall before asking anyone is the crab's leg."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"Talo lua Tuna ma Fata\" ask of you?",
+   "body": "To pray for both sides. Savea prayed for both of his dying brothers, not only one of them.",
+   "source": "Wisdom and leadership · Pratt's dictionary (1862), and AUT thesis",
+   "simpler": "Don't pick a favourite. Care for both.",
+   "example": "It suits a mediator, or a parent with two children fighting."
+  },
+  {
+   "kind": "read",
+   "title": "E lele le toloa, ‘ae ma‘au lava i le vai",
+   "body": "The toloa, a wild duck, may fly far, but it always comes back to water. People living overseas stay tied to Samoa.",
+   "source": "Home and belonging · Oratia Books, and Western Pacific Fishery Council",
+   "simpler": "You can leave, but you still belong.",
+   "example": "It's often used for Samoans in New Zealand, Australia and the United States."
+  },
+  {
+   "kind": "recall",
+   "title": "Finish it: \"E malu i fale, …\"",
+   "body": "\"… e malu fo‘i i fafo.\" Safe at home, safe outside. If a family is strong inside, it'll be strong in the world.",
+   "source": "Home and belonging · Oratia Books, and Western Pacific Fishery Council",
+   "simpler": "Look after home first.",
+   "example": "It's a good line for a parents' evening or a family meeting."
+  },
+  {
+   "kind": "recall",
+   "title": "Birds are fed with flowers. What are children fed with?",
+   "body": "Words and stories: \"‘O tama a manu e fafaga i fuga o lā‘au, ‘ae ‘o tama a tagata e fafaga i ‘upu ma tala.\"",
+   "source": "Home and belonging · Oratia Books, and Western Pacific Fishery Council",
+   "simpler": "Talk to your children. It's food.",
+   "example": "It's perfect for a school prizegiving or for thanking teachers."
+  },
+  {
+   "kind": "quiz",
+   "title": "\"‘O le mea uliuli i le mata o le tuagane ‘o lona tuafafine.\" What is a sister to her brother?",
+   "options": [
+    "The roof of his house",
+    "The pupil of his eye",
+    "The paddle of his canoe"
+   ],
+   "answer": "The pupil of his eye",
+   "body": "He protects her as he'd protect his own eye. It's the bond called feagaiga, the covenant between brother and sister.",
+   "source": "Home and belonging · Oratia Books, and Western Pacific Fishery Council",
+   "simpler": "She's the most precious part of how he sees.",
+   "example": "You may hear it when a brother speaks at his sister's wedding."
+  },
+  {
+   "kind": "read",
+   "title": "E lutia i Puava, ‘ae māpū i Fagalele",
+   "body": "It's hard paddling at Puava, but there's rest at Fagalele. Puava is a rough point at sea and Fagalele is a calm bay.",
+   "source": "Hard times and good ones · Pratt's dictionary (1862), and AUT thesis",
+   "simpler": "Keep going. The calm bay is close.",
+   "example": "It's a strong line for a graduation, or after a long illness."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"Ia pa‘ū se toa, ‘ae toe tū se toa\" say?",
+   "body": "When one warrior falls, let another stand. Others carry on the work of those we lose.",
+   "source": "Hard times and good ones · Pratt's dictionary (1862), and AUT thesis",
+   "simpler": "Someone picks up the staff.",
+   "example": "It suits a funeral, a retirement or a story about the Mau."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"‘Amuia le masina, e alu ma sau\" mean?",
+   "body": "Blessed is the moon, which goes and comes back. People who die don't return. It's a line of grief.",
+   "source": "Hard times and good ones · Pratt's dictionary (1862), and AUT thesis",
+   "simpler": "The moon gets to come back. We don't.",
+   "example": "Use it gently, at a funeral or when remembering someone."
+  },
+  {
+   "kind": "recall",
+   "title": "When would you say \"Ua tagi le fatu ma le ‘ele‘ele\"?",
+   "body": "When a loved leader has died. The stones and the earth are weeping.",
+   "source": "Hard times and good ones · Pratt's dictionary (1862), and AUT thesis",
+   "simpler": "Even the ground is crying.",
+   "example": "It's a phrase of high honour, so keep it for someone deeply respected."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"Ia ulimasao lā‘au o Nafanua\" wish for?",
+   "body": "That Nafanua's weapon will steer us to safety. It hopes that something will end well.",
+   "source": "Hard times and good ones · Pratt's dictionary (1862), and AUT thesis",
+   "simpler": "May this turn out right.",
+   "example": "Say it at the start of a big project or a long trip."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the lesson of \"‘O le ua na fua mai Manu‘a\"?",
+   "body": "The rain came from Manu‘a, where everyone could see it coming. It's about being caught unready by something you knew was on its way.",
+   "source": "Hard times and good ones · Pratt's dictionary (1862), and AUT thesis",
+   "simpler": "You saw the clouds. Why is the washing still out?",
+   "example": "It fits a deadline that's been on the calendar for months."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which saying suits people meeting again after hard times?",
+   "options": [
+    "Ua sa‘a i le tai le upega o Pili",
+    "Ua tātou fetaia‘i i magafetau soifua",
+    "Ifo i le tī, a‘e i le nonu"
+   ],
+   "answer": "Ua tātou fetaia‘i i magafetau soifua",
+   "body": "We meet alive in the fork of the fetau tree, from the story of Leutogi. The first is about Pili's spilled net and the second warns families that keep quarrelling.",
+   "source": "Hard times and good ones · Pratt's dictionary (1862), and AUT thesis",
+   "simpler": "We made it through, and here we are.",
+   "example": "It would have suited the first family gatherings after the 2020 lockdowns."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Your nephew wants to quit his apprenticeship after a tough first year. You want to encourage him.",
+   "title": "Which proverb fits best?",
+   "options": [
+    "E lutia i Puava, ‘ae māpū i Fagalele",
+    "‘Amuia le masina, e alu ma sau",
+    "E lē fono le pa‘a ma ona vae"
+   ],
+   "answer": "E lutia i Puava, ‘ae māpū i Fagalele",
+   "body": "It admits the paddling is hard and points to the rest ahead. The first is for grief, and the second would sound like a telling-off.",
+   "source": "Hard times and good ones · Pratt's dictionary (1862), and AUT thesis",
+   "simpler": "Match the proverb to the feeling in the room.",
+   "example": "Tell him what your own hard first year was like straight after it."
+  },
+  {
+   "kind": "scenario",
+   "setup": "You're closing a big event your family hosted. You're worried some guests weren't greeted properly.",
+   "title": "Which line helps?",
+   "options": [
+    "Ia natia i Fatualavai",
+    "Se‘i lua‘i lou le ‘ulu taumamao",
+    "Talisoa le i‘a a Nafanua"
+   ],
+   "answer": "Ia natia i Fatualavai",
+   "body": "It asks for any faults to be hidden and forgiven. The first is about doing hard jobs early and the third is about waiting.",
+   "source": "Hard times and good ones · Pratt's dictionary (1862), and AUT thesis",
+   "simpler": "Say sorry before anyone has to raise it.",
+   "example": "Follow it with \"Fa‘afetai tele lava\" and a blessing."
+  }
+ ]
+}

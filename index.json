@@ -390,6 +390,28 @@
    "explained": 42
   },
   {
+   "name": "Samoa: Ceremony and protocol",
+   "cards": 22,
+   "version": "140e281e",
+   "files": [
+    "samoa-ceremony.json"
+   ],
+   "group": "Samoan",
+   "pictured": 6,
+   "explained": 20
+  },
+  {
+   "name": "Samoa: Church, wars and German rule",
+   "cards": 26,
+   "version": "2cb75e6c",
+   "files": [
+    "samoa-colonial.json"
+   ],
+   "group": "Samoan",
+   "pictured": 5,
+   "explained": 24
+  },
+  {
    "name": "Samoa: History",
    "cards": 25,
    "version": "42cc1b08",
@@ -412,6 +434,28 @@
    "explained": 8
   },
   {
+   "name": "Samoa: New Zealand rule and the Mau",
+   "cards": 25,
+   "version": "a50aa811",
+   "files": [
+    "samoa-mau.json"
+   ],
+   "group": "Samoan",
+   "pictured": 5,
+   "explained": 24
+  },
+  {
+   "name": "Samoa: Origins and legends",
+   "cards": 26,
+   "version": "1cb6704b",
+   "files": [
+    "samoa-origins.json"
+   ],
+   "group": "Samoan",
+   "pictured": 7,
+   "explained": 24
+  },
+  {
    "name": "Samoan: First words",
    "cards": 23,
    "version": "590a38ca",
@@ -423,6 +467,28 @@
    "explained": 22
   },
   {
+   "name": "Samoan: Giving a speech",
+   "cards": 29,
+   "version": "6618f974",
+   "files": [
+    "samoan-lauga-practice.json"
+   ],
+   "group": "Samoan",
+   "pictured": 7,
+   "explained": 26
+  },
+  {
+   "name": "Samoan: Proverbs (alagā‘upu)",
+   "cards": 31,
+   "version": "e45e4957",
+   "files": [
+    "samoan-proverbs.json"
+   ],
+   "group": "Samoan",
+   "pictured": 1,
+   "explained": 31
+  },
+  {
    "name": "Samoan: Respect and proverbs",
    "cards": 11,
    "version": "f81b2bbe",
@@ -432,6 +498,17 @@
    "group": "Samoan",
    "pictured": 2,
    "explained": 11
+  },
+  {
+   "name": "Samoan: Understanding a speech",
+   "cards": 22,
+   "version": "375d7076",
+   "files": [
+    "samoan-lauga.json"
+   ],
+   "group": "Samoan",
+   "pictured": 5,
+   "explained": 21
   },
   {
    "name": "Securing Copilot and AI",

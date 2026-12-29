@@ -1,0 +1,328 @@
+{
+ "deck": "Samoa: Church, wars and German rule",
+ "group": "Samoan",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "John Williams reached Sapapāli‘i in August 1830",
+   "body": "He came with the London Missionary Society and was guided by a Samoan couple, Fauea and Puaseisei, who had joined his ship on the way. They told him who to speak to and how.",
+   "source": "The church arrives · John Williams and Malietoa overviews, Wikipedia",
+   "simpler": "Two Samoans opened the door for the missionary.",
+   "example": "Fauea could vouch for Williams because he knew the leading families himself."
+  },
+  {
+   "kind": "recall",
+   "title": "What was happening in Samoa when John Williams arrived?",
+   "body": "A war. Tamafaiga of Manono, a feared leader, had been killed in Ā‘ana, and Malietoa Vai‘inupō's side was fighting to avenge him.",
+   "source": "The church arrives · John Williams and Malietoa overviews, Wikipedia",
+   "simpler": "The message of peace landed in the middle of a battle.",
+   "example": "Smoke from burning villages could be seen across the strait."
+  },
+  {
+   "kind": "read",
+   "title": "Three churches arrived within 15 years",
+   "body": "Each arrived at a different place, and speeches still name those places as the \"mornings\" of the gospel.",
+   "source": "The church arrives · John Williams and Malietoa overviews, Wikipedia",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Church",
+      "note": "Where and when"
+     },
+     {
+      "name": "London Missionary Society",
+      "note": "Sapapāli‘i on Savai‘i, 1830"
+     },
+     {
+      "name": "Methodist",
+      "note": "the island of Manono, 1835"
+     },
+     {
+      "name": "Catholic",
+      "note": "Lealatele on Savai‘i, 1845"
+     }
+    ]
+   },
+   "simpler": "Three arrivals, three places, three dates.",
+   "example": "They're the three gospel mornings you'll hear in a lāuga."
+  },
+  {
+   "kind": "quiz",
+   "title": "What did Malietoa Vai‘inupō do that helped Christianity spread?",
+   "options": [
+    "He accepted the new faith himself",
+    "He made church a law for everyone",
+    "He sent his army with missionaries"
+   ],
+   "answer": "He accepted the new faith himself",
+   "body": "He took up Christianity, and because he was so highly ranked, many others followed. He was also the last to hold all the great titles together.",
+   "source": "The church arrives · John Williams and Malietoa overviews, Wikipedia",
+   "simpler": "When a leader of that rank changes, others follow.",
+   "example": "Teachers were soon placed in village after village."
+  },
+  {
+   "kind": "read",
+   "title": "Outsiders came for coconuts, land and harbours",
+   "body": "The German firm Godeffroy began trading from Apia in 1855. Britain and the United States had interests too, and all three backed rival Samoan leaders.",
+   "source": "Three powers and two wars · Samoan crisis and civil war overviews, Wikipedia",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "Samoa",
+      "note": "wanted for trade and its harbours"
+     },
+     {
+      "name": "Germany",
+      "note": "large plantations and copra"
+     },
+     {
+      "name": "Britain",
+      "note": "trade and missions"
+     },
+     {
+      "name": "United States",
+      "note": "the harbour at Pago Pago"
+     }
+    ]
+   },
+   "simpler": "Three countries each picked a favourite in someone else's family argument.",
+   "example": "Copra is dried coconut, pressed for oil to make soap and candles."
+  },
+  {
+   "kind": "recall",
+   "title": "Who was Malietoa Laupepa?",
+   "body": "He was recognised as king in 1881. Germany exiled him in 1887 when he wouldn't fit its plans, and put Tupua Tamasese Titimaea forward in his place.",
+   "source": "Three powers and two wars · Samoan crisis and civil war overviews, Wikipedia",
+   "simpler": "Germany removed one leader and backed another.",
+   "example": "Laupepa was sent as far as Africa and the Marshall Islands before coming home."
+  },
+  {
+   "kind": "read",
+   "title": "Mata‘afa Iosefo beat German troops in 1888",
+   "body": "After Laupepa's exile, Mata‘afa led the fight against the German-backed side. On 18 December 1888 his fighters defeated a German landing force at Vailele.",
+   "source": "Three powers and two wars · Samoan crisis and civil war overviews, Wikipedia",
+   "simpler": "Samoan warriors beat the troops of a European empire.",
+   "example": "Germany sent more warships, and so did the United States and Britain."
+  },
+  {
+   "kind": "quiz",
+   "title": "What did the storm of March 1889 change?",
+   "options": [
+    "It wrecked the rival warships",
+    "It ended German trade in Samoa",
+    "It sank Mata‘afa's war canoes"
+   ],
+   "answer": "It wrecked the rival warships",
+   "body": "German and American ships were wrecked or driven ashore in Apia harbour. Only HMS Calliope, a British ship, made it out to sea.",
+   "source": "Three powers and two wars · Samoan crisis and civil war overviews, Wikipedia",
+   "simpler": "Nature ended the standoff before anyone fired.",
+   "example": "Samoans risked their lives to pull sailors from the surf, including Germans they'd been fighting."
+  },
+  {
+   "kind": "read",
+   "title": "The three powers made a deal in Berlin in 1889",
+   "body": "They agreed Samoa would be independent, with Laupepa as king again. In practice the three consuls held much of the power.",
+   "source": "Three powers and two wars · Samoan crisis and civil war overviews, Wikipedia",
+   "simpler": "It was independence on paper, with three minders.",
+   "example": "Mata‘afa kept his own large following, and the quarrel started again."
+  },
+  {
+   "kind": "recall",
+   "title": "What happened to Mata‘afa Iosefo in the 1890s?",
+   "body": "He lost a new war with Laupepa's side in 1893 and was exiled to the Marshall Islands. He came home in 1898.",
+   "source": "Three powers and two wars · Samoan crisis and civil war overviews, Wikipedia",
+   "simpler": "Exile was how outsiders dealt with leaders they couldn't control.",
+   "example": "It happened to Laupepa, then Mata‘afa, then Lauaki, then Nelson."
+  },
+  {
+   "kind": "read",
+   "title": "Laupepa's death in 1898 brought a second war",
+   "body": "Mata‘afa's supporters faced those of Malietoa Tanumafili, who was still young. British and American ships shelled villages in 1899, while Germany leaned towards Mata‘afa.",
+   "source": "Three powers and two wars · Samoan crisis and civil war overviews, Wikipedia",
+   "simpler": "The powers had swapped sides since the last war.",
+   "example": "Ten years earlier, Mata‘afa had been fighting the Germans."
+  },
+  {
+   "kind": "order",
+   "title": "Put the 1880s and 1890s in order",
+   "options": [
+    "Laupepa is exiled",
+    "Mata‘afa wins at Vailele",
+    "The storm hits Apia",
+    "Laupepa dies",
+    "The powers divide Samoa"
+   ],
+   "body": "The dates are 1887, 1888, 1889, 1898 and 1899.",
+   "source": "Three powers and two wars · Samoan crisis and civil war overviews, Wikipedia",
+   "simpler": "Exile, battle, storm, death, division.",
+   "example": "Three of the five fall in just three years."
+  },
+  {
+   "kind": "read",
+   "title": "Samoa was divided without Samoans at the table",
+   "body": "Germany, Britain and the United States signed the Tripartite Convention in December 1899. Germany took the west, the United States the east, and Britain took gains elsewhere, including Tonga and in the Solomons.",
+   "source": "Divided and ruled · German Samoa overviews, Wikipedia",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Three powers meet",
+      "note": "no Samoan has a say"
+     },
+     {
+      "name": "Germany",
+      "note": "gets Savai‘i and Upolu"
+     },
+     {
+      "name": "United States",
+      "note": "gets Tutuila, then Manu‘a in 1904"
+     },
+     {
+      "name": "Britain",
+      "note": "leaves in return for other islands"
+     }
+    ]
+   },
+   "simpler": "Families were split by a line drawn overseas.",
+   "example": "The line is still there: Samoa and American Samoa are even on different sides of the date line."
+  },
+  {
+   "kind": "quiz",
+   "title": "What title did Germany leave Mata‘afa Iosefo with?",
+   "options": [
+    "King of Samoa",
+    "Governor of Savai‘i",
+    "Ali‘i Sili, or highest chief"
+   ],
+   "answer": "Ali‘i Sili, or highest chief",
+   "body": "Germany wouldn't have a Samoan king, since that place belonged to the Kaiser. Ali‘i Sili sounded grand but had little power.",
+   "source": "Divided and ruled · German Samoa overviews, Wikipedia",
+   "simpler": "He had the honour without the authority.",
+   "example": "When he died in 1912, the position ended with him."
+  },
+  {
+   "kind": "read",
+   "title": "Governor Solf studied customs so he could control them",
+   "body": "Wilhelm Solf learnt about Samoan titles and ceremony, and ruled partly through them. At the same time he weakened the orator groups, Tumua and Pule, that had chosen leaders.",
+   "source": "Divided and ruled · German Samoa overviews, Wikipedia",
+   "simpler": "Knowing a culture isn't the same as respecting it.",
+   "example": "The old greeting for all Samoa named Tumua and Pule. Solf's new version put the Kaiser on top."
+  },
+  {
+   "kind": "recall",
+   "title": "Who were Tumua and Pule?",
+   "body": "The leading orator groups. Tumua are those of Upolu, such as Lufilufi and Leulumoega. Pule are the orator centres of Savai‘i, such as Safotulafai and Saleaula.",
+   "source": "Divided and ruled · German Samoa overviews, Wikipedia",
+   "simpler": "Upolu's voices are Tumua and Savai‘i's are Pule.",
+   "example": "You'll still hear both named in greetings to the whole country."
+  },
+  {
+   "kind": "read",
+   "title": "German plantations brought workers from China",
+   "body": "By 1914 more than 2,000 Chinese labourers were in Samoa on contracts, often under harsh conditions. Others came from Melanesia.",
+   "source": "Divided and ruled · German Samoa overviews, Wikipedia",
+   "simpler": "Samoans mostly grew their own crops, so the firms brought in other people.",
+   "example": "Many Samoan families today have Chinese ancestors from this time."
+  },
+  {
+   "kind": "read",
+   "title": "The Oloa was a company Samoans tried to own",
+   "body": "In about 1905 Samoans set up their own copra company to get a fairer price. The German government shut it down and cut back the Samoan side of government.",
+   "source": "Lauaki and the Mau a Pule · Te Papa, and AUT thesis on Samoan history",
+   "simpler": "They wanted to sell their own coconuts for a fair price.",
+   "example": "Putting down the company turned a money problem into a political one."
+  },
+  {
+   "kind": "read",
+   "title": "Lauaki was the great orator of his day",
+   "body": "Lauaki Namulau‘ulu Mamoe was a tulāfale from Safotulafai, on Savai‘i. He was known for his grasp of history, his speaking and his skill in war and negotiation.",
+   "source": "Lauaki and the Mau a Pule · Te Papa, and AUT thesis on Samoan history",
+   "simpler": "People who heard him talked about it for the rest of their lives.",
+   "example": "He's a good person to study if you want to learn how lāuga can move people."
+  },
+  {
+   "kind": "recall",
+   "title": "What does Mau a Pule mean?",
+   "body": "The firm opinion of Pule, meaning Savai‘i's orator groups. Mau carries the idea of holding fast, so it's stronger than just a view.",
+   "source": "Lauaki and the Mau a Pule · Te Papa, and AUT thesis on Samoan history",
+   "simpler": "This is where we stand, and we're not moving.",
+   "example": "The later Mau of the 1920s used the same word."
+  },
+  {
+   "kind": "quiz",
+   "title": "What did Lauaki's movement want from Germany?",
+   "options": [
+    "An immediate war with Britain",
+    "A return to American control",
+    "More say for Samoan leaders"
+   ],
+   "answer": "More say for Samoan leaders",
+   "body": "They wanted the Samoan side of government restored, with real work for the Ali‘i Sili and the chiefs around him.",
+   "source": "Lauaki and the Mau a Pule · Te Papa, and AUT thesis on Samoan history",
+   "simpler": "They wanted a real voice, not a decorative one.",
+   "example": "Village mayors were reporting to German officers instead of to Samoan leaders."
+  },
+  {
+   "kind": "read",
+   "title": "Lauaki faced the Governor at Safotulafai",
+   "body": "On 18 December 1908 he spoke to Solf on the malae Fuifatu, in the hot sun. He spoke for so long that a man stood holding a tree branch over him for shade.",
+   "source": "Lauaki and the Mau a Pule · Te Papa, and AUT thesis on Samoan history",
+   "simpler": "Someone became a human umbrella so the speech could go on.",
+   "example": "He began with thanks to God and greetings, just as a lāuga does today."
+  },
+  {
+   "kind": "recall",
+   "title": "How did Lauaki use a story to answer the Governor?",
+   "body": "He told of Lautivunia, who died for wronging his brother, the Tu‘i Tonga, and was found facing the king's seat. The thesis reads it as defiance: the king was left with the shame.",
+   "source": "Lauaki and the Mau a Pule · Te Papa, and AUT thesis on Samoan history",
+   "simpler": "He said \"you're in the wrong\" without saying it.",
+   "example": "It shows how an orator can criticise someone powerful through a legend."
+  },
+  {
+   "kind": "scenario",
+   "setup": "It's January 1909. Lauaki's armed supporters are near Apia and warships are on the way. Mata‘afa asks for talks, but only if the men go home.",
+   "title": "What does Lauaki do, according to accounts of the time?",
+   "options": [
+    "Attack Apia before the ships arrive",
+    "Sail away to Tonga with his family",
+    "Take his men home, then return to talk"
+   ],
+   "answer": "Take his men home, then return to talk",
+   "body": "He saw his people safely back to Savai‘i first. He then gave himself up and was sent into exile.",
+   "source": "Lauaki and the Mau a Pule · Te Papa, and AUT thesis on Samoan history",
+   "simpler": "He put his people's safety ahead of his own.",
+   "example": "It avoided a battle, but it cost him his freedom."
+  },
+  {
+   "kind": "quiz",
+   "title": "Where were Lauaki and nine other chiefs exiled in 1909?",
+   "options": [
+    "Cameroon, in West Africa",
+    "Saipan, in the Mariana Islands",
+    "Jaluit, in the Marshall Islands"
+   ],
+   "answer": "Saipan, in the Mariana Islands",
+   "body": "About 72 people went, counting their families. Lauaki died in 1915 while New Zealand was bringing the exiles home.",
+   "source": "Lauaki and the Mau a Pule · Te Papa, and AUT thesis on Samoan history",
+   "simpler": "He was on his way home but never got there.",
+   "example": "Te Papa says he died of dysentery on the voyage."
+  },
+  {
+   "kind": "order",
+   "title": "Trace the road to exile",
+   "options": [
+    "The Oloa company is shut down",
+    "Lauaki speaks at Safotulafai",
+    "Warships arrive",
+    "Lauaki gives himself up",
+    "The chiefs are sent to Saipan"
+   ],
+   "body": "It ran from about 1905 to 1909. The company, and the loss of a Samoan say in government, were the main causes.",
+   "source": "Lauaki and the Mau a Pule · Te Papa, and AUT thesis on Samoan history",
+   "simpler": "A money dispute became a movement, then an exile.",
+   "example": "Twenty years later, New Zealand used exile against the Mau in the same way."
+  }
+ ]
+}

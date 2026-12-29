@@ -1,0 +1,381 @@
+{
+ "deck": "Samoan: Giving a speech",
+ "group": "Samoan",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Three levels, one step at a time",
+   "body": "Start with a short greeting, then a family speech, then practise the parts of a full lāuga. Stay on a level until you can do it without notes.",
+   "source": "Before you start · RNZ, and general speaking advice",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Level 1",
+      "note": "greet, say who you are, give thanks"
+     },
+     {
+      "name": "Level 2",
+      "note": "a two-minute family speech"
+     },
+     {
+      "name": "Level 3",
+      "note": "practise all seven parts of a lāuga"
+     }
+    ]
+   },
+   "simpler": "Crawl, walk, then stand with the staff.",
+   "example": "One new line a week is over 50 lines in a year."
+  },
+  {
+   "kind": "read",
+   "title": "Check who should be speaking",
+   "body": "A formal lāuga belongs to someone with an orator title. Anyone can give a tautalaga, a less formal talk. Practising level 3 is fine, but ask your elders before giving one at a ceremony.",
+   "source": "Before you start · RNZ, and general speaking advice",
+   "simpler": "Learn all of it. Perform what's yours to perform.",
+   "example": "Many tulāfale began by listening to and helping an older orator."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the best way to practise a line?",
+   "body": "Say it out loud, slowly, ten times. Record yourself, then compare it with a fluent speaker. Reading in your head isn't enough.",
+   "source": "Before you start · RNZ, and general speaking advice",
+   "simpler": "Your mouth has to learn it, not just your eyes.",
+   "example": "The drive to work is a good place for ten goes."
+  },
+  {
+   "kind": "recall",
+   "title": "Which sounds need the most care in a speech?",
+   "body": "The glottal stop (‘) and the long vowels. Use the formal T style too, so it's fa‘afetai and not \"fa‘afekai\".",
+   "source": "Before you start · RNZ, and general speaking advice",
+   "simpler": "Small marks carry big meaning.",
+   "example": "‘Ava is the ceremonial drink, ava is respect and āvā is a wife."
+  },
+  {
+   "kind": "read",
+   "title": "Your first speech is five lines",
+   "body": "Greet, name yourself, say where you're from, give thanks, and bless everyone. It works at a dinner, a class or a church hall.",
+   "source": "Level 1: a short greeting · Ministry for Pacific Peoples language card",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Greet",
+      "note": "Tālofa lava"
+     },
+     {
+      "name": "Name",
+      "note": "‘O lo‘u igoa ‘o …"
+     },
+     {
+      "name": "From",
+      "note": "‘Ou te sau mai …"
+     },
+     {
+      "name": "Thanks",
+      "note": "Fa‘afetai tele lava"
+     },
+     {
+      "name": "Close",
+      "note": "Soifua ma ia manuia"
+     }
+    ]
+   },
+   "simpler": "Hello, my name is, I'm from, thank you, bless you.",
+   "example": "Fill in your own name and place, then say it to a mirror tonight."
+  },
+  {
+   "kind": "recall",
+   "title": "Say it out loud: \"Hello everyone. My name is …\"",
+   "body": "Tālofa lava. ‘O lo‘u igoa ‘o …",
+   "source": "Level 1: a short greeting · Ministry for Pacific Peoples language card",
+   "simpler": "Tālofa lava is the formal hello.",
+   "example": "At a relaxed barbecue, mālō or tālofa would be fine."
+  },
+  {
+   "kind": "recall",
+   "title": "Say it out loud: \"I'm from …\"",
+   "body": "‘Ou te sau mai … Then add the place. Many people name their family's village as well as where they live now.",
+   "source": "Level 1: a short greeting · Ministry for Pacific Peoples language card",
+   "simpler": "In Samoan company, people want to know which family you belong to.",
+   "example": "An uncle might reply, \"Ah, I know your grandfather!\""
+  },
+  {
+   "kind": "recall",
+   "title": "Say it out loud: \"Thank you very much.\"",
+   "body": "Fa‘afetai tele lava. For \"well done\", say mālō lava.",
+   "source": "Level 1: a short greeting · Ministry for Pacific Peoples language card",
+   "simpler": "Two phrases will carry you through most events.",
+   "example": "Thank the cooks with \"Fa‘afetai fai mea‘ai\"."
+  },
+  {
+   "kind": "recall",
+   "title": "Say it out loud: \"Goodbye and blessings.\"",
+   "body": "Soifua ma ia manuia. It works at the end of a speech and at the end of a letter.",
+   "source": "Level 1: a short greeting · Ministry for Pacific Peoples language card",
+   "simpler": "Soifua is a wish for life, and manuia is a wish for blessings.",
+   "example": "It's a safe ending when your mind goes blank."
+  },
+  {
+   "kind": "order",
+   "title": "Put a level 1 speech in order",
+   "options": [
+    "Tālofa lava",
+    "‘O lo‘u igoa ‘o …",
+    "‘Ou te sau mai …",
+    "Fa‘afetai tele lava",
+    "Soifua ma ia manuia"
+   ],
+   "body": "Greet, name, place, thanks, blessing.",
+   "source": "Level 1: a short greeting · Ministry for Pacific Peoples language card",
+   "simpler": "Say who you are before you say thank you.",
+   "example": "Time yourself. It should take about 20 seconds without rushing."
+  },
+  {
+   "kind": "read",
+   "title": "Level 2 adds respect and one message",
+   "body": "Welcome people by standing, thank God, say sorry for your lack of skill, make one point and close. Two minutes is plenty.",
+   "source": "Level 2: a family speech · Te Papa, Ministry for Pacific Peoples and Oratia Books",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Greet with respect",
+      "note": "afio mai, susū mai, maliu mai"
+     },
+     {
+      "name": "Thank God",
+      "note": "Fa‘afetai i le alofa o le Atua"
+     },
+     {
+      "name": "Be humble",
+      "note": "a line that lowers yourself"
+     },
+     {
+      "name": "One message",
+      "note": "why today matters"
+     },
+     {
+      "name": "A proverb",
+      "note": "to hold the message"
+     },
+     {
+      "name": "Bless",
+      "note": "Soifua ma ia manuia"
+     }
+    ]
+   },
+   "simpler": "It's level 1 with manners, a message and a proverb.",
+   "example": "It suits a birthday, a farewell or thanking people after a big family event."
+  },
+  {
+   "kind": "recall",
+   "title": "Say it out loud: \"Thanks for the love of God.\"",
+   "body": "Fa‘afetai i le alofa o le Atua. It's a natural second line at almost any Samoan event.",
+   "source": "Level 2: a family speech · Te Papa, Ministry for Pacific Peoples and Oratia Books",
+   "simpler": "Thank God before you thank people.",
+   "example": "\"Fa‘afetai i le alofa o le Atua, ua tātou feiloa‘i\" adds \"that we've met\"."
+  },
+  {
+   "kind": "recall",
+   "title": "What do you say when you need to pass in front of people, or before touching on something sensitive?",
+   "body": "Tulou, which means excuse me. Bend low as you pass. Speakers also use it before naming high titles or delicate things.",
+   "source": "Level 2: a family speech · Te Papa, Ministry for Pacific Peoples and Oratia Books",
+   "simpler": "It's \"excuse me\" and \"with respect\" in one word.",
+   "example": "You'll hear \"tulou, tulou, tulouna lava\" in formal openings."
+  },
+  {
+   "kind": "quiz",
+   "title": "You're young and speaking in front of elders. Which line shows humility?",
+   "options": [
+    "Ua atoali‘o le masina",
+    "Ia lafoia i le alogalu",
+    "Ua aofia i le futiafu e tasi"
+   ],
+   "answer": "Ia lafoia i le alogalu",
+   "body": "It asks for your words to be cast on the smooth face of the wave, where it's easy to swim. In other words, please be gentle with my mistakes.",
+   "source": "Level 2: a family speech · Te Papa, Ministry for Pacific Peoples and Oratia Books",
+   "simpler": "Go easy on me, I'm learning.",
+   "example": "The other two are about people being gathered or of one mind."
+  },
+  {
+   "kind": "recall",
+   "title": "Give another humble line for a new speaker.",
+   "body": "\"‘Ou te nofo atu fua ‘o a‘u ‘o ‘Ae.\" It means \"I sit before you in shame like ‘Ae\", a man from an old story.",
+   "source": "Level 2: a family speech · Te Papa, Ministry for Pacific Peoples and Oratia Books",
+   "simpler": "You make yourself small so others are lifted up.",
+   "example": "Elders usually smile at it, because it shows you've been taught."
+  },
+  {
+   "kind": "read",
+   "title": "A proverb needs three moves",
+   "body": "Say it in Samoan, say it in plain words, then tie it to today. Skip any of the three and people may miss your point.",
+   "source": "Level 2: a family speech · Te Papa, Ministry for Pacific Peoples and Oratia Books",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Say it",
+      "note": "‘O le tele o sulu e maua ai figota"
+     },
+     {
+      "name": "Explain it",
+      "note": "many torches bring a good catch"
+     },
+     {
+      "name": "Link it",
+      "note": "that's how our family put on today"
+     }
+    ]
+   },
+   "simpler": "Saying, meaning, today.",
+   "example": "One proverb used well beats four in a row."
+  },
+  {
+   "kind": "scenario",
+   "setup": "It's your grandmother's 80th and you have two minutes. You've written six proverbs.",
+   "title": "What should you do?",
+   "options": [
+    "Read all six, so nobody can doubt your effort",
+    "Keep one proverb and tell one story about her",
+    "Drop the Samoan and give the speech in English"
+   ],
+   "answer": "Keep one proverb and tell one story about her",
+   "body": "People will remember a story and one line that fits it. You can mix Samoan and English so every grandchild follows.",
+   "source": "Level 2: a family speech · Te Papa, Ministry for Pacific Peoples and Oratia Books",
+   "simpler": "One saying, one story, one thank you.",
+   "example": "\"E felelei manu, ‘ae ma‘au i o latou ofaga\" fits a room of grandchildren who've come home."
+  },
+  {
+   "kind": "scenario",
+   "setup": "You're thanking everyone after a family funeral. Many people gave food, money and time.",
+   "title": "Which plan works best?",
+   "options": [
+    "Name the three people who gave the most",
+    "Thank God, the ministers, the families, then all",
+    "Explain what each part of it cost the family"
+   ],
+   "answer": "Thank God, the ministers, the families, then all",
+   "body": "It moves from the highest to the widest, and nobody is left out. Naming amounts or a top three could hurt people.",
+   "source": "Level 2: a family speech · Te Papa, Ministry for Pacific Peoples and Oratia Books",
+   "simpler": "Start high, go wide, leave nobody out.",
+   "example": "\"‘O a‘u nei, ‘ae ‘o oe taeao\" lets them know you'll stand by them in turn."
+  },
+  {
+   "kind": "order",
+   "title": "Put a level 2 speech in order",
+   "options": [
+    "Welcome people by standing",
+    "Thank God",
+    "Ask for patience with your words",
+    "Give your message and a proverb",
+    "Bless everyone"
+   ],
+   "body": "Humility comes before the message, so people listen kindly.",
+   "source": "Level 2: a family speech · Te Papa, Ministry for Pacific Peoples and Oratia Books",
+   "simpler": "Respect, thanks, humility, message, blessing.",
+   "example": "Write one line for each and you have a speech on a single card."
+  },
+  {
+   "kind": "read",
+   "title": "Practise level 3 one part at a time",
+   "body": "Learn a line for each part, then join them. The lines here come from a Samoan teacher's sample speeches, with plain translations that a fluent speaker should check.",
+   "source": "Level 3: parts of a lāuga · A Samoan Teacher, and AUT thesis",
+   "simpler": "Build the canoe plank by plank.",
+   "example": "Spend a week on the opening alone before you add the next part."
+  },
+  {
+   "kind": "recall",
+   "title": "Tuvaoga. Say: \"The pigeon ground is full, for the chiefs who snare have all come.\"",
+   "body": "Ua malumaunu le fogātia, auā ua atoa ali‘i seu ma o latou soaseu.",
+   "source": "Level 3: parts of a lāuga · A Samoan Teacher, and AUT thesis",
+   "simpler": "It means everyone important is here.",
+   "example": "Chiefs once met on stone mounds to compete at netting pigeons."
+  },
+  {
+   "kind": "recall",
+   "title": "Fa‘afetai. How might you thank visitors for coming safely?",
+   "body": "Fa‘afetai ua sopo mai lo outou soifua. It thanks them for making the crossing safely and in good health.",
+   "source": "Level 3: parts of a lāuga · A Samoan Teacher, and AUT thesis",
+   "simpler": "Thank you for getting here in one piece.",
+   "example": "It works whether they came by canoe, plane or the southern motorway."
+  },
+  {
+   "kind": "recall",
+   "title": "Pa‘ia. What do you do before you stand?",
+   "body": "Learn the fa‘alupega of each village or family present, and check it with someone from there. Greet the visitors first, then the hosts.",
+   "source": "Level 3: parts of a lāuga · A Samoan Teacher, and AUT thesis",
+   "simpler": "Get the names right before anything else.",
+   "example": "There's no all-purpose line for this part, so this card can't give you one."
+  },
+  {
+   "kind": "recall",
+   "title": "Taeao. Name the three gospel mornings in order.",
+   "body": "Mātaniu ma Feagaimaleata, Faleū ma Utuagiagi, Malaeola ma Gafoaga. Then many speakers say the greatest morning is that of the gospel itself.",
+   "source": "Level 3: parts of a lāuga · A Samoan Teacher, and AUT thesis",
+   "simpler": "1830, 1835, 1845.",
+   "example": "Say the three pairs like a drumbeat until they come without thinking."
+  },
+  {
+   "kind": "recall",
+   "title": "‘Auga o le aso. How do you mark the change to your main message?",
+   "body": "Name the reason plainly, such as \"‘o le ‘auga o le aso\", the purpose of the day. Then keep to one message.",
+   "source": "Level 3: parts of a lāuga · A Samoan Teacher, and AUT thesis",
+   "simpler": "Now we get to why we're here.",
+   "example": "At a saofa‘i the message may be \"ia outou manatua le nu‘u\", remember the village."
+  },
+  {
+   "kind": "recall",
+   "title": "Fa‘amatafi. Say: \"May heavy rain stay far from your side of the house.\"",
+   "body": "Ia mamao ni timu tō ‘auā lenā itū o le maota.",
+   "source": "Level 3: parts of a lāuga · A Samoan Teacher, and AUT thesis",
+   "simpler": "Clear skies over you and yours.",
+   "example": "Follow it with a blessing for your own side, then \"Soifua ma ia manuia\"."
+  },
+  {
+   "kind": "quiz",
+   "title": "You know your lines, but the visitors are mostly young and speak little Samoan. What does the teacher's advice suggest?",
+   "options": [
+    "Use the oldest words you know, to impress",
+    "Hand the speech over to someone else",
+    "Begin simply, so your guests understand"
+   ],
+   "answer": "Begin simply, so your guests understand",
+   "body": "The teacher says many orators rush to deep language, but it's better to start with easy words so the visitors understand.",
+   "source": "Level 3: parts of a lāuga · A Samoan Teacher, and AUT thesis",
+   "simpler": "A speech nobody follows hasn't honoured anybody.",
+   "example": "You can add one deep phrase later and explain it."
+  },
+  {
+   "kind": "scenario",
+   "setup": "You're practising and you forget what comes after the pa‘ia.",
+   "title": "What helps most?",
+   "options": [
+    "Start again from the very first line each time",
+    "Go to the next part you know and carry on",
+    "Read the rest from your phone, so that it's perfect"
+   ],
+   "answer": "Go to the next part you know and carry on",
+   "body": "Orators leave parts out all the time, and most people won't notice. Restarting only teaches you the first part.",
+   "source": "Level 3: parts of a lāuga · A Samoan Teacher, and AUT thesis",
+   "simpler": "Jump to the next stepping stone.",
+   "example": "Practise starting from the taeao, so you can always get going from the middle."
+  },
+  {
+   "kind": "order",
+   "title": "Build the whole lāuga, start to finish",
+   "options": [
+    "Opening image",
+    "Thanks to God",
+    "Greeting the titles",
+    "Mornings of the past",
+    "Purpose of the day",
+    "Clear skies"
+   ],
+   "body": "The part about ‘ava sits near the start when ‘ava is being shared.",
+   "source": "Level 3: parts of a lāuga · A Samoan Teacher, and AUT thesis",
+   "simpler": "Catch, thank, greet, remember, explain, bless.",
+   "example": "Count them on your fingers as you speak, with a thumb for the opening."
+  }
+ ]
+}

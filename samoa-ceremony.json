@@ -1,0 +1,335 @@
+{
+ "deck": "Samoa: Ceremony and protocol",
+ "group": "Samoan",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Every person around the ‘ava has a job",
+   "body": "It's calm and exact, and each role is an honour. The names can differ from place to place.",
+   "source": "The ‘ava ceremony · ‘Ava ceremony overview, Wikipedia",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Role",
+      "note": "What they do"
+     },
+     {
+      "name": "Tufa‘ava",
+      "note": "calls who drinks, and in what order"
+     },
+     {
+      "name": "Palu‘ava",
+      "note": "mixes the ‘ava in the tānoa"
+     },
+     {
+      "name": "Sui‘ava",
+      "note": "adds the water"
+     },
+     {
+      "name": "Tāfau",
+      "note": "shakes the strainer clean"
+     },
+     {
+      "name": "Tautū‘ava",
+      "note": "carries the cup to each person"
+     }
+    ]
+   },
+   "simpler": "One calls, one mixes, one pours, one cleans, one serves.",
+   "example": "It runs like a small kitchen where nobody needs to be told what's next."
+  },
+  {
+   "kind": "recall",
+   "title": "What are the tānoa, the ipu and the fau?",
+   "body": "The tānoa is the wooden bowl with many short legs. The ipu is the coconut-shell cup. The fau is the strainer, made from hibiscus bark.",
+   "source": "The ‘ava ceremony · ‘Ava ceremony overview, Wikipedia",
+   "simpler": "Bowl, cup and strainer.",
+   "example": "The same fau fibre is in the proverb \"E so‘o le fau i le fau\"."
+  },
+  {
+   "kind": "read",
+   "title": "The cup is offered differently to each rank",
+   "body": "For a high chief, the server lifts the cup above their head, then sweeps it round with the inside of the forearm showing. For an orator, the back of the hand faces them.",
+   "source": "The ‘ava ceremony · ‘Ava ceremony overview, Wikipedia",
+   "simpler": "The way the cup arrives says who you are.",
+   "example": "Watch the server's hands at the next ceremony you attend."
+  },
+  {
+   "kind": "quiz",
+   "title": "Who is usually served ‘ava first when visitors are welcomed?",
+   "options": [
+    "The leading orator of the hosts",
+    "The highest chief of the visitors",
+    "The oldest person who is there"
+   ],
+   "answer": "The highest chief of the visitors",
+   "body": "Next comes the hosts' highest chief, then the leading orators of each side. Local custom can change the order.",
+   "source": "The ‘ava ceremony · ‘Ava ceremony overview, Wikipedia",
+   "simpler": "Guests of honour first.",
+   "example": "The last cup has its own importance too, so nobody's place is an accident."
+  },
+  {
+   "kind": "order",
+   "title": "Put the start of a welcome ‘ava in order",
+   "options": [
+    "Visitors take their seats",
+    "The ‘ava is mixed",
+    "An orator announces that it's ready",
+    "People clap slowly",
+    "The first cup is called"
+   ],
+   "body": "The clapping tells everyone the serving is about to begin.",
+   "source": "The ‘ava ceremony · ‘Ava ceremony overview, Wikipedia",
+   "simpler": "Sit, mix, call, clap, serve.",
+   "example": "If you're unsure when to clap, follow the people beside you."
+  },
+  {
+   "kind": "recall",
+   "title": "What do people do before drinking their cup?",
+   "body": "Many tip out a little first and say a short blessing. A speech may offer the first ‘ava to God with the words \"‘O lau ‘ava lea, le Atua\".",
+   "source": "The ‘ava ceremony · ‘Ava ceremony overview, Wikipedia",
+   "simpler": "God gets the first drop.",
+   "example": "Saying \"Soifua\" or \"Ia manuia\" as you lift the cup is common."
+  },
+  {
+   "kind": "scenario",
+   "setup": "You're handed the ‘ava cup for the first time and you don't want to drink all of it.",
+   "title": "What's a respectful choice?",
+   "options": [
+    "Take the cup, sip a little, and hand it back",
+    "Pass the cup along to the person next to you",
+    "Say loudly that you don't like the taste of it"
+   ],
+   "answer": "Take the cup, sip a little, and hand it back",
+   "body": "Accepting the cup is what matters. If you can't drink for health reasons, touch it or quietly tell someone beforehand.",
+   "source": "The ‘ava ceremony · ‘Ava ceremony overview, Wikipedia",
+   "simpler": "Receive it well, even if you only sip.",
+   "example": "A quiet word to the family's orator before it starts solves most worries."
+  },
+  {
+   "kind": "read",
+   "title": "Gifts move in both directions",
+   "body": "Families bring gifts to an event and receive gifts in return. Giving well, and giving back, keeps the relationship strong.",
+   "source": "Gifts · ‘Ie tōga overview, Wikipedia, and Seiuli (2017)",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "A family arrives",
+      "note": "with mats, food or money"
+     },
+     {
+      "name": "An orator presents it",
+      "note": "with a short speech"
+     },
+     {
+      "name": "The hosts receive it",
+      "note": "with thanks and praise"
+     },
+     {
+      "name": "Gifts go back",
+      "note": "so nobody leaves empty handed"
+     }
+    ]
+   },
+   "simpler": "It's a conversation held with gifts.",
+   "example": "Someone keeps a written record, so the family remembers who helped."
+  },
+  {
+   "kind": "recall",
+   "title": "What is a sua?",
+   "body": "A formal gift of respect to an honoured guest, such as a minister or a high chief. It traditionally includes food and drink, cloth and a fine mat.",
+   "source": "Gifts · ‘Ie tōga overview, Wikipedia, and Seiuli (2017)",
+   "simpler": "It's a full table, a gift and a bow in one.",
+   "example": "These days it may be a drink with money, a box of food and an ‘ie tōga."
+  },
+  {
+   "kind": "recall",
+   "title": "What is a si‘i alofa?",
+   "body": "The gifts a family or group brings to a funeral, carried in with love. An orator presents them and speaks on the group's behalf.",
+   "source": "Gifts · ‘Ie tōga overview, Wikipedia, and Seiuli (2017)",
+   "simpler": "Si‘i means to lift or carry, and alofa means love.",
+   "example": "A church group, workmates and in-laws might each bring one."
+  },
+  {
+   "kind": "quiz",
+   "title": "What do many people do when a gift is handed to them?",
+   "options": [
+    "Open it at once to show it to everyone",
+    "Raise it towards the head in thanks",
+    "Put it on the floor behind their back"
+   ],
+   "answer": "Raise it towards the head in thanks",
+   "body": "Lifting a gift to the head is a sign of gratitude and respect.",
+   "source": "Gifts · ‘Ie tōga overview, Wikipedia, and Seiuli (2017)",
+   "simpler": "Up means honour.",
+   "example": "You'll see it with an envelope as well as a fine mat."
+  },
+  {
+   "kind": "read",
+   "title": "Some fine mats have names and histories",
+   "body": "An ‘ie tōga gains worth from its fine weave, its age and the events it has been part of. The best were kept for great marriages and titles.",
+   "source": "Gifts · ‘Ie tōga overview, Wikipedia, and Seiuli (2017)",
+   "simpler": "It's a treasure with a life story.",
+   "example": "Bringing out a famous mat tells everyone how highly the family rates the day."
+  },
+  {
+   "kind": "read",
+   "title": "A funeral brings four kinds of support",
+   "body": "The practical, the giving, the spiritual and the company all happen together through the week.",
+   "source": "Funerals · Seiuli (2017), a study of Samoan funerals in New Zealand",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "A Samoan funeral",
+      "note": "the family isn't left alone"
+     },
+     {
+      "name": "Meeting",
+      "note": "matai and close family plan the days"
+     },
+     {
+      "name": "Gifts",
+      "note": "visitors bring their si‘i"
+     },
+     {
+      "name": "Prayer",
+      "note": "family and church services each evening"
+     },
+     {
+      "name": "Company",
+      "note": "people sit with the family and the body"
+     }
+    ]
+   },
+   "simpler": "Nobody has to grieve, cook or pay alone.",
+   "example": "Even folding chairs or washing dishes counts as support."
+  },
+  {
+   "kind": "recall",
+   "title": "What can you say to someone who has died, at the graveside?",
+   "body": "Ia manuia lau malaga, \"may your journey be blessed\". It treats death as a journey and not an ending.",
+   "source": "Funerals · Seiuli (2017), a study of Samoan funerals in New Zealand",
+   "simpler": "Travel well.",
+   "example": "People say it as they drop flowers or soil onto the casket."
+  },
+  {
+   "kind": "recall",
+   "title": "Why are the gifts written down?",
+   "body": "So each family's help is remembered and returned one day, and so what's left can be shared fairly.",
+   "source": "Funerals · Seiuli (2017), a study of Samoan funerals in New Zealand",
+   "simpler": "It's a record of love, not a bill.",
+   "example": "In ten years' time it tells your children who stood with you."
+  },
+  {
+   "kind": "scenario",
+   "setup": "A workmate's father has died and you're going to the family's service. You aren't Samoan, or you haven't been to one before.",
+   "title": "What's a good plan?",
+   "options": [
+    "Stay away unless they send you an invitation",
+    "Arrive with flowers and ask who is in charge",
+    "Go with a group, bring an envelope, follow their lead"
+   ],
+   "answer": "Go with a group, bring an envelope, follow their lead",
+   "body": "Going together, giving something and staying a while all show respect. Someone in the group can speak for everyone.",
+   "source": "Funerals · Seiuli (2017), a study of Samoan funerals in New Zealand",
+   "simpler": "Turn up, bring something, stay quiet, follow others.",
+   "example": "Dress neatly and modestly. Many people wear black or white, so ask which."
+  },
+  {
+   "kind": "recall",
+   "title": "What are you promising when you accept a title?",
+   "body": "To serve. Speeches at a saofa‘i tell new matai to use the title to serve the church and family, and to remember the village.",
+   "source": "Titles and buildings · AUT thesis, and general custom",
+   "simpler": "It's a job with a blessing on it.",
+   "example": "\"Ia manuia a outou nofo\" wishes new matai a blessed time in the title."
+  },
+  {
+   "kind": "recall",
+   "title": "What is an umusāga?",
+   "body": "The feast and ceremony that celebrates a new house or building. The builders are thanked with gifts and food. For a church, you may hear it called a fa‘aulufalega, the entering of the house.",
+   "source": "Titles and buildings · AUT thesis, and general custom",
+   "simpler": "It's a very big housewarming.",
+   "example": "The builders are honoured guests at it, much like the cooks at a feast."
+  },
+  {
+   "kind": "quiz",
+   "title": "At a welcome, the hosts say their ‘ava is poor. What should the visitors' orator do?",
+   "options": [
+    "Praise it and thank the hosts for it",
+    "Offer to bring better ‘ava next time",
+    "Agree with them, out of politeness"
+   ],
+   "answer": "Praise it and thank the hosts for it",
+   "body": "The hosts lower themselves and the guests lift them up. It's a formal kindness that both sides understand.",
+   "source": "Titles and buildings · AUT thesis, and general custom",
+   "simpler": "They bow, so you lift them.",
+   "example": "The same thing happens when a cook tells you the food isn't much."
+  },
+  {
+   "kind": "read",
+   "title": "Your body speaks before you do",
+   "body": "Sit cross-legged or with your legs covered, don't point your feet at people, and don't stand over those who are seated. Say tulou and bend low if you must pass.",
+   "source": "Being a good guest · General custom, check with your family",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Situation",
+      "note": "What to do"
+     },
+     {
+      "name": "Sitting in a fale",
+      "note": "cross your legs, or cover them"
+     },
+     {
+      "name": "Passing in front of people",
+      "note": "bend low and say tulou"
+     },
+     {
+      "name": "Someone is speaking",
+      "note": "stay seated and quiet"
+     },
+     {
+      "name": "Prayer time in a village",
+      "note": "stop, and wait until it ends"
+     }
+    ]
+   },
+   "simpler": "Keep low, keep quiet, keep your feet to yourself.",
+   "example": "Take a lavalava. It covers your legs and gets you through most situations."
+  },
+  {
+   "kind": "scenario",
+   "setup": "You arrive at a formal meeting house and it's half empty. There's a good spot against a post at the end.",
+   "title": "Where should you sit?",
+   "options": [
+    "Against the end post, as nobody is using it",
+    "Wait, and ask someone where you should sit",
+    "In the very middle, so you can hear everyone"
+   ],
+   "answer": "Wait, and ask someone where you should sit",
+   "body": "Posts mark rank, and the end posts are for leading chiefs. Asking first saves everyone from embarrassment.",
+   "source": "Being a good guest · General custom, check with your family",
+   "simpler": "An empty seat may still belong to someone.",
+   "example": "\"Fa‘amolemole, where should I sit?\" is always welcome."
+  },
+  {
+   "kind": "order",
+   "title": "You're bringing a gift to a funeral with your family. Put it in order",
+   "options": [
+    "Family agrees what to give",
+    "Orator is chosen to speak",
+    "Group enters together",
+    "Orator presents the si‘i",
+    "Hosts reply with thanks"
+   ],
+   "body": "Agreeing first avoids a mix-up at the door.",
+   "source": "Being a good guest · General custom, check with your family",
+   "simpler": "Agree, choose, enter, present, listen.",
+   "example": "If nobody in your group is an orator, a respected older person can speak simply."
+  }
+ ]
+}

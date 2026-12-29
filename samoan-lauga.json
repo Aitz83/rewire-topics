@@ -1,0 +1,327 @@
+{
+ "deck": "Samoan: Understanding a speech",
+ "group": "Samoan",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "A lāuga is a formal speech with a set shape",
+   "body": "It's given at ceremonies, usually by a tulāfale on behalf of a chief, family or village. Church sermons are called lāuga too. Once you know the parts, you can follow along even when words go past you.",
+   "source": "What a lāuga is · RNZ, Oratia Books and AUT thesis",
+   "simpler": "Learn the map first, then the words.",
+   "example": "It's like knowing a church service: you can tell where you are even if you miss a line."
+  },
+  {
+   "kind": "read",
+   "title": "A lāuga and a tautalaga are different things",
+   "body": "A lāuga is formal and follows set parts. A tautalaga is an informal talk in everyday words, shaped however the speaker likes.",
+   "source": "What a lāuga is · RNZ, Oratia Books and AUT thesis",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Kind of speech",
+      "note": "How it works"
+     },
+     {
+      "name": "Lāuga",
+      "note": "formal language and set parts, by a title holder"
+     },
+     {
+      "name": "Tautalaga",
+      "note": "everyday language and any shape, by anyone"
+     }
+    ]
+   },
+   "simpler": "One is a ceremony and the other is a talk.",
+   "example": "A best man's speech or a birthday thank you is a tautalaga."
+  },
+  {
+   "kind": "quiz",
+   "title": "Who gives a formal lāuga at a ceremony?",
+   "options": [
+    "Someone who holds an orator title",
+    "Whoever speaks Samoan best",
+    "The oldest person in the room"
+   ],
+   "answer": "Someone who holds an orator title",
+   "body": "A tulāfale, or tulāfale-ali‘i, speaks for the group. It's most often men, but a woman with the title may speak too.",
+   "source": "What a lāuga is · RNZ, Oratia Books and AUT thesis",
+   "simpler": "The title gives you the right to speak for others.",
+   "example": "Without a title you can still give a tautalaga, or help your family's orator prepare."
+  },
+  {
+   "kind": "recall",
+   "title": "When will you hear a lāuga?",
+   "body": "At village meetings, weddings, funerals, title ceremonies, the opening of a building, and the ‘ava ceremony that welcomes visitors.",
+   "source": "What a lāuga is · RNZ, Oratia Books and AUT thesis",
+   "simpler": "If something important is happening, someone's speaking.",
+   "example": "One saofa‘i can have many speeches, from each side of the family."
+  },
+  {
+   "kind": "recall",
+   "title": "Why does a tulāfale carry a fue and a to‘oto‘o?",
+   "body": "The whisk and staff are signs of the right to speak. Tradition says they were Pili's gift to Saga, whose people became the speakers.",
+   "source": "What a lāuga is · RNZ, Oratia Books and AUT thesis",
+   "simpler": "They're like a microphone that says \"it's my turn\".",
+   "example": "The staff is used outside on the malae. Inside, the whisk is often enough."
+  },
+  {
+   "kind": "read",
+   "title": "A full lāuga can have seven parts",
+   "body": "Different orators use different names, change the order, or skip parts to suit the day. These seven are a good map.",
+   "source": "The seven parts · AUT thesis, after Tu‘i and Muaiava",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Tuvaoga",
+      "note": "the opening, to catch attention"
+     },
+     {
+      "name": "‘Ava",
+      "note": "the ‘ava and those sharing it"
+     },
+     {
+      "name": "Fa‘afetai",
+      "note": "thanks to God"
+     },
+     {
+      "name": "Pa‘ia",
+      "note": "greeting everyone's dignity"
+     },
+     {
+      "name": "Taeao",
+      "note": "great mornings of the past"
+     },
+     {
+      "name": "‘Auga o le aso",
+      "note": "the reason we're here"
+     },
+     {
+      "name": "Fa‘amatafiga o lagi",
+      "note": "clear skies for all"
+     }
+    ]
+   },
+   "simpler": "Open, share, thank, greet, remember, explain, bless.",
+   "example": "Try naming each part aloud as you watch a speech online."
+  },
+  {
+   "kind": "order",
+   "title": "Put these parts of a lāuga in the usual order",
+   "options": [
+    "Tuvaoga, the opening",
+    "Fa‘afetai, thanks to God",
+    "Pa‘ia, greeting the dignitaries",
+    "Taeao, the mornings",
+    "Fa‘amatafiga o lagi, clearing the skies"
+   ],
+   "body": "This is the order in Tu‘i's book. Some speakers greet people before giving thanks.",
+   "source": "The seven parts · AUT thesis, after Tu‘i and Muaiava",
+   "simpler": "Open, thank, greet, remember, bless.",
+   "example": "If you hear people's titles being recited, the speech is still in its first half."
+  },
+  {
+   "kind": "read",
+   "title": "Tuvaoga: the opening grabs you",
+   "body": "It's built from proverbs, old stories and images from fishing or pigeon catching. It doesn't have to say what the speech is about. It's also called the folasaga.",
+   "source": "The seven parts · AUT thesis, after Tu‘i and Muaiava",
+   "simpler": "It's a door knock done in poetry.",
+   "example": "\"Ua malumaunu le fogātia\" says the pigeon-catching ground is full, meaning everyone who matters has come."
+  },
+  {
+   "kind": "recall",
+   "title": "What does each side say about the ‘ava in a speech?",
+   "body": "The hosts play theirs down as poor. The visitors reply by praising it. Both sides are being polite.",
+   "source": "The seven parts · AUT thesis, after Tu‘i and Muaiava",
+   "simpler": "\"Oh, it's nothing much.\" \"No, it's wonderful.\"",
+   "example": "It's the same as a host saying sorry for a table that's loaded with food."
+  },
+  {
+   "kind": "recall",
+   "title": "What does the fa‘afetai part cover?",
+   "body": "Thanks to God first, then often to ministers, to the hosts, for safe travel, for gifts and for the chance to speak.",
+   "source": "The seven parts · AUT thesis, after Tu‘i and Muaiava",
+   "simpler": "Gratitude comes before business.",
+   "example": "A speaker may thank God that nobody was hurt on the way."
+  },
+  {
+   "kind": "quiz",
+   "title": "You hear the speaker reciting titles and greetings for each village. Which part is it?",
+   "options": [
+    "Taeao",
+    "Tuvaoga",
+    "Pa‘ia"
+   ],
+   "answer": "Pa‘ia",
+   "body": "Pa‘ia means sacred. The speaker greets the dignity of each group by its fa‘alupega, its set of honoured greetings, with the visitors first and then the hosts.",
+   "source": "The seven parts · AUT thesis, after Tu‘i and Muaiava",
+   "simpler": "It's the roll call of honour.",
+   "example": "If someone sits up straighter as a line is spoken, it's probably their family being named."
+  },
+  {
+   "kind": "read",
+   "title": "A fa‘alupega is a village's formal greeting",
+   "body": "It lists the village's main titles, families and orator groups in set words. Orators must get it right, because it says who holds what standing.",
+   "source": "The seven parts · AUT thesis, after Tu‘i and Muaiava",
+   "simpler": "It's a village's identity in a few lines.",
+   "example": "Leaving out a title can be taken as an insult, so speakers check before they stand."
+  },
+  {
+   "kind": "recall",
+   "title": "What is the ‘auga o le aso?",
+   "body": "The reason for the day: the main message. Everything before it builds up to this part.",
+   "source": "The seven parts · AUT thesis, after Tu‘i and Muaiava",
+   "simpler": "Here's why we've all come.",
+   "example": "At a wedding you might hear \"ia fua tele le niu\", may the coconut tree bear much fruit."
+  },
+  {
+   "kind": "read",
+   "title": "Fa‘amatafiga o lagi clears the skies",
+   "body": "The ending wishes health, peace and good fortune to the visitors, then the hosts. It isn't a summary of the speech.",
+   "source": "The seven parts · AUT thesis, after Tu‘i and Muaiava",
+   "simpler": "Blue skies for everyone as they leave.",
+   "example": "A line such as \"ia mamao ni timu tō\" asks for heavy rain to stay far away."
+  },
+  {
+   "kind": "quiz",
+   "title": "How do you know a formal lāuga is nearly over?",
+   "options": [
+    "You hear wishes for clear skies",
+    "You hear the titles being recited",
+    "You hear the mornings being named"
+   ],
+   "answer": "You hear wishes for clear skies",
+   "body": "Clearing the skies is the last part. Listen for lagi, the sky or heavens, and manuia, blessings.",
+   "source": "The seven parts · AUT thesis, after Tu‘i and Muaiava",
+   "simpler": "When the weather turns good, the speech is ending.",
+   "example": "Get ready to answer with \"mālō\" or join the thanks."
+  },
+  {
+   "kind": "read",
+   "title": "Taeao are the great mornings of Samoan history",
+   "body": "An orator links today with a famous day in the past. Some mornings are ancient, and three mark the arrival of the churches.",
+   "source": "The mornings · AUT thesis, after Tu‘i and Muaiava",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Morning",
+      "note": "What it remembers"
+     },
+     {
+      "name": "Saua",
+      "note": "the first ‘ava ceremony, in Manu‘a"
+     },
+     {
+      "name": "Mātaniu ma Feagaimaleata",
+      "note": "John Williams at Sapapāli‘i, 1830"
+     },
+     {
+      "name": "Faleū ma Utuagiagi",
+      "note": "the Methodists on Manono, 1835"
+     },
+     {
+      "name": "Malaeola ma Gafoaga",
+      "note": "the Catholics at Lealatele, 1845"
+     }
+    ]
+   },
+   "simpler": "Today becomes one more morning in the line.",
+   "example": "\"How many mornings like this has Samoa known?\" is a common way in."
+  },
+  {
+   "kind": "recall",
+   "title": "What are Mātaniu and Feagaimaleata?",
+   "body": "The two malae of Sapapāli‘i. Together their names stand for the morning the London Missionary Society arrived.",
+   "source": "The mornings · AUT thesis, after Tu‘i and Muaiava",
+   "simpler": "Two village greens stand in for one big event.",
+   "example": "It's like saying \"Waitangi\" when you mean the signing of the treaty."
+  },
+  {
+   "kind": "recall",
+   "title": "What happened on the morning at Saua?",
+   "body": "Tagaloalagi and Pava shared the first ‘ava. Pava's son Lefanoga crossed the sacred space and was cut in two. Tagaloalagi used the ‘ava to bring him back to life.",
+   "source": "The mornings · AUT thesis, after Tu‘i and Muaiava",
+   "simpler": "The first ‘ava ceremony had a death and a rescue in it.",
+   "example": "It explains why nobody walks across the space in front of the tānoa."
+  },
+  {
+   "kind": "quiz",
+   "title": "A speaker names Faleū ma Utuagiagi. Which event are they recalling?",
+   "options": [
+    "The Catholic mission in Savai‘i",
+    "The first ‘ava at Saua",
+    "The Methodist arrival at Manono"
+   ],
+   "answer": "The Methodist arrival at Manono",
+   "body": "These are two malae on Manono, where the Methodist missionary Peter Turner arrived in 1835.",
+   "source": "The mornings · AUT thesis, after Tu‘i and Muaiava",
+   "simpler": "Learn the pair and you know the church.",
+   "example": "A speaker at a Methodist event is likely to give this one extra care."
+  },
+  {
+   "kind": "read",
+   "title": "Orators speak in pictures",
+   "body": "Canoes, fishing nets, pigeons, rain and the moon stand in for people and events. Ask yourself what the picture says about today.",
+   "source": "Listening skills · AUT thesis, and general advice",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Picture",
+      "note": "What it can mean"
+     },
+     {
+      "name": "Full moon",
+      "note": "everyone is here"
+     },
+     {
+      "name": "Large canoe",
+      "note": "the group that carries us"
+     },
+     {
+      "name": "Rain far off",
+      "note": "trouble kept away"
+     },
+     {
+      "name": "Coconut in fruit",
+      "note": "a growing family"
+     }
+    ]
+   },
+   "simpler": "Don't translate the words only. Translate the picture.",
+   "example": "\"Ua atoali‘o le masina\", the moon is a full circle, can tell you both sides have gathered."
+  },
+  {
+   "kind": "scenario",
+   "setup": "You're at a family event and can follow only about a third of the speech.",
+   "title": "What's a good way to learn from it?",
+   "options": [
+    "Ask your aunty to translate each line as it's spoken",
+    "Stop listening and wait for the food to be served",
+    "Note which part you're in and one phrase to ask about"
+   ],
+   "answer": "Note which part you're in and one phrase to ask about",
+   "body": "You stay with the shape of the speech, and you leave with one new phrase. Talking through a lāuga could seem rude.",
+   "source": "Listening skills · AUT thesis, and general advice",
+   "simpler": "Aim for one phrase each time, not the whole speech.",
+   "example": "After ten events you'd have ten phrases and know who to ask about them."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Two orators stand and politely argue over who will speak. It goes on for several minutes.",
+   "title": "What are you watching?",
+   "options": [
+    "A real argument, so someone should step in",
+    "A mistake in the programme for the day",
+    "The fa‘atau, where they settle who speaks"
+   ],
+   "answer": "The fa‘atau, where they settle who speaks",
+   "body": "Orators from the same side debate who'll have the honour. It's a respected part of the ceremony, even if everyone knows who will win.",
+   "source": "Listening skills · AUT thesis, and general advice",
+   "simpler": "It's a contest with manners.",
+   "example": "The others give way in the end, and one person speaks for all of them."
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "deck": "Samoa: New Zealand rule and the Mau",
+ "group": "Samoan",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "New Zealand troops landed on 29 August 1914",
+   "body": "About 1,400 soldiers came ashore at Apia, soon after the First World War began. Germany's officials didn't surrender formally, but nobody fought back.",
+   "source": "New Zealand takes over · Occupation of German Samoa overview, Wikipedia",
+   "simpler": "One foreign ruler was swapped for another in a day.",
+   "example": "The British flag went up the next morning, 30 August."
+  },
+  {
+   "kind": "recall",
+   "title": "Who was Robert Logan?",
+   "body": "The New Zealand colonel who ran Samoa from 1914 to 1919. He's remembered mostly for his failures during the 1918 epidemic.",
+   "source": "New Zealand takes over · Occupation of German Samoa overview, Wikipedia",
+   "simpler": "He was the man in charge when it mattered most.",
+   "example": "He left Samoa in 1919 and never came back."
+  },
+  {
+   "kind": "quiz",
+   "title": "What was New Zealand's official role in Samoa from 1920?",
+   "options": [
+    "It owned Samoa as a colony outright",
+    "It held a League of Nations mandate",
+    "It was only there to train the police"
+   ],
+   "answer": "It held a League of Nations mandate",
+   "body": "The League handed Samoa to New Zealand to look after in the people's interests. That gave Samoans somewhere to complain to.",
+   "source": "New Zealand takes over · Occupation of German Samoa overview, Wikipedia",
+   "simpler": "New Zealand was meant to be a caretaker who answered to the world.",
+   "example": "Ta‘isi Nelson later took Samoa's case all the way to the League in Geneva."
+  },
+  {
+   "kind": "read",
+   "title": "The Talune was allowed to dock with sick people aboard",
+   "body": "It reached Apia from Auckland on 7 November 1918. Passengers were let ashore, and influenza spread through every part of the islands within days.",
+   "source": "The epidemic of 1918 · 1918 epidemic overviews, Wikipedia",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "7 November",
+      "note": "the Talune docks at Apia"
+     },
+     {
+      "name": "Within days",
+      "note": "the first people die"
+     },
+     {
+      "name": "Within weeks",
+      "note": "whole families are sick at once"
+     },
+     {
+      "name": "By the end",
+      "note": "about 8,500 people have died"
+     }
+    ]
+   },
+   "simpler": "One ship and one bad decision reached every family.",
+   "example": "There were too few healthy people left to cook, or to bury the dead."
+  },
+  {
+   "kind": "recall",
+   "title": "What did Logan do when American Samoa offered medical help?",
+   "body": "He didn't accept it, and he cut off contact. American Samoa had kept the sickness out with a strict quarantine.",
+   "source": "The epidemic of 1918 · 1918 epidemic overviews, Wikipedia",
+   "simpler": "Help was one short boat trip away, and he said no.",
+   "example": "An inquiry in 1919 found New Zealand's officials had failed badly."
+  },
+  {
+   "kind": "scenario",
+   "setup": "It's late 1918. You're the governor of American Samoa and you've heard influenza is on ships around the Pacific.",
+   "title": "What did Governor Poyer really do?",
+   "options": [
+    "Wait until the first people fell sick",
+    "Close the schools but keep the port open",
+    "Keep ships and their passengers away"
+   ],
+   "answer": "Keep ships and their passengers away",
+   "body": "He put arriving ships under quarantine and had villagers help guard the coast. American Samoa had no deaths from it.",
+   "source": "The epidemic of 1918 · 1918 epidemic overviews, Wikipedia",
+   "simpler": "Stopping it at the shore was the only thing that worked.",
+   "example": "Two groups of islands, one short stretch of sea apart, had completely different results."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why did the epidemic change politics as well as families?",
+   "options": [
+    "It closed every church in Samoa",
+    "It took elders and destroyed trust",
+    "It brought the Germans back again"
+   ],
+   "answer": "It took elders and destroyed trust",
+   "body": "Many matai and elders died, taking knowledge with them. People no longer believed New Zealand could look after Samoa.",
+   "source": "The epidemic of 1918 · 1918 epidemic overviews, Wikipedia",
+   "simpler": "Grief turned into the question \"why are these people in charge?\"",
+   "example": "Ta‘isi Nelson lost his mother, a sister, his only brother and a sister-in-law."
+  },
+  {
+   "kind": "read",
+   "title": "Richardson punished chiefs by taking their names",
+   "body": "George Richardson ran Samoa from 1923 to 1928. He could banish people from their villages and strip them of matai titles, which cut at the heart of fa‘a Sāmoa.",
+   "source": "The Mau grows · Mau movement overview, Wikipedia, and E-Tangata",
+   "simpler": "Taking a title is taking someone's place in the world.",
+   "example": "He thought of himself as a friend to Samoans, which made it harder for him to listen."
+  },
+  {
+   "kind": "quiz",
+   "title": "What was Tupua Tamasese Lealofi III banished over in 1924?",
+   "options": [
+    "A speech against the King",
+    "An unpaid shop debt",
+    "A hibiscus hedge"
+   ],
+   "answer": "A hibiscus hedge",
+   "body": "He was told to remove a hedge on his family's land and refused. He lost his title and was sent away from his village.",
+   "source": "The Mau grows · Mau movement overview, Wikipedia, and E-Tangata",
+   "simpler": "A hedge turned a high chief into a leader of the resistance.",
+   "example": "It showed people that nobody was too important to be pushed around."
+  },
+  {
+   "kind": "read",
+   "title": "Ta‘isi Nelson brought money, ideas and a newspaper",
+   "body": "Ta‘isi Olaf Frederick Nelson was born in Safune in 1883 to a Samoan mother and a Swedish father. He was the richest trader in Samoa and helped found the Samoan League, or Mau, in 1927.",
+   "source": "The Mau grows · Mau movement overview, Wikipedia, and E-Tangata",
+   "simpler": "He could move in both worlds, and he used that.",
+   "example": "The Mau's paper, the Samoa Guardian, began in May 1927."
+  },
+  {
+   "kind": "recall",
+   "title": "What does the word mau mean?",
+   "body": "A firmly held opinion, or standing fast. The movement's motto was \"Samoa mo Samoa\", Samoa for the Samoans.",
+   "source": "The Mau grows · Mau movement overview, Wikipedia, and E-Tangata",
+   "simpler": "We've made up our minds, and we won't be moved.",
+   "example": "The Mau a Pule had used the same word on Savai‘i in 1908."
+  },
+  {
+   "kind": "read",
+   "title": "The Mau fought by not joining in",
+   "body": "About 85 per cent of Samoans are thought to have been involved by the late 1920s. They made government difficult without picking up weapons.",
+   "source": "The Mau grows · Mau movement overview, Wikipedia, and E-Tangata",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "Ways the Mau resisted",
+      "note": "peaceful, and together"
+     },
+     {
+      "name": "Taxes",
+      "note": "people refused to pay"
+     },
+     {
+      "name": "Records",
+      "note": "births and deaths went unregistered"
+     },
+     {
+      "name": "Beetles",
+      "note": "they stopped the ordered beetle hunts"
+     },
+     {
+      "name": "Trade",
+      "note": "they boycotted imported goods"
+     },
+     {
+      "name": "Own police",
+      "note": "Mau members kept order"
+     }
+    ]
+   },
+   "simpler": "If nobody follows the rules, the rulers can't rule.",
+   "example": "Some villages bred the beetles in baskets instead of hunting for them."
+  },
+  {
+   "kind": "scenario",
+   "setup": "You're one of 400 Mau supporters arrested. The government now offers everyone a pardon if you go home quietly.",
+   "title": "What did the prisoners do?",
+   "options": [
+    "Refuse it and ask to be tried in court",
+    "Take the pardon and end the protest",
+    "Break out and hide in the mountains"
+   ],
+   "answer": "Refuse it and ask to be tried in court",
+   "body": "They turned down the pardons, then wouldn't enter a plea, to show they didn't accept the court's power. The jails couldn't hold everyone anyway.",
+   "source": "The Mau grows · Mau movement overview, Wikipedia, and E-Tangata",
+   "simpler": "They wouldn't say sorry for something that wasn't wrong.",
+   "example": "One cell had only three walls, so prisoners swam out to see their families."
+  },
+  {
+   "kind": "recall",
+   "title": "Why was Ta‘isi Nelson sent away in January 1928?",
+   "body": "New Zealand blamed him, Alfred Smyth and Edwin Gurr for the trouble. They were exiled without a trial, but the Mau kept growing.",
+   "source": "The Mau grows · Mau movement overview, Wikipedia, and E-Tangata",
+   "simpler": "They removed the man and the movement carried on.",
+   "example": "It showed the Mau belonged to matai and villages, not to one trader."
+  },
+  {
+   "kind": "read",
+   "title": "A welcome home ended in gunfire",
+   "body": "On 28 December 1929 the Mau marched through Apia to greet Alfred Smyth, back from exile. Police moved in to arrest a man in the march, fighting broke out, and police fired, including with a machine gun.",
+   "source": "Black Saturday · E-Tangata, and Mau movement overview, Wikipedia",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "The march",
+      "note": "the Mau goes to meet Smyth's ship"
+     },
+     {
+      "name": "The arrest",
+      "note": "police try to seize one man"
+     },
+     {
+      "name": "The shooting",
+      "note": "police open fire"
+     },
+     {
+      "name": "Tamasese",
+      "note": "he calls for peace and is shot"
+     },
+     {
+      "name": "The next day",
+      "note": "he dies"
+     }
+    ]
+   },
+   "simpler": "It started as a welcome party.",
+   "example": "Tamasese had come forward to calm his own people down."
+  },
+  {
+   "kind": "quiz",
+   "title": "How many Samoans died because of Black Saturday?",
+   "options": [
+    "Three, all of them Mau leaders",
+    "Up to eleven, counts differ",
+    "About fifty, most of them children"
+   ],
+   "answer": "Up to eleven, counts differ",
+   "body": "Eight are usually said to have died on the day, and others later. About 50 were wounded. One New Zealand constable was also killed.",
+   "source": "Black Saturday · E-Tangata, and Mau movement overview, Wikipedia",
+   "simpler": "Sources don't agree on the exact number.",
+   "example": "Because counts differ, \"up to eleven\" is the careful way to say it in a speech."
+  },
+  {
+   "kind": "recall",
+   "title": "What did Tamasese say as he was dying?",
+   "body": "\"My blood has been spilt for Samoa. I am proud to give it.\" He asked people not to avenge him and to keep the peace at any price.",
+   "source": "Black Saturday · E-Tangata, and Mau movement overview, Wikipedia",
+   "simpler": "His last act was to stop a war.",
+   "example": "The wording differs a little between sources, but the request for peace is in all of them."
+  },
+  {
+   "kind": "recall",
+   "title": "Was anyone punished for the shooting?",
+   "body": "No. A coroner found that the rifle fire that killed Tamasese and two others was unnecessary, but nobody was charged.",
+   "source": "Black Saturday · E-Tangata, and Mau movement overview, Wikipedia",
+   "simpler": "It was found to be wrong, but nobody had to answer for it.",
+   "example": "New Zealand's formal apology came in 2002, more than 70 years later."
+  },
+  {
+   "kind": "read",
+   "title": "When the men had to hide, women led",
+   "body": "The Mau was banned in January 1930 and men took to the bush. Women then marched, held meetings, wrote letters and kept supplies moving.",
+   "source": "The women's Mau · E-Tangata, and Rosabel Nelson overview, Wikipedia",
+   "simpler": "The movement changed hands, not direction.",
+   "example": "More than 8,000 women are said to have joined."
+  },
+  {
+   "kind": "recall",
+   "title": "Name some leaders of the women's Mau.",
+   "body": "Ala Tamasese, widow of Tupua Tamasese, along with Rosabel Nelson, Paisami Tuimaleali‘ifano and Fa‘amusami Faumuina.",
+   "source": "The women's Mau · E-Tangata, and Rosabel Nelson overview, Wikipedia",
+   "simpler": "They came from the families of the Mau's best-known leaders.",
+   "example": "A 1930 photograph shows the four of them together."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why was it harder for New Zealand to stop the women's Mau?",
+   "options": [
+    "The women were protected by a treaty",
+    "Force against women looked terrible",
+    "The women only met outside Samoa"
+   ],
+   "answer": "Force against women looked terrible",
+   "body": "Officials had dismissed them at first, then found that arresting or fighting women would shame them at home and overseas.",
+   "source": "The women's Mau · E-Tangata, and Rosabel Nelson overview, Wikipedia",
+   "simpler": "They'd been underestimated, and they used it.",
+   "example": "Rosabel Nelson was still convicted of sedition, but she wasn't jailed."
+  },
+  {
+   "kind": "read",
+   "title": "A change of government in Wellington changed everything",
+   "body": "Labour won New Zealand's 1935 election. It recognised the Mau, and Ta‘isi came home from his second exile in July 1936.",
+   "source": "The road to freedom · Mau movement overview, Wikipedia",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "1930",
+      "note": "a truce lets the men go home"
+     },
+     {
+      "name": "1934",
+      "note": "Ta‘isi is jailed and exiled again"
+     },
+     {
+      "name": "1935",
+      "note": "Labour wins in New Zealand"
+     },
+     {
+      "name": "1936",
+      "note": "the Mau is recognised and Ta‘isi returns"
+     },
+     {
+      "name": "1962",
+      "note": "Samoa is independent"
+     }
+    ]
+   },
+   "simpler": "After years of standing firm, someone finally listened.",
+   "example": "A new fono with elected members opened at Mulinu‘u on 30 September 1936."
+  },
+  {
+   "kind": "quiz",
+   "title": "Who became Samoa's joint heads of state in 1962?",
+   "options": [
+    "Mata‘afa Iosefo and Ta‘isi Nelson",
+    "Tupua Tamasese Mea‘ole and Malietoa Tanumafili II",
+    "Tupua Tamasese Lealofi III and Malietoa Laupepa"
+   ],
+   "answer": "Tupua Tamasese Mea‘ole and Malietoa Tanumafili II",
+   "body": "Mea‘ole was the brother of the leader shot in 1929. The first prime minister was Fiamē Mata‘afa Faumuina Mulinu‘u II, the son of another Mau leader.",
+   "source": "The road to freedom · Mau movement overview, Wikipedia",
+   "simpler": "The families who led the Mau led the new country.",
+   "example": "It's a powerful link to use when speaking about service across generations."
+  },
+  {
+   "kind": "order",
+   "title": "Put the Mau's story in order",
+   "options": [
+    "The Mau is founded",
+    "Ta‘isi is first exiled",
+    "Black Saturday",
+    "The women's Mau marches",
+    "Ta‘isi comes home for good",
+    "Samoa is independent"
+   ],
+   "body": "The dates are 1927, 1928, 1929, 1930, 1936 and 1962.",
+   "source": "The road to freedom · Mau movement overview, Wikipedia",
+   "simpler": "Formed, exiled, shot at, carried on, recognised, free.",
+   "example": "From the first Mau on Savai‘i in 1908 to independence took 54 years."
+  },
+  {
+   "kind": "recall",
+   "title": "How would you sum up the Mau in one sentence for a speech?",
+   "body": "One way: \"They stood firm in peace, and we're here because they did.\" Then name one person and one thing they did.",
+   "source": "The road to freedom · Mau movement overview, Wikipedia",
+   "simpler": "One idea, one person, one action.",
+   "example": "Tamasese asking for peace, or the women who marched in 1930, both work well."
+  }
+ ]
+}
