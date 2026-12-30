@@ -1,0 +1,290 @@
+{
+ "deck": "DevSecOps",
+ "folder": "Cloud and DevOps",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "What DevSecOps means",
+   "body": "Security is part of building software from the first line, done by the same people with the same tools, not a gate at the end.",
+   "source": "The idea · General practice",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Plan",
+      "note": "Ask what could go wrong."
+     },
+     {
+      "name": "Code",
+      "note": "Catch mistakes and secrets while typing."
+     },
+     {
+      "name": "Build",
+      "note": "Check the parts you borrowed."
+     },
+     {
+      "name": "Release",
+      "note": "Prove what you're shipping."
+     },
+     {
+      "name": "Run",
+      "note": "Watch it and feed back."
+     }
+    ]
+   },
+   "simpler": "Taste as you cook, not when the plates are on the table.",
+   "example": "A flaw found in a pull request takes ten minutes. The same flaw after launch took nine days."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does \"shift left\" mean?",
+   "options": [
+    "Check for problems earlier in the work",
+    "Move security staff into another office",
+    "Let developers skip the security checks"
+   ],
+   "answer": "Check for problems earlier in the work",
+   "body": "Earlier is cheaper, because the code is fresh in someone's mind. You still need checks in the running system.",
+   "source": "The idea · General practice",
+   "simpler": "Proofread before you print.",
+   "example": "A warning appears while the developer is typing. It's fixed before anyone else sees it."
+  },
+  {
+   "kind": "recall",
+   "title": "What makes a security check that developers don't switch off?",
+   "body": "It's fast, rarely wrong, and says how to fix the problem.",
+   "source": "The idea · General practice",
+   "simpler": "A good coach, not a car alarm.",
+   "example": "The team turns on 12 trusted rules instead of 900. People start fixing what they flag."
+  },
+  {
+   "kind": "recall",
+   "title": "What are the four questions of threat modelling?",
+   "body": "What are we building? What can go wrong? What will we do about it? Did we do a good job?",
+   "source": "The idea · General practice",
+   "simpler": "A pre-mortem over coffee.",
+   "example": "Thirty minutes at a whiteboard shows that anyone can guess an invoice number and read it."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between SAST and DAST?",
+   "body": "SAST reads the code without running it. DAST attacks the running app from outside.",
+   "source": "The checks · General practice",
+   "simpler": "Read the recipe, or taste the soup.",
+   "example": "SAST finds a risky query. DAST finds a login page that allows unlimited guesses."
+  },
+  {
+   "kind": "quiz",
+   "title": "Most of your app is code you downloaded. Which check covers it?",
+   "options": [
+    "SAST on your own files",
+    "A yearly penetration test",
+    "Software composition analysis"
+   ],
+   "answer": "Software composition analysis",
+   "body": "It lists the open-source parts you use and matches them with known flaws and licences.",
+   "source": "The checks · General practice",
+   "simpler": "Check the ingredients you bought, not just the ones you grew.",
+   "example": "A flaw is announced at 8 am. By 8:10 the team knows which four services use that library."
+  },
+  {
+   "kind": "recall",
+   "title": "What is an SBOM?",
+   "body": "A software bill of materials: a list of every part inside a piece of software, with versions.",
+   "source": "The checks · General practice",
+   "simpler": "The ingredients label.",
+   "example": "When Log4j hit in 2021, teams with a list searched it. Teams without one searched for weeks."
+  },
+  {
+   "kind": "recall",
+   "title": "What does secret scanning with push protection do?",
+   "body": "It spots keys and passwords in code, and stops the push before they reach the repository.",
+   "source": "The checks · General practice",
+   "simpler": "A hand on your shoulder before you post the key with the letter.",
+   "example": "A developer pastes a cloud key to test something. The push is refused, and no clean-up is needed."
+  },
+  {
+   "kind": "quiz",
+   "title": "A live key was pushed to a public repository, then deleted a minute later. What must you do?",
+   "options": [
+    "Revoke the key and make a new one",
+    "Nothing, it's gone",
+    "Make the repository private from now on"
+   ],
+   "answer": "Revoke the key and make a new one",
+   "body": "It's still in the history, and scanners find keys within minutes. Treat it as stolen.",
+   "source": "The checks · General practice",
+   "simpler": "Taking down the photo of your key doesn't change the lock.",
+   "example": "The old key is revoked at 10:05. The logs show someone tried it at 10:07."
+  },
+  {
+   "kind": "order",
+   "title": "A scan reports 500 flaws. Put your approach in order",
+   "options": [
+    "Drop what isn't really used",
+    "Find what's reachable from outside",
+    "Fix what's being exploited now",
+    "Update the rest on a schedule"
+   ],
+   "body": "Narrow it down first. A flaw that's reachable and under attack beats a high score nobody can reach.",
+   "source": "The checks · General practice",
+   "simpler": "Triage, like an emergency room.",
+   "example": "Five hundred becomes eleven. Two of those are on the list of flaws under attack, and they're fixed today."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which risk is at the top of the OWASP Top 10 for 2025?",
+   "options": [
+    "Broken access control",
+    "Injection",
+    "Cryptographic failures"
+   ],
+   "answer": "Broken access control",
+   "body": "People can see or do things they shouldn't, such as opening another customer's order by changing a number.",
+   "source": "What goes wrong · OWASP Top 10:2025",
+   "simpler": "The hotel key that opens every room.",
+   "example": "Changing 1041 to 1042 in the address shows a stranger's invoice."
+  },
+  {
+   "kind": "recall",
+   "title": "Which risk climbed to second place in the OWASP Top 10 for 2025?",
+   "body": "Security misconfiguration, such as default passwords, open storage and features left on.",
+   "source": "What goes wrong · OWASP Top 10:2025",
+   "simpler": "The strong door that was never locked.",
+   "example": "An admin page still has the password from the manual. Nobody wrote any bad code."
+  },
+  {
+   "kind": "quiz",
+   "title": "The 2025 list widened \"vulnerable components\" into something bigger. What?",
+   "options": [
+    "Software supply chain failures",
+    "Weak passwords and sign-in",
+    "Slow pages"
+   ],
+   "answer": "Software supply chain failures",
+   "body": "It now covers how software is built and delivered as well as the parts inside it.",
+   "source": "What goes wrong · OWASP Top 10:2025",
+   "simpler": "Check the kitchen and the delivery van, not just the carrots.",
+   "example": "The library was fine. The build server that packaged it had been taken over."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"mishandling of exceptional conditions\" mean?",
+   "body": "The app does something unsafe when things go wrong, such as letting people in when a check fails.",
+   "source": "What goes wrong · OWASP Top 10:2025",
+   "simpler": "The lock that opens in a power cut.",
+   "example": "The permission service times out. The app treats no answer as yes."
+  },
+  {
+   "kind": "read",
+   "title": "Your pipeline is a target",
+   "body": "It has the code, the secrets and the right to change live systems. Protect it as carefully as the systems it deploys to.",
+   "source": "Supply chain · SLSA and GitHub",
+   "simpler": "Why rob the bank when you can bribe the van driver?",
+   "example": "An attacker changes one build step. Every customer installs the result, signed and official."
+  },
+  {
+   "kind": "recall",
+   "title": "What is SLSA?",
+   "body": "A set of levels for how well you can prove where software came from and how it was built. Say it \"salsa\".",
+   "source": "Supply chain · SLSA and GitHub",
+   "simpler": "A sealed jar with a traceable label.",
+   "example": "At Build level 3, even someone inside the project would struggle to fake where a package came from."
+  },
+  {
+   "kind": "quiz",
+   "title": "A package has perfect SLSA provenance. What does that NOT tell you?",
+   "options": [
+    "Whether the code itself is harmless",
+    "Which system built it",
+    "Which source repository it came from"
+   ],
+   "answer": "Whether the code itself is harmless",
+   "body": "Provenance proves the journey, not the goodness of the contents.",
+   "source": "Supply chain · SLSA and GitHub",
+   "simpler": "A genuine passport doesn't prove good intentions.",
+   "example": "A trusted maintainer adds something nasty. The provenance is flawless."
+  },
+  {
+   "kind": "quiz",
+   "title": "What's the safest way to refer to someone else's GitHub Action?",
+   "options": [
+    "The full commit SHA",
+    "The latest tag",
+    "A version such as v4"
+   ],
+   "answer": "The full commit SHA",
+   "body": "Tags can be moved to different code. A full SHA always points to the same code.",
+   "source": "Supply chain · SLSA and GitHub",
+   "simpler": "A fingerprint, not a name badge.",
+   "example": "In March 2025, tags for tj-actions/changed-files were pointed at code that leaked secrets. Pinned users were safe."
+  },
+  {
+   "kind": "recall",
+   "title": "What did the Shai-Hulud worm do in 2025?",
+   "body": "It stole secrets from developers' machines and used them to publish infected versions of their npm packages, so it spread by itself.",
+   "source": "Supply chain · SLSA and GitHub",
+   "simpler": "A chain letter that signs your name.",
+   "example": "One developer installs an infected package. Within hours, the packages they maintain are infected too."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why is a workflow that uses pull_request_target risky?",
+   "options": [
+    "It runs more slowly",
+    "It can give a stranger's change your secrets",
+    "It only works when the repository is private"
+   ],
+   "answer": "It can give a stranger's change your secrets",
+   "body": "It runs with the main repository's permissions. If it also runs code from the pull request, an outsider's code gets them.",
+   "source": "Supply chain · SLSA and GitHub",
+   "simpler": "Letting a visitor cook while the safe is open.",
+   "example": "A two-line pull request prints the publishing token. Nobody even had to approve it."
+  },
+  {
+   "kind": "recall",
+   "title": "Why use OIDC between a pipeline and the cloud?",
+   "body": "The pipeline gets a short-lived token for each run, so there's no long-lived key to store or leak.",
+   "source": "Doing it well · General practice",
+   "simpler": "A visitor badge that fades by tonight.",
+   "example": "The team deletes 14 stored cloud keys. The next audit takes an afternoon."
+  },
+  {
+   "kind": "recall",
+   "title": "What's a security champion?",
+   "body": "A developer in each team with extra security training, who answers first questions and knows when to call for help.",
+   "source": "Doing it well · General practice",
+   "simpler": "The person on each floor with the first-aid kit.",
+   "example": "A champion spots a risky design in week one. The security team hears about it before any code exists."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Friday, 4 pm. A scan finds a serious flaw in a library, in code that nothing can reach.",
+   "title": "What's sensible?",
+   "options": [
+    "Stop every release until it's fixed",
+    "Record it and update it next week",
+    "Turn the scanner off"
+   ],
+   "answer": "Record it and update it next week",
+   "body": "If nothing can reach it, the risk today is low. Write down why, and set a date.",
+   "source": "Doing it well · General practice",
+   "simpler": "A cracked window in a locked, empty shed.",
+   "example": "It's updated on Tuesday with a normal release. Nobody lost a weekend."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which measure best shows DevSecOps is helping?",
+   "options": [
+    "Number of scans run",
+    "Number of security tools in the pipeline",
+    "Time from finding a serious flaw to fixing it"
+   ],
+   "answer": "Time from finding a serious flaw to fixing it",
+   "body": "It covers the whole chain: finding it, reaching the right person, fixing it and shipping.",
+   "source": "Doing it well · General practice",
+   "simpler": "Count the fires put out, not the alarms fitted.",
+   "example": "Serious flaws took 45 days to fix. A year later it's six."
+  }
+ ]
+}

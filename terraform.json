@@ -1,0 +1,293 @@
+{
+ "deck": "Terraform",
+ "folder": "Cloud and DevOps",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "What Terraform does",
+   "body": "You write down the cloud setup you want. Terraform compares that with what exists, shows you the difference, then makes it so.",
+   "source": "The idea · HashiCorp",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Write",
+      "note": "Describe the resources in code."
+     },
+     {
+      "name": "Init",
+      "note": "Download the providers it needs."
+     },
+     {
+      "name": "Plan",
+      "note": "See what would change."
+     },
+     {
+      "name": "Apply",
+      "note": "Make those changes."
+     },
+     {
+      "name": "State",
+      "note": "Record what it built."
+     }
+    ]
+   },
+   "simpler": "You hand over the floor plan, not a list of steps for the builder.",
+   "example": "You ask for three servers. Two exist, so Terraform adds one."
+  },
+  {
+   "kind": "recall",
+   "title": "What does a provider do?",
+   "body": "It lets Terraform talk to a platform, such as Azure, AWS or GitHub. Each one is downloaded when you run init.",
+   "source": "The idea · HashiCorp",
+   "simpler": "It's the interpreter for one country.",
+   "example": "A single project uses the Azure provider for servers and the GitHub provider for repositories."
+  },
+  {
+   "kind": "quiz",
+   "title": "You run plan and see \"1 to add, 0 to change, 1 to destroy\". What has happened so far?",
+   "options": [
+    "Nothing has changed yet",
+    "One resource has been deleted",
+    "One resource has been added"
+   ],
+   "answer": "Nothing has changed yet",
+   "body": "Plan only shows what would happen. Apply is what does it.",
+   "source": "The idea · HashiCorp",
+   "simpler": "It's the quote, not the bill.",
+   "example": "The \"1 to destroy\" is the live database. Reading the plan saved it."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"forces replacement\" mean in a plan?",
+   "body": "That setting can't be changed in place, so Terraform will destroy the resource and build a new one.",
+   "source": "The idea · HashiCorp",
+   "simpler": "You can repaint a house, but you can't change its address.",
+   "example": "Renaming a storage account looks harmless. The plan says replace, which means the data goes too."
+  },
+  {
+   "kind": "recall",
+   "title": "What is a module?",
+   "body": "A reusable group of resources with inputs and outputs. Write a safe pattern once and use it many times.",
+   "source": "The idea · HashiCorp",
+   "simpler": "A cake tin: same shape, different fillings.",
+   "example": "The storage module always blocks public access. Forty teams use it, and none has to remember the setting."
+  },
+  {
+   "kind": "read",
+   "title": "State is Terraform's memory",
+   "body": "It links your code to the real resources. Lose it and Terraform forgets it built them. Leak it and you may leak secrets.",
+   "source": "State · HashiCorp",
+   "simpler": "It's the wedding seating plan. Without it, nobody knows who belongs where.",
+   "example": "Someone deletes the state file. The next plan offers to build everything again."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why should a state file never go into a code repository?",
+   "options": [
+    "It's too large for Git",
+    "It changes the provider version",
+    "It can hold passwords in plain text"
+   ],
+   "answer": "It can hold passwords in plain text",
+   "body": "Marking a value as sensitive hides it on screen, but it can still be saved in state.",
+   "source": "State · HashiCorp",
+   "simpler": "A blacked-out letter with the original stapled behind it.",
+   "example": "A scan of old commits finds a state file from 2022 with a database password that still works."
+  },
+  {
+   "kind": "recall",
+   "title": "Where should a team keep its state?",
+   "body": "In a remote backend with encryption, locking, tight access and version history. Azure Storage and S3 are common choices.",
+   "source": "State · HashiCorp",
+   "simpler": "A shared safe, not a folder on one laptop.",
+   "example": "An apply goes wrong. The team restores yesterday's state from the storage account's version history."
+  },
+  {
+   "kind": "quiz",
+   "title": "Two pipelines run apply at the same moment. What stops them damaging the state?",
+   "options": [
+    "The provider version",
+    "The plan file",
+    "State locking"
+   ],
+   "answer": "State locking",
+   "body": "The first run takes the lock and the second waits or fails. Azure Storage does it with a blob lease.",
+   "source": "State · HashiCorp",
+   "simpler": "One key for the bathroom.",
+   "example": "A run crashes and leaves the lock on. The team checks nobody else is running, then releases it."
+  },
+  {
+   "kind": "recall",
+   "title": "How should Terraform sign in to its Azure Storage backend?",
+   "body": "With Microsoft Entra ID and a role on the container, not the account's access key. Keep the network private too.",
+   "source": "State · HashiCorp",
+   "simpler": "A named badge, not a master key passed around.",
+   "example": "A former contractor's access ends when the account closes. No shared key needs changing."
+  },
+  {
+   "kind": "read",
+   "title": "Newer versions can keep secrets out of state",
+   "body": "Ephemeral values, from 1.10, are used and never saved. Write-only arguments, from 1.11, send a secret to a resource without recording it.",
+   "source": "State · HashiCorp",
+   "simpler": "Whisper it, don't write it down.",
+   "example": "A database password goes from the vault to the server. Afterwards, the state file holds no trace of it."
+  },
+  {
+   "kind": "recall",
+   "title": "What is drift in Terraform?",
+   "body": "The real setup no longer matches the state, usually because someone changed it by hand.",
+   "source": "Drift and change · HashiCorp",
+   "simpler": "The map is right, but someone moved the road.",
+   "example": "A port was opened in the portal during an outage. The next plan offers to close it."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want to see drift without changing any resource. Which command?",
+   "options": [
+    "terraform apply -auto-approve",
+    "terraform destroy",
+    "terraform plan -refresh-only"
+   ],
+   "answer": "terraform plan -refresh-only",
+   "body": "It compares the state with the real world and shows what moved. It doesn't propose changes to your resources.",
+   "source": "Drift and change · HashiCorp",
+   "simpler": "Take a stocktake before you reorder.",
+   "example": "A Monday job runs it and posts what changed over the weekend."
+  },
+  {
+   "kind": "recall",
+   "title": "What does prevent_destroy do?",
+   "body": "It makes Terraform stop with an error if a plan would destroy that resource. Removing the block from the code removes the protection.",
+   "source": "Drift and change · HashiCorp",
+   "simpler": "A cover over the red button.",
+   "example": "A tidy-up would have replaced the customer database. The run failed instead, and someone asked why."
+  },
+  {
+   "kind": "recall",
+   "title": "What does ignore_changes do?",
+   "body": "It tells Terraform to leave certain settings alone when something else manages them.",
+   "source": "Drift and change · HashiCorp",
+   "simpler": "Don't fix the clock if someone else winds it.",
+   "example": "An autoscaler changes the number of servers all day. Without this, every apply would undo it."
+  },
+  {
+   "kind": "quiz",
+   "title": "You rename a resource in code and the plan wants to destroy and rebuild it. What fixes that?",
+   "options": [
+    "Delete the state file",
+    "Run apply twice",
+    "Add a moved block"
+   ],
+   "answer": "Add a moved block",
+   "body": "A moved block tells Terraform it's the same thing under a new name.",
+   "source": "Drift and change · HashiCorp",
+   "simpler": "A change-of-address card.",
+   "example": "A module is tidied and 30 names change. With moved blocks, the plan shows nothing to destroy."
+  },
+  {
+   "kind": "recall",
+   "title": "How do you bring something built by hand under Terraform?",
+   "body": "Use an import block. Terraform links it to your code, and you check the plan shows no surprises.",
+   "source": "Drift and change · HashiCorp",
+   "simpler": "Adopt it, don't rebuild it.",
+   "example": "A network built in 2021 is imported on a quiet Tuesday. Nothing goes down."
+  },
+  {
+   "kind": "order",
+   "title": "Put a safe change in order",
+   "options": [
+    "Open a pull request",
+    "Run format, checks and a security scan",
+    "Review the plan",
+    "Approve it",
+    "Apply that saved plan"
+   ],
+   "body": "Applying the saved plan means what was approved is what runs.",
+   "source": "Working safely · General practice",
+   "simpler": "Measure, check, sign, cut.",
+   "example": "A reviewer spots \"destroy\" on line 40 of the plan. The change goes back before anything is lost."
+  },
+  {
+   "kind": "quiz",
+   "title": "What should a pipeline use to sign in to the cloud when it runs Terraform?",
+   "options": [
+    "An admin password in a variable",
+    "A short-lived token through OIDC",
+    "A key kept in the repository"
+   ],
+   "answer": "A short-lived token through OIDC",
+   "body": "The cloud trusts the pipeline's identity for a few minutes, so there's no stored secret to steal.",
+   "source": "Working safely · General practice",
+   "simpler": "A day pass, not a cut key.",
+   "example": "The repository leaks. There's no cloud key in it, so there's nothing to change in a hurry."
+  },
+  {
+   "kind": "recall",
+   "title": "What does the dependency lock file do?",
+   "body": "It records the exact provider versions and their checksums. Commit it, so everyone gets the same ones.",
+   "source": "Working safely · General practice",
+   "simpler": "The recipe names the brand of flour.",
+   "example": "A new provider version breaks a setting. The pipeline doesn't notice, because it's still on the locked one."
+  },
+  {
+   "kind": "quiz",
+   "title": "You use a module from the public registry. What's the safest habit?",
+   "options": [
+    "Always take the newest version",
+    "Trust it if it has many downloads",
+    "Pin a version and read what it does"
+   ],
+   "answer": "Pin a version and read what it does",
+   "body": "A module runs with your permissions. Pinning means it can't change under you.",
+   "source": "Working safely · General practice",
+   "simpler": "Read the label before you add it to the soup.",
+   "example": "A popular module opens SSH to the world by default. Someone read it first."
+  },
+  {
+   "kind": "scenario",
+   "setup": "The production plan shows 3 changes you expected and 1 destroy you didn't.",
+   "title": "What do you do?",
+   "options": [
+    "Apply, because most of it is right",
+    "Stop and find out why",
+    "Apply, then rebuild what's lost"
+   ],
+   "answer": "Stop and find out why",
+   "body": "An unexpected destroy often means a rename, drift or the wrong state. Finding out costs minutes.",
+   "source": "Working safely · General practice",
+   "simpler": "When the dentist picks up the wrong chart, speak up.",
+   "example": "The pipeline was pointed at the test settings. Ten minutes of questions saved a long night."
+  },
+  {
+   "kind": "recall",
+   "title": "What is OpenTofu?",
+   "body": "An open-source version split from Terraform after its licence changed in 2023. It reads much the same code and can encrypt state itself.",
+   "source": "Around Terraform · HashiCorp and OpenTofu",
+   "simpler": "Two bakers who started with the same recipe.",
+   "example": "A company that needs open-source tools chooses OpenTofu, then tests each module before switching."
+  },
+  {
+   "kind": "quiz",
+   "title": "You only use Azure. What's the main trade-off between Bicep and Terraform?",
+   "options": [
+    "Bicep can't create networks",
+    "Bicep needs no state file, but Terraform covers other platforms too",
+    "Terraform has to be run by hand, but Bicep can run in a pipeline"
+   ],
+   "answer": "Bicep needs no state file, but Terraform covers other platforms too",
+   "body": "Bicep asks Azure what exists. Terraform keeps its own record, which is what lets it work across many platforms.",
+   "source": "Around Terraform · HashiCorp and OpenTofu",
+   "simpler": "A local guide or one who knows ten countries.",
+   "example": "The Azure team picks Bicep. The platform team, with AWS and GitHub to manage, picks Terraform."
+  },
+  {
+   "kind": "recall",
+   "title": "What is terraform test for?",
+   "body": "Checking that a module does what it should, with tests written in Terraform's own language. It arrived in 1.6.",
+   "source": "Around Terraform · HashiCorp and OpenTofu",
+   "simpler": "Test the brakes before you sell the car.",
+   "example": "A test proves the storage module refuses public access, even when someone asks for it."
+  }
+ ]
+}

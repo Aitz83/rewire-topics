@@ -1,0 +1,300 @@
+{
+ "deck": "Azure Policy",
+ "folder": "Cloud and DevOps",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "What Azure Policy does",
+   "body": "It compares every resource with rules you've written, then reports, blocks, changes or repairs what doesn't match.",
+   "source": "The idea · Microsoft Learn",
+   "diagram": {
+    "type": "layers",
+    "parts": [
+     {
+      "name": "Definition",
+      "note": "One rule, such as \"storage must refuse public access\"."
+     },
+     {
+      "name": "Initiative",
+      "note": "A bundle of rules with one goal."
+     },
+     {
+      "name": "Assignment",
+      "note": "The rule or bundle, applied to a place."
+     },
+     {
+      "name": "Compliance",
+      "note": "Which resources match and which don't."
+     }
+    ]
+   },
+   "simpler": "It's the building code, checked on every new wall.",
+   "example": "Someone tries to create a database in the wrong country. The request is refused with a reason."
+  },
+  {
+   "kind": "quiz",
+   "title": "Someone has the Owner role on a subscription and creates a resource that breaks a deny policy. What happens?",
+   "options": [
+    "It works, because Owner has full rights",
+    "It works, but an email is sent",
+    "It's blocked anyway"
+   ],
+   "answer": "It's blocked anyway",
+   "body": "Roles decide who may act. Policy judges the result, whoever is asking.",
+   "source": "The idea · Microsoft Learn",
+   "simpler": "A driving licence doesn't let you ignore the speed limit.",
+   "example": "A senior engineer is stopped from making a public IP address. The rule didn't care about the title."
+  },
+  {
+   "kind": "recall",
+   "title": "What's an initiative?",
+   "body": "A set of policy definitions assigned together. In code it's called a policy set.",
+   "source": "The idea · Microsoft Learn",
+   "simpler": "A playlist, not a song.",
+   "example": "One initiative holds 40 rules for payment systems. New rules join it without any new assignments."
+  },
+  {
+   "kind": "read",
+   "title": "Start with an initiative, even for one rule",
+   "body": "Add the second rule to the same initiative later and it applies everywhere the first one does.",
+   "source": "The idea · Microsoft Learn",
+   "simpler": "Bring a folder, even for one page.",
+   "example": "The logging initiative starts with one policy. A year later it has twelve, and still one assignment."
+  },
+  {
+   "kind": "recall",
+   "title": "Where can you assign a policy?",
+   "body": "To a management group, a subscription, a resource group or a single resource. Everything below inherits it.",
+   "source": "The idea · Microsoft Learn",
+   "simpler": "Water poured at the top reaches every floor.",
+   "example": "The allowed-regions rule sits on the top management group, so new subscriptions get it on day one."
+  },
+  {
+   "kind": "recall",
+   "title": "Which effect tells you about a problem without stopping it?",
+   "body": "Audit. It marks the resource as non-compliant and writes it to the log.",
+   "source": "Effects · Microsoft Learn",
+   "simpler": "A note on the windscreen, not a clamp.",
+   "example": "Audit finds 212 storage accounts open to the internet. Now the team knows what deny would have broken."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does a new deny policy do to resources that already break the rule?",
+   "options": [
+    "Deletes them",
+    "Marks them as non-compliant",
+    "Fixes them within the next 24 hours"
+   ],
+   "answer": "Marks them as non-compliant",
+   "body": "Deny works on requests to create or change. Existing resources stay as they are, but show up as non-compliant.",
+   "source": "Effects · Microsoft Learn",
+   "simpler": "A new height limit doesn't shrink the trucks already inside.",
+   "example": "Deny is turned on for public databases. Three old ones still run, now in plain sight on the report."
+  },
+  {
+   "kind": "recall",
+   "title": "What does modify do?",
+   "body": "Changes the request on its way in, such as adding a missing tag. Existing resources need a remediation task.",
+   "source": "Effects · Microsoft Learn",
+   "simpler": "A clerk who fills in the box you missed.",
+   "example": "Resources arrive without a cost tag. Modify copies it from the resource group."
+  },
+  {
+   "kind": "recall",
+   "title": "What does deployIfNotExists do?",
+   "body": "After a resource is created, it checks for something that should go with it, and deploys it if it's missing.",
+   "source": "Effects · Microsoft Learn",
+   "simpler": "Buy a car, and the insurance arrives by itself.",
+   "example": "A new database appears without diagnostic logs. A few minutes later the logging setting is there."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want to stop people deleting production databases, even if they have the rights. Which effect?",
+   "options": [
+    "Append",
+    "DenyAction",
+    "AuditIfNotExists"
+   ],
+   "answer": "DenyAction",
+   "body": "DenyAction blocks an action, such as delete, on matching resources.",
+   "source": "Effects · Microsoft Learn",
+   "simpler": "The door opens, but the shredder is unplugged.",
+   "example": "A clean-up script tries to remove an old-looking database. The request is refused."
+  },
+  {
+   "kind": "recall",
+   "title": "When would you use the disabled effect?",
+   "body": "To turn off one rule in an assignment without removing it, often through a parameter. It's handy for testing.",
+   "source": "Effects · Microsoft Learn",
+   "simpler": "Take the bulb out, but leave the lamp.",
+   "example": "One rule in a 60-rule initiative causes trouble. It's disabled for a week while the owner fixes the app."
+  },
+  {
+   "kind": "order",
+   "title": "Put these checks in the order Azure Policy makes them",
+   "options": [
+    "Is the rule disabled?",
+    "Append or modify the request",
+    "Deny",
+    "Audit",
+    "Check for things that should exist"
+   ],
+   "body": "Changing comes before denying, because a small correction may mean there's nothing to deny.",
+   "source": "Effects · Microsoft Learn",
+   "simpler": "Fix it, then judge it, then write it down.",
+   "example": "A request is missing a tag that a deny rule needs. Modify adds it first, so the request goes through."
+  },
+  {
+   "kind": "quiz",
+   "title": "One assignment allows only West US and another allows only East US. Both deny. What can you create where they overlap?",
+   "options": [
+    "Anything in either region",
+    "Whatever the lower assignment allows",
+    "Nothing"
+   ],
+   "answer": "Nothing",
+   "body": "Assignments add up, and the strictest result wins. A lower one can't loosen a higher one.",
+   "source": "Scope and exceptions · Microsoft Learn",
+   "simpler": "Two bouncers, two guest lists. You need to be on both.",
+   "example": "A team can't deploy anything. Two well-meant region rules had met in the same resource group."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between an exclusion and an exemption?",
+   "body": "An exclusion takes a place out of the assignment altogether. An exemption keeps it on record, with a reason and maybe an end date.",
+   "source": "Scope and exceptions · Microsoft Learn",
+   "simpler": "One is \"not invited\". The other is \"excused, with a note\".",
+   "example": "Auditors ask why a server is skipped. The exemption shows who agreed, why, and until March."
+  },
+  {
+   "kind": "quiz",
+   "title": "You meet a rule's aim another way, with a supplier's firewall. Which exemption category fits?",
+   "options": [
+    "Waiver",
+    "Disabled",
+    "Mitigated"
+   ],
+   "answer": "Mitigated",
+   "body": "Mitigated means the aim is met by another method. A waiver means you accept the gap for now.",
+   "source": "Scope and exceptions · Microsoft Learn",
+   "simpler": "\"I've got it covered\" is different from \"I know, not yet\".",
+   "example": "The security team marks 14 servers as mitigated, with a link to the firewall design."
+  },
+  {
+   "kind": "recall",
+   "title": "What happens when an exemption reaches its end date?",
+   "body": "It stops counting, so the resource is judged again. The record itself stays.",
+   "source": "Scope and exceptions · Microsoft Learn",
+   "simpler": "The parking permit runs out, but the paper is still on the dashboard.",
+   "example": "On 1 July a server turns non-compliant again. That's the reminder the team wanted."
+  },
+  {
+   "kind": "recall",
+   "title": "What does a remediation task do?",
+   "body": "It applies a modify or deployIfNotExists policy to resources that already exist.",
+   "source": "Fixing and timing · Microsoft Learn",
+   "simpler": "The new rule covers new houses. This sends someone round to the old ones.",
+   "example": "A tag policy is live, but 900 older resources have no tag. One task fixes them."
+  },
+  {
+   "kind": "quiz",
+   "title": "Your deployIfNotExists policy finds problems but can't fix them. What do you check first?",
+   "options": [
+    "Whether the resource is in the right region",
+    "Whether its managed identity has the right role",
+    "Whether audit is also assigned"
+   ],
+   "answer": "Whether its managed identity has the right role",
+   "body": "Those policies act through a managed identity, which needs permission for what it deploys.",
+   "source": "Fixing and timing · Microsoft Learn",
+   "simpler": "You hired a plumber and didn't give them a key.",
+   "example": "The policy had been assigned by script, and the script never granted the role."
+  },
+  {
+   "kind": "quiz",
+   "title": "With nothing changed, how often does Azure Policy check everything again?",
+   "options": [
+    "Every five minutes",
+    "Once every 24 hours",
+    "Only when you ask"
+   ],
+   "answer": "Once every 24 hours",
+   "body": "It also checks when a resource changes and when an assignment is new or updated.",
+   "source": "Fixing and timing · Microsoft Learn",
+   "simpler": "A daily round, plus a look whenever something moves.",
+   "example": "A fix made at 9 am may look unfixed on the dashboard at lunch. Start a scan by hand if you can't wait."
+  },
+  {
+   "kind": "read",
+   "title": "Deny is the last step, not the first",
+   "body": "Assign, watch, fix, then enforce. A deny that surprises a live system does more harm than the thing it was meant to stop.",
+   "source": "Rolling out safely · Microsoft Learn",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Audit",
+      "note": "See what would fail."
+     },
+     {
+      "name": "Fix",
+      "note": "Clear what's already there."
+     },
+     {
+      "name": "Small",
+      "note": "Enforce in a test area or one region."
+     },
+     {
+      "name": "Wider",
+      "note": "Add more, checking each time."
+     },
+     {
+      "name": "Everywhere",
+      "note": "Enforce, with exemptions on record."
+     }
+    ]
+   },
+   "simpler": "Post the sign before you start giving fines.",
+   "example": "Audit shows a nightly job makes public storage for ten minutes. It would have failed at 2 am."
+  },
+  {
+   "kind": "recall",
+   "title": "What does the DoNotEnforce mode do?",
+   "body": "The assignment checks and reports, but its effect doesn't touch create or update requests.",
+   "source": "Rolling out safely · Microsoft Learn",
+   "simpler": "A dress rehearsal with no audience.",
+   "example": "A deny policy runs for two weeks without blocking. The team counts what it would have stopped."
+  },
+  {
+   "kind": "recall",
+   "title": "What are resource selectors for?",
+   "body": "Applying an assignment to part of its scope, such as one region, so you can widen it step by step.",
+   "source": "Rolling out safely · Microsoft Learn",
+   "simpler": "Turn the lights on one floor at a time.",
+   "example": "The rule starts in the region with test systems, then moves to the two that matter."
+  },
+  {
+   "kind": "recall",
+   "title": "What is policy as code?",
+   "body": "Keeping definitions, assignments and exemptions in a repository, reviewed and deployed like any other code.",
+   "source": "Rolling out safely · Microsoft Learn",
+   "simpler": "Rules with a history, not rules somebody clicked.",
+   "example": "A rule changes and deployments fail. The commit shows who changed it, and going back takes one step."
+  },
+  {
+   "kind": "scenario",
+   "setup": "You need every storage account to refuse public access. There are 300, and some may be public on purpose.",
+   "title": "What do you do first?",
+   "options": [
+    "Assign deny at the top today",
+    "Make all 300 private tonight with a script and wait for calls",
+    "Assign audit, then talk to the owners of what it finds"
+   ],
+   "answer": "Assign audit, then talk to the owners of what it finds",
+   "body": "Audit shows the real list without breaking anything. Then fix, exempt what's meant to be public, and move to deny.",
+   "source": "Rolling out safely · Microsoft Learn",
+   "simpler": "Count heads before you lock the doors.",
+   "example": "Four accounts serve the public website. They get exemptions, and the other 296 are locked down."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+D Azure Policy
+F Cloud and DevOps
+
+S The idea · Microsoft Learn
+R What Azure Policy does | It compares every resource with rules you've written, then reports, blocks, changes or repairs what doesn't match.
+V layers | Definition: One rule, such as "storage must refuse public access". | Initiative: A bundle of rules with one goal. | Assignment: The rule or bundle, applied to a place. | Compliance: Which resources match and which don't.
+E It's the building code, checked on every new wall. | Someone tries to create a database in the wrong country. The request is refused with a reason.
+Q Someone has the Owner role on a subscription and creates a resource that breaks a deny policy. What happens? | It works, because Owner has full rights | *It's blocked anyway | It works, but an email is sent | Roles decide who may act. Policy judges the result, whoever is asking.
+E A driving licence doesn't let you ignore the speed limit. | A senior engineer is stopped from making a public IP address. The rule didn't care about the title.
+C What's an initiative? | A set of policy definitions assigned together. In code it's called a policy set.
+E A playlist, not a song. | One initiative holds 40 rules for payment systems. New rules join it without any new assignments.
+R Start with an initiative, even for one rule | Add the second rule to the same initiative later and it applies everywhere the first one does.
+E Bring a folder, even for one page. | The logging initiative starts with one policy. A year later it has twelve, and still one assignment.
+C Where can you assign a policy? | To a management group, a subscription, a resource group or a single resource. Everything below inherits it.
+E Water poured at the top reaches every floor. | The allowed-regions rule sits on the top management group, so new subscriptions get it on day one.
+
+S Effects · Microsoft Learn
+C Which effect tells you about a problem without stopping it? | Audit. It marks the resource as non-compliant and writes it to the log.
+E A note on the windscreen, not a clamp. | Audit finds 212 storage accounts open to the internet. Now the team knows what deny would have broken.
+Q What does a new deny policy do to resources that already break the rule? | Deletes them | Fixes them within the next 24 hours | *Marks them as non-compliant | Deny works on requests to create or change. Existing resources stay as they are, but show up as non-compliant.
+E A new height limit doesn't shrink the trucks already inside. | Deny is turned on for public databases. Three old ones still run, now in plain sight on the report.
+C What does modify do? | Changes the request on its way in, such as adding a missing tag. Existing resources need a remediation task.
+E A clerk who fills in the box you missed. | Resources arrive without a cost tag. Modify copies it from the resource group.
+C What does deployIfNotExists do? | After a resource is created, it checks for something that should go with it, and deploys it if it's missing.
+E Buy a car, and the insurance arrives by itself. | A new database appears without diagnostic logs. A few minutes later the logging setting is there.
+Q You want to stop people deleting production databases, even if they have the rights. Which effect? | Append | *DenyAction | AuditIfNotExists | DenyAction blocks an action, such as delete, on matching resources.
+E The door opens, but the shredder is unplugged. | A clean-up script tries to remove an old-looking database. The request is refused.
+C When would you use the disabled effect? | To turn off one rule in an assignment without removing it, often through a parameter. It's handy for testing.
+E Take the bulb out, but leave the lamp. | One rule in a 60-rule initiative causes trouble. It's disabled for a week while the owner fixes the app.
+O Put these checks in the order Azure Policy makes them | Is the rule disabled? | Append or modify the request | Deny | Audit | Check for things that should exist | Changing comes before denying, because a small correction may mean there's nothing to deny.
+E Fix it, then judge it, then write it down. | A request is missing a tag that a deny rule needs. Modify adds it first, so the request goes through.
+
+S Scope and exceptions · Microsoft Learn
+Q One assignment allows only West US and another allows only East US. Both deny. What can you create where they overlap? | Anything in either region | Whatever the lower assignment allows | *Nothing | Assignments add up, and the strictest result wins. A lower one can't loosen a higher one.
+E Two bouncers, two guest lists. You need to be on both. | A team can't deploy anything. Two well-meant region rules had met in the same resource group.
+C What's the difference between an exclusion and an exemption? | An exclusion takes a place out of the assignment altogether. An exemption keeps it on record, with a reason and maybe an end date.
+E One is "not invited". The other is "excused, with a note". | Auditors ask why a server is skipped. The exemption shows who agreed, why, and until March.
+Q You meet a rule's aim another way, with a supplier's firewall. Which exemption category fits? | Waiver | *Mitigated | Disabled | Mitigated means the aim is met by another method. A waiver means you accept the gap for now.
+E "I've got it covered" is different from "I know, not yet". | The security team marks 14 servers as mitigated, with a link to the firewall design.
+C What happens when an exemption reaches its end date? | It stops counting, so the resource is judged again. The record itself stays.
+E The parking permit runs out, but the paper is still on the dashboard. | On 1 July a server turns non-compliant again. That's the reminder the team wanted.
+
+S Fixing and timing · Microsoft Learn
+C What does a remediation task do? | It applies a modify or deployIfNotExists policy to resources that already exist.
+E The new rule covers new houses. This sends someone round to the old ones. | A tag policy is live, but 900 older resources have no tag. One task fixes them.
+Q Your deployIfNotExists policy finds problems but can't fix them. What do you check first? | Whether the resource is in the right region | *Whether its managed identity has the right role | Whether audit is also assigned | Those policies act through a managed identity, which needs permission for what it deploys.
+E You hired a plumber and didn't give them a key. | The policy had been assigned by script, and the script never granted the role.
+Q With nothing changed, how often does Azure Policy check everything again? | Every five minutes | *Once every 24 hours | Only when you ask | It also checks when a resource changes and when an assignment is new or updated.
+E A daily round, plus a look whenever something moves. | A fix made at 9 am may look unfixed on the dashboard at lunch. Start a scan by hand if you can't wait.
+
+S Rolling out safely · Microsoft Learn
+R Deny is the last step, not the first | Assign, watch, fix, then enforce. A deny that surprises a live system does more harm than the thing it was meant to stop.
+V flow | Audit: See what would fail. | Fix: Clear what's already there. | Small: Enforce in a test area or one region. | Wider: Add more, checking each time. | Everywhere: Enforce, with exemptions on record.
+E Post the sign before you start giving fines. | Audit shows a nightly job makes public storage for ten minutes. It would have failed at 2 am.
+C What does the DoNotEnforce mode do? | The assignment checks and reports, but its effect doesn't touch create or update requests.
+E A dress rehearsal with no audience. | A deny policy runs for two weeks without blocking. The team counts what it would have stopped.
+C What are resource selectors for? | Applying an assignment to part of its scope, such as one region, so you can widen it step by step.
+E Turn the lights on one floor at a time. | The rule starts in the region with test systems, then moves to the two that matter.
+C What is policy as code? | Keeping definitions, assignments and exemptions in a repository, reviewed and deployed like any other code.
+E Rules with a history, not rules somebody clicked. | A rule changes and deployments fail. The commit shows who changed it, and going back takes one step.
+P You need every storage account to refuse public access. There are 300, and some may be public on purpose. | What do you do first? | Assign deny at the top today | *Assign audit, then talk to the owners of what it finds | Make all 300 private tonight with a script and wait for calls | Audit shows the real list without breaking anything. Then fix, exempt what's meant to be public, and move to deny.
+E Count heads before you lock the doors. | Four accounts serve the public website. They get exemptions, and the other 296 are locked down.

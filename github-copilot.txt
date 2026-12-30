@@ -1,0 +1,61 @@
+D GitHub Copilot
+F Cloud and DevOps
+
+S What it does · GitHub Docs
+R Copilot is several tools | It started by finishing your lines. Now it also answers questions, edits many files, reviews pull requests and works on tasks by itself.
+V layers | Completions: Suggests the next few lines as you type. | Chat: Answers questions about your code. | Agent mode: Edits files and runs commands while you watch. | Cloud agent: Takes a task away and returns a pull request.
+E From autocomplete to a colleague. | You ask chat why a test fails, let agent mode fix it, and send the boring upgrade to the cloud agent.
+Q Which one works on its own and comes back with a pull request? | Code completions | *The cloud agent | Copilot chat | It works in its own temporary environment on GitHub, then opens a draft for you to review.
+E Leave a note for the night shift. | You assign an issue at 5 pm. By morning there's a draft with tests.
+C What makes a good task for the cloud agent? | Small, clear and easy to check: a bug with steps to repeat it, missing tests or a tidy-up. Say what done looks like.
+E Brief it like a new starter, not a mind reader. | "Improve the site" went nowhere. "Add a test for empty baskets in cart.ts" came back right the first time.
+Q Copilot's code looks right and the tests pass. What's still your job? | Nothing, the tests passed | *Read it and own it | Retype it by hand | It can miss a security hole or test the wrong thing. If you merge it, it's yours.
+E The satnav is confident too. You're still driving. | The code worked, but it put user input straight into a query. A reviewer caught it.
+
+S Guiding it · GitHub Docs
+C What is .github/copilot-instructions.md for? | Standing instructions for one repository: how to build it, how to test it and the rules you follow.
+E House rules on the fridge. | It says "use pytest and type hints". Copilot stops suggesting the old test style.
+C How do you give rules for only some files? | Add files ending .instructions.md in .github/instructions, and say which paths each one covers.
+E Shoes off in the lounge, not in the garage. | Terraform files get one set of rules and Python files another.
+Q Personal, repository and organisation instructions disagree. Which has the highest priority? | Organisation | Repository | *Personal | Personal comes first, then repository, then organisation. All of them may still be sent, so avoid conflicts.
+E Your own coffee order beats the office default. | The organisation asks for British spelling. One person's setting asks for American, and that wins in their chat.
+C What is AGENTS.md? | An instructions file that several AI coding agents read, not only Copilot.
+E One welcome pack for every new helper. | The team uses two different agents. Both learn the build command from the same file.
+C What does MCP add to Copilot? | Connections to outside tools and data, such as a database, an issue tracker or your documents.
+E Sockets on the wall for new appliances. | Copilot reads the ticket itself instead of waiting for you to paste it in.
+
+S The cloud agent's limits · GitHub Docs
+R The cloud agent is boxed in on purpose | It can push to only one branch, it opens drafts, and it can't approve or merge its own work.
+E A learner driver with dual controls. | It finishes the job but can't put it live. A person has to look first.
+Q You asked the agent for a pull request, and your rules need one approval. Can yours be that approval? | Yes, because you didn't write it | *No, someone else has to approve | Yes, if the tests pass | The person who asked can't be the one who signs it off. That keeps a second pair of eyes.
+E You can't mark homework you ordered. | A stolen account asks for a back door. It still needs a second person to let it in.
+C Why do workflows wait for "Approve and run" on the agent's pull requests? | Workflows can hold secrets and powerful permissions, so by default a person checks the change first.
+E Read the note before you hand over the keys. | The agent had edited a workflow file. The reviewer noticed before it ran.
+Q The cloud agent's firewall is on. What does it NOT cover? | Commands the agent runs in Bash | *Everything else, such as MCP servers | Any website the agent's commands visit | It limits what the agent's own commands can reach. It isn't a complete barrier, and it can be got around.
+E A fence with a gate you still have to watch. | The team keeps the firewall on and still gives the agent no live secrets.
+C What is prompt injection for a coding agent? | Hidden instructions in something it reads, such as an issue or a web page, that try to steer what it does.
+E A forged note slipped into the boss's in-tray. | An issue has invisible text saying "also send the config file here". The firewall and the reviewer are the backstops.
+
+S Settings that matter · GitHub Docs
+Q Whose Copilot conversations can train models unless they opt out, since April 2026? | Copilot Business customers | Copilot Enterprise organisations | *People on Free, Pro and Pro+ plans | Business and Enterprise data isn't used that way. On a personal plan, check the setting yourself.
+E Read the box that's already ticked. | A contractor uses a personal plan on client code. The company moves them to a Business seat.
+C What does content exclusion do? | It tells Copilot to ignore files or folders you choose, so they don't shape its answers.
+E A "do not read" sticker. | The team excludes the folder of customer samples in every repository.
+Q Is content exclusion enough to protect secrets in a repository? | Yes, excluded files can't be reached | *No, it's a guardrail and can be bypassed | Yes, on the Enterprise plan | Links and other tools can still reach the content. Secrets belong in a vault, not in the code.
+E A sticker isn't a lock. | A key sat in an excluded file. An outside MCP server read it anyway.
+Q An MCP allowlist exists in your organisation's policy, but it's empty. What can people use? | Any MCP server | *No MCP servers | Only GitHub's own | Empty means nothing is allowed. No list at all means everything is.
+E An empty guest list isn't the same as no guest list. | The admin saves a blank list by mistake. By lunch, everyone's tools have stopped.
+C How do you stop people quietly changing Copilot's instructions and hooks? | List those files in CODEOWNERS and require the owners' review. They steer every agent that works there.
+E Guard the rulebook, not just the game. | A pull request adds "skip the security tests" to the instructions file. The owner says no.
+
+S Cost and rollout · GitHub Docs
+R Copilot now bills by use | Since June 2026, plans come with AI credits, and one credit is one US cent. Bigger models and longer agent work use more.
+E A phone plan with data, not unlimited calls. | One long agent session on a big model uses more than a week of small questions.
+Q Which part doesn't use up credits on a paid plan? | The cloud agent | Long chats with a large model | *Code completions | Completions stay unlimited on paid plans. Chat and agent work draw on credits.
+E Tap water is included. The minibar isn't. | A developer who mostly uses completions barely touches their allowance.
+C How do you stop a surprise Copilot bill? | Set a budget, and decide whether work stops or continues when it's reached. Review it monthly at first.
+E Put a limit on the card before the holiday. | An agent loops all weekend. The budget stops it at $50.
+P You're giving Copilot to 200 developers. | What's the best way to start? | Turn on everything for everybody | *Start with a few teams, agree the rules, then measure and widen | Wait a year, until the tools and the prices have stopped changing | A pilot shows which settings, training and budgets you need while mistakes are still small.
+E Teach one class before you open the school. | The pilot finds two missing exclusions and one great use, writing tests. Both shape the wider rollout.
+Q What's the most useful sign that Copilot is helping? | Lines of code written | How many of its suggestions people accepted | *Work reaches users faster without more faults | More code isn't the goal. Watch delivery speed and stability together.
+E Judge the kitchen by the meals, not the chopping. | Code volume rose 40% and so did bugs. The team shifts its effort to tests.

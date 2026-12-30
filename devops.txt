@@ -1,0 +1,64 @@
+D DevOps
+F Cloud and DevOps
+
+S The idea · General practice
+R What DevOps means | The people who build software and the people who run it work as one team, with small changes, automation and quick feedback.
+V flow | Plan: Agree on the next small change. | Build: Write it and test it automatically. | Release: Ship it the same way every time. | Run: Watch how it behaves. | Learn: Feed that into the next plan.
+E The chef eats in the restaurant. | A developer who gets the 3 am call fixes the cause by Friday, not the symptom.
+Q Which of these is the best sign that a team really does DevOps? | It has a team, a budget and job titles with DevOps in them | It bought a pipeline tool | *It ships small changes often and fixes problems fast | Tools and titles help, but the point is how work flows and how quickly the team learns.
+E Owning running shoes doesn't make you a runner. | One company renamed its operations team "DevOps". Releases still took six weeks.
+C Why are small changes safer than big ones? | There's less to go wrong, less to read and less to search when something breaks. Going back is easier too.
+E Carry the shopping in a few trips and you drop less. | A 20-line change breaks the login page. Finding the cause takes four minutes.
+C What does a blameless review ask? | What in the system let this happen, not who did it. People share more when they aren't afraid.
+E Fix the slippery floor. Don't sack the person who fell. | An engineer deleted the wrong table. The review found that test and live looked identical on screen.
+
+S Pipelines · General practice
+C What's the difference between continuous delivery and continuous deployment? | Delivery means every change is ready to go live, and a person decides when. Deployment means it goes live by itself once checks pass.
+E Dinner is plated, or dinner is served. | The bank uses delivery, with a release button. Its marketing site uses deployment.
+C What does continuous integration mean? | Everyone merges small changes into the shared code often, and each one is built and tested automatically.
+E Do the dishes after each meal, not once a month. | Two people change the same file on Tuesday. They find out on Tuesday, not three weeks later.
+Q Why build once and move the same package through test and live? | It uses less storage | *What you tested is exactly what you release | It means the live release needs no more checks | Rebuilding for each stage can bring in different parts. One package means one thing to trust.
+E Serve the cake you tasted, not a second one. | A rebuild picked up a newer library and broke live. Now the tested package is the one that ships.
+O Put a simple pipeline in order | Commit the change | Build it | Run quick tests | Deploy to a test area | Deploy to live | Quick checks come first, so a mistake is caught in minutes and cheaply.
+E Taste the sauce before you cater the wedding. | A spelling mistake fails in 40 seconds instead of after a 30-minute deployment.
+Q Tests sometimes fail for no reason, so the team reruns them until they pass. What's the real cost? | The pipeline uses more power | *People stop believing failures | The code gets longer | Once red means "try again", a real failure is waved through too.
+E The smoke alarm that goes off for toast gets its battery taken out. | A true failure is rerun three times and shipped. The unreliable test is fixed the next day.
+
+S Releasing safely · General practice
+C What is a canary release? | Send a new version to a small share of users first, watch it, then widen it.
+E Dip a toe in before you jump. | At 5% of users, errors double. The team goes back, and the other 95% never notice.
+C What is a blue-green deployment? | Two matching environments. One is live while the other gets the new version, then traffic switches over.
+E Build the new bridge beside the old one, then move the cones. | The new version fails at 9:02. Traffic is back on the old one by 9:03.
+Q What does a feature flag let you do? | Write code without tests | *Release code now and turn it on later | Give each customer their own database | It separates putting code live from showing it to people. Old flags need clearing out.
+E Wire the lamp today, flip the switch on Friday. | A new checkout is live but hidden for a week. It's turned on for staff first.
+P A release went out ten minutes ago and customers can't pay. | What comes first? | Find the exact line that's wrong | *Go back to the last good version | Write the review document | Get people working again, then investigate. The code will still be there in an hour.
+E Put out the fire before you look for the match. | Payments return in four minutes. The cause, a missing setting, is found over coffee.
+
+S Measuring · DORA
+R DORA's five measures | DORA is a long-running research programme. It measures how fast change flows and how stable it is, because good teams manage both.
+V compare | Lead time: How long a change takes to go live. | Deploy often: How frequently you release. | Recovery time: How fast you fix a failed release. | Fail rate: How many releases cause trouble. | Rework rate: How many releases were unplanned fixes.
+E Speed and brakes, on one dashboard. | A team ships daily but a third of releases need fixing. The second number explains the tired faces.
+Q Which two DORA measures are about instability? | Lead time and recovery time | *Change fail rate and rework rate | Deployment frequency and lead time | The other three are about throughput: how quickly change moves and how fast a failed release is put right.
+E Three tell you how fast. Two tell you how bumpy. | The team's fail rate drops after it adds a canary step. Its speed stays the same.
+Q DORA's 2025 report linked AI coding tools with more throughput. What else did they go with? | Fewer releases | *Less stability | Lower costs | More change arrives, and weak testing or review shows up sooner. AI tends to amplify what's already there.
+E A faster car on the same old road. | Releases double after AI tools arrive. So do hotfixes, until the tests improve.
+C Why shouldn't you rank teams by these numbers? | Teams do different work, and people will chase the number. Compare a team with its own past.
+E Weigh yourself against last month, not against your neighbour. | Told to deploy more, a team splits one change into ten. The number improves and nothing else does.
+
+S Running it · General practice
+C What's an error budget? | The amount of failure your target allows. At 99.9%, that's about 43 minutes in 30 days.
+E Pocket money for risk. When it's gone, you stop spending. | The budget is used up by the 12th. New features wait while the team makes the service steadier.
+C What are the three main signals for understanding a system? | Metrics show that something changed, traces show where, and logs show the detail.
+E A temperature, an X-ray and the patient's own story. | Response time jumps. A trace points to one database call, and its log names the slow query.
+Q Which alert deserves to wake someone? | A server's processor is at 80% | *Customers can't sign in | A log file grew faster than usual | Wake people for harm to users. The rest can wait for morning.
+E Ring the bell for fire, not for a warm oven. | The team deletes 60 alerts. The five that remain are answered every time.
+C What is toil? | Repeated manual work that keeps things going but makes nothing better. Automate it when it keeps growing.
+E Bailing water every day when you could fix the boat. | Restarting a service each morning took ten minutes. Fixing the leak took a day, once.
+C What is platform engineering? | A team builds easy, safe paths that other teams use to ship, and treats those teams as its customers.
+E Lay a footpath and people stop crossing the mud. | A new service used to need nine tickets. Now it's one form, with logging and security included.
+
+S Azure DevOps · Microsoft Learn
+C What are the five Azure DevOps services? | Boards for work, Repos for code, Pipelines for building and releasing, Test Plans for testing and Artifacts for packages.
+E Five rooms in one workshop. | A team keeps its code in GitHub and uses only Boards and Pipelines. You can mix them.
+Q In Azure DevOps, how do you make sure a person agrees before a release reaches live? | Ask in the team chat | *Add an approval check to the environment | Give the release role only to team leads | The pipeline pauses at that environment until the right person approves, and it keeps a record.
+E The lift stops at the top floor until someone scans a badge. | An auditor asks who approved the May release. The answer takes ten seconds.

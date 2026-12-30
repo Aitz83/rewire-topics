@@ -1,0 +1,61 @@
+D DevSecOps
+F Cloud and DevOps
+
+S The idea · General practice
+R What DevSecOps means | Security is part of building software from the first line, done by the same people with the same tools, not a gate at the end.
+V flow | Plan: Ask what could go wrong. | Code: Catch mistakes and secrets while typing. | Build: Check the parts you borrowed. | Release: Prove what you're shipping. | Run: Watch it and feed back.
+E Taste as you cook, not when the plates are on the table. | A flaw found in a pull request takes ten minutes. The same flaw after launch took nine days.
+Q What does "shift left" mean? | Move security staff into another office | *Check for problems earlier in the work | Let developers skip the security checks | Earlier is cheaper, because the code is fresh in someone's mind. You still need checks in the running system.
+E Proofread before you print. | A warning appears while the developer is typing. It's fixed before anyone else sees it.
+C What makes a security check that developers don't switch off? | It's fast, rarely wrong, and says how to fix the problem.
+E A good coach, not a car alarm. | The team turns on 12 trusted rules instead of 900. People start fixing what they flag.
+C What are the four questions of threat modelling? | What are we building? What can go wrong? What will we do about it? Did we do a good job?
+E A pre-mortem over coffee. | Thirty minutes at a whiteboard shows that anyone can guess an invoice number and read it.
+
+S The checks · General practice
+C What's the difference between SAST and DAST? | SAST reads the code without running it. DAST attacks the running app from outside.
+E Read the recipe, or taste the soup. | SAST finds a risky query. DAST finds a login page that allows unlimited guesses.
+Q Most of your app is code you downloaded. Which check covers it? | SAST on your own files | *Software composition analysis | A yearly penetration test | It lists the open-source parts you use and matches them with known flaws and licences.
+E Check the ingredients you bought, not just the ones you grew. | A flaw is announced at 8 am. By 8:10 the team knows which four services use that library.
+C What is an SBOM? | A software bill of materials: a list of every part inside a piece of software, with versions.
+E The ingredients label. | When Log4j hit in 2021, teams with a list searched it. Teams without one searched for weeks.
+C What does secret scanning with push protection do? | It spots keys and passwords in code, and stops the push before they reach the repository.
+E A hand on your shoulder before you post the key with the letter. | A developer pastes a cloud key to test something. The push is refused, and no clean-up is needed.
+Q A live key was pushed to a public repository, then deleted a minute later. What must you do? | Nothing, it's gone | *Revoke the key and make a new one | Make the repository private from now on | It's still in the history, and scanners find keys within minutes. Treat it as stolen.
+E Taking down the photo of your key doesn't change the lock. | The old key is revoked at 10:05. The logs show someone tried it at 10:07.
+O A scan reports 500 flaws. Put your approach in order | Drop what isn't really used | Find what's reachable from outside | Fix what's being exploited now | Update the rest on a schedule | Narrow it down first. A flaw that's reachable and under attack beats a high score nobody can reach.
+E Triage, like an emergency room. | Five hundred becomes eleven. Two of those are on the list of flaws under attack, and they're fixed today.
+
+S What goes wrong · OWASP Top 10:2025
+Q Which risk is at the top of the OWASP Top 10 for 2025? | Injection | *Broken access control | Cryptographic failures | People can see or do things they shouldn't, such as opening another customer's order by changing a number.
+E The hotel key that opens every room. | Changing 1041 to 1042 in the address shows a stranger's invoice.
+C Which risk climbed to second place in the OWASP Top 10 for 2025? | Security misconfiguration, such as default passwords, open storage and features left on.
+E The strong door that was never locked. | An admin page still has the password from the manual. Nobody wrote any bad code.
+Q The 2025 list widened "vulnerable components" into something bigger. What? | Weak passwords and sign-in | *Software supply chain failures | Slow pages | It now covers how software is built and delivered as well as the parts inside it.
+E Check the kitchen and the delivery van, not just the carrots. | The library was fine. The build server that packaged it had been taken over.
+C What does "mishandling of exceptional conditions" mean? | The app does something unsafe when things go wrong, such as letting people in when a check fails.
+E The lock that opens in a power cut. | The permission service times out. The app treats no answer as yes.
+
+S Supply chain · SLSA and GitHub
+R Your pipeline is a target | It has the code, the secrets and the right to change live systems. Protect it as carefully as the systems it deploys to.
+E Why rob the bank when you can bribe the van driver? | An attacker changes one build step. Every customer installs the result, signed and official.
+C What is SLSA? | A set of levels for how well you can prove where software came from and how it was built. Say it "salsa".
+E A sealed jar with a traceable label. | At Build level 3, even someone inside the project would struggle to fake where a package came from.
+Q A package has perfect SLSA provenance. What does that NOT tell you? | Which system built it | *Whether the code itself is harmless | Which source repository it came from | Provenance proves the journey, not the goodness of the contents.
+E A genuine passport doesn't prove good intentions. | A trusted maintainer adds something nasty. The provenance is flawless.
+Q What's the safest way to refer to someone else's GitHub Action? | The latest tag | A version such as v4 | *The full commit SHA | Tags can be moved to different code. A full SHA always points to the same code.
+E A fingerprint, not a name badge. | In March 2025, tags for tj-actions/changed-files were pointed at code that leaked secrets. Pinned users were safe.
+C What did the Shai-Hulud worm do in 2025? | It stole secrets from developers' machines and used them to publish infected versions of their npm packages, so it spread by itself.
+E A chain letter that signs your name. | One developer installs an infected package. Within hours, the packages they maintain are infected too.
+Q Why is a workflow that uses pull_request_target risky? | It runs more slowly | *It can give a stranger's change your secrets | It only works when the repository is private | It runs with the main repository's permissions. If it also runs code from the pull request, an outsider's code gets them.
+E Letting a visitor cook while the safe is open. | A two-line pull request prints the publishing token. Nobody even had to approve it.
+
+S Doing it well · General practice
+C Why use OIDC between a pipeline and the cloud? | The pipeline gets a short-lived token for each run, so there's no long-lived key to store or leak.
+E A visitor badge that fades by tonight. | The team deletes 14 stored cloud keys. The next audit takes an afternoon.
+C What's a security champion? | A developer in each team with extra security training, who answers first questions and knows when to call for help.
+E The person on each floor with the first-aid kit. | A champion spots a risky design in week one. The security team hears about it before any code exists.
+P Friday, 4 pm. A scan finds a serious flaw in a library, in code that nothing can reach. | What's sensible? | Stop every release until it's fixed | *Record it and update it next week | Turn the scanner off | If nothing can reach it, the risk today is low. Write down why, and set a date.
+E A cracked window in a locked, empty shed. | It's updated on Tuesday with a normal release. Nobody lost a weekend.
+Q Which measure best shows DevSecOps is helping? | Number of scans run | Number of security tools in the pipeline | *Time from finding a serious flaw to fixing it | It covers the whole chain: finding it, reaching the right person, fixing it and shipping.
+E Count the fires put out, not the alarms fitted. | Serious flaws took 45 days to fix. A year later it's six.

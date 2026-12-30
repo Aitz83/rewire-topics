@@ -31,6 +31,18 @@
    "explained": 32
   },
   {
+   "name": "Azure Policy",
+   "cards": 24,
+   "version": "43c71cb9",
+   "files": [
+    "azure-policy.json"
+   ],
+   "group": "Security",
+   "folder": "Cloud and DevOps",
+   "pictured": 3,
+   "explained": 23
+  },
+  {
    "name": "Conditional Access",
    "cards": 52,
    "version": "5f58f49a",
@@ -41,6 +53,18 @@
    "group": "Security",
    "pictured": 2,
    "explained": 51
+  },
+  {
+   "name": "CSPM: Cloud security posture",
+   "cards": 26,
+   "version": "54fa1c9c",
+   "files": [
+    "cspm.json"
+   ],
+   "group": "Security",
+   "folder": "Cloud and DevOps",
+   "pictured": 3,
+   "explained": 25
   },
   {
    "name": "Defender for Cloud",
@@ -83,6 +107,42 @@
    ],
    "group": "Security",
    "explained": 33
+  },
+  {
+   "name": "DevOps",
+   "cards": 24,
+   "version": "8b4a41ee",
+   "files": [
+    "devops.json"
+   ],
+   "group": "Security",
+   "folder": "Cloud and DevOps",
+   "pictured": 3,
+   "explained": 23
+  },
+  {
+   "name": "DevSecOps",
+   "cards": 24,
+   "version": "b51ae423",
+   "files": [
+    "devsecops.json"
+   ],
+   "group": "Security",
+   "folder": "Cloud and DevOps",
+   "pictured": 2,
+   "explained": 23
+  },
+  {
+   "name": "DSPM for AI",
+   "cards": 24,
+   "version": "b905694d",
+   "files": [
+    "dspm-ai.json"
+   ],
+   "group": "Security",
+   "folder": "Data protection",
+   "pictured": 2,
+   "explained": 23
   },
   {
    "name": "Exam: AB-650",
@@ -229,6 +289,18 @@
    "group": "Samoan",
    "pictured": 5,
    "explained": 19
+  },
+  {
+   "name": "GitHub Copilot",
+   "cards": 24,
+   "version": "57968af8",
+   "files": [
+    "github-copilot.json"
+   ],
+   "group": "Security",
+   "folder": "Cloud and DevOps",
+   "pictured": 1,
+   "explained": 24
   },
   {
    "name": "Identity Governance",
@@ -572,6 +644,18 @@
    ],
    "group": "Everyday",
    "explained": 18
+  },
+  {
+   "name": "Terraform",
+   "cards": 25,
+   "version": "fa249c1c",
+   "files": [
+    "terraform.json"
+   ],
+   "group": "Security",
+   "folder": "Cloud and DevOps",
+   "pictured": 2,
+   "explained": 24
   },
   {
    "name": "The solar system",

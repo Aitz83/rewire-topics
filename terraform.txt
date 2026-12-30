@@ -1,0 +1,63 @@
+D Terraform
+F Cloud and DevOps
+
+S The idea · HashiCorp
+R What Terraform does | You write down the cloud setup you want. Terraform compares that with what exists, shows you the difference, then makes it so.
+V flow | Write: Describe the resources in code. | Init: Download the providers it needs. | Plan: See what would change. | Apply: Make those changes. | State: Record what it built.
+E You hand over the floor plan, not a list of steps for the builder. | You ask for three servers. Two exist, so Terraform adds one.
+C What does a provider do? | It lets Terraform talk to a platform, such as Azure, AWS or GitHub. Each one is downloaded when you run init.
+E It's the interpreter for one country. | A single project uses the Azure provider for servers and the GitHub provider for repositories.
+Q You run plan and see "1 to add, 0 to change, 1 to destroy". What has happened so far? | One resource has been deleted | *Nothing has changed yet | One resource has been added | Plan only shows what would happen. Apply is what does it.
+E It's the quote, not the bill. | The "1 to destroy" is the live database. Reading the plan saved it.
+C What does "forces replacement" mean in a plan? | That setting can't be changed in place, so Terraform will destroy the resource and build a new one.
+E You can repaint a house, but you can't change its address. | Renaming a storage account looks harmless. The plan says replace, which means the data goes too.
+C What is a module? | A reusable group of resources with inputs and outputs. Write a safe pattern once and use it many times.
+E A cake tin: same shape, different fillings. | The storage module always blocks public access. Forty teams use it, and none has to remember the setting.
+
+S State · HashiCorp
+R State is Terraform's memory | It links your code to the real resources. Lose it and Terraform forgets it built them. Leak it and you may leak secrets.
+E It's the wedding seating plan. Without it, nobody knows who belongs where. | Someone deletes the state file. The next plan offers to build everything again.
+Q Why should a state file never go into a code repository? | It's too large for Git | *It can hold passwords in plain text | It changes the provider version | Marking a value as sensitive hides it on screen, but it can still be saved in state.
+E A blacked-out letter with the original stapled behind it. | A scan of old commits finds a state file from 2022 with a database password that still works.
+C Where should a team keep its state? | In a remote backend with encryption, locking, tight access and version history. Azure Storage and S3 are common choices.
+E A shared safe, not a folder on one laptop. | An apply goes wrong. The team restores yesterday's state from the storage account's version history.
+Q Two pipelines run apply at the same moment. What stops them damaging the state? | The provider version | *State locking | The plan file | The first run takes the lock and the second waits or fails. Azure Storage does it with a blob lease.
+E One key for the bathroom. | A run crashes and leaves the lock on. The team checks nobody else is running, then releases it.
+C How should Terraform sign in to its Azure Storage backend? | With Microsoft Entra ID and a role on the container, not the account's access key. Keep the network private too.
+E A named badge, not a master key passed around. | A former contractor's access ends when the account closes. No shared key needs changing.
+R Newer versions can keep secrets out of state | Ephemeral values, from 1.10, are used and never saved. Write-only arguments, from 1.11, send a secret to a resource without recording it.
+E Whisper it, don't write it down. | A database password goes from the vault to the server. Afterwards, the state file holds no trace of it.
+
+S Drift and change · HashiCorp
+C What is drift in Terraform? | The real setup no longer matches the state, usually because someone changed it by hand.
+E The map is right, but someone moved the road. | A port was opened in the portal during an outage. The next plan offers to close it.
+Q You want to see drift without changing any resource. Which command? | terraform apply -auto-approve | terraform destroy | *terraform plan -refresh-only | It compares the state with the real world and shows what moved. It doesn't propose changes to your resources.
+E Take a stocktake before you reorder. | A Monday job runs it and posts what changed over the weekend.
+C What does prevent_destroy do? | It makes Terraform stop with an error if a plan would destroy that resource. Removing the block from the code removes the protection.
+E A cover over the red button. | A tidy-up would have replaced the customer database. The run failed instead, and someone asked why.
+C What does ignore_changes do? | It tells Terraform to leave certain settings alone when something else manages them.
+E Don't fix the clock if someone else winds it. | An autoscaler changes the number of servers all day. Without this, every apply would undo it.
+Q You rename a resource in code and the plan wants to destroy and rebuild it. What fixes that? | Delete the state file | *Add a moved block | Run apply twice | A moved block tells Terraform it's the same thing under a new name.
+E A change-of-address card. | A module is tidied and 30 names change. With moved blocks, the plan shows nothing to destroy.
+C How do you bring something built by hand under Terraform? | Use an import block. Terraform links it to your code, and you check the plan shows no surprises.
+E Adopt it, don't rebuild it. | A network built in 2021 is imported on a quiet Tuesday. Nothing goes down.
+
+S Working safely · General practice
+O Put a safe change in order | Open a pull request | Run format, checks and a security scan | Review the plan | Approve it | Apply that saved plan | Applying the saved plan means what was approved is what runs.
+E Measure, check, sign, cut. | A reviewer spots "destroy" on line 40 of the plan. The change goes back before anything is lost.
+Q What should a pipeline use to sign in to the cloud when it runs Terraform? | An admin password in a variable | A key kept in the repository | *A short-lived token through OIDC | The cloud trusts the pipeline's identity for a few minutes, so there's no stored secret to steal.
+E A day pass, not a cut key. | The repository leaks. There's no cloud key in it, so there's nothing to change in a hurry.
+C What does the dependency lock file do? | It records the exact provider versions and their checksums. Commit it, so everyone gets the same ones.
+E The recipe names the brand of flour. | A new provider version breaks a setting. The pipeline doesn't notice, because it's still on the locked one.
+Q You use a module from the public registry. What's the safest habit? | Always take the newest version | *Pin a version and read what it does | Trust it if it has many downloads | A module runs with your permissions. Pinning means it can't change under you.
+E Read the label before you add it to the soup. | A popular module opens SSH to the world by default. Someone read it first.
+P The production plan shows 3 changes you expected and 1 destroy you didn't. | What do you do? | Apply, because most of it is right | *Stop and find out why | Apply, then rebuild what's lost | An unexpected destroy often means a rename, drift or the wrong state. Finding out costs minutes.
+E When the dentist picks up the wrong chart, speak up. | The pipeline was pointed at the test settings. Ten minutes of questions saved a long night.
+
+S Around Terraform · HashiCorp and OpenTofu
+C What is OpenTofu? | An open-source version split from Terraform after its licence changed in 2023. It reads much the same code and can encrypt state itself.
+E Two bakers who started with the same recipe. | A company that needs open-source tools chooses OpenTofu, then tests each module before switching.
+Q You only use Azure. What's the main trade-off between Bicep and Terraform? | Bicep can't create networks | *Bicep needs no state file, but Terraform covers other platforms too | Terraform has to be run by hand, but Bicep can run in a pipeline | Bicep asks Azure what exists. Terraform keeps its own record, which is what lets it work across many platforms.
+E A local guide or one who knows ten countries. | The Azure team picks Bicep. The platform team, with AWS and GitHub to manage, picks Terraform.
+C What is terraform test for? | Checking that a module does what it should, with tests written in Terraform's own language. It arrived in 1.6.
+E Test the brakes before you sell the car. | A test proves the storage module refuses public access, even when someone asks for it.

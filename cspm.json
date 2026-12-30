@@ -1,0 +1,328 @@
+{
+ "deck": "CSPM: Cloud security posture",
+ "folder": "Cloud and DevOps",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "What CSPM does all day",
+   "body": "Cloud security posture management keeps checking how your cloud is set up, compares it with a standard and tells you what to fix.",
+   "source": "The idea · General practice",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Find",
+      "note": "List every resource in every cloud account."
+     },
+     {
+      "name": "Check",
+      "note": "Compare each setting with a standard."
+     },
+     {
+      "name": "Rank",
+      "note": "Put the risky ones first, not the loudest."
+     },
+     {
+      "name": "Fix",
+      "note": "Send it to the owner, or correct it automatically."
+     },
+     {
+      "name": "Prevent",
+      "note": "Block the same mistake next time."
+     }
+    ]
+   },
+   "simpler": "It's a building inspector who never goes home.",
+   "example": "Overnight, someone makes a storage account public for a test. By morning it's on the list with the owner's name beside it."
+  },
+  {
+   "kind": "recall",
+   "title": "What kind of problem does CSPM look for?",
+   "body": "Settings, not break-ins. Public storage, open ports, weak encryption, missing logs and accounts with too much access.",
+   "source": "The idea · General practice",
+   "simpler": "It checks whether the windows are open, not whether someone has climbed in.",
+   "example": "It flags a database that accepts connections from anywhere. Nobody has attacked it yet, which is the point."
+  },
+  {
+   "kind": "quiz",
+   "title": "Malware is running on a cloud server right now. Which tool is built to spot it?",
+   "options": [
+    "Workload protection, often called CWPP",
+    "CSPM, because the server is in the cloud",
+    "A compliance dashboard"
+   ],
+   "answer": "Workload protection, often called CWPP",
+   "body": "CSPM checks how things are set up. Workload protection watches what's running.",
+   "source": "The idea · General practice",
+   "simpler": "One checks the locks. The other listens for footsteps.",
+   "example": "CSPM had flagged the server's open port last month. Workload protection caught the malware that came through it."
+  },
+  {
+   "kind": "recall",
+   "title": "What does CNAPP mean?",
+   "body": "Cloud-native application protection platform. One product that joins posture, workload protection, permissions and code security.",
+   "source": "The idea · General practice",
+   "simpler": "It's the whole security office, not just the inspector.",
+   "example": "A leaked key in code, an over-powered account and an exposed server show up as one problem, not three."
+  },
+  {
+   "kind": "recall",
+   "title": "Under shared responsibility, who fixes a storage account left open to the world?",
+   "body": "You do. The provider secures the cloud itself, and you secure how you set it up.",
+   "source": "The idea · General practice",
+   "simpler": "The landlord looks after the building. You still have to lock your own door.",
+   "example": "The provider's data centre is spotless. The breach came from a setting a customer ticked."
+  },
+  {
+   "kind": "recall",
+   "title": "What is configuration drift?",
+   "body": "When what's running slowly stops matching what was agreed, usually through small manual changes.",
+   "source": "The idea · General practice",
+   "simpler": "A tidy room gets messy one jacket at a time.",
+   "example": "A port is opened during an outage at 2 am. Six months later nobody remembers, but CSPM does."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which one should worry you most?",
+   "options": [
+    "A public storage account with customer files",
+    "A test server with no backup",
+    "A virtual machine with an old name tag that breaks the naming rules"
+   ],
+   "answer": "A public storage account with customer files",
+   "body": "Anyone can reach it, and it holds something worth taking. Exposure plus sensitive data is the worst pairing.",
+   "source": "What goes wrong most · General practice",
+   "simpler": "An open door matters more when the safe is behind it.",
+   "example": "Both findings are marked high. The team fixes the public files first and the backup on Friday."
+  },
+  {
+   "kind": "read",
+   "title": "A long-lived link can be worse than a public folder",
+   "body": "A shared access signature is a link with permission built in. If it leaks, whoever has it gets in, and it's hard to see who's using it.",
+   "source": "What goes wrong most · General practice",
+   "simpler": "It's a master key printed on a postcard.",
+   "example": "In 2023, researchers found a Microsoft AI team's link in a public code repository. It opened 38 terabytes of internal data."
+  },
+  {
+   "kind": "recall",
+   "title": "Why do machine identities matter so much in CSPM?",
+   "body": "Apps and servers have accounts too. If one is hacked, the attacker gets everything that account can reach.",
+   "source": "What goes wrong most · General practice",
+   "simpler": "Steal the cleaner's keys and you can open every room they clean.",
+   "example": "A web server's identity can read every storage account in the subscription. It only ever needed one."
+  },
+  {
+   "kind": "quiz",
+   "title": "A cloud account has no activity logging. Why is that a security finding?",
+   "options": [
+    "Servers run more slowly when nothing records them",
+    "You couldn't tell what happened after a break-in",
+    "It costs more without them"
+   ],
+   "answer": "You couldn't tell what happened after a break-in",
+   "body": "Missing logs don't let anyone in, but they leave you blind when someone does get in.",
+   "source": "What goes wrong most · General practice",
+   "simpler": "No camera means no footage.",
+   "example": "After an incident, the first question is what they touched. Without logs, the honest answer is \"we don't know\"."
+  },
+  {
+   "kind": "recall",
+   "title": "What is an orphaned resource, and why care?",
+   "body": "Something still running that nobody owns. It isn't patched or watched, so it becomes an easy way in.",
+   "source": "What goes wrong most · General practice",
+   "simpler": "It's the spare key you forgot you gave out.",
+   "example": "A demo site from two years ago still has a database connection. The person who built it has left."
+  },
+  {
+   "kind": "read",
+   "title": "Four things turn a finding into a real risk",
+   "body": "Can an attacker reach it? Is it weak? Can they go further from it? Is there something valuable at the end? The more yeses, the sooner you fix it.",
+   "source": "Choosing what to fix · General practice",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Reachable",
+      "note": "It's open to the internet or a partner."
+     },
+     {
+      "name": "Weak",
+      "note": "It has a flaw or a bad setting."
+     },
+     {
+      "name": "Connected",
+      "note": "Its account can reach other things."
+     },
+     {
+      "name": "Valuable",
+      "note": "Customer data or a key system is at the end."
+     }
+    ]
+   },
+   "simpler": "One loose brick is a chore. Four in a row is a ladder.",
+   "example": "Of 3,000 findings, eleven have all four. Those eleven are this week's work."
+  },
+  {
+   "kind": "quiz",
+   "title": "You have 4,000 open findings and three engineers. What's the best start?",
+   "options": [
+    "Close the paths that lead to sensitive data",
+    "Fix them in the order they were found",
+    "Switch off the noisy rules until the number looks better to managers"
+   ],
+   "answer": "Close the paths that lead to sensitive data",
+   "body": "Volume isn't risk. Breaking one attack path can be worth more than closing hundreds of small findings.",
+   "source": "Choosing what to fix · General practice",
+   "simpler": "Bail out the biggest hole first.",
+   "example": "One change to a network rule breaks nine attack paths. It takes ten minutes."
+  },
+  {
+   "kind": "recall",
+   "title": "What makes a good owner for a finding?",
+   "body": "The team that can change it, found through tags or the subscription. Security sets the rule, but rarely owns the resource.",
+   "source": "Choosing what to fix · General practice",
+   "simpler": "Send the bill to the person who ordered.",
+   "example": "Untagged resources go to nobody. The team makes an owner tag compulsory and the backlog starts to move."
+  },
+  {
+   "kind": "quiz",
+   "title": "A finding can't be fixed because an old supplier system needs the setting. What do you do?",
+   "options": [
+    "Delete the rule so it stops appearing",
+    "Record an exemption with a reason and an end date",
+    "Leave it open, because the whole team knows about it"
+   ],
+   "answer": "Record an exemption with a reason and an end date",
+   "body": "An exemption keeps the decision visible and brings it back for another look.",
+   "source": "Choosing what to fix · General practice",
+   "simpler": "Write \"accepted until June\" on it, not \"never mind\".",
+   "example": "In June the exemption runs out. The supplier has a new version, and the setting can finally change."
+  },
+  {
+   "kind": "recall",
+   "title": "Why fix the template as well as the resource?",
+   "body": "If the code still has the mistake, the next deployment puts it back.",
+   "source": "Choosing what to fix · General practice",
+   "simpler": "Mopping the floor doesn't stop the tap.",
+   "example": "A bucket is made private by hand on Monday. Tuesday's pipeline makes it public again."
+  },
+  {
+   "kind": "recall",
+   "title": "Where does Microsoft put CSPM?",
+   "body": "In Defender for Cloud. Foundational CSPM is free, and Defender CSPM is the paid plan with risk ranking and attack paths.",
+   "source": "Microsoft's version · Microsoft Learn",
+   "simpler": "The free one gives you the list. The paid one tells you where to start.",
+   "example": "A small team starts free, then adds the paid plan to its production subscriptions only."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which clouds can Defender for Cloud's CSPM cover?",
+   "options": [
+    "Azure, AWS and Google Cloud",
+    "Azure and Microsoft 365",
+    "Azure and AWS, but not Google"
+   ],
+   "answer": "Azure, AWS and Google Cloud",
+   "body": "It connects to AWS accounts and Google Cloud projects, and reaches on-premises machines through Azure Arc.",
+   "source": "Microsoft's version · Microsoft Learn",
+   "simpler": "One inspector, three buildings.",
+   "example": "A company buys a business that runs on AWS. Its accounts are connected in the first week and checked the same way."
+  },
+  {
+   "kind": "read",
+   "title": "Serverless apps now count towards the bill",
+   "body": "Defender CSPM can also cover function and web apps, with billing from 1 April 2026, and serverless containers from 1 July 2026. You turn each part on.",
+   "source": "Microsoft's version · Microsoft Learn",
+   "simpler": "More rooms inspected, more on the invoice.",
+   "example": "The team checks the cost calculator before switching on serverless protection for 400 function apps."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which of these needs the paid Defender CSPM plan?",
+   "options": [
+    "Asset inventory",
+    "Attack path analysis",
+    "The secure score page"
+   ],
+   "answer": "Attack path analysis",
+   "body": "Inventory, secure score and recommendations are free. Attack paths, risk ranking and AI posture are paid.",
+   "source": "Microsoft's version · Microsoft Learn",
+   "simpler": "Seeing the parts is free. Seeing how they join up isn't.",
+   "example": "An architect needs to show how a test server leads to payroll. That picture comes from the paid plan."
+  },
+  {
+   "kind": "recall",
+   "title": "What is AWS Security Hub CSPM?",
+   "body": "The original Security Hub under a newer name. It checks AWS accounts against security standards. \"Security Hub\" is now a wider product that includes it.",
+   "source": "AWS and choosing a tool · AWS",
+   "simpler": "The old shop kept its stock and got a longer sign.",
+   "example": "An older guide says \"turn on Security Hub\" for posture checks. Today that part is called Security Hub CSPM."
+  },
+  {
+   "kind": "quiz",
+   "title": "AWS Security Hub added a second cloud in November 2026. Which one?",
+   "options": [
+    "Azure",
+    "Oracle Cloud",
+    "Google Cloud"
+   ],
+   "answer": "Google Cloud",
+   "body": "It now watches Google Cloud resources too, so each big provider's tool is reaching past its own cloud.",
+   "source": "AWS and choosing a tool · AWS",
+   "simpler": "Every inspector now wants to look at the neighbours' houses.",
+   "example": "A firm on AWS and Google Cloud compares one AWS view with an independent product before choosing."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Your company uses Azure for most things and has two small AWS accounts.",
+   "title": "Which approach fits best?",
+   "options": [
+    "Use one tool that covers both, and send findings to one queue",
+    "Buy a separate tool for each cloud",
+    "Leave the AWS accounts alone until they're big enough to matter"
+   ],
+   "answer": "Use one tool that covers both, and send findings to one queue",
+   "body": "One queue means one way of ranking and one place to look. Small accounts are often the least watched.",
+   "source": "AWS and choosing a tool · AWS",
+   "simpler": "Two inboxes means one gets ignored.",
+   "example": "The two AWS accounts turn out to hold the marketing database. They were nobody's job until they joined the queue."
+  },
+  {
+   "kind": "order",
+   "title": "Put a CSPM rollout in a sensible order",
+   "options": [
+    "Connect every account",
+    "Agree which standard to check against",
+    "Give findings owners",
+    "Fix the worst paths",
+    "Block repeats with policy"
+   ],
+   "body": "Seeing everything comes first. Blocking comes last, once you know what it would break.",
+   "source": "Running it well · General practice",
+   "simpler": "Look, decide, share out, fix, then lock.",
+   "example": "A team that blocked first broke three live systems. The second time, it watched for a month."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which number best shows CSPM is working?",
+   "options": [
+    "How long serious findings stay open",
+    "How many findings the tool produces",
+    "How many rules are turned on"
+   ],
+   "answer": "How long serious findings stay open",
+   "body": "Fewer days open means less time for an attacker. Counting findings mostly measures the tool.",
+   "source": "Running it well · General practice",
+   "simpler": "Judge the fire brigade by how fast it arrives.",
+   "example": "Serious findings went from 60 days open to 9. That's the line the board remembers."
+  },
+  {
+   "kind": "read",
+   "title": "Automatic fixing needs a short, safe list",
+   "body": "Let the tool correct things that are never right, such as public access on private storage. Leave anything that could stop a service to a person.",
+   "source": "Running it well · General practice",
+   "simpler": "Let the machine close windows, not demolish walls.",
+   "example": "Public access is removed within minutes. Changing a firewall rule still opens a ticket."
+  }
+ ]
+}

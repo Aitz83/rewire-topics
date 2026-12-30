@@ -1,0 +1,291 @@
+{
+ "deck": "DSPM for AI",
+ "folder": "Data protection",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "What DSPM for AI is for",
+   "body": "It shows how people use AI at work, what sensitive data is involved, and what to do about it. It covers Copilot, agents and outside AI sites.",
+   "source": "The idea · Microsoft Learn",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "DSPM for AI",
+      "note": "One place to see and protect AI use."
+     },
+     {
+      "name": "See",
+      "note": "Who uses which AI, and what they put in."
+     },
+     {
+      "name": "Assess",
+      "note": "Which files are shared too widely."
+     },
+     {
+      "name": "Protect",
+      "note": "Ready-made policies for prompts and uploads."
+     },
+     {
+      "name": "Comply",
+      "note": "Keep, find and review AI conversations."
+     }
+    ]
+   },
+   "simpler": "It's the control room for AI and your data.",
+   "example": "Before Copilot goes live, the team learns that 40 people already paste work into other AI sites."
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between CSPM and DSPM?",
+   "body": "CSPM looks at how the cloud is set up. DSPM looks at the data: where it is, who can reach it and how it's protected.",
+   "source": "The idea · Microsoft Learn",
+   "simpler": "One checks the building. The other checks the filing cabinets.",
+   "example": "CSPM says the storage account is locked. DSPM says it holds passports and 900 people have a key."
+  },
+  {
+   "kind": "recall",
+   "title": "Which four questions does DSPM answer?",
+   "body": "What data do we have? Where is it? Who can get to it? How is it protected?",
+   "source": "The idea · Microsoft Learn",
+   "simpler": "What, where, who and how.",
+   "example": "Asked about salary files, one company could answer \"what\" but not \"who\". That became the first job."
+  },
+  {
+   "kind": "read",
+   "title": "DSPM for AI is now called classic",
+   "body": "Microsoft has folded it into a new Data Security Posture Management that covers normal apps, AI apps and agents. New features mostly go there.",
+   "source": "The idea · Microsoft Learn",
+   "simpler": "Two shops merged. The old door still opens, but the new stock is next door.",
+   "example": "A guide says to open DSPM for AI. In the portal it's listed as \"DSPM for AI (classic)\", with DSPM above it."
+  },
+  {
+   "kind": "quiz",
+   "title": "You're starting fresh with AI data security in Purview. Which version do you open?",
+   "options": [
+    "DSPM, the current version",
+    "DSPM for AI (classic)",
+    "DSPM (classic)"
+   ],
+   "answer": "DSPM, the current version",
+   "body": "It covers data and AI together, and it's where new features arrive.",
+   "source": "The idea · Microsoft Learn",
+   "simpler": "Learn the kitchen you'll be cooking in.",
+   "example": "A new admin skips the classic pages and starts with the current version's setup tasks."
+  },
+  {
+   "kind": "recall",
+   "title": "What has to be on before you see Copilot activity?",
+   "body": "Microsoft Purview Audit. It's on by default for new tenants, but check older ones.",
+   "source": "Getting ready · Microsoft Learn",
+   "simpler": "No recorder, no recording.",
+   "example": "The reports are empty. Auditing was turned off years ago and nobody noticed."
+  },
+  {
+   "kind": "quiz",
+   "title": "What do you need to see visits to outside AI sites from Windows computers?",
+   "options": [
+    "Devices onboarded and the Purview browser extension",
+    "Only a Copilot licence",
+    "A new firewall at every office that inspects traffic"
+   ],
+   "answer": "Devices onboarded and the Purview browser extension",
+   "body": "The signals come from the device and the browser, so both need setting up.",
+   "source": "Getting ready · Microsoft Learn",
+   "simpler": "You can't watch a door with no camera on it.",
+   "example": "Half the laptops aren't onboarded, so the report shows half the story."
+  },
+  {
+   "kind": "recall",
+   "title": "What does pay-as-you-go billing cover here?",
+   "body": "Protecting AI apps other than Microsoft 365 Copilot. The portal tells you when a setting needs it.",
+   "source": "Getting ready · Microsoft Learn",
+   "simpler": "Copilot is on the plan. Other AI is on the meter.",
+   "example": "The team models the cost before turning on capture for its own Foundry app."
+  },
+  {
+   "kind": "quiz",
+   "title": "You turn on the suggested policies at 9 am. When should you expect useful results?",
+   "options": [
+    "Within ten minutes",
+    "After the next licence renewal",
+    "After about a day"
+   ],
+   "answer": "After about a day",
+   "body": "Allow at least 24 hours before you judge what you see.",
+   "source": "Getting ready · Microsoft Learn",
+   "simpler": "Let the net sit in the water before you pull it up.",
+   "example": "A manager asks for numbers at lunch. The honest answer is tomorrow."
+  },
+  {
+   "kind": "read",
+   "title": "Copilot doesn't break permissions. It uses them",
+   "body": "It only finds what a person can already open. If a file was shared with everyone years ago, Copilot makes it easy to find.",
+   "source": "Oversharing · Microsoft Learn",
+   "simpler": "The door was always unlocked. Now there's a guide who knows every door.",
+   "example": "Someone asks about pay bands and gets a real answer, from a file nobody knew was open."
+  },
+  {
+   "kind": "recall",
+   "title": "What does the default data risk assessment do?",
+   "body": "It checks your 100 busiest SharePoint sites for oversharing each week, without being asked. Results take about four days the first time.",
+   "source": "Oversharing · Microsoft Learn",
+   "simpler": "A weekly walk past the busiest rooms.",
+   "example": "The first report finds a project site shared with the whole company, full of contracts."
+  },
+  {
+   "kind": "quiz",
+   "title": "Your custom assessment finished last week and you've since fixed the sharing. How do you see the change?",
+   "options": [
+    "Wait for the same one to refresh",
+    "Run a new assessment",
+    "Turn auditing off and on"
+   ],
+   "answer": "Run a new assessment",
+   "body": "A custom assessment is a snapshot. Its results don't update.",
+   "source": "Oversharing · Microsoft Learn",
+   "simpler": "A photo doesn't change when you tidy the room.",
+   "example": "The team duplicates the old assessment, runs it again and shows before and after."
+  },
+  {
+   "kind": "recall",
+   "title": "What can item-level scanning do that a site summary can't?",
+   "body": "Point to each file with a risky link, then label it, tell the site owner or remove the link. It covers SharePoint, up to 10 sites at a time.",
+   "source": "Oversharing · Microsoft Learn",
+   "simpler": "From \"this room is messy\" to \"this paper, on this desk\".",
+   "example": "It finds 60 files open to anyone with the link. The owner is emailed about 58, and two links go today."
+  },
+  {
+   "kind": "quiz",
+   "title": "Copilot goes live on Monday and one site is badly overshared. What's the quickest safe step?",
+   "options": [
+    "Delete the site and rebuild it after launch",
+    "Use Restricted Content Discovery on that site",
+    "Remove Copilot from everybody"
+   ],
+   "answer": "Use Restricted Content Discovery on that site",
+   "body": "Copilot and wide search stop turning up the site's files, except ones a person used recently. Permissions don't change, so the owner still has to fix them.",
+   "source": "Oversharing · Microsoft Learn",
+   "simpler": "Close the reading room while you sort the shelves.",
+   "example": "The HR site is held back for three weeks. Copilot launches on time without it."
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"Protect sensitive data from Copilot processing\" do?",
+   "body": "It creates a DLP policy that stops Copilot and agents using files with the sensitivity labels you pick.",
+   "source": "Protecting prompts · Microsoft Learn",
+   "simpler": "Some folders are stamped \"not for the assistant\".",
+   "example": "Files labelled Highly Confidential still open for people, but Copilot won't summarise them."
+  },
+  {
+   "kind": "quiz",
+   "title": "Someone pastes customer card numbers into an outside AI site in Edge. Which policy can block it as they press send?",
+   "options": [
+    "A retention policy",
+    "A DLP policy for AI apps in Edge",
+    "A sensitivity label on the web page"
+   ],
+   "answer": "A DLP policy for AI apps in Edge",
+   "body": "It reads the prompt as it's sent and stops common kinds of sensitive information.",
+   "source": "Protecting prompts · Microsoft Learn",
+   "simpler": "A guard at the door, not a camera in the car park.",
+   "example": "The prompt is stopped with a message. The person removes the numbers and carries on."
+  },
+  {
+   "kind": "recall",
+   "title": "What does Adaptive Protection add to AI policies?",
+   "body": "The rule gets tougher for people whose risk is raised, and stays light for everyone else.",
+   "source": "Protecting prompts · Microsoft Learn",
+   "simpler": "Closer checks for the few, a nod for the rest.",
+   "example": "Someone who has resigned and is copying files is blocked from pasting into AI sites. Their team isn't."
+  },
+  {
+   "kind": "quiz",
+   "title": "The one-click policy to block sensitive info on AI sites is created. Is it blocking people straight away?",
+   "options": [
+    "Yes, for everyone from the first minute",
+    "No, it starts in test mode",
+    "Only for administrators"
+   ],
+   "answer": "No, it starts in test mode",
+   "body": "Several ready-made policies start in test or audit mode, so you can see the effect first. Check each one's mode.",
+   "source": "Protecting prompts · Microsoft Learn",
+   "simpler": "Try the alarm before you connect it to the police.",
+   "example": "Two weeks of testing shows the finance team would be stopped 30 times a day. The rule is tuned first."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which Purview feature does NOT work for outside AI apps such as ChatGPT and Gemini sites?",
+   "options": [
+    "Data loss prevention",
+    "Sensitivity labels",
+    "Auditing"
+   ],
+   "answer": "Sensitivity labels",
+   "body": "Those sites don't read your labels. DLP, audit, insider risk and eDiscovery are supported.",
+   "source": "Protecting prompts · Microsoft Learn",
+   "simpler": "Your stamp means nothing in someone else's office.",
+   "example": "A labelled file's text is pasted into a chatbot. The label stays behind, so DLP has to catch the content."
+  },
+  {
+   "kind": "recall",
+   "title": "What does the AI observability page show?",
+   "body": "Your AI agents, how active they've been in the last 30 days, which are high risk and which handled sensitive data.",
+   "source": "Agents and evidence · Microsoft Learn",
+   "simpler": "A staff list for the workers who aren't people.",
+   "example": "The page lists 86 agents. The team knew about 20."
+  },
+  {
+   "kind": "recall",
+   "title": "Who can read the actual prompts and answers?",
+   "body": "Only people with the right role, such as Content Explorer Content Viewer. Others see that something happened, not the words.",
+   "source": "Agents and evidence · Microsoft Learn",
+   "simpler": "You can see that a letter was sent without being allowed to open it.",
+   "example": "An analyst sees a sensitive match. A named investigator, with approval, reads the prompt."
+  },
+  {
+   "kind": "quiz",
+   "title": "Your report shows AI visits, but no prompt text from another AI app. What's the likely reason?",
+   "options": [
+    "The collection policy doesn't capture content",
+    "The app has no users",
+    "Prompts from other apps can't be seen in Purview"
+   ],
+   "answer": "The collection policy doesn't capture content",
+   "body": "Capturing content is a separate choice, and some ready-made policies leave it off.",
+   "source": "Agents and evidence · Microsoft Learn",
+   "simpler": "The visitor book was kept. The conversation wasn't recorded.",
+   "example": "The team decides it needs the text for one high-risk app only, and edits that policy."
+  },
+  {
+   "kind": "order",
+   "title": "Put a safe Copilot rollout in order",
+   "options": [
+    "Check auditing is on",
+    "Run a data risk assessment",
+    "Fix or hold back overshared sites",
+    "Turn on policies in test mode",
+    "Enforce them and go live"
+   ],
+   "body": "You can't fix what you can't see, and you shouldn't block what you haven't tested.",
+   "source": "Agents and evidence · Microsoft Learn",
+   "simpler": "See, sort, test, then open the doors.",
+   "example": "Six weeks in, the pilot team has Copilot, and the two worst sites are still held back on purpose."
+  },
+  {
+   "kind": "scenario",
+   "setup": "A manager says, \"Just block every AI site and we're safe.\"",
+   "title": "What's your best answer?",
+   "options": [
+    "Agree, and block them all today",
+    "Offer an approved tool, watch the rest and block sensitive data",
+    "Do nothing for now, because people always find a way round blocks"
+   ],
+   "answer": "Offer an approved tool, watch the rest and block sensitive data",
+   "body": "People who are only blocked often move to phones, where you see nothing. A good approved option keeps the work in sight.",
+   "source": "Agents and evidence · Microsoft Learn",
+   "simpler": "Build a footpath where people already walk.",
+   "example": "After Copilot is offered, visits to other AI sites drop without a single block."
+  }
+ ]
+}
