@@ -2,18 +2,21 @@ D Microsoft Defender for Identity
 
 S What it does · Microsoft Learn
 R It watches the accounts, not the laptops | Defender for Identity spots attacks on identities: stolen credentials, privilege escalation and movement between machines. It reads what your domain controllers see and compares it with normal behaviour.
+B domain controllers
 E Think of a guard on the key cabinet instead of on each door. It notices who takes which key, and when that looks odd. | A clerk's account starts listing every admin group at 2 am. No malware runs, so antivirus stays quiet, but the identity activity stands out.
 C What four jobs does Defender for Identity do? | Posture assessments, real-time detection, investigation, and response to compromised accounts.
 E It finds weak spots before an attack, spots an attack under way, helps you understand it, and lets you lock the account. | It flags an old admin account nobody uses. Months later it alerts on someone trying that account, and the analyst disables it from the same portal.
 Q Which attack stage covers DCSync, DCShadow and Golden Tickets? | Reconnaissance | Lateral movement | *Domain dominance | These need control of the domain or its replication rights, so they come late in an attack.
 E Domain dominance means the attacker effectively owns Active Directory and can become anyone. | An attacker with replication rights copies every password hash in the domain. From then on they can sign in as any user they like.
 R Active Directory still matters in a cloud company | Most hybrid organisations sync Active Directory to Entra ID. An attacker who owns one can often reach the other, so on-premises identity attacks are cloud attacks too.
+B Entra ID
 E If two buildings share a corridor, a break-in at one is a problem for both. | An attacker takes over the server that syncs passwords to the cloud, then uses it to reach Microsoft 365. The first alert came from on-premises.
 C What does ITDR stand for, and what does it add? | Identity threat detection and response. It adds detection and response for accounts, alongside what EDR does for devices.
 E EDR watches computers. ITDR watches the people and service accounts that use them. | A thief signs in with a real password from a healthy laptop. EDR sees nothing wrong with the laptop. ITDR sees the account acting strangely.
 
 S Sensors · Microsoft Learn
 R The sensor sits on the servers that decide who you are | It covers domain controllers, and also AD FS, AD CS and Entra Connect servers. Those roles can issue or sync identity, so attackers want them as much as a domain controller.
+B Entra Connect
 E Put the camera where passes are printed, not only at the front gate. | A team covers every domain controller but forgets its certificate server. An attacker uses that server to issue a certificate for an admin.
 C What does the version 3 sensor rely on instead of its own installer? | Defender for Endpoint onboarding. You activate it from the Defender portal on eligible servers.
 E The newer sensor is mostly already there, so you switch it on rather than install it. | A server team has already onboarded its domain controllers to Defender for Endpoint. Activating the identity sensor becomes a portal task instead of a change on each server.
@@ -22,22 +25,26 @@ E The new sensor uses the server's own built-in identity, so there's no extra ac
 C Which three things did version 3 sensors not support when this card was written? | VPN integration, syslog notifications, and some Azure ExpressRoute setups.
 E Newer doesn't always mean everything carried over. Check what you rely on first. | A team sends sensor alerts to an old syslog server. They find that out before migrating, and move the feed to the Defender portal first.
 R One uncovered domain controller is a blind spot | Any domain controller can answer a sign-in. If one has no sensor, activity handled there may never be seen, so aim for full coverage, including read-only and remote sites.
+B read-only
 E Locking nine windows out of ten doesn't secure the house. | A small branch office has its own domain controller that nobody mentioned. An attacker's queries go there, and the timeline has a gap.
 C What does Test-MdiReadiness.ps1 do? | It checks whether your environment meets the prerequisites before you deploy sensors.
 E It's a pre-flight check, so you find problems before take-off. | The script shows that auditing is off on two servers. The team fixes it in the same change window rather than chasing missing alerts later.
 
 S Auditing and health · Microsoft Learn
 R No audit events, no detections | Many detections depend on Windows events. If the advanced audit policy isn't set correctly, the sensor runs happily but misses things.
+B sensor
 E A camera pointed at the wall is still switched on. | Group changes made by an attacker never raise an alert. The sensor was healthy, but the domain controllers weren't logging group changes.
 C With version 3 sensors, what's the easiest way to get auditing right? | Turn on automatic Windows auditing. The sensor applies the settings itself and checks them every 24 hours.
 E Let the sensor set its own logging, instead of keeping a long checklist. | An admin turns on automatic auditing, then sees settings flip back. A group policy is fighting the sensor, so they fix the policy.
 Q Where do you find out that a sensor is missing traffic or auditing? | In Microsoft Secure Score | *In health issues | In the audit log | Health issues list sensor and configuration faults, with steps to fix each one.
 E It's the dashboard warning light for the monitoring itself. | Alerts have been quiet for a week. The health page shows a sensor stopped after a server rebuild, so quiet didn't mean safe.
 R Treat a health issue like an outage | A broken sensor fails silently. Send health notifications to a team that owns them, with a time limit for fixing them.
+B silently
 E If the smoke alarm's battery is flat, that's urgent even when nothing's burning. | Health emails go to a shared inbox nobody reads. During an incident the team finds that the sensor on the key server had been down for a month.
 
 S Attacks it spots · Microsoft Learn
 R Reconnaissance is the quiet first step | Attackers list users, groups and servers before they move. Normal users rarely ask Active Directory for every admin group, so this is a good early signal.
+B Active Directory
 E A burglar walks the street before picking a house. | A marketing laptop sends queries that map every privileged group. Nothing has been stolen yet, which makes it the cheapest moment to step in.
 C What is Kerberoasting? | Asking for service tickets for accounts that have a service name, then cracking their passwords offline.
 E Anyone in the domain can ask for a locked box, take it home and try keys on it all night. | A service account has an eight-character password set years ago. An attacker requests its ticket, cracks it at home and returns as that account.
@@ -50,6 +57,7 @@ E The attacker doesn't break in to steal the passwords. They ask politely, dress
 Q What does an attacker need to forge a Golden Ticket? | A domain admin's password | *The KRBTGT account's hash | A smart card stolen from an admin | KRBTGT signs every ticket-granting ticket, so its key lets you mint your own.
 E KRBTGT is the stamp that makes passes valid. Whoever has the stamp prints any pass they like. | After a breach the team resets every admin password, but the attacker still gets in. They held the KRBTGT key, so it has to be reset twice.
 R Reset KRBTGT twice, with a pause between | Active Directory remembers the previous password too. One reset leaves old forged tickets working, so reset it again after the first change has replicated and normal tickets have expired.
+B replicated
 E The lock accepts the current key and the last one. You have to change it twice before the stolen key stops working. | A responder resets it once and closes the case. The attacker's ticket still works the next day, because it was signed with the previous key.
 C Pass-the-hash and pass-the-ticket differ in what they steal. How? | One reuses an NTLM password hash. The other reuses a Kerberos ticket. Neither needs the real password.
 E In both cases the thief copies your pass instead of learning your PIN. | An admin signs in to a user's laptop to fix a printer. Malware there takes the ticket from memory and uses it on a server.
@@ -58,6 +66,7 @@ E First ask if this machine is meant to do that. If not, treat it as password th
 
 S Lateral movement and honeytokens · Microsoft Learn
 R A lateral movement path is a chain of borrowed logins | It shows how an attacker could hop from an ordinary account to a sensitive one, using credentials left on machines along the way.
+B credentials
 E It's a map of stepping stones from the front door to the safe. | A helpdesk user is a local admin on a server where a domain admin once signed in. Take the helpdesk account and you're one hop from the domain.
 Q What's the best way to cut a lateral movement path? | *Stop admins signing in to ordinary machines | Give every admin a longer password and change it monthly | Turn on more alerts | A path exists because privileged credentials land where less trusted people have control.
 E If the master key is never left in the staff room, nobody can take it from there. | A team gives admins separate workstations for admin work. The next review shows that most paths to domain admin have gone.
@@ -70,6 +79,7 @@ E You're telling the system which accounts are the crown jewels. | A finance man
 
 S Posture and service accounts · Microsoft Learn
 R Posture assessments are fixes you can make today | They show weak settings attackers commonly use, and appear in Secure Score with the affected accounts. No attack is needed for them to be useful.
+B Secure Score
 E It's a home safety check, not a burglar alarm. | The report lists stale accounts, weak certificate templates and accounts with risky delegation. The team clears the list before anyone exploits it.
 C Why does unconstrained delegation matter? | A server trusted this way keeps users' tickets and can act as them anywhere. Compromise it and you inherit those users.
 E It lets a server borrow anyone's identity for any purpose. | An old web server has this setting. A domain admin connects to it once, and an attacker on the server now holds that admin's ticket.
@@ -78,6 +88,7 @@ E If anyone can fill in the name on an ID card, someone will write "manager". | 
 C Which kinds of service account does the discovery page find? | Group managed service accounts, managed service accounts, and user accounts being used as service accounts.
 E It finds the robots, including the ones dressed as people. | A user account called "jsmith2" signs in to 40 servers every night. It turns out to be a backup job set up by someone who left.
 R Service accounts are easy to profile | They should do the same thing from the same machines every day. A new destination or an interactive sign-in is worth a look.
+B interactive
 E A delivery van that always drives one route is easy to notice when it turns off. | A backup account that only talks to storage servers signs in to a manager's laptop. That one change is the alert.
 
 S Response and hunting · Microsoft Learn
@@ -88,6 +99,7 @@ E Changing the lock doesn't remove someone who's already inside. | The account i
 C Which hunting table holds sign-ins seen by Defender for Identity? | IdentityLogonEvents. IdentityQueryEvents holds directory queries, and IdentityDirectoryEvents holds changes in the directory.
 E One table for who signed in, one for who asked questions, one for what changed. | After an alert, an analyst checks which machines the account signed in to, what it looked up, and whether it changed any groups.
 R Identity alerts join the wider incident | Defender groups them with related device, email and cloud alerts, so you read one story rather than four separate alerts.
+B story
 E It's one case file instead of notes on four desks. | A phishing email, a strange sign-in and a Kerberoasting alert land in one incident. The analyst can see they're the same attacker.
 P An alert fires every night for a vulnerability scanner that signs in to many servers. The security team owns the scanner. | What's the best response? | Turn off the detection, since the scanner makes it unreliable | *Exclude that scanner from that detection, and record why | Ignore it each night | A narrow, documented exclusion keeps the detection working for everything else.
 E Tell the guard about the one cleaner who works nights. Don't send the guard home. | The team excludes the scanner's address for one alert type and sets a yearly review. Two months later the same alert catches a real attacker elsewhere.

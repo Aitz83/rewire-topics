@@ -3,6 +3,7 @@ F Data protection
 
 S The idea · Microsoft Learn
 R What DSPM for AI is for | It shows how people use AI at work, what sensitive data is involved, and what to do about it. It covers Copilot, agents and outside AI sites.
+B sensitive
 V hub | DSPM for AI: One place to see and protect AI use. | See: Who uses which AI, and what they put in. | Assess: Which files are shared too widely. | Protect: Ready-made policies for prompts and uploads. | Comply: Keep, find and review AI conversations.
 E It's the control room for AI and your data. | Before Copilot goes live, the team learns that 40 people already paste work into other AI sites.
 C What's the difference between CSPM and DSPM? | CSPM looks at how the cloud is set up. DSPM looks at the data: where it is, who can reach it and how it's protected.
@@ -10,6 +11,7 @@ E One checks the building. The other checks the filing cabinets. | CSPM says the
 C Which four questions does DSPM answer? | What data do we have? Where is it? Who can get to it? How is it protected?
 E What, where, who and how. | Asked about salary files, one company could answer "what" but not "who". That became the first job.
 R DSPM for AI is now called classic | Microsoft has folded it into a new Data Security Posture Management that covers normal apps, AI apps and agents. New features mostly go there.
+B Data Security Posture Management
 E Two shops merged. The old door still opens, but the new stock is next door. | A guide says to open DSPM for AI. In the portal it's listed as "DSPM for AI (classic)", with DSPM above it.
 Q You're starting fresh with AI data security in Purview. Which version do you open? | DSPM for AI (classic) | DSPM (classic) | *DSPM, the current version | It covers data and AI together, and it's where new features arrive.
 E Learn the kitchen you'll be cooking in. | A new admin skips the classic pages and starts with the current version's setup tasks.
@@ -26,6 +28,7 @@ E Let the net sit in the water before you pull it up. | A manager asks for numbe
 
 S Oversharing · Microsoft Learn
 R Copilot doesn't break permissions. It uses them | It only finds what a person can already open. If a file was shared with everyone years ago, Copilot makes it easy to find.
+B open
 E The door was always unlocked. Now there's a guide who knows every door. | Someone asks about pay bands and gets a real answer, from a file nobody knew was open.
 C What does the default data risk assessment do? | It checks your 100 busiest SharePoint sites for oversharing each week, without being asked. Results take about four days the first time.
 E A weekly walk past the busiest rooms. | The first report finds a project site shared with the whole company, full of contracts.

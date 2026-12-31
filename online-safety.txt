@@ -2,6 +2,7 @@ D Staying safe online
 G Everyday
 S Passwords · Own Your Online (NCSC NZ)
 R Long beats complicated | Four or more random words make a strong password that you can still remember. Leave out family names, birthdays and addresses.
+B random
 E A silly sentence beats a clever code. | "teapot-glacier-violin-sock" is easy to picture and very hard to guess. Make up your own, though.
 Q Which is the strongest password? | Aroha1987! | *Four random words joined together | P@ssw0rd | Length and randomness matter most. Names, dates and swapped letters are the first things attackers try.
 E Length wins, and tricks like @ for a fool nobody. | A guessing program tries P@ssw0rd in the first second. Four random words could take it centuries.
@@ -15,6 +16,7 @@ E It's two locks: something you know and something you have. | A thief has your 
 Q Which second step is best if you have the choice? | A text message to your own phone | *An authenticator app or security key | A security question | Texts are less secure, but any second step is much better than none.
 E A code made on your phone is harder to steal than one sent to it. | A scammer talks a phone company into moving your number. Your app's codes never move.
 R Protect your email first | Whoever controls your email can reset your other passwords. Turn on the second step there, then for banking and social media.
+B second step
 E It's the spare key to everything else. | Someone gets into your email and presses "forgot password" on your bank. The code goes to them.
 S Spotting scams · Own Your Online (NCSC NZ)
 C A text from your bank has a link to log in. What do you do? | Don't tap it. Open the bank's app yourself, or call the number on its official website.
@@ -22,11 +24,13 @@ E Go through your own front door, not the one they offer. | The text says your a
 Q A friend messages asking for money urgently. What's the best first move? | Send a small amount | Reply to the same message to check | *Call them on a number you already have | Their account may be taken over, so a reply could go to the scammer.
 E Hear their voice before you send a cent. | "Mum, I lost my phone, can you pay this?" You ring the old number, and your child answers.
 R Hang up, then call back | If a caller makes you unsure, end the call. Look up the organisation's official number and ring that instead.
+B official
 E A real bank won't mind if you ring back. | "This is the fraud team." You hang up and ring the number on your card. They never called you.
 C Someone calls and wants to control your computer to fix it. What do you do? | Refuse and hang up. If you already let them in, take it offline, restart it and call your bank.
 E You didn't call a plumber, so don't let one in. | "Your computer has a virus." You never asked for help, so you put the phone down.
 S Looking after devices · Own Your Online (NCSC NZ)
 R Updates are security fixes | They close holes that attackers already know about. Turn on automatic updates for your phone, computer and apps.
+B automatic
 E It's fixing a broken window that burglars already know about. | An update comes out on Tuesday. By Friday, attackers are trying the old hole on everyone who waited.
 C Why delete apps you no longer use? | Each one is another way in, and old apps may have stopped getting fixes.
 E Every extra door is one more to lock. | An old torch app from 2017 can still see your contacts. Deleting it takes five seconds.

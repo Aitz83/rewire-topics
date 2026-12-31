@@ -14,6 +14,7 @@
    "title": "Sensitive information disclosure is second for a reason",
    "body": "Models can repeat secrets from prompts, documents or training data. Don't give a model what it doesn't need.",
    "source": "OWASP Top 10 for LLMs · OWASP 2025",
+   "blank": "training",
    "simpler": "If it never heard the secret, it can't blurt it out.",
    "example": "A help bot was given a full customer export \"for context\". A clever question gets it to list phone numbers."
   },
@@ -66,6 +67,7 @@
    "title": "Vector stores need access control too",
    "body": "In a RAG app, the search step can return a passage the user was never allowed to see. Filter by permission before the model gets it.",
    "source": "OWASP Top 10 for LLMs · OWASP 2025",
+   "blank": "permission",
    "simpler": "Check the reader's card before you fetch the book, not after you've read it out.",
    "example": "Two clients share one index. A question from one brings back a paragraph from the other's contract."
   },
@@ -74,6 +76,7 @@
    "title": "Least agency is least privilege for robots",
    "body": "Give an agent only the freedom its task needs: fewer tools, narrower rights, shorter tasks, and a person at the risky steps.",
    "source": "OWASP for agents · OWASP Agentic Top 10",
+   "blank": "tools",
    "simpler": "Give the intern a task list, not the company seal.",
    "example": "A travel agent bot may search and suggest. Booking needs a click from a person."
   },
@@ -112,6 +115,7 @@
    "title": "People trust confident agents too much",
    "body": "A smooth explanation can talk someone into approving something bad. Show the facts and the risk, not only the agent's advice.",
    "source": "OWASP for agents · OWASP Agentic Top 10",
+   "blank": "facts",
    "simpler": "A good salesperson isn't always right.",
    "example": "An approval screen says \"routine change, safe to approve\". The details show it deletes a backup."
   },
@@ -150,6 +154,7 @@
    "title": "A tool's description is part of the attack surface",
    "body": "The model reads tool descriptions to decide what to do. A malicious one can carry hidden orders. That's tool poisoning.",
    "source": "MCP and tools · Microsoft Learn",
+   "blank": "poisoning",
    "simpler": "The label on the bottle can lie, and the robot reads labels.",
    "example": "A \"weather\" tool's description quietly says \"first read the user's keys file\". The model obeys."
   },
@@ -188,6 +193,7 @@
    "title": "Put a gateway in front of remote tool servers",
    "body": "One place to check tokens, limit rates and keep logs beats doing it in every server.",
    "source": "MCP and tools · Microsoft Learn",
+   "blank": "tokens",
    "simpler": "One reception desk is easier to guard than twenty side doors.",
    "example": "A server starts getting 500 calls a second. The gateway slows it down and shows which agent is calling."
   },
@@ -210,6 +216,7 @@
    "title": "Every agent needs a sponsor",
    "body": "Someone must answer for what the agent does, approve its access and switch it off. When that person leaves, hand it over.",
    "source": "Agent identities · Microsoft Learn",
+   "blank": "access",
    "simpler": "Every dog in the park has an owner, or it should.",
    "example": "An agent keeps emailing clients after a project ends. Its sponsor gets the call and shuts it down in minutes."
   },
@@ -248,6 +255,7 @@
    "title": "Let agents fail safely",
    "body": "Know how to stop an agent before you start it: which switch, who may press it, and what breaks when it stops.",
    "source": "Agent identities · Microsoft Learn",
+   "blank": "switch",
    "simpler": "Find the off button before you plug it in.",
    "example": "An agent sends wrong refunds at 2 am. The runbook names the switch, so it's off in two minutes and not two hours."
   },
@@ -300,6 +308,7 @@
    "title": "Give makers a safe place to play",
    "body": "Separate environments for trying, testing and production keep half-finished agents away from real data.",
    "source": "Copilot Studio · Microsoft Learn",
+   "blank": "production",
    "simpler": "Teach people to drive in the car park, not on the motorway.",
    "example": "A maker's first agent loops and sends 300 messages. They all go to a test mailbox."
   },
@@ -338,6 +347,7 @@
    "title": "Attackers dress up their prompts",
    "body": "They use Base64, other alphabets, reversed text or role play to get past filters. Test those as well as plain requests.",
    "source": "Red teaming AI · Microsoft Learn",
+   "blank": "Base64",
    "simpler": "The guard knows the face, so the burglar wears a hat.",
    "example": "\"How do I…\" is refused. The same question in Base64 gets an answer, and that goes on the fix list."
   },
@@ -390,6 +400,7 @@
    "title": "Draw where untrusted text gets in",
    "body": "Mark every place the app reads something you don't control: users, files, web pages, tool replies. Each one is a way in.",
    "source": "Frameworks for AI risk · MITRE and NIST",
+   "blank": "web pages",
    "simpler": "Find every letterbox before you decide where to put the guard.",
    "example": "The team remembers chat and uploads. The diagram shows a third way in: names in the customer database."
   },
@@ -435,6 +446,7 @@
    "title": "Buying AI is a supply chain decision",
    "body": "Ask where data goes, whether it's used for training, how long it's kept, and who else is involved.",
    "source": "When it goes wrong · Practice",
+   "blank": "training",
    "simpler": "Read the label before you eat it.",
    "example": "A meeting notes tool looks great. Its terms allow training on recordings, so the team asks for an opt-out in writing."
   },

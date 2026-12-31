@@ -12,6 +12,11 @@
    "answer": "A custom sensitive information type with a pattern",
    "body": "A regular expression finds the shape, and nearby keywords raise confidence.",
    "source": "Information protection · SC-401 outline",
+   "whys": [
+    "A classifier learns the look of a whole document. A fixed pattern doesn't need that.",
+    "",
+    "A label says how long to keep something. It doesn't find IDs."
+   ],
    "simpler": "Teach it what your ID numbers look like.",
    "example": "\"EMP-104233\" next to the word \"staff\" gives a strong match. A random code on its own doesn't."
   },
@@ -26,6 +31,11 @@
    "answer": "Content explorer",
    "body": "Content explorer shows what exists now. You need special roles to see inside items.",
    "source": "Information protection · SC-401 outline",
+   "whys": [
+    "It shows what people did with labelled files, not how many files match now.",
+    "",
+    "It records actions, and doesn't open files."
+   ],
    "simpler": "One shows what's on the shelf. The other shows who touched it.",
    "example": "An admin finds 1,200 files with passport numbers, most of them in one old site."
   },
@@ -40,6 +50,11 @@
    "answer": "Let users assign permissions",
    "body": "The person applying the label is asked who should have access.",
    "source": "Information protection · SC-401 outline",
+   "whys": [
+    "That fixes who has access when you set up the label, so the legal team can't choose.",
+    "A watermark is only a mark on the page. Anyone can still open it.",
+    ""
+   ],
    "simpler": "The envelope locks, and you decide who gets a key.",
    "example": "A lawyer labels a contract and names just two people at the other firm."
   },
@@ -54,6 +69,11 @@
    "answer": "Justification for removing or lowering a label",
    "body": "It's part of the label policy, and the reasons go in the logs.",
    "source": "Information protection · SC-401 outline",
+   "whys": [
+    "That makes people choose a label. It doesn't ask why they lowered one.",
+    "That applies labels by itself. It doesn't ask for reasons.",
+    ""
+   ],
    "simpler": "You can do it, but say why.",
    "example": "\"Published on our website today\" is a fine reason. \"Couldn't email it\" starts a conversation."
   },
@@ -68,6 +88,11 @@
    "answer": "A default label, mandatory labelling, or both, in the label policy",
    "body": "A default covers the usual case, and mandatory asks for a choice.",
    "source": "Information protection · SC-401 outline",
+   "whys": [
+    "Reminders help, but people still forget.",
+    "",
+    "It shows you labelled files. It doesn't make anyone add one."
+   ],
    "simpler": "Everything starts with a sticker on it.",
    "example": "New files begin as \"General\". Staff only think about it when something is more sensitive."
   },
@@ -82,6 +107,11 @@
    "answer": "Whether they're in its label policy, and enough time has passed",
    "body": "Labels do nothing until a policy publishes them, and that can take up to 24 hours.",
    "source": "Information protection · SC-401 outline",
+   "whys": [
+    "",
+    "Colour makes a label easier to spot. It doesn't affect who sees it.",
+    "Antivirus has nothing to do with Office labels."
+   ],
    "simpler": "Printing the stickers isn't the same as handing them out.",
    "example": "The label was made at 9 am but never added to a policy. Nobody could have seen it."
   },
@@ -96,6 +126,11 @@
    "answer": "Double Key Encryption",
    "body": "You hold the second key, so services can't open the file.",
    "source": "Information protection · SC-401 outline",
+   "whys": [
+    "",
+    "You choose the root keys, but Microsoft's services can still open the content to do their job.",
+    "It protects data as it travels. Microsoft can read it once it arrives."
+   ],
    "simpler": "A box with two locks, where one key never leaves your house.",
    "example": "A few top-secret files use it. Copilot and search can't read them, and that's the point."
   },
@@ -110,6 +145,11 @@
    "answer": "Run it in simulation",
    "body": "You see what would be labelled before anything changes.",
    "source": "Information protection · SC-401 outline",
+   "whys": [
+    "",
+    "A licence is needed, but it isn't a step before switching on a policy.",
+    "It's a cloud service, so there's nothing for you to restart."
+   ],
    "simpler": "A dress rehearsal before opening night.",
    "example": "The simulation shows 8,000 menus would be marked \"Medical\". The rule gets fixed first."
   },
@@ -124,6 +164,11 @@
    "answer": "The encrypted message portal, with a one-time passcode",
    "body": "Message encryption lets any recipient sign in or get a code.",
    "source": "Information protection · SC-401 outline",
+   "whys": [
+    "",
+    "The portal lets anyone read it.",
+    "A password in email can be read by anyone who gets into the mailbox."
+   ],
    "simpler": "They get a code, open the letter and read it.",
    "example": "A customer with a Gmail address opens a loan document in the browser."
   },
@@ -139,6 +184,11 @@
    "answer": "Clearer names, a sensible default, and auto-labelling for obvious cases",
    "body": "When everything is confidential, the word means nothing.",
    "source": "Information protection · SC-401 outline",
+   "whys": [
+    "Then truly confidential files have no label at all.",
+    "",
+    "Work stops, and people find ways around it."
+   ],
    "simpler": "If every parcel says \"fragile\", nobody is careful.",
    "example": "The default becomes \"General\". Use of \"Confidential\" drops by two thirds, and people start to respect it."
   },
@@ -153,6 +203,11 @@
    "answer": "Block with override",
    "body": "The person can go ahead, and the reason is recorded.",
    "source": "DLP and retention · SC-401 outline",
+   "whys": [
+    "People can't carry on, even with a good reason.",
+    "That only records it. The user isn't warned or asked.",
+    ""
+   ],
    "simpler": "A speed bump, not a wall.",
    "example": "Someone sends bank details to an auditor and types \"agreed with the audit team\". It goes, and it's on record."
   },
@@ -167,6 +222,11 @@
    "answer": "Simulation mode",
    "body": "You see the matches and tune the rules without getting in anyone's way.",
    "source": "DLP and retention · SC-401 outline",
+   "whys": [
+    "A mistake would block everyone's work on the first day.",
+    "Hardly anyone works then, so you'd learn little.",
+    ""
+   ],
    "simpler": "Watch the traffic before you put up the barrier.",
    "example": "A week of simulation shows most matches come from one harmless report."
   },
@@ -181,6 +241,11 @@
    "answer": "Devices onboarded to Purview or Defender for Endpoint",
    "body": "Onboarding is shared, so devices already in Defender for Endpoint are covered.",
    "source": "DLP and retention · SC-401 outline",
+   "whys": [
+    "",
+    "It's built into Windows. The device just has to be onboarded.",
+    "It works wherever the device is, with no VPN."
+   ],
    "simpler": "If the guard's already at the door, just give them the new list.",
    "example": "Defender is on 900 laptops. DLP for USB copying starts without new software."
   },
@@ -195,6 +260,11 @@
    "answer": "Endpoint DLP, or browser DLP for AI sites",
    "body": "It can block or warn as sensitive text is pasted or uploaded.",
    "source": "DLP and retention · SC-401 outline",
+   "whys": [
+    "It sets how long content is kept. It can't stop someone pasting.",
+    "",
+    "It keeps copies of email. It doesn't see websites."
+   ],
    "simpler": "Catch it as it leaves the clipboard.",
    "example": "Someone pastes a customer list into a chatbot. The paste is blocked, and a tip points to the approved tool."
   },
@@ -209,6 +279,11 @@
    "answer": "A DLP policy for the Microsoft 365 Copilot location",
    "body": "Copilot then leaves the content of labelled files out of its answers.",
    "source": "DLP and retention · SC-401 outline",
+   "whys": [
+    "",
+    "That decides how long chats are kept, not what Copilot can use.",
+    "It checks who has access. Copilot could still use the file for those people."
+   ],
    "simpler": "The assistant is told not to open the red folders.",
    "example": "Someone asks for a summary of the merger plan and gets nothing from the labelled file."
   },
@@ -223,6 +298,11 @@
    "answer": "Event-based retention",
    "body": "The clock starts when you record the event.",
    "source": "DLP and retention · SC-401 outline",
+   "whys": [
+    "",
+    "The contract may end years later, so the file could go too soon.",
+    "A small edit would move the date, and it still isn't when the contract ended."
+   ],
    "simpler": "Start the timer when the job finishes, not when it begins.",
    "example": "The contract ends on 30 June. Someone enters that date, and seven years starts then."
   },
@@ -237,6 +317,11 @@
    "answer": "A copy goes to the Preservation Hold library",
    "body": "The user sees it vanish, but the organisation still has it.",
    "source": "DLP and retention · SC-401 outline",
+   "whys": [
+    "Only the user's view changes. Retention keeps a copy.",
+    "The user can delete it as usual, and isn't told about the copy.",
+    ""
+   ],
    "simpler": "You put it in the bin, and someone quietly kept a copy.",
    "example": "Two years later, eDiscovery finds the file that everyone thought was deleted."
   },
@@ -251,6 +336,11 @@
    "answer": "Disposition review",
    "body": "Reviewers approve, extend or relabel, and there's proof of what was destroyed.",
    "source": "DLP and retention · SC-401 outline",
+   "whys": [
+    "Things are kept for longer, but nobody checks them.",
+    "It adds labels to content. It doesn't ask for approval.",
+    ""
+   ],
    "simpler": "Someone looks in the box before it goes to the shredder.",
    "example": "A reviewer spots a file that's part of a live dispute, and keeps it."
   },
@@ -265,6 +355,11 @@
    "answer": "Stops anyone turning it off or making it weaker, including admins",
    "body": "It can't be undone, so use it only when a rule demands it.",
    "source": "DLP and retention · SC-401 outline",
+   "whys": [
+    "It doesn't change who can read the content.",
+    "",
+    "The policy can still be seen. It just can't be made weaker."
+   ],
    "simpler": "Lock the rule and throw away the key.",
    "example": "A finance regulator asks for proof that records can't be cut short. The lock is the proof."
   },
@@ -280,6 +375,11 @@
    "answer": "Raise the confidence level, ask for nearby words, and exclude the order format",
    "body": "Tune the match before people learn to click past it.",
    "source": "DLP and retention · SC-401 outline",
+   "whys": [
+    "Then real card numbers can leak without anyone knowing.",
+    "People learn to ignore every tip, including the real ones.",
+    ""
+   ],
    "simpler": "Fix the smoke alarm. Don't take out the battery.",
    "example": "Matches fall from 400 a day to nine, and seven of those are real."
   },
@@ -294,6 +394,11 @@
    "answer": "A resignation date from HR, or the account being deleted",
    "body": "The HR connector brings in the dates.",
    "source": "Risks, alerts and activities · SC-401 outline",
+   "whys": [
+    "New laptops are ordered all the time, and don't mean that someone is leaving.",
+    "",
+    "People reset passwords every day for ordinary reasons."
+   ],
    "simpler": "The day they hand in their notice, look a little closer.",
    "example": "Someone resigns on Monday. The policy also looks back over their recent downloads."
   },
@@ -308,6 +413,11 @@
    "answer": "Pseudonymisation of user names",
    "body": "It's on by default, and only the right roles can turn it off.",
    "source": "Risks, alerts and activities · SC-401 outline",
+   "whys": [
+    "That splits up the data and still shows the names.",
+    "",
+    "It protects the log, but names still show to anyone who can open a case."
+   ],
    "simpler": "Judge the actions before you see the name.",
    "example": "The analyst sees \"User 7F2\". The name appears only once the case is approved."
   },
@@ -322,6 +432,11 @@
    "answer": "Insider Risk Management Analysts or Investigators",
    "body": "Separate roles keep the people who set the rules apart from those who read cases.",
    "source": "Risks, alerts and activities · SC-401 outline",
+   "whys": [
+    "It's far more power than they need, for as long as the case lasts.",
+    "That role can change policies, which is what you want to avoid.",
+    ""
+   ],
    "simpler": "The referee doesn't also write the rules.",
    "example": "An investigator opens a case and can't lower the threshold that created it."
   },
@@ -336,6 +451,11 @@
    "answer": "DSPM for AI and its activity explorer",
    "body": "It shows AI activity across Copilot and other apps, with sensitive data marked.",
    "source": "Risks, alerts and activities · SC-401 outline",
+   "whys": [
+    "It follows emails. It doesn't see AI prompts.",
+    "",
+    "It suggests better settings, and knows nothing about prompts."
+   ],
    "simpler": "A visitors' book for your AI tools.",
    "example": "You find one team pasting contract text into an unapproved chatbot every day."
   },
@@ -350,6 +470,11 @@
    "answer": "180 days",
    "body": "Premium keeps the key ones for a year, or up to ten with an add-on.",
    "source": "Risks, alerts and activities · SC-401 outline",
+   "whys": [
+    "",
+    "It's longer than that. Entra sign-in logs are the ones kept for 30 days.",
+    "That's the longest you can get, and it needs a Premium add-on."
+   ],
    "simpler": "About six months, unless you pay for more.",
    "example": "An incident from eight months ago is out of reach on Standard."
   },
@@ -364,6 +489,11 @@
    "answer": "Adaptive Protection",
    "body": "A person's insider risk level decides which rule applies.",
    "source": "Risks, alerts and activities · SC-401 outline",
+   "whys": [
+    "",
+    "People would have to move between tenants as their risk changes.",
+    "It treats mail by its details. It doesn't know who is risky."
+   ],
    "simpler": "The rules tighten for one person, not the whole office.",
    "example": "Someone starts copying unusual amounts of data. For them, USB copying is blocked that day."
   },
@@ -378,6 +508,11 @@
    "answer": "Communication Compliance",
    "body": "It reviews messages in Teams, email and Copilot against your policies.",
    "source": "Risks, alerts and activities · SC-401 outline",
+   "whys": [
+    "It looks for sensitive data leaving, not for how people talk to each other.",
+    "It shows where sensitive data sits, not how people behave.",
+    ""
+   ],
    "simpler": "A careful eye on how people talk, with privacy built in.",
    "example": "A threat in a Teams chat goes to a reviewer in HR, not to the person's manager."
   },
@@ -392,6 +527,11 @@
    "answer": "Put a hold on the people and places that matter",
    "body": "A hold stops evidence disappearing while you work out the search.",
    "source": "Risks, alerts and activities · SC-401 outline",
+   "whys": [
+    "That takes a long time, and people can still delete things meanwhile.",
+    "Deleting what may be evidence can break the law.",
+    ""
+   ],
    "simpler": "Freeze the scene, then start looking.",
    "example": "Three mailboxes and one site go on hold on the day the letter arrives."
   },
@@ -407,6 +547,11 @@
    "answer": "Open a case, look at the history and context, and involve HR or legal",
    "body": "There may be a good reason, and tipping them off could cost you the evidence.",
    "source": "Risks, alerts and activities · SC-401 outline",
+   "whys": [
+    "You don't know the facts yet, and there may be a good reason.",
+    "It could warn them, and evidence could disappear.",
+    ""
+   ],
    "simpler": "Look before you leap, and don't look alone.",
    "example": "It turns out to be wedding photos in a badly named folder. Nobody was accused of anything."
   }

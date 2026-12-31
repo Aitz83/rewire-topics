@@ -6,6 +6,7 @@
    "title": "Most insiders aren't villains",
    "body": "Insider risk covers careless mistakes, people under stress and accounts taken over by outsiders, as well as theft. Start from curiosity, not suspicion.",
    "source": "The idea · Microsoft Learn",
+   "blank": "careless",
    "simpler": "Ask \"what happened here?\" before \"who did this?\"",
    "example": "Someone downloads 800 files. They're moving to a new team and copying their own work. A five-minute chat closes the case."
   },
@@ -22,6 +23,7 @@
    "title": "Get HR, legal and privacy in the room first",
    "body": "This tool watches staff, so agree on the rules before you turn it on: what's watched, who sees it, and what happens next.",
    "source": "The idea · Microsoft Learn",
+   "blank": "staff",
    "simpler": "Agree on the rules of the game before the whistle blows.",
    "example": "A security team builds it alone. The first real case stalls for weeks, because nobody had agreed who may talk to the employee."
   },
@@ -44,6 +46,7 @@
    "title": "Trigger first, score second",
    "body": "Being in a policy isn't enough. Something has to happen first, such as a resignation date, before the person's activity is scored.",
    "source": "How a policy works · Microsoft Learn",
+   "blank": "resignation",
    "simpler": "The camera is on the wall, but it records only after something trips the sensor.",
    "example": "A tester copies files for a week and gets no alert. No trigger had happened, so nothing was scored."
   },
@@ -104,6 +107,7 @@
    "title": "Priority user groups raise the stakes",
    "body": "Some people can do more damage because of what they can reach. Put them in a group, and limit who can see their cases.",
    "source": "How a policy works · Microsoft Learn",
+   "blank": "reach",
    "simpler": "Watch the vault staff a bit more closely than the gift shop.",
    "example": "A group covers system admins and people on a secret merger. Only two senior investigators can open those alerts."
   },
@@ -148,6 +152,7 @@
    "title": "Slow leaks beat simple limits",
    "body": "Cumulative exfiltration detection compares someone's total over about 30 days with what's normal. It catches many small steps.",
    "source": "Spotting patterns · Microsoft Learn",
+   "blank": "30",
    "simpler": "A dripping tap can empty a tank.",
    "example": "A person takes ten files a day, always under the limit. After three weeks the total stands out against everyone else in their team."
   },
@@ -186,6 +191,7 @@
    "title": "Tell it what matters most",
    "body": "Mark important sites, labels and information types as priority content. Activity that touches them then scores higher.",
    "source": "Spotting patterns · Microsoft Learn",
+   "blank": "priority",
    "simpler": "Not every drawer holds the crown jewels.",
    "example": "Design files for the next product are priority content. A download from there outranks a hundred from the lunch menu site."
   },
@@ -224,6 +230,7 @@
    "title": "Agents can be insiders too",
    "body": "A Risky Agents template, in preview when this card was written, watches agents for risky prompts, sensitive replies and unusual activity.",
    "source": "Newer risks · Microsoft Learn",
+   "blank": "prompts",
    "simpler": "A robot colleague with a badge can also go off the rails.",
    "example": "An agent that usually reads 20 files a day opens 4,000. Someone had fed it a poisoned document."
   },
@@ -254,6 +261,7 @@
    "title": "Names are hidden until they're needed",
    "body": "Analysts see a made-up name by default. That lowers bias and protects people when the alert is nothing.",
    "source": "Privacy by design · Microsoft Learn",
+   "blank": "bias",
    "simpler": "Judge the actions before you know the face.",
    "example": "An analyst dismisses an alert about \"AnonyIS8-988\". They never learn that it was the person at the next desk."
   },
@@ -329,6 +337,7 @@
    "title": "Dismissing with a reason improves the next one",
    "body": "Give a reason each time. The patterns show which thresholds to change or what to exclude.",
    "source": "Alerts and cases · Microsoft Learn",
+   "blank": "thresholds",
    "simpler": "\"Not that one\" helps less than \"not that one, because…\".",
    "example": "Twelve alerts are dismissed with \"backup software\". The team excludes that activity, and the noise stops."
   },
@@ -359,6 +368,7 @@
    "title": "Escalate properly when it may go legal",
    "body": "Move the case to eDiscovery so content is preserved and handled in a way that stands up later.",
    "source": "Alerts and cases · Microsoft Learn",
+   "blank": "eDiscovery",
    "simpler": "If it may go to court, stop touching things and call the people with gloves.",
    "example": "A case looks like theft by someone joining a competitor. Legal takes over with a hold, before anything gets deleted."
   },
@@ -382,6 +392,7 @@
    "title": "Run analytics before you write a policy",
    "body": "Analytics scans activity and shows where risk may be, without scoring named people. It helps you choose the first policy.",
    "source": "Starting out · Microsoft Learn",
+   "blank": "named",
    "simpler": "Look at the weather map before you pack.",
    "example": "The scan shows heavy sharing with personal domains. The team starts with data leaks, not with the browser template it had in mind."
   },

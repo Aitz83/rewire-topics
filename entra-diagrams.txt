@@ -7,5 +7,6 @@ E One address book, with several guards who all read from it. | A stolen passwor
 
 S Sign-in methods · Microsoft Learn
 R Sign-in methods, from strongest to weakest | They aren't equal. The top ones can't be handed to a fake website, however good the trick is.
+B fake
 V layers | Passkeys and security keys: Tied to the real website, so a fake one gets nothing. | Authenticator with number matching: Good, but a fake page can still pass the number along. | Codes from an app: Can be typed into a fake page. | Text messages: Can also be taken by swapping the SIM. | Password only: One leak and it's over.
 E The best key won't turn in the wrong lock. | A fake sign-in page collects 50 passwords and codes. The two people with passkeys lose nothing.

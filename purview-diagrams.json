@@ -6,6 +6,7 @@
    "title": "Purview protects data in four moves",
    "body": "Most of Purview fits one line: know your data, protect it, stop it leaking, and keep or delete it on time.",
    "source": "The big picture · Microsoft Learn",
+   "blank": "leaking",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -49,6 +50,7 @@
    "title": "Labels and retention labels do different jobs",
    "body": "They sound alike and both sit on files. One is about who can open something, and the other is about how long it lives.",
    "source": "Sensitivity labels · Microsoft Learn",
+   "blank": "open",
    "diagram": {
     "type": "compare",
     "parts": [

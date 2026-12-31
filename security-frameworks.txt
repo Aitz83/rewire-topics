@@ -2,12 +2,14 @@ D Security Frameworks and NZISM
 
 S What frameworks are for · Practice
 R A framework is a map, not the journey | It helps you see what you've missed and talk about it clearly. Following one doesn't make you secure by itself.
+B missed
 E A recipe book doesn't cook dinner. | A company has every policy the framework asks for. Nobody has tested a restore from backup.
 C Framework, standard, control: what's the difference? | A framework organises your thinking, a standard sets requirements you can be checked against, and a control is the thing you actually do.
 E The plan, the rule, and the lock on the door. | "Protect access" is a goal in a framework. "Use MFA for admins" is a control you can test.
 Q Three frameworks all ask for MFA. What's the smart move? | Do it three times | *Do it once and map it to all three | Choose one and ignore the others | A control map saves work and keeps audits calm.
 E Cook once and feed three guests. | One MFA report answers the NZISM, ISO and customer questions. The team stops collecting the same evidence every quarter.
 R Compliance is the floor | Passing an audit shows you met a set of rules on a given day. Attackers don't read the report.
+B audit
 E A warrant of fitness doesn't make you a safe driver. | A firm passes in May and is breached in July, through a supplier that was out of scope.
 
 S New Zealand · GCSB and NCSC
@@ -20,6 +22,7 @@ E One is the law of the house. The other is strong advice, and you explain yours
 C What do certification and accreditation mean for a government system? | Certification checks that the controls work. Accreditation is a senior person accepting the remaining risk and letting it run.
 E The mechanic checks the plane. The captain decides to fly. | Testing finds two gaps. The accountable person accepts one for three months and wants the other fixed first.
 R Check the current version | The NZISM is updated regularly. Read the online version before you quote a control number, because numbers and wording change.
+B control
 E Don't travel with last year's timetable. | A design refers to a control that has been rewritten. The reviewer notices, and the team links to the live page from then on.
 C What does the Privacy Act 2020 ask after a serious privacy breach? | Tell the Privacy Commissioner and the affected people if it has caused, or is likely to cause, serious harm.
 E If someone could really be hurt by it, you have to speak up. | A file with addresses goes to the wrong person, including one of someone in hiding. That's serious, whatever the file's size.
@@ -50,6 +53,7 @@ S Zero trust · NIST SP 800-207
 C What are the three principles Microsoft uses for zero trust? | Verify explicitly, use least privilege, and assume breach.
 E Check every time, give only what's needed, and plan for a burglar already inside. | A manager on the office network still needs MFA, sees only their own files, and is still monitored.
 R Zero trust is a direction, not a box to buy | You move there one step at a time: identity, devices, apps, data, network. No single product gets you there.
+B identity
 E You get fit with habits, not with one pair of shoes. | A vendor promises "zero trust in a week". The team starts with MFA and device checks, and keeps going for two years.
 Q What does a policy enforcement point do? | Writes the policy, then sends it out to every device and user | *Allows or blocks each request, based on the decision made elsewhere | Stores passwords | The thinking happens in one place and the gate is in another.
 E The referee decides, and the gate opens or stays shut. | Conditional Access makes the decision. The app gets a token, or it doesn't.
@@ -66,6 +70,7 @@ E Check that all your own couriers have badges before you turn others away. | Th
 C What does MTA-STS do? | It tells other mail servers to use encrypted delivery to your domain, and to refuse if they can't.
 E "Only use the armoured van to bring me mail." | An attacker tries to strip encryption on the way. The sending server sees your policy and won't deliver over an open line.
 R New Zealand agencies are moving to open email standards | The Secure Government Email approach replaces the older SEEMail with SPF, DKIM, DMARC, and enforced encryption between servers.
+B DMARC
 E It swaps a private club for good public locks that everyone can use. | A supplier emails an agency. Now both sides use the same open standards, so no special gateway is needed.
 
 S Using them well · Practice

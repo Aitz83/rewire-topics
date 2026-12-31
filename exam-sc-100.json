@@ -28,6 +28,11 @@
    "answer": "700 out of 1,000",
    "body": "It's a scaled score, so it doesn't mean 70% of the questions.",
    "source": "About the exam · Microsoft Learn study guide",
+   "whys": [
+    "",
+    "That's too low. The pass mark is 700.",
+    "That's higher than you need. The pass mark is 700."
+   ],
    "simpler": "The mark is adjusted for how hard the questions were.",
    "example": "Don't count right answers as you go. Just give each question its fair share of time."
   },
@@ -44,6 +49,7 @@
    "title": "Read the requirement twice, then the options",
    "body": "Words like \"minimise cost\", \"least privilege\" or \"without agents\" usually decide between two good answers.",
    "source": "About the exam · Microsoft Learn study guide",
+   "blank": "least privilege",
    "simpler": "The small print picks the winner.",
    "example": "Two designs both protect the servers. One needs an agent, and the question says you can't install any."
   },
@@ -58,6 +64,11 @@
    "answer": "Backups and privileged access",
    "body": "Being able to recover and stopping attackers gaining control cut the damage the most.",
    "source": "Best practices and priorities · SC-100 outline",
+   "whys": [
+    "They're worth protecting, but some attacks will get through, so recovery and admin accounts come first.",
+    "These matter far less than being able to recover.",
+    ""
+   ],
    "simpler": "Save the lifeboats and the captain's keys first.",
    "example": "A company makes its backups undeletable and moves admins to separate accounts before buying any new tool."
   },
@@ -80,6 +91,11 @@
    "answer": "Azure landing zones",
    "body": "They bring policy, identity, network and logging from the start.",
    "source": "Best practices and priorities · SC-100 outline",
+   "whys": [
+    "A test finds holes in what's built. It doesn't give a team a starting point.",
+    "",
+    "Teams would share limits, costs and mistakes."
+   ],
    "simpler": "Hand over a house with the smoke alarms already in.",
    "example": "Each new project gets a subscription where public databases are already blocked."
   },
@@ -103,6 +119,11 @@
    "answer": "Identity: phishing-resistant MFA, Conditional Access and fewer standing admins",
    "body": "Most attacks involve identity, and it covers every app at once.",
    "source": "Best practices and priorities · SC-100 outline",
+   "whys": [
+    "",
+    "It helps, but it's slow and costly, and it does little for cloud apps.",
+    "A SIEM shows you attacks. It doesn't stop a stolen password from working."
+   ],
    "simpler": "Fix the lock everyone uses first.",
    "example": "Within a quarter all staff use strong sign-in. Network work goes into next year's budget with a clearer case."
   },
@@ -117,6 +138,11 @@
    "answer": "Defender XDR with Microsoft Sentinel",
    "body": "XDR covers the Microsoft products deeply. Sentinel brings in everything else.",
    "source": "Operations, identity and compliance · SC-100 outline",
+   "whys": [
+    "",
+    "It only sees devices, not firewalls or another cloud.",
+    "Workbooks draw charts. They don't bring alerts together into incidents."
+   ],
    "simpler": "One knows the house well. The other listens to the whole street.",
    "example": "A firewall log in Sentinel and an endpoint alert in XDR come together as one incident."
   },
@@ -139,6 +165,11 @@
    "answer": "Privileged access workstations",
    "body": "One phishing email shouldn't be able to reach your most powerful accounts.",
    "source": "Operations, identity and compliance · SC-100 outline",
+   "whys": [
+    "",
+    "If the laptop is infected, the attacker gets the password however long it is.",
+    "Both browsers run on the same laptop, so malware can reach both."
+   ],
    "simpler": "Don't open the post with the vault keys in your hand.",
    "example": "Admin roles only work from hardened devices, enforced by Conditional Access."
   },
@@ -153,6 +184,11 @@
    "answer": "An access package with an end date and reviews",
    "body": "Entitlement management handles the request, approval, expiry and clean-up.",
    "source": "Operations, identity and compliance · SC-100 outline",
+   "whys": [
+    "Someone has to remember, and partners would look like staff until then.",
+    "",
+    "You can't tell who did what, and one leaver keeps the password."
+   ],
    "simpler": "A visitor pass that turns itself off.",
    "example": "The project ends in June. Access goes away by itself, and nobody has to remember."
   },
@@ -175,6 +211,11 @@
    "answer": "Azure Policy at management group level",
    "body": "Policy blocks or fixes it, and reports on compliance.",
    "source": "Operations, identity and compliance · SC-100 outline",
+   "whys": [
+    "People forget, and new teams never saw the email.",
+    "",
+    "A role says who can do things, not how storage must be set up."
+   ],
    "simpler": "Put it in the building code, not on a poster.",
    "example": "A new subscription picks up the rule on its first day."
   },
@@ -189,6 +230,11 @@
    "answer": "Azure Arc",
    "body": "Arc makes outside servers show up as Azure resources, so plans and policies apply to them.",
    "source": "Infrastructure · SC-100 outline",
+   "whys": [
+    "",
+    "A VPN carries traffic. It doesn't make servers appear in Azure.",
+    "It's a private line to Azure. It doesn't add servers to Defender for Cloud."
+   ],
    "simpler": "It gives outside machines an Azure name badge.",
    "example": "A server in Wellington gets the same recommendations as one in Azure."
   },
@@ -211,6 +257,11 @@
    "answer": "Defender for IoT with network sensors",
    "body": "It listens to a copy of the network traffic, so it doesn't touch the machines.",
    "source": "Infrastructure · SC-100 outline",
+   "whys": [
+    "It still has to be installed, and that isn't possible here.",
+    "",
+    "Intune manages phones and PCs, not factory controllers."
+   ],
    "simpler": "Listen at the wall instead of opening the machine.",
    "example": "It spots a controller receiving commands from an office PC that never spoke to it before."
   },
@@ -225,6 +276,11 @@
    "answer": "Windows LAPS",
    "body": "It gives each PC its own password, changes it regularly and stores it safely.",
    "source": "Infrastructure · SC-100 outline",
+   "whys": [
+    "",
+    "There are thousands of PCs, and you may need a local admin when one can't reach the network.",
+    "It's still the same everywhere, so one stolen password opens every PC."
+   ],
    "simpler": "Stop using one key for every house on the street.",
    "example": "An attacker gets one laptop's local password. It doesn't work on any other."
   },
@@ -239,6 +295,11 @@
    "answer": "Entra Private Access",
    "body": "It gives access per app, not to the whole network. Internet Access does the same job for web traffic.",
    "source": "Infrastructure · SC-100 outline",
+   "whys": [
+    "That's a private line for a whole site, not access to single apps.",
+    "Bastion is for admins reaching servers, not for staff using apps.",
+    ""
+   ],
    "simpler": "A key to one room instead of the whole building.",
    "example": "A contractor reaches the job system and nothing else, even though both run on the same network."
   },
@@ -261,6 +322,11 @@
    "answer": "Workload identity federation",
    "body": "Azure trusts short-lived tokens from GitHub, so there's no secret to leak.",
    "source": "Applications and data · SC-100 outline",
+   "whys": [
+    "",
+    "A file with a secret in it is exactly what can leak.",
+    "You'd be sharing full power, and still storing a password."
+   ],
    "simpler": "Show a fresh ID each time instead of carrying a key.",
    "example": "The repository is made public by mistake. It holds no credential to steal."
   },
@@ -275,6 +341,11 @@
    "answer": "Azure API Management",
    "body": "It can check tokens, limit rates and hide the back end.",
    "source": "Applications and data · SC-100 outline",
+   "whys": [
+    "It spreads the traffic, but can't check sign-ins or limit callers.",
+    "",
+    "More power doesn't add limits, sign-in checks or logs."
+   ],
    "simpler": "Put a front desk ahead of the offices.",
    "example": "One partner's faulty loop sends 10,000 calls a minute. The limit holds, and others don't notice."
   },
@@ -289,6 +360,11 @@
    "answer": "Always Encrypted",
    "body": "Transparent encryption protects the files, but admins still see the data. Always Encrypted keeps the keys with the client.",
    "source": "Applications and data · SC-100 outline",
+   "whys": [
+    "It encrypts the files on disk. Anyone who can query the table still sees the numbers.",
+    "Admins need to get in to do their job, and once in they'd see the data.",
+    ""
+   ],
    "simpler": "Hand them a locked box to store, and keep the key.",
    "example": "An admin runs a query and sees only scrambled text. The payment app sees the number."
   },
@@ -304,6 +380,11 @@
    "answer": "Fix oversharing, add labels and DLP, then pilot with a small group",
    "body": "Copilot respects permissions, so bad permissions become easy to find.",
    "source": "Applications and data · SC-100 outline",
+   "whys": [
+    "That gives up the benefit when the real problem can be fixed.",
+    "",
+    "People could find private files on the first day, before anyone reports it."
+   ],
    "simpler": "Tidy the cupboards before you hire a very fast finder.",
    "example": "The pilot shows a salary file anyone could open. It's fixed before 3,000 people get Copilot."
   }

@@ -6,6 +6,7 @@
    "title": "How a hidden instruction steals data",
    "body": "This is indirect prompt injection. The person does nothing wrong, and the attack needs every step to work, so breaking any one stops it.",
    "source": "Prompt injection · Microsoft Learn",
+   "blank": "indirect prompt injection",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -43,6 +44,7 @@
    "title": "Layers around an AI app",
    "body": "No single control stops everything. Each layer assumes the one before it might fail.",
    "source": "Foundry guardrails · Microsoft Learn",
+   "blank": "fail",
    "diagram": {
     "type": "layers",
     "parts": [
@@ -80,6 +82,7 @@
    "title": "A chatbot and an agent carry different risks",
    "body": "The big change is that an agent can act. A wrong answer becomes a wrong action.",
    "source": "Agent identities · Microsoft Learn",
+   "blank": "act",
    "diagram": {
     "type": "compare",
     "parts": [

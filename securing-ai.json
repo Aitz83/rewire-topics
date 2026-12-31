@@ -6,6 +6,7 @@
    "title": "Copilot doesn't break permissions, it reveals them",
    "body": "It only uses what the user can already open. If a payroll file is shared with everyone, Copilot makes it easy to find.",
    "source": "How Copilot reaches data · Microsoft Learn",
+   "blank": "open",
    "simpler": "It's a fast librarian with your library card. If a private book is on the open shelf, it will find it.",
    "example": "A staff member asks \"what do managers earn?\" and gets an answer. The pay file had been open to everyone for years."
   },
@@ -58,6 +59,7 @@
    "title": "Oversharing is the first Copilot risk to fix",
    "body": "Clean up \"Everyone\" links, ownerless sites and broken permissions before a wide rollout. No AI control makes up for bad access.",
    "source": "How Copilot reaches data · Microsoft Learn",
+   "blank": "ownerless",
    "simpler": "Tidy the house before you give a tour.",
    "example": "A company finds 900 sites open to everyone. It fixes the 40 that hold sensitive data before anyone gets a licence."
   },
@@ -110,6 +112,7 @@
    "title": "Hidden isn't the same as secured",
    "body": "Restricted Content Discovery buys time. A site someone used recently can still surface for them, so finish by fixing the permissions.",
    "source": "SharePoint controls for Copilot · Microsoft Learn",
+   "blank": "permissions",
    "simpler": "A curtain isn't a lock.",
    "example": "A team hides a site and calls it done. Someone who opened a file there yesterday can still find it."
   },
@@ -134,6 +137,7 @@
    "title": "Delete old content before you switch on Copilot",
    "body": "Stale files give bad answers and extra exposure. Archive inactive sites and use retention policies to clear the rest.",
    "source": "SharePoint controls for Copilot · Microsoft Learn",
+   "blank": "retention",
    "simpler": "Clear out the fridge before you invite a cook.",
    "example": "Copilot quotes a leave policy from 2016. Once the old one is archived, the answer is right."
   },
@@ -164,6 +168,7 @@
    "title": "DLP for Copilot can block by label",
    "body": "Files and emails with labels you choose won't be processed or summarised. Copilot may still return a link to the item.",
    "source": "Purview controls for Copilot · Microsoft Learn",
+   "blank": "link",
    "simpler": "Some folders are off limits to the assistant, whoever asks.",
    "example": "Board papers are labelled Highly Confidential. Copilot gives a link and says it can't use the content."
   },
@@ -224,6 +229,7 @@
    "title": "Adaptive Protection covers AI too",
    "body": "It can stop your highest-risk users reaching sensitive content through Copilot while everybody else keeps working.",
    "source": "Purview controls for Copilot · Microsoft Learn",
+   "blank": "highest-risk",
    "simpler": "The people who worry you most get less from the AI.",
    "example": "Someone about to leave asks Copilot for client lists. The stricter policy blocks sensitive files for them only."
   },
@@ -232,6 +238,7 @@
    "title": "People use more AI than you approved",
    "body": "Endpoint DLP can block pasting sensitive data into tools like ChatGPT. Defender for Cloud Apps can find the apps and block them.",
    "source": "Purview controls for Copilot · Microsoft Learn",
+   "blank": "Endpoint DLP",
    "simpler": "If you only watch the approved tool, you miss most of the traffic.",
    "example": "A discovery report finds 60 AI sites in use. The company had approved one."
   },
@@ -278,6 +285,7 @@
    "title": "Indirect injection is the one to lose sleep over",
    "body": "Your user does nothing wrong. They ask for a summary, and an attacker's email supplies the instructions. It's also called XPIA.",
    "source": "Prompt injection · Microsoft Learn",
+   "blank": "XPIA",
    "simpler": "The victim does nothing wrong, so training them won't fix it.",
    "example": "A manager asks for a summary of the inbox. One email contains orders for the AI, not for the manager."
   },
@@ -308,6 +316,7 @@
    "title": "No single filter stops prompt injection",
    "body": "Assume some attacks get through. Limit what the AI can reach, limit what it can do, and ask a person before anything risky.",
    "source": "Prompt injection · Microsoft Learn",
+   "blank": "reach",
    "simpler": "Plan for the day the filter misses one.",
    "example": "An injected order gets past the filter. The agent can only read one folder and must ask before sending, so nothing leaks."
   },
@@ -346,6 +355,7 @@
    "title": "Prompt Shields only judge manipulation",
    "body": "They don't tell you if an answer is true, harmful or within policy. Those risks need other controls.",
    "source": "Prompt Shields · Microsoft Learn",
+   "blank": "policy",
    "simpler": "It checks for trickery, not for truth.",
    "example": "A model confidently gives the wrong refund rule. The shield stays quiet, because nobody was attacking."
   },
@@ -376,6 +386,7 @@
    "title": "Test Prompt Shields in your users' languages",
    "body": "They're mainly trained and tested on English, so detection can vary in others.",
    "source": "Prompt Shields · Microsoft Learn",
+   "blank": "English",
    "simpler": "A guard who mostly speaks English may miss a trick in another language.",
    "example": "A bot used in Samoan and Hindi is tested in both. The detection rate differs, so the team adds other limits."
   },
@@ -414,6 +425,7 @@
    "title": "An agent's guardrail can weaken the model's",
    "body": "For most prompt agents, the agent's own guardrail fully replaces the model's. A looser one on the agent wins.",
    "source": "Foundry guardrails · Microsoft Learn",
+   "blank": "replaces",
    "simpler": "The house rules can be replaced by the room's rules, even if they're softer.",
    "example": "A developer gives a test agent a light guardrail. In production, it still overrides the strict one on the model."
   },
@@ -444,6 +456,7 @@
    "title": "Guardrails don't follow models brought in from outside",
    "body": "If a prompt agent uses a connected model through an AI gateway, don't count on Foundry's guardrail to check it.",
    "source": "Foundry guardrails · Microsoft Learn",
+   "blank": "gateway",
    "simpler": "Your guard only watches your own gate.",
    "example": "An agent uses a model hosted elsewhere through a gateway. The team adds checks at the gateway too."
   },
@@ -468,6 +481,7 @@
    "title": "API keys are all or nothing",
    "body": "A Foundry key gives broad access to the resource and can't tell you who used it. Entra ID gives roles, Conditional Access and a name in the log.",
    "source": "Foundry identity and network · Microsoft Learn",
+   "blank": "Conditional Access",
    "simpler": "A key opens everything and doesn't say who used it.",
    "example": "Costs jump overnight. The log shows only \"key 1\", which six people and two apps share."
   },
@@ -536,6 +550,7 @@
    "title": "Turn on diagnostic logs before you need them",
    "body": "Without resource logs and agent traces, you can't rebuild what an AI app did during an incident.",
    "source": "Foundry identity and network · Microsoft Learn",
+   "blank": "traces",
    "simpler": "Turn the camera on before the burglary.",
    "example": "An agent sent an odd email last Tuesday. Without traces, nobody can say what made it do that."
   },
@@ -544,6 +559,7 @@
    "title": "Defender for AI Services watches AI apps while they run",
    "body": "It's a paid plan in Defender for Cloud. It checks prompts and responses, and raises alerts for jailbreaks, data leaks and stolen credentials.",
    "source": "Defender for AI Services · Microsoft Learn",
+   "blank": "jailbreaks",
    "simpler": "It's a security guard for your chatbot.",
    "example": "A public bot gets 200 jailbreak attempts from one address. An alert reaches the SOC while it's still going on."
   },
@@ -670,6 +686,7 @@
    "title": "AI alerts land with everything else",
    "body": "They flow into Defender XDR, so a jailbreak can be tied to the same user's stolen sign-in in one incident.",
    "source": "Defender for AI Services · Microsoft Learn",
+   "blank": "Defender XDR",
    "simpler": "The AI alert sits beside the rest of the story.",
    "example": "A stolen sign-in and a jailbreak attempt come from the same account ten minutes apart. One incident shows both."
   },
@@ -732,6 +749,7 @@
    "title": "Agents should borrow the user's access",
    "body": "A tool that runs with the maker's credentials can hand the maker's access to everyone who chats to the agent.",
    "source": "Governing agents · Microsoft Learn",
+   "blank": "credentials",
    "simpler": "The agent should open doors with your key, not with its maker's.",
    "example": "An HR manager builds a bot with their own access. Everyone who chats with it can now ask about salaries."
   },
@@ -754,6 +772,7 @@
    "title": "Secure AI in layers, in this order",
    "body": "Fix access, label data, add DLP, harden the app, then watch it run. Each layer catches what the last one missed.",
    "source": "Governing agents · Microsoft Learn",
+   "blank": "harden",
    "simpler": "Each fence catches what jumped the last one.",
    "example": "A label is missing, but DLP spots the card number. DLP misses one, and monitoring sees the odd download."
   }

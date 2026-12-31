@@ -10,6 +10,7 @@
    "opens": [
     "Zero Trust Exchange"
    ],
+   "blank": "VPN",
    "simpler": "It worked like a castle: hard to get in, easy to wander around once you were.",
    "example": "Someone steals a worker's VPN password. They're now on the company network and can start looking for servers.",
    "words": [
@@ -29,6 +30,7 @@
    "body": "Zero trust means being on the network earns you nothing. Each time you open an app, your identity, your device and your access are checked. You get that one app and no more.",
    "source": "Start here · Security fundamentals",
    "lesson": "Why companies are leaving the VPN",
+   "blank": "device",
    "simpler": "Instead of one front door, every room has its own lock.",
    "example": "You open the payroll app from your work laptop and it's allowed. The same request from an unknown laptop is refused.",
    "words": [
@@ -44,6 +46,7 @@
    "body": "Zscaler runs a cloud service called the Zero Trust Exchange. People and apps connect to it, not to each other. It checks each request, then joins that person to that app.",
    "source": "Start here · Zscaler Help and FAQ",
    "lesson": "Why companies are leaving the VPN",
+   "blank": "Zero Trust Exchange",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -125,6 +128,7 @@
     "Client Connector",
     "Cloud architecture"
    ],
+   "blank": "Client Connector",
    "simpler": "It's a helper on your laptop that hands your traffic to Zscaler first.",
    "example": "You open a website in a cafe. Client Connector sends the request to Zscaler before it goes anywhere else.",
    "words": [
@@ -144,6 +148,7 @@
    "body": "Zscaler runs in data centres around the world. The part that inspects your traffic is called a Service Edge, and you normally use one close to you so it stays quick.",
    "source": "Start here · Zscaler Help",
    "lesson": "How your traffic gets to Zscaler",
+   "blank": "data centres",
    "simpler": "A checkpoint near you, so there's no long detour.",
    "example": "You work from Auckland, then fly to London. Each time, a Service Edge near you does the checking.",
    "words": [
@@ -163,6 +168,7 @@
    "body": "A company sets its rules, called policy, once in its own tenant. A part called the Central Authority sends them to whichever Service Edge you reach. Your traffic never goes through it.",
    "source": "Start here · Zscaler Help",
    "lesson": "How your traffic gets to Zscaler",
+   "blank": "Central Authority",
    "diagram": {
     "type": "hub",
     "parts": [
@@ -255,6 +261,7 @@
    "opens": [
     "Internet Access (ZIA)"
    ],
+   "blank": "ZIA",
    "simpler": "It's a guard between staff and the internet.",
    "example": "Someone clicks a link in a fake delivery text. ZIA knows the site is bad and blocks it.",
    "words": [
@@ -274,6 +281,7 @@
    "body": "A proxy makes the connection for you. You talk to it, and it talks to the website. Because it sits in the middle, it can read what's passing through and stop it.",
    "source": "Start here · Zscaler Help",
    "lesson": "Safe use of the internet",
+   "blank": "middle",
    "simpler": "It fetches things for you, and checks them before handing them over.",
    "example": "You download a file. It reaches ZIA first, which scans it, then passes it to you.",
    "words": [
@@ -289,6 +297,7 @@
    "body": "URL filtering blocks types of site. Cloud App Control sets what people can do in an online app. A sandbox opens unknown files somewhere safe and watches what they do.",
    "source": "Start here · Zscaler Help",
    "lesson": "Safe use of the internet",
+   "blank": "sandbox",
    "diagram": {
     "type": "hub",
     "parts": [
@@ -387,6 +396,7 @@
     "TLS inspection",
     "Post-quantum"
    ],
+   "blank": "TLS",
    "simpler": "It's a sealed envelope. Good things and bad things both fit inside.",
    "example": "A bank page and a virus can both arrive with a padlock showing.",
    "words": [
@@ -406,6 +416,7 @@
    "body": "In TLS inspection, Zscaler makes two connections, one to you and one to the website. It unscrambles the traffic in the middle, checks for threats and leaks, then encrypts it again on the way out.",
    "source": "Start here · Zscaler Help",
    "lesson": "Looking inside locked traffic",
+   "blank": "two",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -438,6 +449,7 @@
    "body": "A website proves who it is with a certificate. When Zscaler sits in the middle, it shows its own. IT adds that certificate to work devices, or browsers would warn on every site.",
    "source": "Start here · Zscaler Help",
    "lesson": "Looking inside locked traffic",
+   "blank": "browsers",
    "simpler": "Your laptop needs to know the mailroom's stamp is a real one.",
    "example": "A new laptop shows warnings on every site. IT adds the certificate, and they stop.",
    "words": [
@@ -453,6 +465,7 @@
    "body": "A few apps refuse to work through a proxy, so they go on a bypass list and aren't inspected. Each one is a blind spot, so the list should stay short and be checked often.",
    "source": "Start here · Zscaler Help",
    "lesson": "Looking inside locked traffic",
+   "blank": "bypass",
    "simpler": "A bypass is a door with no guard. Have as few as you can.",
    "example": "A banking app breaks when it's inspected. IT adds it to the list, with a date to look at it again.",
    "words": [
@@ -517,6 +530,7 @@
     "Private Access (ZPA)",
     "Beyond users"
    ],
+   "blank": "VPN",
    "simpler": "ZIA is for going out to the internet. ZPA is for reaching the company's own apps.",
    "example": "A nurse checks the roster from home, with no VPN to turn on.",
    "words": [
@@ -536,6 +550,7 @@
    "body": "A small program called an App Connector sits near the app. It only makes outgoing connections to Zscaler. Nothing waits for calls from the internet, so attackers have nothing to find.",
    "source": "Start here · Zscaler Help",
    "lesson": "Private apps without a VPN",
+   "blank": "App Connector",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -568,6 +583,7 @@
    "body": "You first describe the app, by its name and port, as an application segment. Then you write a rule saying who can use it. Until there's a rule, everyone is blocked.",
    "source": "Start here · Zscaler Help",
    "lesson": "Private apps without a VPN",
+   "blank": "application segment",
    "simpler": "Put the app on the list, then say who may have it.",
    "example": "IT adds the payroll app on Monday, but nobody can open it until Tuesday's rule lets the finance team in.",
    "words": [
@@ -635,6 +651,7 @@
    "opens": [
     "Data protection"
    ],
+   "blank": "data loss prevention",
    "simpler": "It checks the bags on the way out.",
    "example": "Someone attaches a customer list to a personal email. DLP spots it and stops the upload.",
    "words": [
@@ -650,6 +667,7 @@
    "body": "Inline checks look at data on its way somewhere. API scanning looks at files already stored in online apps, and finds ones shared too widely. You need both.",
    "source": "Start here · Zscaler product pages",
    "lesson": "Keeping private data in",
+   "blank": "Inline",
    "diagram": {
     "type": "compare",
     "parts": [
@@ -690,6 +708,7 @@
    "body": "Lots of numbers look like a customer number. Exact data match checks against fingerprints of your actual records, so there are fewer false alarms.",
    "source": "Start here · Zscaler product pages",
    "lesson": "Keeping private data in",
+   "blank": "fingerprints",
    "simpler": "It knows your customers' numbers, not only what a number looks like.",
    "example": "A phone number in a newsletter is ignored. A real customer's number in an upload is caught.",
    "words": [
@@ -759,6 +778,7 @@
     "Digital Experience (ZDX)",
     "Rollout tips"
    ],
+   "blank": "Wi-Fi",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -795,6 +815,7 @@
    "body": "ZDX tests an app every few minutes with a probe. From 0 to 33 is poor, 34 to 65 is okay, and 66 to 100 is good.",
    "source": "Start here · Zscaler Help",
    "lesson": "Fixing slow apps and rolling it out",
+   "blank": "probe",
    "simpler": "Like a report card for how an app feels to use.",
    "example": "A team's score drops from 80 to 25 on Monday morning. IT starts looking before anyone rings.",
    "words": [
@@ -810,6 +831,7 @@
    "body": "A rollout changes how everyone connects, and that can break things. Start with the IT team, then a friendly team, then everyone. Each group finds problems while they're still small.",
    "source": "Start here · Field practice, not from Zscaler's docs",
    "lesson": "Fixing slow apps and rolling it out",
+   "blank": "friendly",
    "simpler": "Test the water with a toe, not the whole company.",
    "example": "A developer tool breaks in week one. It's fixed before the other 900 people get the change.",
    "words": [
@@ -874,6 +896,7 @@
     "AI Asset Management",
     "Secure access to AI"
    ],
+   "blank": "chatbots",
    "diagram": {
     "type": "hub",
     "parts": [
@@ -914,6 +937,7 @@
    "body": "Shadow AI is used or built without approval. You can't protect it if you don't know it's there, so finding it comes first. Zscaler's tool for that is AI Asset Management.",
    "source": "Start here · Zscaler, 2026",
    "lesson": "The three AI problems",
+   "blank": "AI Asset Management",
    "simpler": "Turn on the lights before you tidy up.",
    "example": "A first scan finds 45 AI tools in use. The company had approved three.",
    "words": [
@@ -933,6 +957,7 @@
    "body": "Blocking everything pushes people to use their own phones. It works better to allow good tools, warn on others, and stop private data going into a prompt.",
    "source": "Start here · Zscaler, 2026",
    "lesson": "The three AI problems",
+   "blank": "prompt",
    "simpler": "Say yes to the safe ones, so people don't sneak around you.",
    "example": "Staff can use the approved chatbot, but a customer list pasted into it is blocked.",
    "words": [
@@ -1000,6 +1025,7 @@
     "AI Red Teaming",
     "AI agents"
    ],
+   "blank": "prompt injection",
    "simpler": "It's talking the assistant into breaking the rules.",
    "example": "A shopper types a clever message, and a shop's bot offers a 100% discount.",
    "words": [
@@ -1015,6 +1041,7 @@
    "body": "Zscaler's AI Guard sits between people and the AI. It checks the prompt on the way in and the answer on the way out, so a trick that gets past the first check can still be caught.",
    "source": "Start here · Zscaler Help",
    "lesson": "Guarding the AI you build",
+   "blank": "prompt",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -1051,6 +1078,7 @@
    "body": "Each one, called a detector, looks for one thing, such as personal data, secrets or prompt injection. Together they lead to an action: allow, log, block, redact or coach the person.",
    "source": "Start here · Zscaler Help",
    "lesson": "Guarding the AI you build",
+   "blank": "detector",
    "simpler": "A team of specialists, each with one job.",
    "example": "A message has a phone number in it. The number is redacted, and the rest goes through.",
    "words": [
@@ -1070,6 +1098,7 @@
    "body": "Red teaming means attacking your own system to find its weak spots. It matters most for an AI agent, which can use tools and do things. A trick there can turn into an action.",
    "source": "Start here · Zscaler, 2026",
    "lesson": "Guarding the AI you build",
+   "blank": "Red teaming",
    "simpler": "Try to break in yourself, then fix what you find.",
    "example": "Testers trick a travel agent AI into booking a flight for a stranger. It's fixed before launch.",
    "words": [

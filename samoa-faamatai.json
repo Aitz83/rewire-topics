@@ -7,6 +7,7 @@
    "title": "A matai title is a job as much as an honour",
    "body": "A matai holds a chiefly title. It stands for leadership, service and responsibility to an ‘āiga (extended family), a village and the wider community.",
    "source": "What it is · Ministry for Pacific Peoples",
+   "blank": "service",
    "diagram": {
     "type": "hub",
     "parts": [
@@ -123,6 +124,7 @@
    "title": "A saofa‘i is the ceremony that makes it official",
    "body": "Chiefs and orators gather in the meeting house. There are speeches, family lines are recited and ‘ava is shared, then the new matai's family puts on a feast.",
    "source": "Becoming a matai · Fa‘amatai overview, Wikipedia",
+   "blank": "family lines",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -164,6 +166,7 @@
    "title": "One title can be shared",
    "body": "A family can agree to give the same title to several people. Each keeps their own first name after it, so you can tell them apart.",
    "source": "Becoming a matai · Fa‘amatai overview, Wikipedia",
+   "blank": "first name",
    "simpler": "Several people can carry one family name of honour.",
    "example": "It's described as having a fasi igoa, a piece of the title."
   },
@@ -201,6 +204,7 @@
    "title": "The fono o matai runs the village",
    "body": "The council of matai meets to settle village matters and keep order. Samoa has hundreds of these councils, and a 1990 law recognised their authority.",
    "source": "Village and land · Fa‘amatai overview, Wikipedia",
+   "blank": "council",
    "simpler": "It's a council, and a kind of court, made up of the village's title holders.",
    "example": "A fono might set a curfew for evening prayers or decide a fine for fighting."
   },
@@ -231,6 +235,7 @@
    "title": "Where you sit says who you are",
    "body": "In a meeting house, the posts mark places. Leading chiefs sit at the end posts, orators at the front, and those making the ‘ava at the back.",
    "source": "Village and land · Fa‘amatai overview, Wikipedia",
+   "blank": "posts",
    "diagram": {
     "type": "compare",
     "parts": [
@@ -290,6 +295,7 @@
    "title": "You still need a title to stand for Parliament",
    "body": "Everyone can vote now, but candidates must be matai. A member of parliament is a chief and a politician at once.",
    "source": "Titles and politics · Politics of Samoa, Wikipedia",
+   "blank": "vote",
    "simpler": "Family service comes before a political career.",
    "example": "A candidate needs their family's trust for a title before they ask for anyone's vote."
   },

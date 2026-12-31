@@ -43,6 +43,7 @@
    "title": "Sign-in methods, from strongest to weakest",
    "body": "They aren't equal. The top ones can't be handed to a fake website, however good the trick is.",
    "source": "Sign-in methods · Microsoft Learn",
+   "blank": "fake",
    "diagram": {
     "type": "layers",
     "parts": [

@@ -6,90 +6,131 @@ E AZ-104 asks how to build it. AZ-305 asks which one to build, and why. | Severa
 
 S Identity, governance and monitoring · AZ-305 outline
 Q Several teams need to search logs from many apps, but each should only see its own. What do you recommend? | A separate tenant for each team | *One Log Analytics workspace with resource-based access | A storage account that every team can read | People see logs for the resources they already have rights to.
+N Splitting tenants splits up identity and admin too, just to separate some logs. | Then every team can see everyone's logs, and searching them is hard.
 E One library where your card opens your shelves. | The security team sees everything, and the web team sees only its own app.
 Q Logs must go to a third-party security tool as they happen. Where do you send them? | A storage account | *Event Hubs | A Log Analytics workspace with long retention | Event Hubs streams data out. Storage suits cheap long-term keeping.
+N Storage is good for keeping logs cheaply, but it doesn't stream them out as they happen. | That's for searching and keeping logs inside Azure, not passing them on live.
 E A pipe, not a tank. | Diagnostic settings send events to a hub, and the other tool reads from it.
 Q Developers want to see slow requests and failures inside their web app. What do you recommend? | *Application Insights | Network Watcher | Azure Advisor, with weekly reports | It traces requests, dependencies and errors.
+N Network Watcher looks at network paths and traffic, not the code in an app. | Advisor suggests improvements to resources. It doesn't trace requests.
 E A heart monitor for the app. | It shows one slow database call behind every late page.
 Q An app on Azure servers must read secrets with no stored credentials. What do you design? | A service principal with a yearly secret | *A managed identity with access to Key Vault | A configuration file that only admins can read | Nothing to store means nothing to leak.
+N The secret still has to be kept somewhere and changed every year. | It's still a stored password, and anyone who gets that file has it.
 E The app shows its own face, not a borrowed key. | A copied config file tells an attacker nothing.
 Q Customers need to sign up for your app with an email or a social account. What fits? | *Microsoft Entra External ID | Guest accounts made by the helpdesk | Entra Domain Services with a trust | It keeps customers apart from staff.
+N That doesn't scale to customers, and it mixes them in with your partners. | It gives older apps a managed domain. It isn't a sign-up service for customers.
 E A public entrance, separate from the staff door. | A shopper signs up with Google, and never appears in the staff directory.
 Q An old app in Azure needs Kerberos and LDAP, and nobody wants to run domain controllers. What do you recommend? | Entra ID on its own | *Entra Domain Services | A managed identity for each user of the app | It gives you a managed domain with the older protocols.
+N Entra ID uses modern sign-in methods. It doesn't offer LDAP or classic Kerberos domain join by itself. | Managed identities are for apps and resources, not people.
 E Rent the old machinery without looking after it. | The app joins the managed domain, and no code changes.
 Q A company has separate rules for production and testing across 30 subscriptions. How do you organise them? | By the age of each subscription | *Management groups for each set of rules | One resource group that holds everything | Policies pass down, so each side gets its own.
+N Age tells you nothing about which rules a subscription needs. | A resource group can't stretch across subscriptions.
 E Two floors, each with its own house rules. | Production denies public addresses. Testing only reports them.
 Q Finance wants costs split by department, but resources are mixed together. What's the simplest design? | One subscription for each person | *Tags for department, required by policy | A different region for each department | A policy stops people forgetting, and cost reports can group by tag.
+N That's hundreds of subscriptions to look after, and it groups costs by person, not department. | Region affects speed, price and where data lives. It shouldn't be used to split a bill.
 E Name labels on the lunches in a shared fridge. | The monthly report splits one bill into six.
 Q New subscriptions should arrive with networking, policy and logging already in place. What do you recommend? | A checklist for project managers | *An Azure landing zone | A larger budget for each new team | It's a tested starting design that you can deploy as code.
+N A checklist relies on people doing every step by hand, the same way each time. | More money doesn't set up networking, policy or logging.
 E Move into a flat with power and locks already working. | A new team starts building on day one, inside the rules.
 Q Contractors need access to a set of apps for 60 days, with approval. What do you design? | Permanent guest accounts | *An access package with an expiry date | A shared account with a new password each month | It bundles access, approval and an end date.
+N Permanent accounts are still there on day 61, unless someone remembers to remove them. | With a shared account you can't tell who did what, and access still doesn't end by itself.
 E A visitor pack that expires. | On day 61, all of the access goes at once.
 Q You want to manage on-site servers with Azure roles and policies. What brings them in? | *Azure Arc | Azure Bastion | Azure Migrate, with an assessment | They can then use Azure roles, policy and monitoring.
+N Bastion gives secure remote sessions to servers that are already in Azure. | Migrate helps you plan and make a move. These servers are staying where they are.
 E One keyring for both buildings. | An on-site Linux server follows the same policy as the cloud ones.
 
 S Data storage · AZ-305 outline
 Q You're moving an old SQL Server app that uses SQL Agent jobs and queries across databases. What needs the fewest changes? | Azure SQL Database | *Azure SQL Managed Instance | Azure Cosmos DB with a new data model | It's nearly the same as SQL Server, but managed for you.
+N It doesn't have SQL Agent, and queries across databases are limited, so you'd have to rework the app. | Cosmos DB isn't SQL Server, so you'd be rewriting the app.
 E Move the furniture, don't rebuild it. | The jobs run on the first night after the move.
 Q Fifty small databases are each busy at different times. What saves money? | *An elastic pool | One large database for each customer | A separate server for each database | They share one set of resources.
+N Each customer still pays for a peak they rarely reach. | Each database still has to pay for its own busiest hour, whichever server it's on.
 E A shared pot instead of fifty small ones. | One shop's lunch rush uses what another shop leaves idle.
 Q A database is used for a few hours a day, at random times. Which compute choice fits? | Provisioned, sized for the peak | *Serverless, which pauses when idle | Business Critical with a readable copy | You pay for what's used while it's awake.
+N You'd pay for the peak all day, though it's only used for a few hours. | That's the dearest tier, built for busy systems that can't slow down.
 E A light with a motion sensor. | A test database costs almost nothing at the weekend.
 Q One database will grow to 60 TB. Which Azure SQL Database tier is made for that? | General Purpose | *Hyperscale | Basic, with extra storage added | It splits storage from compute and grows as needed.
+N It suits everyday databases, but its size limit is far below 60 TB. | Basic is for tiny databases of up to 2 GB.
 E A warehouse that adds shelves by itself. | Backups stay quick even as it passes 20 TB.
 Q An app needs millisecond reads and writes in several regions at once. Which database do you recommend? | Azure SQL Database with a failover group | *Azure Cosmos DB with multi-region writes | Azure Files shared across the regions | It copies data worldwide, and lets you choose how strict the consistency is.
+N Only one region takes writes at a time. The others can only be read. | It's a file share, not a database, and it doesn't take writes in several regions at once.
 E A branch in every city that can also take deposits. | Shoppers in Auckland and London both write to a nearby copy.
 Q What matters most when you choose a Cosmos DB partition key? | A short and memorable name | *Many values that spread the load evenly | Using the date, so new items stay together | A poor key sends everyone to one partition.
+N Nobody sees the name while the app is running. How the values spread is what counts. | All of today's writes then hit one partition, which is the hot spot you want to avoid.
 E Don't make everyone queue at one till. | Customer ID spreads orders well. "Country" puts most of them in one place.
 Q Analysts want to query huge amounts of raw files, with folder-level permissions. What storage do you recommend? | Azure Files on the premium tier | *Data Lake Storage | Table storage with one row for each file | It's blob storage with real folders and fine-grained access.
+N It's a file share for servers and people, not made for querying huge data sets. | Table storage holds small rows of data, not large raw files.
 E A filing room with locks on each drawer. | The sales folder opens for sales analysts only.
 Q You need to copy data each night from 12 different sources and reshape it. What do you recommend? | Azure Queue Storage | *Azure Data Factory | Azure Front Door with caching | It connects to many sources and runs pipelines on a timetable.
+N A queue passes small messages between apps. It doesn't copy or reshape data. | Front Door delivers web traffic to users. It has nothing to do with nightly loads.
 E A conveyor belt with a timetable. | By 6 am, last night's sales are clean and ready.
 Q Several servers need to share files using normal Windows paths. What do you recommend? | Blob storage in the archive tier | *Azure Files | One managed disk attached to all of them | It works over SMB, so apps see a normal file share.
+N Archive files take hours to bring back, and blob storage isn't a normal Windows share. | Shared disks need special cluster software, or the servers damage each other's data.
 E The office shared drive, without the office server. | An old app opens its Z: drive just as before.
 
 S Business continuity · AZ-305 outline
 Q The business can lose at most five minutes of data. Which target is that? | RTO | *RPO | SLA, measured over a month | RPO is how much data you can lose. RTO is how long you can be down.
+N RTO is about time: how long you can be down before it's back. | An SLA is a promise about uptime. It doesn't say how much data you may lose.
 E How far back does the last save go? | A daily backup can't meet it, but continuous copying can.
 Q Servers must be running in another region within an hour of a disaster. What do you recommend? | Azure Backup with daily copies | *Azure Site Recovery | Availability zones in the main region | It keeps copies ready and starts them in order.
+N Restoring servers from a backup can take many hours, and you could lose a day of data. | Zones protect you from losing a building, not the whole region.
 E A spare car with the engine warm. | The database starts first, then the app, then the website.
 Q An Azure SQL database must fail over to another region without changing the connection string. What do you design? | A nightly copy to storage | *A failover group | Zone redundancy, turned on in the main region | The app uses one name that always points to the live side.
+N Restoring a copy takes time, and the restored database has a new address. | It keeps you running inside one region. It doesn't move you to another.
 E Call forwarding for your database. | The region goes down, and the app reconnects to the same name.
 Q Attackers often try to delete backups. What do you add to the design? | More frequent backups | *Immutable vaults and multi-user approval | Backups kept on the same servers for speed | Backups can't be deleted early, and risky changes need a second person.
+N An attacker with admin rights deletes ten backups as easily as one. | Then an attack on the servers takes the backups as well.
 E A safe with a timer and two keys. | A stolen admin account can't wipe the recovery points.
 Q An app must stay up if one data centre in the region fails. What's the simplest design? | *Spread it over availability zones | Keep a copy in another country | Take a backup every 15 minutes | Zones are separate buildings with their own power and network.
+N That's planning for losing the whole region, which is more than was asked and harder to run. | Backups help you recover afterwards. The app would still go down.
 E Don't put every egg in one building. | Zone 2 floods, and users don't notice.
 Q Users overwrite files in blob storage by accident. What should the design include? | A read-only lock on the storage account | *Versioning and soft delete | A copy in the archive tier each month | You can go back to an earlier version or undo a delete.
+N Then nobody can change its settings, but people could still overwrite the files. | You'd lose up to a month of changes, and archive files take hours to open.
 E Track changes for your files. | Yesterday's price list comes back in a minute.
 Q A database must be recoverable as it was at 2:14 pm, before a bad script ran. What provides that? | Geo-replication | *Point-in-time restore | A failover group in a second region | Replication would copy the mistake too.
+N The bad script's changes are copied to the second region within seconds. | It keeps the database running, mistakes included. It can't go back in time.
 E Rewind to just before the spill. | You restore to 2:13 and copy the missing rows back.
 Q Reports must be kept for ten years, but the database only keeps short-term backups. What do you add? | *A long-term retention policy | A larger service tier | An extra readable copy in the region | It keeps weekly, monthly or yearly backups for up to ten years.
+N A bigger tier gives more speed. It doesn't keep backups for ten years. | A copy shows today's data, not the data from years ago.
 E Put one yearly photo in the album. | The auditor asks about 2027, and there's a backup.
 
 S Infrastructure design · AZ-305 outline
 Q A team wants containers with full control of Kubernetes. Which service do you recommend? | Azure Container Instances | *Azure Kubernetes Service | Azure Functions on the Consumption plan | Container Apps is simpler, but hides the Kubernetes API.
+N It runs single containers, with no Kubernetes to control. | Functions runs pieces of code. It hides the platform from you.
 E Buy the whole kitchen, not a ready meal. | They need special controllers that only a real cluster allows.
 Q Code should run for a second or two when a file arrives. What's the cheapest fit? | A virtual machine that checks a folder | *Azure Functions | An App Service plan that's always on | You pay for each run, and nothing in between.
+N You'd pay for a server all day, just to do a second or two of work. | It would work, but you pay for it even when nothing arrives.
 E A light that turns on when you walk in. | Ten files a day cost less than a cent.
 Q A bank must run 5,000 simulations overnight, each on its own. What do you recommend? | *Azure Batch | Azure Logic Apps | One very large virtual machine | It creates a pool of machines, runs the jobs and removes the machines.
+N Logic Apps joins services together with steps. It isn't built for heavy calculations. | One machine would work through them far more slowly, and you'd lose everything if it failed.
 E Hire a crowd for one night. | By morning the results are in, and the machines are gone.
 Q Orders must be handled in order, exactly as they came in for each customer. Which service? | Event Grid | *Service Bus with sessions | Queue Storage with many readers | Sessions keep related messages together and in order.
+N It sends out news of events, but doesn't promise that they arrive in order. | With many readers, two orders for one customer can be handled at once or out of turn.
 E A numbered queue for each family. | "Cancel" never arrives before "order".
 Q Many small apps should react when a blob is created. What passes on that news? | Event Hubs | *Event Grid | Service Bus with one queue for each file | Event Grid announces that something happened. Event Hubs takes in huge streams of data.
+N Event Hubs is for taking in floods of data, not for telling apps that one thing happened. | You'd end up with a new queue for every blob, which nobody could manage.
 E A tap on the shoulder, not a parcel. | One upload triggers a thumbnail, a scan and an index update.
 Q Millions of sensor readings arrive every minute. What takes them in? | Event Grid | *Event Hubs | A Logic App for each sensor | It's built for very large streams, and several readers can use the same data.
+N It's for announcing single events, not taking in a constant flood of readings. | Thousands of workflows would cost a lot and be hard to look after.
 E A motorway, not a side street. | One reader draws a live chart while another saves the raw data.
 Q Partners need to call your APIs with limits, keys and one front address. What do you recommend? | *API Management | Azure Load Balancer | A public address for each API | It checks, limits and publishes APIs in one place.
+N It spreads traffic between servers. It doesn't know about keys or limits. | Every API then needs its own limits, keys and protection.
 E A receptionist for all of your services. | One partner sends too many calls and is slowed, while others aren't.
 Q The same product details are read thousands of times a minute. How do you take the load off the database? | Add more indexes to every table | *Cache them in Azure Managed Redis | Move the database to another region | Memory is much faster than going back to the database.
+N Indexes make each read faster, but the database still has to answer every one. | The same reads just land in a different place.
 E Keep the popular items on the counter. | Page loads drop, and so does the size of database you need.
 Q Settings for 20 services should live in one place, with switches to turn features on. What do you recommend? | Environment variables on each server | *Azure App Configuration | A shared spreadsheet with version numbers | Keep secrets in Key Vault and link to them.
+N You'd have to change 20 services one by one, and restart many of them. | Services can't read it safely, and one typing mistake could break them all.
 E One control panel for the whole house. | A new feature is turned on for 5% of users, then for all.
 Q Before a move to Azure, you need to know what servers exist and what they'd cost. Which tool? | *Azure Migrate | Azure Monitor | Azure Advisor, after the move is finished | It finds servers, suggests sizes and estimates cost.
+N It watches what's already running. It doesn't plan a move or estimate its cost. | Advisor helps with resources that are already in Azure, and this has to come before the move.
 E Count the boxes before you book the truck. | It finds 30 servers that nobody uses, so they aren't moved.
 Q You must move 200 TB, but the office has a slow connection. What do you recommend? | AzCopy, running at night | *Azure Data Box | A second VPN tunnel to the same region | Microsoft ships you a device, you fill it and send it back.
+N On a slow line, 200 TB could take months, even if it ran every night. | A second tunnel still shares the same slow connection.
 E A truck full of disks beats a thin wire. | It takes two weeks instead of most of a year.
 Q A web app runs in two regions and needs one address, fast delivery and a WAF. What fits? | Azure Load Balancer | *Azure Front Door | Application Gateway in just one region | It works worldwide at the edge. Application Gateway belongs to one region.
+N It works at the network level. It has no WAF and doesn't speed up web pages. | It has a WAF, but if that one region fails, the address goes with it.
 E One front door that opens onto the nearest shop. | A region fails, and visitors land in the other one.
 Q A head office needs a private link to Azure with steady speed, not over the internet. What do you recommend? | *ExpressRoute | A point-to-site VPN | VNet peering with the office network | A site-to-site VPN is cheaper, but it runs over the internet.
+N That connects single laptops, and it runs over the internet. | Peering joins Azure networks to each other. It can't reach an office.
 E Your own lane, not the public motorway. | Backups finish on time even when the internet is busy.

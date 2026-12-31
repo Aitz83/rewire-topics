@@ -20,6 +20,11 @@
    "answer": "Add a DNS record",
    "body": "A TXT record is the usual choice.",
    "source": "Tenants and workloads · AB-650 outline",
+   "whys": [
+    "",
+    "An invoice shows who paid for the domain, but Microsoft checks control of it through DNS.",
+    "Nobody at Microsoft phones the owner. The check is automatic."
+   ],
    "simpler": "Put a sign only the owner could put up.",
    "example": "The record goes in, and the domain shows as verified a few minutes later."
   },
@@ -34,6 +39,11 @@
    "answer": "Group-based licensing",
    "body": "Join the group, get the licence.",
    "source": "Tenants and workloads · AB-650 outline",
+   "whys": [
+    "Sharing one account hides who did what, and it doesn't license each person.",
+    "It would work, but someone has to do it every week, and it's out of date in between.",
+    ""
+   ],
    "simpler": "The team shirt comes with joining the team.",
    "example": "A transfer from Sales swaps one set of licences for the other."
   },
@@ -48,6 +58,11 @@
    "answer": "Service health",
    "body": "It lists current incidents and planned advisories.",
    "source": "Tenants and workloads · AB-650 outline",
+   "whys": [
+    "Secure Score rates your security settings. It says nothing about outages.",
+    "",
+    "The audit log shows what people did, not whether a service is running slowly."
+   ],
    "simpler": "Check the power company's page before you call an electrician.",
    "example": "It shows a known issue in your region, so you tell staff and wait."
   },
@@ -62,6 +77,11 @@
    "answer": "Restoring many sites and mailboxes quickly",
    "body": "It's for fast recovery, such as after ransomware. Retention is for keeping records.",
    "source": "Tenants and workloads · AB-650 outline",
+   "whys": [
+    "",
+    "Keeping records for a set time is what retention policies are for.",
+    "It covers Exchange, OneDrive and SharePoint, not the files on a laptop's own disk."
+   ],
    "simpler": "A fast rewind button.",
    "example": "400 sites are put back to how they were last night."
   },
@@ -76,6 +96,11 @@
    "answer": "Sending the traffic out to the internet locally",
    "body": "Sending it through a distant head office adds delay.",
    "source": "Tenants and workloads · AB-650 outline",
+   "whys": [
+    "New laptops still send their traffic the long way round.",
+    "",
+    "Moving a tenant is a huge job, and the delay comes from the office's own route to the internet."
+   ],
    "simpler": "Use the nearest on-ramp.",
    "example": "The Dunedin office stops sending its traffic through Auckland."
   },
@@ -90,6 +115,11 @@
    "answer": "Assign it an Exchange Online Plan 2 licence",
    "body": "Without a licence, the limit is 50 GB.",
    "source": "Tenants and workloads · AB-650 outline",
+   "whys": [
+    "A contact is only an address book entry for someone outside. It can't hold any mail.",
+    "",
+    "Members can open the mailbox, but they don't change how much it holds."
+   ],
    "simpler": "Small locker free, big locker costs.",
    "example": "The support mailbox is full, so it gets a licence and grows to 100 GB."
   },
@@ -104,6 +134,11 @@
    "answer": "A private channel",
    "body": "Only its members can open it and read what's inside.",
    "source": "Tenants and workloads · AB-650 outline",
+   "whys": [
+    "A tag lets you mention several people at once. Everyone in the team can still read the messages.",
+    "Hiding a guest list doesn't hide what's said in the channel.",
+    ""
+   ],
    "simpler": "A side room off the main hall.",
    "example": "The managers discuss pay without making a whole new team."
   },
@@ -118,6 +153,11 @@
    "answer": "A meeting policy for Copilot and transcription",
    "body": "Admins choose whether Copilot needs a saved transcript.",
    "source": "Tenants and workloads · AB-650 outline",
+   "whys": [
+    "A label protects the meeting and its content. This choice is made in a meeting policy or the meeting's options.",
+    "",
+    "Language settings change the words on screen, not what gets saved."
+   ],
    "simpler": "Take notes, then throw the recording away.",
    "example": "A legal team gets help during the call, and nothing is kept."
   },
@@ -132,6 +172,11 @@
    "answer": "Through the group's owners and members",
    "body": "Add people to the group, and they get the site too.",
    "source": "Tenants and workloads · AB-650 outline",
+   "whys": [
+    "Permissions on single files are hard to keep track of, and soon nobody knows who has what.",
+    "A company-wide link lets in far more people than the group.",
+    ""
+   ],
    "simpler": "Manage the club list, not each chair.",
    "example": "A new team member sees the site, mailbox and calendar at once."
   },
@@ -146,6 +191,11 @@
    "answer": "An administrative unit",
    "body": "The role then only works on the people inside the unit.",
    "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "whys": [
+    "A written rule doesn't stop anything. That role could still change the whole tenant.",
+    "A second tenant splits up the company's email, Teams and licences just to limit one helpdesk.",
+    ""
+   ],
    "simpler": "Keys for one floor.",
    "example": "They can help Wellington staff, but not the chief executive in Auckland."
   },
@@ -160,6 +210,11 @@
    "answer": "Fewer than five",
    "body": "Keep two emergency accounts, and give everyone else smaller roles.",
    "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "whys": [
+    "",
+    "Each extra one is another way for an attacker to take over the whole tenant.",
+    "If that one account is locked out, nobody can get in to fix it."
+   ],
    "simpler": "Few master keys, but never just one.",
    "example": "Fourteen become three, and the rest get the roles they really use."
   },
@@ -174,6 +229,11 @@
    "answer": "Use Microsoft Graph PowerShell with a CSV file",
    "body": "The older MSOnline module has been retired.",
    "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "whys": [
+    "Two thousand edits by hand would take days and bring in mistakes.",
+    "That would cut people off from their mail and files just to change a title.",
+    ""
+   ],
    "simpler": "A stamp, not a pen.",
    "example": "A ten-line script finishes in a few minutes."
   },
@@ -188,6 +248,11 @@
    "answer": "External collaboration settings",
    "body": "You choose who is allowed to invite.",
    "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "whys": [
+    "Teams has its own guest settings, but the rule about who may invite is set in Entra.",
+    "Password protection blocks weak passwords. It has nothing to do with guests.",
+    ""
+   ],
    "simpler": "Visitors can't bring visitors.",
    "example": "Only staff in one role can invite people from now on."
   },
@@ -202,6 +267,11 @@
    "answer": "A custom banned password list",
    "body": "Entra Password Protection also blocks close variations.",
    "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "whys": [
+    "Changing how the page looks doesn't check what people type into it.",
+    "",
+    "Reset lets people change a password they've forgotten. It doesn't judge how easy a new one is to guess."
+   ],
    "simpler": "A list of names that aren't allowed.",
    "example": "\"C0mpany2026!\" is refused as well."
   },
@@ -216,6 +286,11 @@
    "answer": "Password writeback",
    "body": "It sends the new password back to on-premises Active Directory.",
    "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "whys": [
+    "Teams licensing has no effect on how passwords reach the office network.",
+    "",
+    "Conditional Access decides who can sign in to cloud apps. It doesn't copy passwords anywhere."
+   ],
    "simpler": "Tell both offices about the new key.",
    "example": "After writeback is on, one reset works everywhere."
   },
@@ -230,6 +305,11 @@
    "answer": "The sign-in logs",
    "body": "They show the reason, such as a blocked policy or failed MFA.",
    "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "whys": [
+    "It shows who has used Teams, not why a sign-in failed.",
+    "",
+    "A message trace follows emails. It doesn't record sign-ins."
+   ],
    "simpler": "Read the doorman's notes.",
    "example": "It says a policy needs a compliant device, and theirs isn't."
   },
@@ -244,6 +324,11 @@
    "answer": "A Conditional Access policy using sign-in risk",
    "body": "It needs Entra ID P2.",
    "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "whys": [
+    "",
+    "Retention decides how long content is kept. It plays no part in signing in.",
+    "A report tells you afterwards. It can't ask for MFA at the time."
+   ],
    "simpler": "Ask for more ID when something looks off.",
    "example": "A sign-in from an odd network is challenged. Normal ones aren't."
   },
@@ -258,6 +343,11 @@
    "answer": "Preset security policies",
    "body": "Choose Standard or Strict, and Microsoft keeps them up to date.",
    "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "whys": [
+    "",
+    "Mail flow rules handle special cases, and one for each threat would never keep up.",
+    "Old custom policies may be weaker than today's advice, and nobody updates them for you."
+   ],
    "simpler": "The set menu.",
    "example": "Executives get Strict, and everyone else gets Standard."
   },
@@ -272,6 +362,11 @@
    "answer": "Attack simulation training",
    "body": "It sends safe fakes and can assign lessons.",
    "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "whys": [
+    "Threat Explorer looks into real threats that have already arrived.",
+    "A block list stops certain senders. It doesn't test or teach anyone.",
+    ""
+   ],
    "simpler": "A fire drill for phishing.",
    "example": "14% click the first time, and 5% after training."
   },
@@ -286,6 +381,11 @@
    "answer": "Restricted entities in the Defender portal",
    "body": "Fix the cause first, as the account may be stolen.",
    "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "whys": [
+    "The recycle bin brings back deleted items. It doesn't lift a sending block.",
+    "The licence is fine. The block comes from Defender, so that's where it's removed.",
+    ""
+   ],
    "simpler": "Don't return the car keys until you know who was driving.",
    "example": "You reset the password, remove a strange rule, then release it."
   },
@@ -300,6 +400,11 @@
    "answer": "Run it in simulation mode",
    "body": "You see what would match, with nobody blocked.",
    "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "whys": [
+    "People would be blocked from real work before you knew the rule was wrong.",
+    "That's still enforcing it, and one team pays for your mistakes.",
+    ""
+   ],
    "simpler": "A practice run.",
    "example": "It would have blocked 300 normal invoices, so you narrow it."
   },
@@ -314,6 +419,11 @@
    "answer": "A retention policy",
    "body": "Labels protect, DLP stops leaks, and retention keeps or deletes.",
    "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "whys": [
+    "",
+    "Encryption controls who can open the file. The owner can still delete it.",
+    "A policy tip warns someone who's about to share. It doesn't keep a copy."
+   ],
    "simpler": "Lock, guard, archive.",
    "example": "A deleted plan is found three years later."
   },
@@ -328,6 +438,11 @@
    "answer": "A sensitivity label policy",
    "body": "The policy decides who sees the labels in their apps.",
    "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "whys": [
+    "An alert policy tells admins that something happened. It doesn't protect a file.",
+    "",
+    "A distribution list is only for sending email to a group."
+   ],
    "simpler": "Make the stamps, then hand them out.",
    "example": "\"Confidential\" appears in Word for the people in the policy."
   },
@@ -342,6 +457,11 @@
    "answer": "Purview DSPM",
    "body": "It shows prompts and sensitive data shared with AI apps.",
    "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "whys": [
+    "Service health shows outages and planned changes, not how people use AI.",
+    "Billing shows what you're paying, not what was typed or shared.",
+    ""
+   ],
    "simpler": "A view over the shoulder of your AI use.",
    "example": "It finds customer lists being pasted into a free chatbot."
   },
@@ -356,6 +476,11 @@
    "answer": "Automated investigation in Defender",
    "body": "You approve or reject the fixes in the action centre.",
    "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "whys": [
+    "",
+    "The profile page shows who the person is, not what the attack did.",
+    "eDiscovery finds and holds content for legal work. It doesn't investigate threats."
+   ],
    "simpler": "An assistant that gathers the evidence first.",
    "example": "It finds the same email in six more mailboxes."
   },
@@ -370,6 +495,11 @@
    "answer": "An access review with automatic removal",
    "body": "No answer can be set to mean no access.",
    "source": "Governing and securing Microsoft 365 · AB-650 outline",
+   "whys": [
+    "",
+    "A reminder relies on one person remembering, and it doesn't remove anyone.",
+    "New sites do nothing about the guests who are still in the old one."
+   ],
    "simpler": "Reapply for your visitor pass.",
    "example": "22 guests aren't confirmed, so they're removed."
   },
@@ -384,6 +514,11 @@
    "answer": "Only what that user already has access to",
    "body": "So fix oversharing before you roll it out.",
    "source": "Copilot and agents · AB-650 outline",
+   "whys": [
+    "Copilot uses the person's own permissions, so it can't open what they can't.",
+    "",
+    "It also draws on files that others have shared with them, not just their own."
+   ],
    "simpler": "It reads with your eyes.",
    "example": "It quotes a pay file because the site was shared with everyone."
   },
@@ -398,6 +533,11 @@
    "answer": "Restricted Content Discovery",
    "body": "Permissions stay the same. The content is just harder to stumble on.",
    "source": "Copilot and agents · AB-650 outline",
+   "whys": [
+    "That one changes who can open the site, which the question says to leave alone.",
+    "Deleting the files goes much further than keeping them out of search.",
+    ""
+   ],
    "simpler": "Take the book out of the catalogue, but leave it on the shelf.",
    "example": "The merger site stops showing up in answers, and its team can still use it."
   },
@@ -412,6 +552,11 @@
    "answer": "Restricted Access Control",
    "body": "People outside the group are blocked, whatever links they have.",
    "source": "Copilot and agents · AB-650 outline",
+   "whys": [
+    "That only makes the site harder to find. Anyone with permission can still open it.",
+    "",
+    "A banner asks people to be careful. It doesn't stop them."
+   ],
    "simpler": "Change the lock, so old keys don't work.",
    "example": "A link from 2022 now shows \"access denied\"."
   },
@@ -426,6 +571,11 @@
    "answer": "Run data access governance reports",
    "body": "They're part of SharePoint Advanced Management.",
    "source": "Copilot and agents · AB-650 outline",
+   "whys": [
+    "Owners often don't know their site is overshared, and many won't reply.",
+    "By then, people may already have seen things they shouldn't.",
+    ""
+   ],
    "simpler": "Check for unlocked doors before the guests arrive.",
    "example": "The report lists 60 sites open to everyone in the company."
   },
@@ -440,6 +590,11 @@
    "answer": "A DLP policy for the Copilot location",
    "body": "It can stop Copilot using labelled files and emails.",
    "source": "Copilot and agents · AB-650 outline",
+   "whys": [
+    "",
+    "A second label only describes the file again. Something still has to stop Copilot using it.",
+    "Conditional Access controls signing in to an app, not which files Copilot can summarise."
+   ],
    "simpler": "\"Don't read this one out loud.\"",
    "example": "Copilot gives a link to the file but won't summarise it."
   },
@@ -454,6 +609,11 @@
    "answer": "The agent registry",
    "body": "It covers Microsoft agents and others that have been found.",
    "source": "Copilot and agents · AB-650 outline",
+   "whys": [
+    "The licence page counts licences. It doesn't list agents.",
+    "Message centre announces changes that are coming. It isn't an inventory.",
+    ""
+   ],
    "simpler": "The staff list for robots.",
    "example": "You find 90 agents, and 12 of them have no owner."
   },
@@ -468,6 +628,11 @@
    "answer": "Agent 365 lists and governs agents, Entra gives them identities",
    "body": "Conditional Access for agents is set in Entra.",
    "source": "Copilot and agents · AB-650 outline",
+   "whys": [
+    "",
+    "They do different jobs: one is a control centre and the other is an identity service.",
+    "Both are for real use, and they work together."
+   ],
    "simpler": "One is the staff list. The other issues the badges.",
    "example": "You block an agent in one place and limit its sign-ins in the other."
   },
@@ -482,6 +647,11 @@
    "answer": "Nobody is responsible for what it does",
    "body": "The admin centre shows agents without owners, so you can give them a new one.",
    "source": "Copilot and agents · AB-650 outline",
+   "whys": [
+    "",
+    "An agent keeps running after its owner leaves, which is exactly the worry.",
+    "Its answers don't depend on who owns it."
+   ],
    "simpler": "A dog off its lead.",
    "example": "An old agent still has access to the finance site, and nobody is checking."
   },
@@ -496,6 +666,11 @@
    "answer": "An admin reviews the request",
    "body": "You can approve, reject or block them.",
    "source": "Copilot and agents · AB-650 outline",
+   "whys": [
+    "",
+    "An agent open to everyone could show the wrong data, so it needs a check first.",
+    "A licence lets a person use Copilot. It doesn't check whether an agent is safe."
+   ],
    "simpler": "Check the stall before it opens at the market.",
    "example": "One agent wants to read all mail, so it's sent back."
   },
@@ -510,6 +685,11 @@
    "answer": "The Copilot usage report",
    "body": "It shows active users for each app.",
    "source": "Copilot and agents · AB-650 outline",
+   "whys": [
+    "They show that someone signed in, not whether they used Copilot.",
+    "That page is about network speed, not who is using what.",
+    ""
+   ],
    "simpler": "Check who's using the gym membership.",
    "example": "Forty licences haven't been used in a month, so they move to other people."
   },
@@ -524,6 +704,11 @@
    "answer": "Budgets and alerts for pay-as-you-go",
    "body": "You can see which agents and groups spend the most.",
    "source": "Copilot and agents · AB-650 outline",
+   "whys": [
+    "That stops the useful agents along with the costly ones.",
+    "These agents are charged by use, so more licences for everyone would add to the cost without setting a limit.",
+    ""
+   ],
    "simpler": "Watch the meter.",
    "example": "One busy agent turns out to be 70% of the bill."
   },
@@ -538,6 +723,11 @@
    "answer": "A Copilot connector",
    "body": "It brings the content in and respects who can see it.",
    "source": "Copilot and agents · AB-650 outline",
+   "whys": [
+    "A guest account lets a person in. It doesn't bring in a system's content.",
+    "A label protects content that's already there. It doesn't connect anything.",
+    ""
+   ],
    "simpler": "Add another bookcase to the library.",
    "example": "\"What's open for this customer?\" now includes their tickets."
   },
@@ -552,6 +742,11 @@
    "answer": "The web search policy for Copilot",
    "body": "It can be set for some users or for everyone.",
    "source": "Copilot and agents · AB-650 outline",
+   "whys": [
+    "The spam filter only deals with incoming email.",
+    "Copilot's web search doesn't go through the user's browser.",
+    ""
+   ],
    "simpler": "Keep the windows shut.",
    "example": "Legal staff get answers from company files only."
   },
@@ -566,6 +761,11 @@
    "answer": "Give its identity an access package that expires",
    "body": "Agent identities can use the same governance as people.",
    "source": "Copilot and agents · AB-650 outline",
+   "whys": [
+    "",
+    "Owner is more than it needs, and it would never end.",
+    "Then nobody can tell the agent from the person, and it gets everything they have."
+   ],
    "simpler": "A temporary badge for a temporary worker.",
    "example": "In April, the access goes unless its sponsor renews it."
   }

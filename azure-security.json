@@ -58,6 +58,7 @@
    "title": "New virtual networks no longer get free internet access",
    "body": "With API versions after 31 March 2026, new virtual networks use private subnets by default. Give them an explicit way out, such as NAT Gateway.",
    "source": "Network basics · Microsoft Learn",
+   "blank": "NAT Gateway",
    "simpler": "The back gate used to be open. Now you have to build one.",
    "example": "A new template deploys fine but Windows Update fails. The subnet needs a NAT gateway or a firewall route."
   },
@@ -252,6 +253,7 @@
    "title": "A managed identity beats a stored password",
    "body": "Azure gives the resource its own identity and looks after the credential, so there's nothing for you to leak or rotate.",
    "source": "Private access and secrets · Microsoft Learn",
+   "blank": "credential",
    "simpler": "The app wears a staff badge instead of carrying a key.",
    "example": "A function reads from storage with its own identity. The connection string is deleted from the settings for good."
   },

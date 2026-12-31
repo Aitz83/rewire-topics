@@ -6,6 +6,7 @@
    "title": "A detection is a product, not a query",
    "body": "It has a purpose, an owner, tests, and a plan for what the analyst does next. A query without those is just noise waiting to happen.",
    "source": "Thinking in detections · Practice",
+   "blank": "owner",
    "simpler": "Don't just build the alarm. Decide who answers it.",
    "example": "A clever rule fires at 3 am. The alert says \"suspicious\" and nothing else, so the analyst closes it."
   },
@@ -44,6 +45,7 @@
    "title": "Coverage maps can flatter you",
    "body": "One weak rule turns a box green. Ask whether the rule would catch a real attacker, not whether it exists.",
    "source": "Thinking in detections · Practice",
+   "blank": "green",
    "simpler": "A smoke alarm in the hallway doesn't mean every room is covered.",
    "example": "A technique has a green box. A test shows the rule catches only one old tool by name."
   },
@@ -88,6 +90,7 @@
    "title": "Logs arrive late",
    "body": "Events can take minutes to show up. If you look only at when the event happened, late ones slip between runs. Use the ingestion time as well.",
    "source": "Sentinel rules · Microsoft Learn",
+   "blank": "ingestion",
    "simpler": "The letter is dated Monday but arrives on Wednesday.",
    "example": "A cloud log lands 20 minutes late, after the rule has passed. Checking ingestion_time() catches it on the next run."
   },
@@ -126,6 +129,7 @@
    "title": "New rules may belong in Defender",
    "body": "Microsoft now recommends custom detections in Defender XDR for new rules. Check where your team should build before you add more.",
    "source": "Sentinel rules · Microsoft Learn",
+   "blank": "custom detections",
    "simpler": "The workshop is moving, so don't build new shelves in the old one.",
    "example": "A team planned 20 new Sentinel rules. It tries the first three as custom detections and compares them."
   },
@@ -218,6 +222,7 @@
    "title": "False positives cost trust",
    "body": "Each one teaches analysts to click \"close\". Fix a noisy rule quickly, or turn it off until you can.",
    "source": "Tuning and testing · Practice",
+   "blank": "noisy",
    "simpler": "The boy who cried wolf wasn't wrong every time, only often enough.",
    "example": "A rule fires 200 times a week and is always harmless. The one real case is closed in four seconds."
   },
@@ -256,6 +261,7 @@
    "title": "A silent rule needs checking too",
    "body": "No alerts can mean no attacks, or broken data. Alert when a log source goes quiet.",
    "source": "Tuning and testing · Practice",
+   "blank": "log source",
    "simpler": "If the baby monitor makes no sound at all, check the battery.",
    "example": "Firewall logs stop on a Sunday. The \"no data\" alert means someone fixes it on Monday, not in March."
   },

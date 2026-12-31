@@ -4,16 +4,20 @@ G Samoan
 L Reading Samoan out loud | Sounds
 S Start here · Ministry for Pacific Peoples
 R You already know most of the sounds | The core Samoan alphabet has 14 letters: the vowels a, e, i, o and u, and nine consonants. If you've heard te reo Māori, the vowels will sound familiar.
+B vowels
 E Learn a small set of sounds and you can say almost any word. | Mālō, a way to say hi, only uses four letters: m, a, l and o.
 W Vowels: The letters a, e, i, o and u. | Consonants: All the letters that aren't vowels.
 R G is a soft "ng" | In Samoan, g sounds like the "ng" at the end of "sing". It's never the hard g in "garden". Try it with gagana, which means language.
+B language
 E Hum the end of "sing". That's the sound. | Gagana sounds like "nga-nga-na".
 W Gagana: Language.
 R The mark ‘ is a small catch in your throat | It's called a glottal stop, and it's the catch in the middle of "uh-oh". It counts as a letter, so a word with it can mean something else.
+B glottal stop
 V compare | Without the mark: With the mark | ulu (head): ‘ulu (breadfruit) | fai (to do): fa‘i (banana)
 E Listen for the little stop in "uh-oh". | Ulu is your head. ‘Ulu is a breadfruit.
 W Glottal stop: The short catch in the middle of "uh-oh", written ‘ in Samoan.
 R A line over a vowel means hold it longer | The line is called a macron. Ā is a longer a. Like the glottal stop, it can change what a word means.
+B macron
 V compare | Short vowel: Long vowel | tama (boy): tamā (father) | ava (respect): āvā (wife)
 E See a line, stretch the sound. | Tama is a boy. Stretch the end to say tamā, and it's a father.
 W Macron: The line over a vowel, as in ā, that means hold the sound longer.
@@ -27,16 +31,20 @@ E Stretch the end and the boy becomes the dad. | Someone introduces their tamā,
 L Saying hello and goodbye | Greetings | Cheering people on
 S Start here · Ministry for Pacific Peoples
 R Start with tālofa or mālō | Tālofa is hello, and it suits almost anyone. Mālō is more like hi, for friends. Mālō also means well done, so you'll hear it a lot.
+B well done
 E Tālofa is hello. Mālō is hi. | You say mālō to a cousin at the door, and tālofa to a neighbour you've only met once.
 W Tālofa: Hello. | Mālō: Hi. It also means well done.
 R Add a word to show more respect | Lava adds weight, so tālofa lava is a warmer, more respectful hello. Mālō le soifua is a formal greeting that suits elders.
+B elders
 E The longer greeting is the more respectful one. | You meet a friend's grandparents and say mālō le soifua.
 W Lava: Very, or truly. It makes the word before it stronger. | Mālō le soifua: A respectful hello.
 R Ask how someone is, and answer | ‘O ā mai oe? asks one person how they are. Manuia, fa‘afetai means well, thank you. To ask them back, say ‘Ae ā oe?
+B thank you
 V flow | ‘O ā mai oe?: How are you? | Manuia, fa‘afetai.: Well, thank you. | ‘Ae ā oe?: And you?
 E One question, one answer, then send it back. | An aunty asks ‘O ā mai oe? You say manuia, fa‘afetai, and ask ‘Ae ā oe?
 W ‘O ā mai oe?: How are you? (to one person) | Manuia: Well. It's also in lots of good wishes. | Fa‘afetai: Thank you. | ‘Ae ā oe?: And you?
 R Say goodbye with tōfā | Tōfā is goodbye, and fā is short for it, like bye. Tōfā soifua is the respectful one.
+B respectful
 E Fā is bye. Tōfā is goodbye. Tōfā soifua is farewell. | You call fā to your mates and say tōfā soifua to an elder.
 W Tōfā: Goodbye. | Fā: Bye. | Tōfā soifua: A respectful goodbye.
 Q You're meeting a friend's grandparents. Which greeting shows the most respect? | Fā | Mālō | *Mālō le soifua | Mālō on its own is casual, and fā is a goodbye.
@@ -49,16 +57,20 @@ E It's the quick bye. | You wave from the car and call fā.
 L Being polite | Manners
 S Start here · Ministry for Pacific Peoples
 R Three polite words start the same way | Fa‘amolemole is please, fa‘afetai is thank you, and fa‘amalie atu is sorry. They all start with fa‘a, so listen for what comes next.
+B sorry
 V compare | Samoan: English | fa‘amolemole: please | fa‘afetai: thank you | fa‘amalie atu: sorry
 E Same start, different ends. | You ask for a drink with fa‘amolemole and take it with fa‘afetai.
 W Fa‘amolemole: Please. | Fa‘amalie atu: Sorry.
 R Make a thank you bigger | Fa‘afetai tele lava means thank you very much. Tele adds much, and lava makes it stronger still.
+B tele
 E Add more words for more thanks. | Someone drives you home. You say fa‘afetai tele lava.
 W Tele: Much, or a lot. | Fa‘afetai tele lava: Thank you very much.
 R Say tulou when you walk in front of people | Tulou means excuse me. You say it when you pass in front of people who are sitting, usually with your head lowered. It shows respect for their space.
+B respect
 E It asks pardon for crossing in front of someone. | The TV is on and the elders are watching. You lower your head, say tulou, and walk past.
 W Tulou: Excuse me, said when you pass in front of people.
 R Yes, no, and have you eaten? | ‘Ioe is yes and leai is no. You may be asked ‘Ua ē ‘ai?, which means have you eaten? It's a kind way to look after a guest.
+B leai
 E Two short answers cover a lot. | An aunty asks ‘Ua ē ‘ai? You say leai, and a plate of food appears.
 W ‘Ioe: Yes. | Leai: No. | ‘Ua ē ‘ai?: Have you eaten?
 P You need to cross the room. Your grandparents are sitting and talking, and you'll pass in front of them. | What do you say? | Fa‘afetai | *Tulou | Leai | Tulou asks pardon for passing in front of them. Fa‘afetai is thank you and leai is no.
@@ -71,13 +83,16 @@ E Say no, and expect a plate. | You say leai, and you're told to sit down.
 L Meeting people and family | Meeting people
 S Start here · Ministry for Pacific Peoples
 R Ask a name, and give yours | ‘O ai lou igoa? means what is your name? Answer with ‘O lo‘u igoa ‘o, then your name. Igoa is name, lou is your, and lo‘u is my.
+B Igoa
 V flow | ‘O ai lou igoa?: What is your name? | ‘O lo‘u igoa ‘o Sina.: My name is Sina. | ‘Ae ā oe?: And you?
 E Swap lou for lo‘u and you've gone from your to my. | A child asks ‘O ai lou igoa? You say ‘O lo‘u igoa ‘o, then your name.
 W Igoa: Name. | Lou: Your. | Lo‘u: My. The catch in the middle is the only difference from "your".
 R Say where you're from | ‘O fea e te sau ai? asks where you're from. Answer with ‘Ou te sau mai and the place. Niu Sila is New Zealand.
+B Niu Sila
 E They ask where, and you answer with the place at the end. | ‘Ou te sau mai Niu Sila: I'm from New Zealand.
 W Fea: Where. | Sau: Come. | Niu Sila: New Zealand.
 R Mother, father, friend | Tinā is mother, tamā is father, and uō is friend. Each ends in a long vowel, so hold the last sound.
+B uō
 E Three people, three long endings. | You introduce lo‘u tinā, my mother.
 W Tinā: Mother. | Tamā: Father. | Uō: Friend.
 Q What does "‘O ai lou igoa?" ask? | Where you're from | *What your name is | Whether you've eaten | Igoa is name, and lou is your.
@@ -90,14 +105,17 @@ E Tinā is mum. Tamā is dad. | Someone introduces lo‘u tinā, and you greet t
 L Counting | Numbers
 S Start here · Ministry for Pacific Peoples
 R One to five | Tasi, lua, tolu, fā, lima. Lima is also the word for hand, and a hand has five fingers.
+B hand
 V flow | tasi: 1 | lua: 2 | tolu: 3 | fā: 4, which is also short for goodbye. | lima: 5, and also a hand.
 E Count them on one hand and finish on lima. | You count the plates on the table: tasi, lua, tolu, fā, lima.
 W Tasi: One. | Lua: Two. | Tolu: Three. | Lima: Five. It also means hand.
 R Six to ten | Ono, fitu, valu, iva, sefulu. Say them after lima until they run on without thinking.
+B sefulu
 V flow | ono: 6 | fitu: 7 | valu: 8 | iva: 9 | sefulu: 10
 E Five more, ending on sefulu. | You count people into two cars, and stop at sefulu.
 W Ono: Six. | Fitu: Seven. | Valu: Eight. | Iva: Nine. | Sefulu: Ten.
 R Bigger numbers are built from small ones | Sefulu ma le tolu is ten and three, so 13. Put the small number first to count tens: lua sefulu is two tens, so 20.
+B 13
 V compare | After sefulu, add it: Before sefulu, count tens | sefulu ma le lua (12): lua sefulu (20) | sefulu ma le tolu (13): tolu sefulu (30)
 E After ten you add. Before ten you count tens. | A birthday card for someone turning 30 says tolu sefulu.
 W Ma le: And, when you join numbers.

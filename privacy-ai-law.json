@@ -6,6 +6,7 @@
    "title": "New Zealand privacy law is built on principles",
    "body": "The Privacy Act 2020 has 13 information privacy principles, plus 3A. They cover information from collection to disposal. This is general learning, not legal advice.",
    "source": "New Zealand privacy · Privacy Commissioner",
+   "blank": "13",
    "simpler": "They're road rules for people's information.",
    "example": "A gym asks for a passport number to sell a day pass. The first question is whether it needs it at all."
   },
@@ -256,6 +257,7 @@
    "title": "There's no single AI law in New Zealand",
    "body": "Existing laws still apply to AI, including the Privacy Act, consumer law and human rights law.",
    "source": "Putting it to work · Privacy and AI governance",
+   "blank": "consumer law",
    "simpler": "A new tool doesn't mean the old rules stop.",
    "example": "An AI system turns people down unfairly because of age. \"The computer did it\" isn't a defence."
   },

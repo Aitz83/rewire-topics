@@ -6,6 +6,7 @@
    "title": "How a hybrid key exchange works",
    "body": "It uses an old method and a new one together. An attacker has to break both to read anything.",
    "source": "Hybrid key exchange · IETF and Zscaler, 2026",
+   "blank": "both",
    "diagram": {
     "type": "flow",
     "parts": [

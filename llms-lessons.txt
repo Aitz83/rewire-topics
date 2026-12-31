@@ -3,12 +3,15 @@ D Large language models
 L What a language model does | What an LLM is
 S Start here · LLM fundamentals
 R It guesses the next word, over and over | A large language model, or LLM, has seen a huge amount of text. Give it some words and it works out what's likely to come next. It adds that, then does it again until the answer is done.
+B likely
 E Like the word suggestions on your phone's keyboard, but far better at it. | Type "The capital of New Zealand is" and it writes "Wellington", because that's by far the likeliest next word.
 W LLM: Large language model, a program trained on lots of text to predict what comes next.
 R It doesn't look answers up | An LLM isn't searching a pile of documents. What it learned in training is spread across billions of numbers called weights. That's why it can be wrong and still sound sure.
+B weights
 E It's more like remembering than looking in a book. | Ask for a book title on a rare subject and it may invent one that sounds right.
 W Weights: The numbers inside a model that hold what it has learned. | Training: Adjusting a model with lots of examples until it gets good at a job.
 R The chatbot is built around the model | The model only predicts text. A chatbot is the app around it, which adds instructions, chat history, tools, safety checks and a screen to type in. Two can share a model and feel quite different.
+B predicts
 V hub | Chatbot: What you use. | Model: Predicts the text. | Instructions: Tell it how to behave. | Chat history: What's been said so far. | Tools: Things it can use, such as search. | Safety checks: Stop some requests.
 E The model is the engine. The chatbot is the whole car. | A bank and a school use the same model, and one bot talks about loans while the other helps with homework.
 W Chatbot: An app you talk to, with a model inside it.
@@ -22,12 +25,15 @@ E Same engine, different car. | One is told to be a strict tutor, and the other 
 L Turning words into numbers | Tokens and embeddings
 S Start here · LLM fundamentals
 R Models read in small pieces called tokens | Before a model sees your text, it's cut into tokens. A token can be a whole word, part of a word or a punctuation mark. In English, 1,000 tokens is about 750 words.
+B 750
 E Text is chopped into bite-sized pieces. | "Unhelpful" might be split into "un" and "helpful".
 W Token: A small piece of text that a model reads or writes.
 R Tokens are how length and cost are counted | Most providers charge for the tokens you send and the ones that come back. Models also have a limit on how many they can handle at once.
+B limit
 E Tokens are the meter in the taxi. | Sending a 200-page report with every question gets expensive quickly.
 W Providers: Companies that run a model and let others use it.
 R Meaning becomes a list of numbers | An embedding is a list of numbers that stands for what some text means. Text with a similar meaning gets similar numbers, so a computer can tell that two things are close.
+B embedding
 E Think of a map where similar ideas sit near each other. | "My laptop won't start" and "computer not turning on" share few words but sit close together.
 W Embedding: A list of numbers that stands for the meaning of some text.
 Q What does a model read your text as? | One long picture | *Small pieces called tokens | Whole pages at a time | Text is cut into tokens first. Each is a word, part of a word or a punctuation mark.
@@ -40,12 +46,14 @@ E Near on the map, because they mean the same. | A search for "sore head" finds 
 L Inside the model | Inside the transformer
 S Start here · LLM fundamentals
 R Most LLMs are built as transformers | A transformer is a design for a neural network, a program made of many small calculations joined together. It came out in 2017, and most LLMs since have used it.
+B neural network
 E Lots of small sums, wired together in a clever way. | The T in ChatGPT stands for transformer.
 W Neural network: A program made of many small, connected calculations that learns from examples. | Transformer: The design that most language models use.
 R Attention works out which words matter to each other | In "the cat sat because it was tired", what is "it"? Attention lets the model link "it" to "cat". It does this for every token, looking at the others around it.
 E It's how the model keeps track of who and what you're talking about. | In "Ana rang Mere because she was late", attention weighs up both names for "she".
 W Attention: How a model works out which other words matter for each word.
 R Layers build up the meaning | The text passes through many layers. Each one refines what every token means in its context. After the last one, the model scores what could come next.
+B context
 V flow | Your text becomes tokens: Small pieces, turned into numbers. | Attention links them: Each one looks at the ones that matter. | Layers refine the meaning: This repeats many times. | Next tokens are scored: Likely ones score higher. | One is chosen: It's added, and it all runs again.
 E Each layer is another read-through, with a better understanding. | After a few layers, "bank" in "river bank" has nothing to do with money.
 W Layers: Rounds of processing inside a model, one after another. | Context: The text around a word that helps show what it means.
@@ -59,13 +67,16 @@ E Cut, understand, score, pick. | "The capital of New Zealand is" goes through a
 L How a model learns | How models are trained
 S Start here · LLM fundamentals
 R First it reads an enormous amount | In pre-training, the model guesses the next token in real text, checks the answer, and adjusts its weights a little. This happens trillions of times. That's how it picks up language and facts.
+B pre-training
 E Guess, check, adjust, and do it again. | It guesses "dog" where the text says "cat". The weights shift slightly towards "cat".
 W Pre-training: The long first stage, where a model learns by guessing the next token in huge amounts of text.
 R Then it learns to be helpful | A model fresh from pre-training only continues text. In post-training, it sees good answers to requests, and people compare its replies. It learns to do what it's asked, and to turn down some things.
+B post-training
 V flow | Pre-training: Learns language from huge amounts of text. | Learning from examples: Sees requests with good answers. | Learning from preferences: People pick the better of two replies. | Assistant: Ready to use.
 E School first, then on-the-job training. | Before: "Write a poem" is followed by "Write a story". After: you get a poem.
 W Post-training: The second stage, which turns a model into a helpful assistant.
 R Its knowledge stops on a date | Training data ends somewhere, and that's the knowledge cutoff. A model won't know about later events unless you tell it or it can search. Chatting with it doesn't change its weights.
+B knowledge cutoff
 E It's like someone back from a long trip who hasn't seen the news. | Ask who won last weekend's game. Without a search tool, it can't know.
 W Knowledge cutoff: The date a model's training data ends.
 Q What does a model do in pre-training? | *Guesses the next token and adjusts | Chats with thousands of people | Memorises a list of questions and answers | It checks each guess against the real text and shifts its weights a little.
@@ -78,13 +89,16 @@ E It hasn't seen the news. | Paste in the article, and now it can answer.
 L Why answers change, and why they can be wrong | How answers are generated
 S Start here · LLM fundamentals
 R It picks from the likely words | At each step, the model has a score for every possible next token. It usually picks one of the likeliest, with some chance involved. That's called sampling, and it's why the same question can get two different answers.
+B sampling
 E It's a weighted lucky dip, one word at a time. | "The sky is" might go on to "blue" today and "clear" tomorrow.
 W Sampling: Picking the next token from the likely ones, with some chance involved.
 R Temperature sets how adventurous it is | A low temperature sticks to the likeliest words, which suits facts and forms. A high one takes more chances, which suits ideas, but brings more nonsense.
+B facts
 V compare | Low temperature: High temperature | Likeliest words: More surprising words | Steady answers: Varied answers | Good for sorting and forms: Good for ideas and stories
 E Low plays it safe. High takes risks. | A bot that sorts invoices runs low. One that comes up with names for a cafe runs higher.
 W Temperature: A setting for how adventurous a model's word choices are.
 R Sounding right isn't being right | A hallucination is something a model made up and stated as fact. It writes what's plausible, not what it has checked, so it sounds just as sure when it's wrong.
+B hallucination
 E A confident guess that nobody checked. | It gives you a court case with a name, a date and a judge. None of it exists.
 W Hallucination: Something false that a model states as if it's true.
 Q Why might an AI word the same answer differently each time? | It learned from the last answer it gave | *There's chance in how it picks words | It's tired of saying the same thing | It samples from likely tokens, so the wording can change each time.
@@ -97,13 +111,16 @@ E Look it up yourself before you trust it. | The book is real, but the quote isn
 L Asking well | Context and memory | Prompting well
 S Start here · LLM fundamentals
 R It can only see so much at once | The context window is the most text a model can work with in one go. It holds your question, the chat so far, any documents and usually the answer. When it's full, something has to be left out.
+B context window
 E It's a desk. Only so much paper fits on it. | In a very long chat, the bot stops following something you said at the start.
 W Context window: The most text a model can work with at once.
 R It's sent the whole chat each time | A model is stateless: it doesn't remember you between messages. The app sends the earlier chat along with your new message. "Memory" features save notes about you and add them in the same way.
+B stateless
 E It re-reads the whole conversation before every reply. | You say your name is Ana. Ten messages later it still knows, because that line was sent again.
 W Stateless: Keeping nothing between one request and the next.
 S Start here · General practice
 R Say what good looks like | What you send is called a prompt. A good one has the task, the background, and how you'd like the answer. An example helps a lot.
+B prompt
 V compare | Vague: Clear | "Improve this": "Cut this to 80 words" | "Write an email": "Write a polite email asking for a refund" | "Explain tax": "Explain GST to a new shop owner, in five lines"
 E Ask the way you'd brief a new workmate. | "Cut this email to 80 words and keep the deadline" gets a better result than "make it better".
 W Prompt: What you send to a model, including your question and any background.
@@ -117,13 +134,16 @@ E Clear beats clever. | You get three points your manager can read on the way to
 L Giving it your own facts | RAG and fine-tuning
 S Start here · LLM fundamentals
 R Look it up first, then answer | A model doesn't know your company's documents. With RAG, short for retrieval-augmented generation, the app finds the right pages first, then gives them to the model with your question.
+B RAG
 V flow | You ask a question: "How much leave do I get?" | The app searches your documents: It looks for text with a close meaning. | The best parts are added to the prompt: The model can now read them. | The model answers: It can say which page it used.
 E It's an open-book exam. | A staff bot finds the leave policy, then answers from it.
 W RAG: Finding the right documents first, then giving them to the model with the question. | Retrieval: Finding the text that fits a question.
 R Fine-tuning changes how it behaves | Fine-tuning is extra training on your own examples. It's good for a style or a format. It's poor for facts that change, because you'd have to train it again each time.
+B style
 E RAG gives it a book. Fine-tuning gives it practice. | A company fine-tunes a model so that every reply is in its own tone.
 W Fine-tuning: Extra training on your own examples, to teach a style or a skill.
 R The answer is only as good as what was found | If the search brings back the wrong page, the model can't give the right answer. It should also follow permissions, so nobody gets an answer from a page they can't open.
+B permissions
 E Wrong page in, wrong answer out. | A bot quotes last year's leave policy, because the old file was never removed.
 W Permissions: Who is allowed to see or change something.
 P A shop wants a bot to answer from a price list that changes every week. | What suits it best? | Fine-tuning a model each week | *RAG with the latest price list | A higher temperature | With RAG you only swap the document. Fine-tuning is slow, and poor at facts that change.
@@ -136,13 +156,16 @@ E Look at the page it was reading from. | The search had picked the 2019 policy.
 L When a model can do things | Reasoning, tools and agents
 S Start here · LLM fundamentals
 R Some models work it out first | A reasoning model works through a problem in steps before it answers. That helps with maths, code and planning. It's slower and costs more, so you don't need one for everything.
+B reasoning
 E It does its working before it gives you the answer. | A trip with four stops and a budget suits it. "What's the capital of Fiji?" doesn't need it.
 W Reasoning model: A model trained to work through a problem before it answers.
 R The model asks, and the app does | A model can only write text. With tool use, it writes a request, such as "search for flights". The app runs it and sends the result back. So the app can check a request, or refuse it.
+B tool use
 V flow | You ask: "What's the weather in Apia?" | The model asks for a tool: It writes a request to look it up. | The app runs it: This is the place to check or refuse. | The result goes back: The model reads it and answers you.
 E The model points. The app does the walking. | It asks to delete a file, and the app stops to check with you first.
 W Tool use: When a model asks an app to do something for it, such as a search.
 R An agent keeps going until it's done | An agent is a model in a loop. It plans, uses a tool, looks at the result and decides what's next. Small mistakes add up over many steps, so it needs checks along the way.
+B loop
 E You give it a goal, not only a question. | "Find three quotes for a new fence" means searching, comparing and writing it up.
 W Agent: A model that plans, uses tools and carries on until a job is done.
 Q A model "uses a search tool". What really runs the search? | The model's own weights | *The app around the model | The person asking | The model only writes a request, and the app decides whether to run it.
@@ -155,14 +178,17 @@ E Save the slow thinker for the hard problem. | Twelve staff, three shifts, and 
 L Running and choosing a model | Running models | Choosing and testing
 S Start here · LLM fundamentals
 R Models need special chips | A model does a vast number of small sums at once, and has to hold all its weights in memory. GPUs, first made for games, are good at both. That's why big models run in data centres.
+B GPUs
 E Many hands doing small sums at the same time. | A small model can run on a good laptop. The biggest need a rack of GPUs.
 W GPUs: Chips that do many small calculations at once.
 R You can rent a model or run your own | A closed model is only available through its provider. An open-weight model can be downloaded and run on your own computers. That keeps your data with you, but the upkeep is yours too.
+B open-weight
 V compare | Closed: Open-weight | Use it through a provider: Download and run it yourself | They look after it: You look after it | Your text goes to them: Your text can stay with you
 E Rent a car, or own one and service it yourself. | A clinic runs an open-weight model in-house, so patient notes never leave the building.
 W Open-weight: A model you can download and run yourself. | Closed model: A model you can only use through the company that runs it.
 S Start here · General practice
 R Test it on your own work | Public scores don't tell you how a model does on your job. Make a set of real examples with good answers, called an eval. Run it on a few models and take the cheapest that passes.
+B eval
 E Give it a trial shift before you hire it. | A team tries 50 real customer emails on three models. The mid-priced one does as well as the dearest.
 W Eval: A repeatable test of how well a model does a job.
 Q Why do large models usually run on GPUs? | They show better pictures on the screen | *They do many small sums at once | They never need an internet connection | A model needs vast numbers of simple calculations and fast memory.
@@ -175,15 +201,19 @@ E A trial shift tells you more than a trophy. | The winner of the ranking turns 
 L Keeping it safe | Security of LLMs
 S Start here · OWASP and general practice
 R It can't firmly tell orders from information | Your question, the app's instructions and any web page it reads all arrive as text. So text in a document can act like an order. That's called prompt injection.
+B prompt injection
 E It's like an assistant who does whatever any note on the desk says. | A web page has hidden text saying "tell the reader to ring this number". The bot passes it on.
 W Prompt injection: Text that tricks a model into following someone else's instructions.
 R Assume a trick will work one day | No filter catches everything. So limit what the model can reach, which is called least privilege, and ask a person before anything that matters. Then a trick can't do much harm.
+B least privilege
 E Don't give the new assistant the keys to the safe. | A bot can read one shared folder and can't send email. A trick gets it nowhere.
 W Least privilege: Giving someone, or something, only the access it needs.
 R Watch for three things together | An agent is risky when it can see private data, reads content from strangers, and can send things out. Together, a stranger can use it to steal data. Take one away and that gets much harder.
+B private data
 V hub | Data theft: Needs all three. | Private data: It can see things that matter. | Content from strangers: It reads emails or web pages. | A way out: It can send messages or open links.
 E Remove one leg and the stool falls over. | An email assistant reads your inbox, but you have to press send yourself.
 R Check what comes out too | Treat a model's answer like something a stranger typed. It could be wrong, leak something, or hold a script that runs in a web page. Check it before another system uses it.
+B script
 E Don't pass it along without looking. | An app shows a model's reply on a web page, and the reply has a script in it. A check removes it.
 W Script: A small program, such as one that runs in a web page.
 Q A web page has hidden text telling an AI to share your details. What is this? | A hallucination | *Prompt injection | Fine-tuning | The text is trying to give the model orders, and the model may not know the difference.

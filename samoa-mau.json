@@ -7,6 +7,7 @@
    "title": "New Zealand troops landed on 29 August 1914",
    "body": "About 1,400 soldiers came ashore at Apia, soon after the First World War began. Germany's officials didn't surrender formally, but nobody fought back.",
    "source": "New Zealand takes over · Occupation of German Samoa overview, Wikipedia",
+   "blank": "First World War",
    "simpler": "One foreign ruler was swapped for another in a day.",
    "example": "The British flag went up the next morning, 30 August."
   },
@@ -37,6 +38,7 @@
    "title": "The Talune was allowed to dock with sick people aboard",
    "body": "It reached Apia from Auckland on 7 November 1918. Passengers were let ashore, and influenza spread through every part of the islands within days.",
    "source": "The epidemic of 1918 · 1918 epidemic overviews, Wikipedia",
+   "blank": "influenza",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -103,6 +105,7 @@
    "title": "Richardson punished chiefs by taking their names",
    "body": "George Richardson ran Samoa from 1923 to 1928. He could banish people from their villages and strip them of matai titles, which cut at the heart of fa‘a Sāmoa.",
    "source": "The Mau grows · Mau movement overview, Wikipedia, and E-Tangata",
+   "blank": "matai",
    "simpler": "Taking a title is taking someone's place in the world.",
    "example": "He thought of himself as a friend to Samoans, which made it harder for him to listen."
   },
@@ -125,6 +128,7 @@
    "title": "Ta‘isi Nelson brought money, ideas and a newspaper",
    "body": "Ta‘isi Olaf Frederick Nelson was born in Safune in 1883 to a Samoan mother and a Swedish father. He was the richest trader in Samoa and helped found the Samoan League, or Mau, in 1927.",
    "source": "The Mau grows · Mau movement overview, Wikipedia, and E-Tangata",
+   "blank": "Samoan League",
    "simpler": "He could move in both worlds, and he used that.",
    "example": "The Mau's paper, the Samoa Guardian, began in May 1927."
   },
@@ -141,6 +145,7 @@
    "title": "The Mau fought by not joining in",
    "body": "About 85 per cent of Samoans are thought to have been involved by the late 1920s. They made government difficult without picking up weapons.",
    "source": "The Mau grows · Mau movement overview, Wikipedia, and E-Tangata",
+   "blank": "85",
    "diagram": {
     "type": "hub",
     "parts": [
@@ -201,6 +206,7 @@
    "title": "A welcome home ended in gunfire",
    "body": "On 28 December 1929 the Mau marched through Apia to greet Alfred Smyth, back from exile. Police moved in to arrest a man in the march, fighting broke out, and police fired, including with a machine gun.",
    "source": "Black Saturday · E-Tangata, and Mau movement overview, Wikipedia",
+   "blank": "machine gun",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -264,6 +270,7 @@
    "title": "When the men had to hide, women led",
    "body": "The Mau was banned in January 1930 and men took to the bush. Women then marched, held meetings, wrote letters and kept supplies moving.",
    "source": "The women's Mau · E-Tangata, and Rosabel Nelson overview, Wikipedia",
+   "blank": "banned",
    "simpler": "The movement changed hands, not direction.",
    "example": "More than 8,000 women are said to have joined."
   },
@@ -294,6 +301,7 @@
    "title": "A change of government in Wellington changed everything",
    "body": "Labour won New Zealand's 1935 election. It recognised the Mau, and Ta‘isi came home from his second exile in July 1936.",
    "source": "The road to freedom · Mau movement overview, Wikipedia",
+   "blank": "Labour",
    "diagram": {
     "type": "flow",
     "parts": [

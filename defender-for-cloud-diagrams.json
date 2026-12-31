@@ -6,6 +6,7 @@
    "title": "Two halves of Defender for Cloud",
    "body": "One half finds weaknesses before an attack. The other notices the attack itself. You want both.",
    "source": "The big picture · Microsoft Learn",
+   "blank": "weaknesses",
    "diagram": {
     "type": "compare",
     "parts": [

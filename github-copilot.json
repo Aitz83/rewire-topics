@@ -7,6 +7,7 @@
    "title": "Copilot is several tools",
    "body": "It started by finishing your lines. Now it also answers questions, edits many files, reviews pull requests and works on tasks by itself.",
    "source": "What it does · GitHub Docs",
+   "blank": "pull requests",
    "diagram": {
     "type": "layers",
     "parts": [
@@ -118,6 +119,7 @@
    "title": "The cloud agent is boxed in on purpose",
    "body": "It can push to only one branch, it opens drafts, and it can't approve or merge its own work.",
    "source": "The cloud agent's limits · GitHub Docs",
+   "blank": "drafts",
    "simpler": "A learner driver with dual controls.",
    "example": "It finishes the job but can't put it live. A person has to look first."
   },
@@ -228,6 +230,7 @@
    "title": "Copilot now bills by use",
    "body": "Since June 2026, plans come with AI credits, and one credit is one US cent. Bigger models and longer agent work use more.",
    "source": "Cost and rollout · GitHub Docs",
+   "blank": "credits",
    "simpler": "A phone plan with data, not unlimited calls.",
    "example": "One long agent session on a big model uses more than a week of small questions."
   },

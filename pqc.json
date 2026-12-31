@@ -14,6 +14,7 @@
    "title": "Harvest now, decrypt later",
    "body": "An attacker can record encrypted traffic today and open it once quantum computers are good enough. Secrets that must last for years are already at risk.",
    "source": "The threat · NIST and general cryptography",
+   "blank": "record",
    "simpler": "Someone steals your locked safe today and waits for a better drill.",
    "example": "Health records sent today could still embarrass someone in 20 years, so they need the new lock now."
   },
@@ -156,6 +157,7 @@
    "title": "The deadlines are now official",
    "body": "NIST published the final IR 8547 in October 2026. Quantum-vulnerable algorithms leave its standards by 2035, and high-risk systems must move much earlier.",
    "source": "Deadlines · NIST IR 8547, Oct 2026",
+   "blank": "2035",
    "simpler": "The old locks now have an end date.",
    "example": "A bank adds \"RSA gone\" to its plans, with payment systems years ahead of the final date."
   },
@@ -244,6 +246,7 @@
    "title": "A bigger handshake finds your weakest box",
    "body": "Old firewalls, load balancers and proxies may drop a split first message. Test the network path, not just the two ends.",
    "source": "Hybrid key exchange · IETF and Zscaler, 2026",
+   "blank": "proxies",
    "simpler": "The bridge is fine for cars, but nobody has tried a truck.",
    "example": "Some users can't open one site. An old proxy in the middle is dropping the bigger message."
   },
@@ -306,6 +309,7 @@
    "title": "Long-lived devices are the hard part",
    "body": "A controller installed today may still be running in 2040. Ask how its firmware signatures will be updated before you buy it.",
    "source": "Planning a migration · General practice",
+   "blank": "firmware",
    "simpler": "Think about the thing that'll still be bolted to the wall in 2040.",
    "example": "A water pump controller can only trust one old signature type. Replacing it means a site visit."
   },

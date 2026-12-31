@@ -24,12 +24,14 @@ E It takes the toughest answer for each thing you try to do. | One policy blocks
 Q Two matching rules differ on override. One allows it and one doesn't. What happens on a device? | The user can override | *No override | The user chooses | The stricter setting wins.
 E If one parent says no, it's no. | A pilot policy allows override. An older one doesn't, so testers can't see the override button and think the pilot is broken.
 R People see only one policy tip | When several rules match, the tip comes from the most restrictive rule with the highest priority. That stops a pile of messages.
+B restrictive
 E One clear sign works better than five. | A tester writes a friendly tip for their new rule and never sees it. A stricter rule matches the same file and shows its own.
 C What does simulation do to a rule set to block? | It audits instead. If you turn on policy tips in simulation, a device shows a block the user can override.
 E Practice mode, with an optional tap on the shoulder. | A team turns on tips in simulation for 50 people. They learn how users react before anyone is really stopped.
 
 S Exchange, SharePoint and Teams · Microsoft Learn
 R Email leaves fast, files can be pulled back | A sent email is usually gone. A shared file can have its access removed later, so email rules need to act before sending.
+B access
 E You can lock a cupboard again, but you can't un-post a letter. | A salary file is shared by link and the link is closed in an hour. The same file sent as an attachment can't be called back.
 Q In SharePoint, can one DLP rule make an exception for a single person? | Only for the owner of the site, and only for one day | *Not directly, because the policy follows the site | Yes, by adding the person to the rule's allow list | OneDrive policies can be scoped to users. SharePoint policies are scoped to sites.
 E The rule belongs to the room, not to the people in it. | The finance director wants a pass. The team moves the approved work to a separate site with its own rule.
@@ -54,6 +56,7 @@ E It's a list of places with its own house rules. | Uploads to the approved part
 Q A user overrides a block on their laptop. How long does the pass last? | All day | *About one minute | Until restart | They retry the action within that time, and the override is logged.
 E The gate opens, but only long enough to walk through. | Someone gives a reason, answers a phone call, then tries again. It's blocked again, because the minute has gone.
 R File path exclusions are blind spots | Files in an excluded folder aren't audited and aren't protected. Keep exclusions few, narrow and reviewed.
+B audited
 E It's a cupboard where the cameras never look. | A noisy build folder gets excluded with its whole parent folder. Someone notices that anything put there is never checked.
 C Device groups for USB, printers and network shares: why use them? | They let you allow the safe ones and block the rest, such as only company encrypted drives.
 E "No USB sticks, except ours." | The audit team needs to use drives. Their encrypted model is allowed, and any other stick is refused.
@@ -64,18 +67,21 @@ E You can lock the file and still lose the words. | Someone can't upload a contr
 
 S AI and the browser · Microsoft Learn
 R People leak data into AI by pasting | Most shadow AI leaks aren't file uploads. Someone pastes a paragraph to get help. Control paste and typed text, not only files.
+B uploads
 E It isn't stealing. It's asking a stranger for help with a private letter. | An analyst pastes customer complaints into a free chatbot to summarise them. The names and account numbers go too.
 C What can Edge for Business do about unmanaged AI apps? | Check text and uploads inside the browser, and block sensitive content before it's sent.
 E The check happens before you press send, not after. | Someone types a card number into a public chatbot on a work laptop. The browser stops the prompt and shows a message.
 Q What should come along with a block on public AI tools? | A warning letter to anyone who tried them | *An approved AI tool people can use instead | A slower network | Without a good alternative, people find a way round.
 E If you close the shortcut, open a proper road. | The block message links to the company's Copilot. Use of the public tool falls, and nobody has to be told off.
 R DLP for Copilot follows the person asking | A Copilot policy is scoped by who sends the prompt, not by who owns the file.
+B prompt
 E The rule sticks to the reader, not to the book. | A policy covers the finance team. A person in finance asks about an HR file and the finance rule applies, whoever owns the file.
 C What is network data security in Purview? | DLP checks on traffic as it crosses the network, through partners such as a secure web gateway.
 E It's a checkpoint on the road, for cars that never pass your gate. | An app that isn't a browser sends data to a cloud service. Device rules don't see it, but the network check does.
 
 S Alerts and investigation · Microsoft Learn
 R An alert nobody reads is a cost, not a control | Set alerts for things someone will act on. Let everything else go to reports.
+B reports
 E If every car sets off the alarm, people stop looking out of the window. | A rule raises 900 alerts a week. After a threshold is set, there are 12, and each one gets read.
 C Single-event or aggregate alerts: when does each fit? | Single for rare, serious events. Aggregate for a pattern, such as ten matches in an hour.
 E Shout about one fire. Count the dripping taps. | One file of health records leaving raises an alert at once. Small card number matches raise one only when they pile up.
@@ -84,6 +90,7 @@ E See the leak next to everything else that happened that day. | A DLP alert loo
 C DLP alerts vanished from the Defender queue in late 2026. What should you check? | The built-in alert tuning rule that turns DLP signals into behaviours. You can disable it in the Defender XDR settings.
 E The bell still rings, but someone moved it to another room. | A team enjoys a quiet week, then gets suspicious. A new default rule was hiding the alerts, and they turn it off.
 R Collect evidence, but think about where it goes | DLP can copy the matched file to your own storage for investigators. That store now holds your most sensitive data, so lock it down.
+B storage
 E A box of evidence is also a box of secrets. | The storage account is open to all of IT. The team limits it to three investigators and sets a deletion date.
 P A user has overridden the same rule 30 times this month, with the reason "work". | What's the best next step? | Remove their laptop | *Ask what they're trying to do, then fix the process or the rule | Turn off overrides for everyone and tell managers who caused it | Repeated overrides usually mean a real job has no approved way to get done.
 E If people keep climbing the fence, maybe it needs a gate. | They send tax forms to an outside accountant each week. The team sets up a secure shared site, and the overrides stop.
@@ -94,6 +101,7 @@ S Running it day to day · Microsoft Learn
 C What are administrative units good for in DLP? | Letting regional admins manage policies and see alerts for their own people only.
 E Each branch looks after its own shop. | The Australian team handles Australian alerts. They can't see the details of cases in other countries.
 R Rehearse with fake data | Use made-up card and ID numbers that pass the format checks. Never test with real customer records.
+B format
 E Practise with toy money. | A tester uses published test card numbers and sees the block. Nothing real was at risk, even if the rule had failed.
 Q A policy change isn't working on a laptop yet. What's the likely reason? | DLP is broken | *The policy hasn't reached the device yet | The user has admin rights, so DLP skips them | Changes take time to sync, so check the device's policy sync status before you edit again.
 E The letter is in the post. | Someone changes the rule four times in an hour, making things worse. The first version was fine, and just hadn't arrived.

@@ -10,14 +10,18 @@ E Pick the smallest key that opens the door. | To reset an ordinary user's passw
 
 S User identities · SC-300 outline
 Q A regional help desk should reset passwords only for its own office. What do you use? | A security group with the help desk as owner | *An administrative unit with a scoped role | A second tenant | The role applies only to the people inside that unit.
+N Owning a group lets you change its members. It doesn't let you reset passwords. | That splits up the company just to limit one help desk.
 E Give them the keys to one floor. | The Dunedin help desk can reset Dunedin staff, and gets an error for anyone in Auckland.
 C What are custom security attributes for? | Your own labelled facts on users and apps, with tight control over who can read or change them.
 E Private stickers that only some people can see. | Apps are tagged "Project = Tui". A Conditional Access rule then covers every app with that tag.
 Q Why can't your Global Administrator see custom security attributes? | It's a fault | *They need a separate attribute role | Attributes need a day to appear | Even Global Administrators don't get this by default. They must assign the role first.
+N It's on purpose, so that sensitive details stay with few people. | Waiting doesn't help. They need the role.
 E The boss has a key to the building, but not to this drawer. | An admin is given Attribute Assignment Reader, and the values appear.
 Q Two companies in one group need users from tenant A to show up automatically in tenant B. What fits? | Password hash sync from both directories | *Cross-tenant synchronisation | A shared mailbox that both can open | It creates and removes B2B users in the other tenant as people come and go.
+N It copies passwords from on-premises AD to the cloud, not users between tenants. | That shares mail. It doesn't create accounts.
 E A guest list that updates itself. | Someone leaves company A. Their account in company B goes too, with no ticket raised.
 Q A firm must keep sign-in working if its on-premises servers fail, with the least equipment. Which method? | AD FS | Pass-through authentication | *Password hash synchronisation | The check happens in the cloud, so it doesn't depend on your own servers.
+N It needs several servers on site, and sign-in stops if they fail. | Every sign-in is checked by your own servers, so it fails when they do.
 E Keep a copy of the key at the office you're visiting. | The data centre loses power for a day. Staff keep using Teams.
 C What does staged rollout help with? | Moving groups of users from federated sign-in, such as AD FS, to cloud sign-in bit by bit.
 E Cross the bridge a few at a time. | Fifty IT staff move first. A problem with one old app turns up before 4,000 people are affected.
@@ -26,40 +30,53 @@ S Authentication and access · SC-300 outline
 C What is a Temporary Access Pass? | A time-limited code that lets someone sign in to set up passwordless methods, or get back in after losing one.
 E It's a day pass to go and collect your real badge. | A new starter uses the pass once on their first morning and registers a passkey. They never have a password.
 Q Which of these counts as phishing-resistant? | Text message code | Authenticator push with number matching | *FIDO2 passkey | A passkey only works for the real site. Codes and approvals can be passed on by a fake page.
+N A fake page can ask for the code and use it straight away. | It's stronger than a plain prompt, but a fake page can show the user the number to type.
 E The key simply doesn't fit the fake door. | A user is fooled by a perfect copy of the sign-in page. The passkey won't respond, because the address is wrong.
 Q You need stronger sign-in only for one sensitive SharePoint site. What do you use? | A named location for the site | *An authentication context | Security defaults for that site | Tag the site with the context and point a Conditional Access policy at it.
+N It describes where people sign in from. It can't point at one site. | They cover the whole tenant and can't be set for one site.
 E Ask for a second key at one door inside the building. | Staff open most sites as usual. The merger site asks for a security key.
 Q What's the safest way to introduce a new Conditional Access policy? | Turn it on for everyone overnight, when few people are working | *Report-only mode first, and exclude emergency accounts | Apply it to admins only, for good | You see who it would block before it blocks them.
+N If something's wrong, everyone finds out in the morning. | That's a good group to start with, but everyone else stays unprotected.
 E Try the fence with string before you put in the posts. | Report-only shows a warehouse scanner would have been locked out. It's fixed before the switch.
 C What's the difference between user risk and sign-in risk? | User risk: the account may be compromised. Sign-in risk: this one sign-in may not be the real person.
 E Is the key stolen? Or is this person odd? | Leaked credentials raise user risk, so ask for a password change. A strange location raises sign-in risk, so ask for MFA.
 Q How do you stop staff choosing passwords that include the company name? | A shorter password expiry for all staff | *A custom banned password list | A longer lockout after wrong tries | It also catches simple swaps such as zero for "o". An agent extends it to on-premises Active Directory.
+N That makes people choose weaker passwords more often. | It slows down guessing, but doesn't stop anyone choosing a poor password.
 E Ban the guess everybody makes. | "Harakeke2026!" is refused because "harakeke" is on the list.
 Q Your policy requires a compliant device. A user's phone isn't enrolled. What happens? | They get in with a warning | *They're blocked until the device is enrolled and compliant | They're asked for MFA, then let in as usual | Unless you choose "require one of", each required control has to be met.
+N Conditional Access doesn't just warn when a requirement isn't met. | MFA doesn't replace a compliant device unless the policy allows either.
 E No badge, no entry, however nicely they ask. | The user is shown how to enrol, does it in ten minutes, and gets in.
 
 S Workload identities · SC-300 outline
 C What's the difference between an app registration and an enterprise application? | The registration is the app's definition. The enterprise application (service principal) is its copy in your tenant, where you control access.
 E The recipe, and the dish on your table. | A vendor's app is registered in their tenant. You assign users to its enterprise application in yours.
 Q An Azure virtual machine must read a Key Vault secret without stored credentials. What do you use? | A client secret | *A managed identity | A user account | Azure looks after the credential. You only grant the access.
+N A secret has to be stored somewhere, which is what you're avoiding. | It has a password to store, and it isn't meant for machines.
 E The machine has its own badge. | The script asks Azure for a token and reads the secret. There's no password in it anywhere.
 Q What's the difference between delegated and application permissions? | No difference | *Delegated acts as a signed-in user, and application acts as itself | Delegated is for admins, and application is for ordinary users | An app with application permissions can reach data for everyone, so it needs admin consent.
+N They differ a lot: one is limited by a user, and the other isn't. | Either kind can be used by apps for anyone. It isn't about admins.
 E One borrows your hand. The other has its own. | Delegated Mail.Read reads your mailbox. Application Mail.Read can read every mailbox.
 C What does Application Proxy do? | It publishes an on-premises web app to outside users through Entra sign-in, with no inbound firewall ports opened.
 E The app phones out, so nobody has to knock on your door. | An old expenses site now needs MFA and works from home, with no VPN.
 P Users keep approving risky apps from pop-ups. | What do you set up? | Block every third-party app for good, and remove the ones that are already in use | *Limit user consent to low-risk, verified apps, and add an admin request process | Send a warning email | People can still ask for what they need, and somebody checks it.
+N Staff lose tools they need and look for ways around the rule. | People stop reading warnings, and the pop-ups keep coming.
 E Let people order from the menu, and ask the chef for anything else. | A user wants a calendar tool. The request goes to an admin, who sees it asks for all mail and says no.
 Q You want users to be given different rights inside your own app through Entra. What do you create? | Conditional Access policies | *App roles | Administrative units | Assign users or groups to them, and the app reads the role in the token.
+N They decide who can get into the app, not what they can do once inside. | They limit where admin roles apply, not rights in your own app.
 E The badge says "editor", and the app knows what editors can do. | Finance staff get the Approver role. The app shows them the Approve button.
 
 S Identity governance · SC-300 outline
 C What's in an access package? | A bundle of groups, apps and sites, with rules for who can ask, who approves and when it ends.
 E It's a welcome pack with an expiry date. | A new project member asks once and gets the Team, the app and the site. All three go after 90 days.
 Q What does "eligible" mean in Privileged Identity Management? | They have the role now, but can't use it yet | *They can turn the role on when needed | They're waiting for a licence to be assigned | Activation can ask for MFA, a reason and approval, and it runs out by itself.
+N They don't have it until they turn it on. | It's about activation, not licences.
 E They're allowed to borrow the key, but it isn't in their pocket. | An admin activates Exchange Administrator for two hours to fix one thing, and the reason is logged.
 Q What do you do about reviewers who never answer an access review? | Nothing can be done | *Set what happens by default, such as removing access or using recommendations | Extend the review by a month each time, until every reviewer has answered | Without a default, silence keeps access in place.
+N You can choose what happens when nobody answers. | Then the access stays in place while you wait.
 E Decide in advance what no answer means. | A manager ignores the review. Forty unused guests are removed anyway, as set.
 Q What should you do with emergency access accounts? | Put them in PIM, with MFA from the IT manager's phone, and check them yearly | *Keep two cloud-only ones out of risky policies, and alert on every use | Share the password in Teams | Give them phishing-resistant sign-in and test them regularly.
+N They have to work when other things fail, and one manager's phone might not. | Too many people would have it, and you'd never know who used it.
 E It's a fire axe behind glass: ready, checked, and noisy when used. | A bad policy locks out every admin. An emergency account fixes it in ten minutes, and the alert reaches the whole team.
 Q Sign-in logs must be kept for two years. What do you set up? | Nothing, since Entra keeps its sign-in logs for two years anyway | *Diagnostic settings that send logs to Log Analytics or storage | A monthly screenshot | Entra keeps sign-in logs for 30 days with a P1 or P2 licence.
+N It keeps them for 30 days with P1 or P2, and only 7 without. | You can't search a picture, and it misses almost everything.
 E Move the tapes to your own shelf before they're wiped. | An investigation needs a sign-in from last year. It's there because the logs went to storage.

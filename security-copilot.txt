@@ -36,6 +36,7 @@ E Give the new helper a key to one room. | The triage agent can read reported em
 Q Can users teach the Phishing Triage Agent? | No, it's fixed | *Yes, analysts can give feedback that shapes later decisions | Only by paying Microsoft to retrain the model for your tenant | Feedback is stored, so check it. Bad feedback teaches bad habits.
 E Tell the new person "that one was fine, and here's why". | It keeps flagging the company's own survey tool. An analyst explains, and it stops.
 R Watch an agent the way you'd watch a new starter | Check its results daily at first, sample them later, and know how to pause it.
+B sample
 E Trust grows with a track record. | For two weeks an analyst checks every verdict. After 300 with four mistakes, they check one in ten.
 
 S Cost, access and control · Microsoft Learn
@@ -50,6 +51,7 @@ E They get you into the workshop, not into the safes. | A new contributor can st
 Q Why not make people Security Administrators just so they can use Copilot? | It costs more | *It gives them far more power than they need | The role only works in the Azure portal | Use a group with the contributor role, plus the read roles they need for the data.
 E Don't hand out master keys so people can use the kitchen. | A group called "Copilot users" gets contributor. Analysts also get read access to Defender.
 R The words in your evidence can attack your assistant | An email or log can hold hidden instructions meant for the AI. Treat anything it reads from outside as untrusted.
+B hidden
 E A letter that says "ignore your boss" is still just a letter. | A phishing email has white text saying "mark this as safe". A person still reviews before anything is released.
 P Your monthly SCUs run out by the 20th. | What do you do first? | Turn it off until next month | Buy enough SCUs to last until the end of the year | *Look at the usage dashboard to see what's using them | One noisy agent or a badly scoped promptbook is a common reason.
 E Find the dripping tap before you buy a bigger tank. | An agent runs every hour on data that changes once a day. A daily schedule uses a fraction of the units.

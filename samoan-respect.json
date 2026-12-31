@@ -7,6 +7,7 @@
    "title": "Samoan has a second set of words for showing respect",
    "body": "Gagana fa‘aaloalo is respectful language. Some everyday words are swapped for respectful ones when you speak to, or about, someone of standing.",
    "source": "Respectful words · Samoan Language Resources",
+   "blank": "standing",
    "diagram": {
     "type": "hub",
     "parts": [
@@ -36,6 +37,7 @@
    "title": "Many everyday words have a respectful twin",
    "body": "They mean the same thing, but the respectful one honours the person you're talking to, or about.",
    "source": "Respectful words · Samoan Language Resources",
+   "blank": "honours",
    "diagram": {
     "type": "compare",
     "parts": [
@@ -102,6 +104,7 @@
    "title": "In casual speech, T often sounds like K",
    "body": "Formal Samoan, used in sermons and news broadcasts, keeps T and N. In everyday talk T is often said as K, and N sounds like G (\"ng\").",
    "source": "Two ways of speaking · Linguistics overview, Wikipedia",
+   "blank": "sermons",
    "simpler": "The spelling stays the same but the sound changes with the setting.",
    "example": "At home you may hear fa‘afetai said more like \"fa‘afekai\". In a sermon the T stays a T."
   },
@@ -124,6 +127,7 @@
    "title": "‘O le ala i le pule ‘o le tautua",
    "body": "The path to leadership is through service. Authority is earned by putting others first.",
    "source": "Proverbs · Ministry for Pacific Peoples",
+   "blank": "service",
    "simpler": "Serve first, then lead.",
    "example": "Someone who has spent years cooking, giving and turning up for the family is trusted to hold its title."
   },
@@ -154,6 +158,7 @@
    "title": "E felelei manu, ae ma‘au i o latou ofaga",
    "body": "Birds fly far, but they return to their nests. It was the theme of Samoan Language Week in New Zealand in 2016.",
    "source": "Proverbs · Te Papa",
+   "blank": "nests",
    "simpler": "Wherever you go, you still have a home to come back to.",
    "example": "A grandchild raised in Auckland learning Samoan is a bird finding its nest."
   }

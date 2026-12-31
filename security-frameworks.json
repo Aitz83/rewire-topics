@@ -6,6 +6,7 @@
    "title": "A framework is a map, not the journey",
    "body": "It helps you see what you've missed and talk about it clearly. Following one doesn't make you secure by itself.",
    "source": "What frameworks are for · Practice",
+   "blank": "missed",
    "simpler": "A recipe book doesn't cook dinner.",
    "example": "A company has every policy the framework asks for. Nobody has tested a restore from backup."
   },
@@ -36,6 +37,7 @@
    "title": "Compliance is the floor",
    "body": "Passing an audit shows you met a set of rules on a given day. Attackers don't read the report.",
    "source": "What frameworks are for · Practice",
+   "blank": "audit",
    "simpler": "A warrant of fitness doesn't make you a safe driver.",
    "example": "A firm passes in May and is breached in July, through a supplier that was out of scope."
   },
@@ -82,6 +84,7 @@
    "title": "Check the current version",
    "body": "The NZISM is updated regularly. Read the online version before you quote a control number, because numbers and wording change.",
    "source": "New Zealand · GCSB and NCSC",
+   "blank": "control",
    "simpler": "Don't travel with last year's timetable.",
    "example": "A design refers to a control that has been rewritten. The reviewer notices, and the team links to the live page from then on."
   },
@@ -196,6 +199,7 @@
    "title": "Zero trust is a direction, not a box to buy",
    "body": "You move there one step at a time: identity, devices, apps, data, network. No single product gets you there.",
    "source": "Zero trust · NIST SP 800-207",
+   "blank": "identity",
    "simpler": "You get fit with habits, not with one pair of shoes.",
    "example": "A vendor promises \"zero trust in a week\". The team starts with MFA and device checks, and keeps going for two years."
   },
@@ -264,6 +268,7 @@
    "title": "New Zealand agencies are moving to open email standards",
    "body": "The Secure Government Email approach replaces the older SEEMail with SPF, DKIM, DMARC, and enforced encryption between servers.",
    "source": "Email trust · Email standards",
+   "blank": "DMARC",
    "simpler": "It swaps a private club for good public locks that everyone can use.",
    "example": "A supplier emails an agency. Now both sides use the same open standards, so no special gateway is needed."
   },

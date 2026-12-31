@@ -7,6 +7,7 @@
    "title": "People have lived in Samoa for about 3,000 years",
    "body": "Pieces of Lapita pottery found at Mulifanua, on Upolu, show people had settled by roughly 2,900 to 3,500 years ago.",
    "source": "Beginnings · History of Samoa, Wikipedia",
+   "blank": "Lapita",
    "simpler": "Broken pots are the oldest evidence of the first families.",
    "example": "That's many centuries before people settled Aotearoa."
   },
@@ -23,6 +24,7 @@
    "title": "Nafanua fought for peace, then shared out power",
    "body": "Oral histories tell of Nafanua, a warrior from Savai‘i who won a war and gained the four great district titles. Later people honoured her as a goddess of war.",
    "source": "Beginnings · History of Samoa, Wikipedia",
+   "blank": "goddess of war",
    "simpler": "She is part history and part legend.",
    "example": "Her weapons were said to be carved from toa, a very hard wood."
   },
@@ -45,6 +47,7 @@
    "title": "Christianity took hold quickly",
    "body": "Missionaries led by John Williams arrived around 1830. The high chief Malietoa Vainu‘upō helped them, and church became central to Samoan life.",
    "source": "Newcomers · History of Samoa, Wikipedia",
+   "blank": "1830",
    "simpler": "Support from a leading chief opened the door.",
    "example": "The mission grew into today's Congregational Christian Church of Samoa."
   },
@@ -75,6 +78,7 @@
    "title": "In 1899 outsiders split Samoa in two",
    "body": "Germany took the western islands and the United States the eastern ones. Britain gave up its claim in return for territory elsewhere. It seems no Samoans were asked.",
    "source": "Newcomers · History of Samoa, Wikipedia",
+   "blank": "Germany",
    "diagram": {
     "type": "compare",
     "parts": [
@@ -112,6 +116,7 @@
    "title": "One ship brought a catastrophe",
    "body": "The Talune reached Apia from Auckland on 7 November 1918 with influenza on board. It had been quarantined in Fiji, but not in Samoa.",
    "source": "The influenza disaster · NZHistory",
+   "blank": "Fiji",
    "simpler": "The danger was known, and the ship was let in anyway.",
    "example": "Whole families fell ill within days."
   },
@@ -142,6 +147,7 @@
    "title": "The Mau stood for Samoa mo Samoa",
    "body": "It means \"Samoa for the Samoans\". The Mau was a peaceful movement for self-government that spread widely in the late 1920s.",
    "source": "The Mau · Mau movement, Wikipedia",
+   "blank": "self-government",
    "simpler": "They wanted to run their own country, and refused to use violence to get it.",
    "example": "Supporters wore a navy lavalava with a white stripe."
   },
@@ -172,6 +178,7 @@
    "title": "Black Saturday, 28 December 1929",
    "body": "New Zealand police fired on a peaceful Mau march in Apia. Up to 11 Samoans died, including the high chief Tupua Tamasese Lealofi III. A New Zealand constable was also killed.",
    "source": "The Mau · Mau movement, Wikipedia",
+   "blank": "police",
    "simpler": "A march turned deadly when police tried to arrest someone in it.",
    "example": "Tamasese was shot while calling for peace, and died the next day."
   },
@@ -273,6 +280,7 @@
    "title": "New Zealand said sorry in 2002",
    "body": "Prime Minister Helen Clark formally apologised to Samoa for the 1918 epidemic, the Black Saturday shooting and other wrongs under New Zealand's rule.",
    "source": "Samoa and New Zealand · New Zealand Government and RNZ",
+   "blank": "Helen Clark",
    "simpler": "The apology came 40 years after independence.",
    "example": "It named the failure to quarantine the Talune."
   },

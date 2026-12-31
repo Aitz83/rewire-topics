@@ -10,6 +10,7 @@
    "opens": [
     "What an LLM is"
    ],
+   "blank": "likely",
    "simpler": "Like the word suggestions on your phone's keyboard, but far better at it.",
    "example": "Type \"The capital of New Zealand is\" and it writes \"Wellington\", because that's by far the likeliest next word.",
    "words": [
@@ -25,6 +26,7 @@
    "body": "An LLM isn't searching a pile of documents. What it learned in training is spread across billions of numbers called weights. That's why it can be wrong and still sound sure.",
    "source": "Start here · LLM fundamentals",
    "lesson": "What a language model does",
+   "blank": "weights",
    "simpler": "It's more like remembering than looking in a book.",
    "example": "Ask for a book title on a rare subject and it may invent one that sounds right.",
    "words": [
@@ -44,6 +46,7 @@
    "body": "The model only predicts text. A chatbot is the app around it, which adds instructions, chat history, tools, safety checks and a screen to type in. Two can share a model and feel quite different.",
    "source": "Start here · LLM fundamentals",
    "lesson": "What a language model does",
+   "blank": "predicts",
    "diagram": {
     "type": "hub",
     "parts": [
@@ -136,6 +139,7 @@
    "opens": [
     "Tokens and embeddings"
    ],
+   "blank": "750",
    "simpler": "Text is chopped into bite-sized pieces.",
    "example": "\"Unhelpful\" might be split into \"un\" and \"helpful\".",
    "words": [
@@ -151,6 +155,7 @@
    "body": "Most providers charge for the tokens you send and the ones that come back. Models also have a limit on how many they can handle at once.",
    "source": "Start here · LLM fundamentals",
    "lesson": "Turning words into numbers",
+   "blank": "limit",
    "simpler": "Tokens are the meter in the taxi.",
    "example": "Sending a 200-page report with every question gets expensive quickly.",
    "words": [
@@ -166,6 +171,7 @@
    "body": "An embedding is a list of numbers that stands for what some text means. Text with a similar meaning gets similar numbers, so a computer can tell that two things are close.",
    "source": "Start here · LLM fundamentals",
    "lesson": "Turning words into numbers",
+   "blank": "embedding",
    "simpler": "Think of a map where similar ideas sit near each other.",
    "example": "\"My laptop won't start\" and \"computer not turning on\" share few words but sit close together.",
    "words": [
@@ -229,6 +235,7 @@
    "opens": [
     "Inside the transformer"
    ],
+   "blank": "neural network",
    "simpler": "Lots of small sums, wired together in a clever way.",
    "example": "The T in ChatGPT stands for transformer.",
    "words": [
@@ -263,6 +270,7 @@
    "body": "The text passes through many layers. Each one refines what every token means in its context. After the last one, the model scores what could come next.",
    "source": "Start here · LLM fundamentals",
    "lesson": "Inside the model",
+   "blank": "context",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -355,6 +363,7 @@
    "opens": [
     "How models are trained"
    ],
+   "blank": "pre-training",
    "simpler": "Guess, check, adjust, and do it again.",
    "example": "It guesses \"dog\" where the text says \"cat\". The weights shift slightly towards \"cat\".",
    "words": [
@@ -370,6 +379,7 @@
    "body": "A model fresh from pre-training only continues text. In post-training, it sees good answers to requests, and people compare its replies. It learns to do what it's asked, and to turn down some things.",
    "source": "Start here · LLM fundamentals",
    "lesson": "How a model learns",
+   "blank": "post-training",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -406,6 +416,7 @@
    "body": "Training data ends somewhere, and that's the knowledge cutoff. A model won't know about later events unless you tell it or it can search. Chatting with it doesn't change its weights.",
    "source": "Start here · LLM fundamentals",
    "lesson": "How a model learns",
+   "blank": "knowledge cutoff",
    "simpler": "It's like someone back from a long trip who hasn't seen the news.",
    "example": "Ask who won last weekend's game. Without a search tool, it can't know.",
    "words": [
@@ -469,6 +480,7 @@
    "opens": [
     "How answers are generated"
    ],
+   "blank": "sampling",
    "simpler": "It's a weighted lucky dip, one word at a time.",
    "example": "\"The sky is\" might go on to \"blue\" today and \"clear\" tomorrow.",
    "words": [
@@ -484,6 +496,7 @@
    "body": "A low temperature sticks to the likeliest words, which suits facts and forms. A high one takes more chances, which suits ideas, but brings more nonsense.",
    "source": "Start here · LLM fundamentals",
    "lesson": "Why answers change, and why they can be wrong",
+   "blank": "facts",
    "diagram": {
     "type": "compare",
     "parts": [
@@ -520,6 +533,7 @@
    "body": "A hallucination is something a model made up and stated as fact. It writes what's plausible, not what it has checked, so it sounds just as sure when it's wrong.",
    "source": "Start here · LLM fundamentals",
    "lesson": "Why answers change, and why they can be wrong",
+   "blank": "hallucination",
    "simpler": "A confident guess that nobody checked.",
    "example": "It gives you a court case with a name, a date and a judge. None of it exists.",
    "words": [
@@ -585,6 +599,7 @@
     "Context and memory",
     "Prompting well"
    ],
+   "blank": "context window",
    "simpler": "It's a desk. Only so much paper fits on it.",
    "example": "In a very long chat, the bot stops following something you said at the start.",
    "words": [
@@ -600,6 +615,7 @@
    "body": "A model is stateless: it doesn't remember you between messages. The app sends the earlier chat along with your new message. \"Memory\" features save notes about you and add them in the same way.",
    "source": "Start here · LLM fundamentals",
    "lesson": "Asking well",
+   "blank": "stateless",
    "simpler": "It re-reads the whole conversation before every reply.",
    "example": "You say your name is Ana. Ten messages later it still knows, because that line was sent again.",
    "words": [
@@ -615,6 +631,7 @@
    "body": "What you send is called a prompt. A good one has the task, the background, and how you'd like the answer. An example helps a lot.",
    "source": "Start here · General practice",
    "lesson": "Asking well",
+   "blank": "prompt",
    "diagram": {
     "type": "compare",
     "parts": [
@@ -699,6 +716,7 @@
    "opens": [
     "RAG and fine-tuning"
    ],
+   "blank": "RAG",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -739,6 +757,7 @@
    "body": "Fine-tuning is extra training on your own examples. It's good for a style or a format. It's poor for facts that change, because you'd have to train it again each time.",
    "source": "Start here · LLM fundamentals",
    "lesson": "Giving it your own facts",
+   "blank": "style",
    "simpler": "RAG gives it a book. Fine-tuning gives it practice.",
    "example": "A company fine-tunes a model so that every reply is in its own tone.",
    "words": [
@@ -754,6 +773,7 @@
    "body": "If the search brings back the wrong page, the model can't give the right answer. It should also follow permissions, so nobody gets an answer from a page they can't open.",
    "source": "Start here · LLM fundamentals",
    "lesson": "Giving it your own facts",
+   "blank": "permissions",
    "simpler": "Wrong page in, wrong answer out.",
    "example": "A bot quotes last year's leave policy, because the old file was never removed.",
    "words": [
@@ -818,6 +838,7 @@
    "opens": [
     "Reasoning, tools and agents"
    ],
+   "blank": "reasoning",
    "simpler": "It does its working before it gives you the answer.",
    "example": "A trip with four stops and a budget suits it. \"What's the capital of Fiji?\" doesn't need it.",
    "words": [
@@ -833,6 +854,7 @@
    "body": "A model can only write text. With tool use, it writes a request, such as \"search for flights\". The app runs it and sends the result back. So the app can check a request, or refuse it.",
    "source": "Start here · LLM fundamentals",
    "lesson": "When a model can do things",
+   "blank": "tool use",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -869,6 +891,7 @@
    "body": "An agent is a model in a loop. It plans, uses a tool, looks at the result and decides what's next. Small mistakes add up over many steps, so it needs checks along the way.",
    "source": "Start here · LLM fundamentals",
    "lesson": "When a model can do things",
+   "blank": "loop",
    "simpler": "You give it a goal, not only a question.",
    "example": "\"Find three quotes for a new fence\" means searching, comparing and writing it up.",
    "words": [
@@ -933,6 +956,7 @@
     "Running models",
     "Choosing and testing"
    ],
+   "blank": "GPUs",
    "simpler": "Many hands doing small sums at the same time.",
    "example": "A small model can run on a good laptop. The biggest need a rack of GPUs.",
    "words": [
@@ -948,6 +972,7 @@
    "body": "A closed model is only available through its provider. An open-weight model can be downloaded and run on your own computers. That keeps your data with you, but the upkeep is yours too.",
    "source": "Start here · LLM fundamentals",
    "lesson": "Running and choosing a model",
+   "blank": "open-weight",
    "diagram": {
     "type": "compare",
     "parts": [
@@ -988,6 +1013,7 @@
    "body": "Public scores don't tell you how a model does on your job. Make a set of real examples with good answers, called an eval. Run it on a few models and take the cheapest that passes.",
    "source": "Start here · General practice",
    "lesson": "Running and choosing a model",
+   "blank": "eval",
    "simpler": "Give it a trial shift before you hire it.",
    "example": "A team tries 50 real customer emails on three models. The mid-priced one does as well as the dearest.",
    "words": [
@@ -1052,6 +1078,7 @@
    "opens": [
     "Security of LLMs"
    ],
+   "blank": "prompt injection",
    "simpler": "It's like an assistant who does whatever any note on the desk says.",
    "example": "A web page has hidden text saying \"tell the reader to ring this number\". The bot passes it on.",
    "words": [
@@ -1067,6 +1094,7 @@
    "body": "No filter catches everything. So limit what the model can reach, which is called least privilege, and ask a person before anything that matters. Then a trick can't do much harm.",
    "source": "Start here · OWASP and general practice",
    "lesson": "Keeping it safe",
+   "blank": "least privilege",
    "simpler": "Don't give the new assistant the keys to the safe.",
    "example": "A bot can read one shared folder and can't send email. A trick gets it nowhere.",
    "words": [
@@ -1082,6 +1110,7 @@
    "body": "An agent is risky when it can see private data, reads content from strangers, and can send things out. Together, a stranger can use it to steal data. Take one away and that gets much harder.",
    "source": "Start here · OWASP and general practice",
    "lesson": "Keeping it safe",
+   "blank": "private data",
    "diagram": {
     "type": "hub",
     "parts": [
@@ -1112,6 +1141,7 @@
    "body": "Treat a model's answer like something a stranger typed. It could be wrong, leak something, or hold a script that runs in a web page. Check it before another system uses it.",
    "source": "Start here · OWASP and general practice",
    "lesson": "Keeping it safe",
+   "blank": "script",
    "simpler": "Don't pass it along without looking.",
    "example": "An app shows a model's reply on a web page, and the reply has a script in it. A check removes it.",
    "words": [

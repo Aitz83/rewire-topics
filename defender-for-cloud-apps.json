@@ -228,6 +228,7 @@
    "title": "File policies here are ending",
    "body": "File policies for SharePoint and OneDrive retire on 6 January 2027, and for other apps on 30 April 2027. Microsoft Purview takes over that job.",
    "source": "Changes to plan for · Microsoft Learn",
+   "blank": "Microsoft Purview",
    "simpler": "The document guard is moving to another building.",
    "example": "A company relies on one policy that finds public files with card numbers. It must be rebuilt in Purview before the date."
   },

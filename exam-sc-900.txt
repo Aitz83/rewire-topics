@@ -6,88 +6,128 @@ E It's the tour before the job training. | A manager who approves security spend
 
 S Security and identity ideas · SC-900 outline
 Q In the shared responsibility model, what always stays with the customer? | *Their data, devices and accounts | The physical data centre and its locks | The network cables between regions | Microsoft takes on more as you move from IaaS to SaaS, but never your data, devices or accounts.
+N Microsoft owns the buildings, so guarding them is its job. | They're part of Microsoft's network, so it looks after them.
 E The landlord fixes the building. You still lock your own door. | A SaaS app is run entirely by the provider, but a weak password on your account is still your problem.
 Q What does defence in depth mean? | Buying one very strong firewall | *Using several layers of protection | Checking logs at the end of each month | If one layer fails, the next one can still stop the attack.
+N If that one wall falls, nothing else is left. | That's a good habit, but it's only one check, after the event.
 E A castle has a moat, a wall and a guard. | A phishing email gets past the filter, but MFA stops the stolen password from working.
 Q Which three principles make up Zero Trust? | Trust the office, block the internet, log everything | *Verify explicitly, use least privilege, assume breach | Encrypt, back up and restore on a fixed timetable | Being on the company network earns no trust by itself.
+N It's the opposite. No place is trusted just because of where it is. | These are useful jobs, but they aren't the three principles.
 E Everyone shows ID at every door, even staff. | Someone on office Wi-Fi still has to use MFA to open the payroll app.
 Q You need to check that a file hasn't changed, without being able to read it back. What do you use? | Symmetric encryption | *Hashing | Asymmetric encryption with two keys | A hash only goes one way. The same input always gives the same result.
+N It can be turned back into the original with the key. | One key undoes the other, so it can be read back too.
 E It's a fingerprint, not a locked box. | A download page lists a hash. You compute your own and compare the two.
 Q A person has signed in, and now the system decides which folders they can open. What is this step called? | Authentication | *Authorisation | Federation with another directory | Authentication proves who you are. Authorisation decides what you can do.
+N That comes first, and proves who the person is. | That lets one organisation trust another's sign-in.
 E Your ID gets you into the building. Your pass decides which floors. | Two people sign in the same way, but only one can open the finance folder.
 Q What does federation allow? | *Signing in with an account from another trusted organisation | Copying every password between two companies each night | Joining two office networks with a cable | One identity provider trusts another, so people keep one account.
+N Passwords aren't copied. Each side trusts the other's sign-in. | That joins networks, not identities.
 E Your home gym's card also works at a partner gym. | A supplier's staff open your site using their own work accounts.
 
 S Microsoft Entra · SC-900 outline
 Q What is Microsoft Entra ID? | An antivirus tool for laptops | *A cloud identity and access service | A place to store and share documents | It signs people in and controls which apps they can reach.
+N That's Microsoft Defender. | That's SharePoint or OneDrive.
 E It's the front desk for your cloud apps. | Staff sign in once in the morning, then open mail, files and an HR app without signing in again.
 Q An app running in Azure needs its own identity to reach a database. What kind of identity is that? | A guest identity | *A workload identity | A device identity from Intune | Workload identities belong to software, not people.
+N A guest is a person from outside your organisation. | That stands for a phone or a computer, not an app.
 E The robot gets its own badge. | A nightly job uses a managed identity, so no password is saved in its code.
 Q A company keeps on-premises Active Directory and syncs its users to Entra ID. What is this called? | *Hybrid identity | External identity | Passwordless identity for the whole company | People use one identity both on site and in the cloud.
+N That's for people outside, such as partners and customers. | That's a way of signing in, and has nothing to do with syncing users.
 E One staff card works at the old office and the new one. | Someone signs in to an office PC and to Microsoft 365 with the same username.
 Q Which pair counts as multifactor authentication? | A password and a security question | *A password and a prompt on your phone | Two different passwords typed one after another | MFA needs two different kinds of proof: something you know, have or are.
+N Both are things you know, so it's one factor. | Two passwords are still only something you know.
 E Two keys cut from the same pattern aren't two kinds of lock. | A thief has the password from a leak, but not the phone.
 Q Which sign-in method is passwordless and resists phishing? | A code sent by text message | *A passkey (FIDO2) | A long password changed every 30 days | A passkey only works with the real site, so a fake one gets nothing.
+N A fake site can ask for the code and use it at once. | It's still a password, so a fake page can collect it.
 E The key only fits the real door. | Someone clicks a fake sign-in link. Their passkey won't respond to it.
 Q Staff often forget their passwords and call the helpdesk. Which feature helps most? | *Self-service password reset | Privileged Identity Management | An access review of the helpdesk team | People prove who they are and set a new password themselves.
+N It gives admins their roles for a short time. It doesn't reset passwords. | That checks who has access, and does nothing about forgotten passwords.
 E A spare key you can fetch without waking the landlord. | Someone locked out on Sunday night is working again in two minutes.
 Q What does Conditional Access do? | Scans email attachments for malware | *Decides access from signals such as user, device and location | Gives every user the same rights at every site | It works like an if-then rule: if these things are true, then allow, block or ask for more.
+N That's Defender for Office 365. | It does the opposite. What you get depends on the situation.
 E A doorman who looks at more than your ID. | Someone signs in from a new country, so they're asked for MFA first.
 Q What is a benefit of role-based access control? | It makes passwords unnecessary | *People get only the rights their job needs | Every admin can do everything, so work is faster | Rights come with a role, so they're easy to give and take away.
+N People still have to sign in. Roles only decide what they can do. | The point is to give each person less, not everything.
 E A cleaner's key opens the rooms they clean, not the safe. | A helpdesk worker can reset passwords but can't delete accounts.
 Q Which feature gives an admin role only when it's needed, for a limited time? | Security defaults | *Privileged Identity Management | Entra Connect, set to sync every hour | Fewer standing admins means less for an attacker to steal.
+N They turn on basic protection such as MFA for everyone. They don't give out roles. | It syncs users from on-premises AD.
 E Sign the master key out, then hand it back. | An admin turns on their role for two hours to fix a problem, then loses it automatically.
 Q You want managers to confirm each quarter that guests still need access. What do you use? | *Access reviews | Password protection | Named locations for each manager | Reviewers approve or remove each person, and results can apply automatically.
+N It blocks weak passwords. It doesn't check who has access. | They mark places on a network, such as an office.
 E A regular check of who still has a key. | A contractor finished in March. Their manager removes them in the April review.
 Q Which tool spots a sign-in that's risky, such as one using a leaked password? | Entra Connect Health | *Entra ID Protection | Azure Bastion for remote sign-in | It scores the risk of users and sign-ins, and policies can act on that.
+N It watches the health of your sync and sign-in servers. | It's for reaching servers safely. It doesn't score sign-ins.
 E A bank that texts you about an odd purchase. | Someone's password shows up in a leak, and they're made to change it.
 
 S Security solutions · SC-900 outline
 Q What does Azure DDoS Protection defend against? | *Floods of traffic that aim to knock a service offline | Emails that trick people into giving up passwords | Staff copying files to a USB stick | It absorbs the flood so real visitors still get through.
+N That's phishing, and email protection deals with it. | That's a data leak, and Endpoint DLP deals with it.
 E Crowd control when thousands of fake customers block the shop door. | A ticket site stays up on sale day despite a flood from a botnet.
 Q Which service protects a website from SQL injection? | Azure Bastion | *Web Application Firewall | A network security group with one rule | It inspects web requests for common attack patterns.
+N It gives admins remote access. It doesn't check web requests. | It sees addresses and ports, not what's inside a request.
 E A guard who reads the letters, not just the envelopes. | Someone types database commands into a search box, and the request is blocked.
 Q What does a network security group do? | *Allows or denies traffic with simple rules | Encrypts files that are stored in Azure | Groups users so they can share a mailbox | Rules use the source, destination, port and protocol.
+N Storage encryption does that. | That's a Microsoft 365 group or a shared mailbox.
 E A guest list for each part of the network. | The database subnet accepts traffic from the app servers and nothing else.
 Q How does Azure Bastion make remote admin safer? | It gives each server its own public address | *It connects through the browser, so servers need no public address | It turns remote access off outside business hours | Servers stay hidden from people scanning the internet.
+N It's the other way round. They don't need one. | Just-in-time access is closer to that. Bastion has no opening hours.
 E Visitors go through reception instead of a side door. | An admin opens a server from the Azure portal. Port 3389 was never exposed.
 Q Where should an app keep its passwords, keys and certificates? | In the source code, as a comment | *In Azure Key Vault | In a shared document that only admins can edit | Access is controlled and logged, and secrets can be changed in one place.
+N Anyone who can see the code can see the comment. | A document can be copied, and it doesn't record which app used what.
 E A safe with a sign-in sheet. | A developer leaves. The database password is changed in one spot, and the app picks it up.
 Q What does cloud security posture management do? | Removes malware from laptops | *Finds weak settings and suggests fixes | Trains staff to spot fake emails | It compares your cloud with good practice and points out the gaps.
+N That's a job for antivirus or Defender for Endpoint. | Attack simulation training does that.
 E A building inspector with a checklist. | It reports a storage account that's open to the internet before anyone else finds it.
 Q In Defender for Cloud, what does secure score show? | *How well your setup follows the recommendations | How many attacks were blocked today | How much you spend on security products | Fixing recommendations raises it.
+N It measures your setup, not the attacks you've had. | Cost Management shows that.
 E A warrant of fitness for your cloud. | Turning on MFA for admins lifts the score by a few points.
 Q Which part of Defender for Cloud watches servers, storage and databases for threats? | Secure score | *Cloud workload protection plans | The free posture checks that come with every subscription | You turn plans on for the kinds of resources you have.
+N It's a number that rates your settings. It doesn't watch for attacks. | They look for weak settings. Threat detection needs a paid plan.
 E An alarm for each kind of room. | The storage plan raises an alert when someone uploads malware.
 Q What's the difference between SIEM and SOAR? | SIEM is for clouds and SOAR is for offices | *SIEM collects and detects, SOAR automates the response | SIEM blocks attacks and SOAR only writes reports | Microsoft Sentinel does both.
+N Both work for any of them. The difference is what they do. | A SIEM mostly watches and alerts. SOAR takes action.
 E One is the alarm. The other is the sprinkler. | Sentinel spots an odd sign-in, and a playbook locks the account.
 Q What is Microsoft Defender XDR for? | Backing up mailboxes and files | *Joining signals from many products into one incident | Managing software licences across the company | It connects email, devices, identities and apps into one story.
+N That's a backup service. | The Microsoft 365 admin centre does that.
 E One detective instead of four who never talk. | A phishing email, a new process and an odd sign-in appear as a single incident.
 Q Which product protects against harmful links and attachments in email? | *Defender for Office 365 | Defender for Identity | Defender for Endpoint on each laptop | It also covers files and links in Teams and SharePoint.
+N It watches Active Directory for attacks on accounts. | It protects the device, after the email has already arrived.
 E A mail room that opens parcels safely first. | An attachment is tested in a sandbox before it reaches the inbox.
 Q Which product watches on-premises Active Directory for attacks? | Defender for Cloud Apps | *Defender for Identity | Defender for Office 365 Plan 1 | Sensors on domain controllers look for signs such as stolen tickets.
+N It watches the use of cloud apps, not your own domain controllers. | It protects email and files.
 E A camera on the key cabinet. | It raises an alert when someone tries to copy every password hash.
 Q You want to find which cloud apps staff use without approval. Which product helps? | Defender for Endpoint alone | *Defender for Cloud Apps | Defender Vulnerability Management with its add-on | Discovery lists the apps in use and rates how risky they are.
+N It protects devices and can pass on what it sees, but the list and ratings are in Defender for Cloud Apps. | It finds weak software on devices, not cloud apps in use.
 E Finding out which side doors people have been using. | It turns out 40 people upload files to a free converter site.
 Q Which tool lists missing patches and weak software on devices, in order of risk? | *Defender Vulnerability Management | Defender for Office 365 | Microsoft Sentinel workbooks | It looks at how likely a weakness is to be used, not only how severe it is.
+N It protects email, not software on devices. | They chart log data. They don't check for missing patches.
 E A repair list with the worst leaks at the top. | One old PDF reader on 200 laptops comes out ahead of 50 minor issues.
 
 S Compliance solutions · SC-900 outline
 Q Where can you download Microsoft's audit reports and certificates? | *The Service Trust Portal | The Azure pricing page | Microsoft Defender's incident queue | It holds independent reports, such as ISO and SOC.
+N It shows what Azure costs. | It shows attacks in your own organisation.
 E The framed certificates on the wall. | An auditor asks whether Azure is ISO 27001 certified. You download the proof.
 Q What does Compliance Manager give you? | A list of staff who broke the rules | *A score and actions to improve compliance | Legal advice for each country you work in | It turns a regulation into tasks and tracks your progress.
+N It's about controls and tasks, not about blaming people. | It gives guidance, but it isn't a lawyer.
 E A to-do list written from the rule book. | It shows which steps for a privacy law are done and who owns the rest.
 Q What does a sensitivity label do? | Decides when a file is deleted | *Marks content and can protect it, for example with encryption | Shows how many people have read a file this week | The protection travels with the file.
+N That's a retention label or policy. | Labels don't count readers.
 E A "confidential" stamp that also locks the envelope. | A labelled contract is emailed to the wrong person, who can't open it.
 Q A user is about to email a list of credit card numbers outside the company. What can stop it? | A retention policy | *Data loss prevention | An access review of outside contacts | DLP finds sensitive content and can warn, block or report.
+N It keeps or deletes content. It doesn't stop an email going out. | It checks who has access, and doesn't read emails.
 E A guard who checks bags on the way out. | A message pops up before sending, and the user removes the numbers.
 Q You must keep financial emails for seven years, even if someone deletes them. What do you use? | *A retention policy | A sensitivity label | Content explorer in the Purview portal | It keeps a copy for the set time, then can delete it.
+N It protects the content, but doesn't keep it if it's deleted. | It shows where sensitive items are. It doesn't keep anything.
 E A filing rule that nobody can skip. | Someone empties their mailbox, but the emails can still be found for an audit.
 Q Which tool shows what people have done with labelled files, such as removing a label? | Content explorer | *Activity explorer | Compliance score for the quarter | Content explorer shows where sensitive items are. Activity explorer shows what happened to them.
+N It shows where the items are, not what people did to them. | It measures how you're doing against regulations.
 E One is the map. The other is the diary. | It shows that 12 labels were lowered in one afternoon by one person.
 Q What is records management for? | Recording Teams meetings automatically | *Keeping important items unchanged and proving what was deleted | Listing which devices each person owns | A record can be locked, and its disposal can need approval.
+N Teams has its own recording settings. | Intune keeps the list of devices.
 E An archive with a strict librarian. | A signed contract is declared a record. Nobody can edit it.
 Q A leaving employee starts downloading far more files than usual. Which solution is built to notice? | eDiscovery | *Insider risk management | Compliance Manager with a privacy template | It looks for patterns that suggest a leak, with names hidden at first.
+N It finds content for a legal case. It doesn't watch behaviour. | It tracks regulations, not what people download.
 E Noticing that someone is packing more than their own desk. | An alert links a resignation date to 3,000 downloads.
 Q Lawyers need every email about a dispute. Which tool finds and holds them? | *eDiscovery | Audit | Insider risk management with a new policy | It searches, preserves and exports content for a case.
+N It shows who did what. It doesn't collect or hold emails. | It looks for risky behaviour, not emails for a court case.
 E Gathering the evidence box and sealing it. | A hold stops anyone deleting messages about the project while the case runs.

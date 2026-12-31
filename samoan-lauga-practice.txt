@@ -2,9 +2,11 @@ D Samoan: Giving a speech
 G Samoan
 S Before you start · RNZ, and general speaking advice
 R Three levels, one step at a time | Start with a short greeting, then a family speech, then practise the parts of a full lāuga. Stay on a level until you can do it without notes.
+B notes
 V flow | Level 1: greet, say who you are, give thanks | Level 2: a two-minute family speech | Level 3: practise all seven parts of a lāuga
 E Crawl, walk, then stand with the staff. | One new line a week is over 50 lines in a year.
 R Check who should be speaking | A formal lāuga belongs to someone with an orator title. Anyone can give a tautalaga, a less formal talk. Practising level 3 is fine, but ask your elders before giving one at a ceremony.
+B tautalaga
 E Learn all of it. Perform what's yours to perform. | Many tulāfale began by listening to and helping an older orator.
 C What's the best way to practise a line? | Say it out loud, slowly, ten times. Record yourself, then compare it with a fluent speaker. Reading in your head isn't enough.
 E Your mouth has to learn it, not just your eyes. | The drive to work is a good place for ten goes.
@@ -12,6 +14,7 @@ C Which sounds need the most care in a speech? | The glottal stop (‘) and the 
 E Small marks carry big meaning. | ‘Ava is the ceremonial drink, ava is respect and āvā is a wife.
 S Level 1: a short greeting · Ministry for Pacific Peoples language card
 R Your first speech is five lines | Greet, name yourself, say where you're from, give thanks, and bless everyone. It works at a dinner, a class or a church hall.
+B bless
 V flow | Greet: Tālofa lava | Name: ‘O lo‘u igoa ‘o … | From: ‘Ou te sau mai … | Thanks: Fa‘afetai tele lava | Close: Soifua ma ia manuia
 E Hello, my name is, I'm from, thank you, bless you. | Fill in your own name and place, then say it to a mirror tonight.
 C Say it out loud: "Hello everyone. My name is …" | Tālofa lava. ‘O lo‘u igoa ‘o …
@@ -26,6 +29,7 @@ O Put a level 1 speech in order | Tālofa lava | ‘O lo‘u igoa ‘o … | ‘
 E Say who you are before you say thank you. | Time yourself. It should take about 20 seconds without rushing.
 S Level 2: a family speech · Te Papa, Ministry for Pacific Peoples and Oratia Books
 R Level 2 adds respect and one message | Welcome people by standing, thank God, say sorry for your lack of skill, make one point and close. Two minutes is plenty.
+B skill
 V flow | Greet with respect: afio mai, susū mai, maliu mai | Thank God: Fa‘afetai i le alofa o le Atua | Be humble: a line that lowers yourself | One message: why today matters | A proverb: to hold the message | Bless: Soifua ma ia manuia
 E It's level 1 with manners, a message and a proverb. | It suits a birthday, a farewell or thanking people after a big family event.
 C Say it out loud: "Thanks for the love of God." | Fa‘afetai i le alofa o le Atua. It's a natural second line at almost any Samoan event.
@@ -37,6 +41,7 @@ E Go easy on me, I'm learning. | The other two are about people being gathered o
 C Give another humble line for a new speaker. | "‘Ou te nofo atu fua ‘o a‘u ‘o ‘Ae." It means "I sit before you in shame like ‘Ae", a man from an old story.
 E You make yourself small so others are lifted up. | Elders usually smile at it, because it shows you've been taught.
 R A proverb needs three moves | Say it in Samoan, say it in plain words, then tie it to today. Skip any of the three and people may miss your point.
+B plain words
 V flow | Say it: ‘O le tele o sulu e maua ai figota | Explain it: many torches bring a good catch | Link it: that's how our family put on today
 E Saying, meaning, today. | One proverb used well beats four in a row.
 P It's your grandmother's 80th and you have two minutes. You've written six proverbs. | What should you do? | Read all six, so nobody can doubt your effort | Drop the Samoan and give the speech in English | *Keep one proverb and tell one story about her | People will remember a story and one line that fits it. You can mix Samoan and English so every grandchild follows.

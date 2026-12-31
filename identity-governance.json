@@ -6,6 +6,7 @@
    "title": "The right access, for the right people, for only as long as needed",
    "body": "Governance answers four questions: who has access, should they, what are they doing with it, and can you prove it?",
    "source": "Why it matters · Microsoft Learn",
+   "blank": "prove",
    "simpler": "It's the housekeeping that stops old keys from piling up.",
    "example": "An auditor asks who can approve payments and why. A governed team answers in minutes, while others open a spreadsheet from last year."
   },
@@ -44,6 +45,7 @@
    "title": "Eligible beats permanent",
    "body": "With PIM, an admin is eligible for a role and turns it on when needed, for a set time. A stolen account is then usually an ordinary one.",
    "source": "Privileged Identity Management · Microsoft Learn",
+   "blank": "PIM",
    "simpler": "The power tool stays in the locker until you sign it out.",
    "example": "An admin's session is stolen at lunch. The role isn't active, and activating it needs a passkey the attacker doesn't have."
   },
@@ -82,6 +84,7 @@
    "title": "Require approval for the few roles that can end you",
    "body": "Approval on everything becomes a rubber stamp. Keep it for the most powerful roles, with approvers who are awake and know why.",
    "source": "Privileged Identity Management · Microsoft Learn",
+   "blank": "rubber stamp",
    "simpler": "If everything needs a signature, nobody reads what they sign.",
    "example": "Forty requests a day are all approved in seconds. After a trim there are two a week, and one gets questioned."
   },
@@ -179,6 +182,7 @@
    "title": "Leavers have more than one account",
    "body": "Think of admin accounts, app logins, API keys, shared mailboxes and personal devices. The main account is only the start.",
    "source": "Joiners, movers, leavers · Microsoft Learn",
+   "blank": "API keys",
    "simpler": "Taking back the front door key doesn't get you the garage remote.",
    "example": "A leaver's normal account is closed. Their separate admin account stays open for a year, because it has a different name."
   },
@@ -217,6 +221,7 @@
    "title": "Set an end date from the start",
    "body": "Access that expires by itself needs no clean-up. Asking for an extension is easy, but remembering to remove access isn't.",
    "source": "Access reviews and packages · Microsoft Learn",
+   "blank": "extension",
    "simpler": "Milk has a date on it for good reason.",
    "example": "Every contractor gets 90 days. Those who still work here extend in a minute, and the others simply fade out."
   },
@@ -261,6 +266,7 @@
    "title": "Owner and User Access Administrator can hand out power",
    "body": "Anyone with these roles can give themselves, or others, more access. Treat them as privileged and put them under PIM.",
    "source": "Azure access and machines · Microsoft Learn",
+   "blank": "PIM",
    "simpler": "It's one thing to have a key. It's another to own the key-cutting machine.",
    "example": "A developer with Owner adds a friend \"for a minute\". Nobody notices until the next review."
   },

@@ -11,6 +11,7 @@
    "opens": [
     "Sounds"
    ],
+   "blank": "vowels",
    "simpler": "Learn a small set of sounds and you can say almost any word.",
    "example": "Mālō, a way to say hi, only uses four letters: m, a, l and o.",
    "words": [
@@ -30,6 +31,7 @@
    "body": "In Samoan, g sounds like the \"ng\" at the end of \"sing\". It's never the hard g in \"garden\". Try it with gagana, which means language.",
    "source": "Start here · Ministry for Pacific Peoples",
    "lesson": "Reading Samoan out loud",
+   "blank": "language",
    "simpler": "Hum the end of \"sing\". That's the sound.",
    "example": "Gagana sounds like \"nga-nga-na\".",
    "words": [
@@ -45,6 +47,7 @@
    "body": "It's called a glottal stop, and it's the catch in the middle of \"uh-oh\". It counts as a letter, so a word with it can mean something else.",
    "source": "Start here · Ministry for Pacific Peoples",
    "lesson": "Reading Samoan out loud",
+   "blank": "glottal stop",
    "diagram": {
     "type": "compare",
     "parts": [
@@ -77,6 +80,7 @@
    "body": "The line is called a macron. Ā is a longer a. Like the glottal stop, it can change what a word means.",
    "source": "Start here · Ministry for Pacific Peoples",
    "lesson": "Reading Samoan out loud",
+   "blank": "macron",
    "diagram": {
     "type": "compare",
     "parts": [
@@ -158,6 +162,7 @@
     "Greetings",
     "Cheering people on"
    ],
+   "blank": "well done",
    "simpler": "Tālofa is hello. Mālō is hi.",
    "example": "You say mālō to a cousin at the door, and tālofa to a neighbour you've only met once.",
    "words": [
@@ -177,6 +182,7 @@
    "body": "Lava adds weight, so tālofa lava is a warmer, more respectful hello. Mālō le soifua is a formal greeting that suits elders.",
    "source": "Start here · Ministry for Pacific Peoples",
    "lesson": "Saying hello and goodbye",
+   "blank": "elders",
    "simpler": "The longer greeting is the more respectful one.",
    "example": "You meet a friend's grandparents and say mālō le soifua.",
    "words": [
@@ -196,6 +202,7 @@
    "body": "‘O ā mai oe? asks one person how they are. Manuia, fa‘afetai means well, thank you. To ask them back, say ‘Ae ā oe?",
    "source": "Start here · Ministry for Pacific Peoples",
    "lesson": "Saying hello and goodbye",
+   "blank": "thank you",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -240,6 +247,7 @@
    "body": "Tōfā is goodbye, and fā is short for it, like bye. Tōfā soifua is the respectful one.",
    "source": "Start here · Ministry for Pacific Peoples",
    "lesson": "Saying hello and goodbye",
+   "blank": "respectful",
    "simpler": "Fā is bye. Tōfā is goodbye. Tōfā soifua is farewell.",
    "example": "You call fā to your mates and say tōfā soifua to an elder.",
    "words": [
@@ -311,6 +319,7 @@
    "opens": [
     "Manners"
    ],
+   "blank": "sorry",
    "diagram": {
     "type": "compare",
     "parts": [
@@ -351,6 +360,7 @@
    "body": "Fa‘afetai tele lava means thank you very much. Tele adds much, and lava makes it stronger still.",
    "source": "Start here · Ministry for Pacific Peoples",
    "lesson": "Being polite",
+   "blank": "tele",
    "simpler": "Add more words for more thanks.",
    "example": "Someone drives you home. You say fa‘afetai tele lava.",
    "words": [
@@ -370,6 +380,7 @@
    "body": "Tulou means excuse me. You say it when you pass in front of people who are sitting, usually with your head lowered. It shows respect for their space.",
    "source": "Start here · Ministry for Pacific Peoples",
    "lesson": "Being polite",
+   "blank": "respect",
    "simpler": "It asks pardon for crossing in front of someone.",
    "example": "The TV is on and the elders are watching. You lower your head, say tulou, and walk past.",
    "words": [
@@ -385,6 +396,7 @@
    "body": "‘Ioe is yes and leai is no. You may be asked ‘Ua ē ‘ai?, which means have you eaten? It's a kind way to look after a guest.",
    "source": "Start here · Ministry for Pacific Peoples",
    "lesson": "Being polite",
+   "blank": "leai",
    "simpler": "Two short answers cover a lot.",
    "example": "An aunty asks ‘Ua ē ‘ai? You say leai, and a plate of food appears.",
    "words": [
@@ -457,6 +469,7 @@
    "opens": [
     "Meeting people"
    ],
+   "blank": "Igoa",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -497,6 +510,7 @@
    "body": "‘O fea e te sau ai? asks where you're from. Answer with ‘Ou te sau mai and the place. Niu Sila is New Zealand.",
    "source": "Start here · Ministry for Pacific Peoples",
    "lesson": "Meeting people and family",
+   "blank": "Niu Sila",
    "simpler": "They ask where, and you answer with the place at the end.",
    "example": "‘Ou te sau mai Niu Sila: I'm from New Zealand.",
    "words": [
@@ -520,6 +534,7 @@
    "body": "Tinā is mother, tamā is father, and uō is friend. Each ends in a long vowel, so hold the last sound.",
    "source": "Start here · Ministry for Pacific Peoples",
    "lesson": "Meeting people and family",
+   "blank": "uō",
    "simpler": "Three people, three long endings.",
    "example": "You introduce lo‘u tinā, my mother.",
    "words": [
@@ -591,6 +606,7 @@
    "opens": [
     "Numbers"
    ],
+   "blank": "hand",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -643,6 +659,7 @@
    "body": "Ono, fitu, valu, iva, sefulu. Say them after lima until they run on without thinking.",
    "source": "Start here · Ministry for Pacific Peoples",
    "lesson": "Counting",
+   "blank": "sefulu",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -699,6 +716,7 @@
    "body": "Sefulu ma le tolu is ten and three, so 13. Put the small number first to count tens: lua sefulu is two tens, so 20.",
    "source": "Start here · Ministry for Pacific Peoples",
    "lesson": "Counting",
+   "blank": "13",
    "diagram": {
     "type": "compare",
     "parts": [

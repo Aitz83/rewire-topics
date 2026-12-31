@@ -6,6 +6,7 @@
    "title": "Intune sets the rules, Entra enforces them",
    "body": "Intune decides if a device is compliant and tells Entra ID. Conditional Access then uses that answer to let someone in or not.",
    "source": "The basics · Microsoft Learn",
+   "blank": "compliant",
    "simpler": "Intune is the vehicle inspector. Conditional Access is the police officer who checks for the sticker.",
    "example": "A laptop's encryption is turned off. Intune marks it as not compliant, and the next sign-in to email is refused."
   },
@@ -44,6 +45,7 @@
    "title": "Devices check in about every eight hours",
    "body": "A change isn't instant. Newly enrolled devices check in more often, and a user or admin can force a sync.",
    "source": "The basics · Microsoft Learn",
+   "blank": "sync",
    "simpler": "The device picks up its mail a few times a day, not every second.",
    "example": "An admin changes a policy and sees nothing for an hour. They press Sync on a test device and it arrives."
   },
@@ -74,6 +76,7 @@
    "title": "Check the default for devices with no policy",
    "body": "By default, a device with no compliance policy counts as compliant. If you use Conditional Access, change that to not compliant.",
    "source": "Compliance · Microsoft Learn",
+   "blank": "Conditional Access",
    "simpler": "Silence shouldn't count as a pass.",
    "example": "A forgotten group of tablets has no compliance policy. With the default setting, they all pass the compliant device check."
   },
@@ -112,6 +115,7 @@
    "title": "Custom compliance fills the gaps",
    "body": "On Windows, a PowerShell script finds a value and a JSON file says what's acceptable. Use it for checks Intune doesn't offer.",
    "source": "Compliance · Microsoft Learn",
+   "blank": "PowerShell",
    "simpler": "If the standard inspection misses something, write your own question.",
    "example": "A company needs a certain security agent running. A script checks the service, and laptops without it are marked as not compliant."
   },
@@ -149,6 +153,7 @@
    "title": "You can protect the app without managing the phone",
    "body": "App protection policies guard work data inside apps, even on phones that aren't enrolled. That suits personal devices.",
    "source": "App protection · Microsoft Learn",
+   "blank": "enrolled",
    "simpler": "It's a locked box for work inside a phone you don't own.",
    "example": "Someone reads work email on their own phone. The app asks for a PIN, and work text can't be pasted into a personal chat."
   },
@@ -187,6 +192,7 @@
    "title": "Conditional launch reacts to the phone's state",
    "body": "You can block access or wipe work data if a phone is rooted, out of date or offline for too long.",
    "source": "App protection · Microsoft Learn",
+   "blank": "rooted",
    "simpler": "The box checks the room before it opens.",
    "example": "A phone has been jailbroken. The work app refuses to open, and removes its data if that's how you set it."
   },
@@ -217,6 +223,7 @@
    "title": "Wipe is a weapon in the wrong hands",
    "body": "An attacker with an Intune admin account could wipe a whole fleet. Protect those roles with strong sign-in and approvals.",
    "source": "Remote actions · Microsoft Learn",
+   "blank": "approvals",
    "simpler": "The button that saves one lost laptop can also erase a thousand good ones.",
    "example": "A stolen admin session tries a bulk wipe. A second person has to approve it, and they call to ask why."
   },
@@ -247,6 +254,7 @@
    "title": "Local admin rights are the attacker's favourite gift",
    "body": "With them, malware can turn off defences and steal credentials. Make standard user the normal state.",
    "source": "Securing Windows · Microsoft Learn",
+   "blank": "standard user",
    "simpler": "Don't give everyone the master key so they can change a light bulb.",
    "example": "A user opens a bad attachment. Without admin rights, the malware can't disable the antivirus."
   },
@@ -299,6 +307,7 @@
    "title": "LAPS manages an account, so check that it exists",
    "body": "The policy looks after one local admin account. Depending on the setup, it won't create one for you, so confirm that the account is there.",
    "source": "Securing Windows · Microsoft Learn",
+   "blank": "local admin",
    "simpler": "It changes the locks, but doesn't build the door.",
    "example": "The policy names an account that was never made. The report looks busy, but no password is stored."
   },
@@ -315,6 +324,7 @@
    "title": "EPM decides who gets a lift. App Control decides what may run.",
    "body": "Endpoint Privilege Management raises approved files. App Control for Business stops unapproved software from running at all. They solve different problems.",
    "source": "Securing Windows · Microsoft Learn",
+   "blank": "unapproved",
    "simpler": "One is a step ladder. The other is the guest list.",
    "example": "EPM is in place, yet someone still runs a portable game. That's a job for App Control."
   },

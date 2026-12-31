@@ -2,6 +2,7 @@ D The solar system
 G Everyday
 S Sun and Earth · NASA
 R Sunlight is about eight minutes old | Light takes 8.35 minutes to cover the 150 million km from the Sun to Earth. You see the Sun as it was, not as it is.
+B 150
 E It's like getting a postcard that was sent eight minutes ago. | If the Sun went out right now, you'd still have about eight minutes of daylight.
 Q How much wider is the Sun than Earth? | 10 times | *About 100 times | 1,000 times | The Sun is about 1.4 million km across. Earth is about 12,756 km.
 E You could line up about 100 Earths across it. | If the Sun were a big beach ball, Earth would be about the size of a pea.
@@ -15,31 +16,37 @@ E Walk around a friend while always facing them. | People in Auckland and Paris 
 Q How strong is gravity on the Moon? | Half of Earth's | *One-sixth of Earth's | There is none | Someone who weighs 60 kg on scales here would read about 10 kg there.
 E You'd feel six times lighter. | A 12 kg suitcase would feel like 2 kg. You could jump much higher too.
 R The Moon swings between extremes | It reaches about 127°C in full sun and drops to about -173°C in the dark, because it has almost no air to hold heat.
+B air
 E It has no blanket of air. | A rock in the sun could boil water, while one in deep shadow is colder than anywhere on Earth.
 S Rocky planets · NASA
 Q Which planet is the hottest? | Mercury | *Venus | Mars | Venus is about 467°C. Its thick air traps heat, so it beats Mercury, which is closer to the Sun.
 E It's a car parked in the sun with the windows up. | Lead would melt on the ground there, even on the side facing away from the Sun.
 R A day on Venus is longer than its year | It takes 243 Earth days to spin once, but only 225 to go around the Sun. It also spins backwards compared with Earth.
+B backwards
 E Your birthday would come round before the day was over. | A slow turn takes 243 of our days. A trip round the Sun takes only 225.
 C How long is a year on Mercury? | 88 Earth days. It's the smallest planet and the closest to the Sun.
 E It has a short track because it's on the inside lane. | A ten-year-old here would have had more than 40 birthdays there.
 C How long is a day on Mars? | 24.6 hours, only a little longer than ours. A Martian year is 687 Earth days.
 E You'd get a slightly longer sleep-in every day. | Rover teams on Earth sometimes live on Mars time, starting work about 40 minutes later each day.
 R Mars has a volcano as wide as a US state | The base of Olympus Mons covers about the same area as Arizona. It's the largest volcano in the solar system.
+B Olympus Mons
 E It's so wide you couldn't see it was a mountain. | If you stood at the edge, the rest would curve away past the horizon.
 S Giant planets · NASA
 Q Which planet has the shortest day? | Earth | *Jupiter | Neptune | Jupiter spins once in 9.9 hours, even though it's about 11 times wider than Earth.
 E The biggest one spins the fastest. | In one Earth day, Jupiter gets through almost two and a half of its own.
 R Jupiter's red spot is a giant storm | The Great Red Spot is bigger than Earth and has been raging for well over a century.
+B Earth
 E It's a hurricane that never seems to end. | People with early telescopes sketched a spot there long before anyone had a camera.
 C What's unusual about Saturn's density? | On average it's less dense than water, because it's mostly hydrogen and helium.
 E In a big enough bath, it would float. | A piece of pine floats for the same reason. For its size, it's lighter than water.
 Q What is odd about Uranus? | It has no moons or rings | *It spins on its side | It's the hottest planet | It's tilted by almost 98 degrees, so each pole gets about 21 years of winter.
 E It rolls round the Sun like a ball. | A child born at one pole as winter began would be 21 before the Sun came up.
 R Neptune has the wildest winds | They blow at more than 1,900 km an hour. Neptune takes about 165 Earth years to go around the Sun.
+B 165
 E Its wind would beat any plane you've flown on. | A passenger jet goes about 900 km an hour. The wind there can be twice as fast.
 S Pluto · NASA
 C When did Pluto stop being called a planet? | In 2006, when astronomers put it in a new group called dwarf planets.
 E It got moved to a different team. | Older school posters show nine planets. Newer ones show eight.
 R Pluto has a moon half its own size | Charon is the largest of Pluto's five known moons. Sunlight takes about 5.5 hours to reach them.
+B Charon
 E It's more like a pair than a planet with a moon. | A video call to Pluto would be hopeless. You'd wait 11 hours for a reply to "hello".

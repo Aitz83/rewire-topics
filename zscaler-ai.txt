@@ -4,6 +4,7 @@ S AI security overview · Zscaler, 2026
 C What are the three parts of Zscaler's AI security range? | AI Asset Management finds your AI, Secure Access to AI controls how staff use it, and AI Red Teaming with AI Guard protects the AI you build.
 E Find it, watch how people use it, and test what you build. | A company finds 60 AI tools, limits staff to three, then tests its own chatbot.
 R Zscaler treats AI as three problems | Staff using public AI, SaaS apps with AI built in, and AI apps you build yourself. Each needs different controls.
+B SaaS
 E Three different doors need three different locks. | Blocking ChatGPT does nothing about the AI button inside your CRM or the bot on your website.
 Q You want to stop attacks on a chatbot your company built. Which product is the closest fit? | AI Asset Management | *AI Guard for Apps | ZDX | It checks prompts and responses between your app and the model.
 E You need a guard standing next to the bot. | A customer types a trick question. It's stopped before your bot sees it.
@@ -28,6 +29,7 @@ E It's the one running under someone's desk. | A cloud scan finds nothing. Meanw
 C What does the AI Access Graph show? | How users, agents, MCP servers, tools and data connect, so you can see which agent has more access than it needs.
 E It's a map of who can reach what. | An agent that books rooms turns out to have a path to the finance folder. You cut it.
 R An agent's risk is its reach | Look at which tools it can call, which data it can read, and whose identity it uses. The model matters less than its permissions.
+B permissions
 E Worry about the hands, not the brain. | A clever model with no tools can only talk. A simple one that can send payments is the real risk.
 C Why list MCP servers in your asset inventory? | Each one gives agents a way to act on real systems. An unknown MCP server is like an unknown admin tool.
 E Each one is a set of hands you've handed to the AI. | A developer connects one that can delete cloud servers. Nobody else knew it existed.
@@ -48,6 +50,7 @@ E In one way you hold the key. In the other the guard does. | A team that can't 
 Q Your app uses a private, self-hosted model. Which AI Guard mode supports it? | Proxy | *DAS/API | Neither | Zscaler's docs say proxy mode supports public providers only.
 E The guard can't drive to a house that isn't on the map. | A hospital runs its own model inside its network, so its app asks AI Guard for verdicts instead.
 R DAS mode trusts your code to obey | AI Guard returns a verdict, but your app has to act on it. A missed check in the code means no protection.
+B verdict
 E A guard who says "stop" only helps if you stop. | One screen in the app forgot to check the answer. All the attacks came through that screen.
 Q Which mode usually needs the smaller code change? | *Proxy | DAS/API | They're the same | Proxy mode is mostly a change of URL and headers. DAS needs API calls built into the app.
 E One is a change of address. The other is building work. | A team with a deadline changes the URL this week and plans the deeper work for later.
@@ -56,6 +59,7 @@ E Each app can have its own style of guard. | The public bot uses the proxy. The
 
 S AI Guard: detectors · Zscaler white paper, 2026
 R AI Guard uses many small models, not one big one | Each detector is a small language model trained for one job, such as finding personal data. That keeps it quick and lets each one improve separately.
+B detector
 E It's a team of specialists, not one know-it-all. | One spots personal data and another spots tricks. Improving one doesn't break the other.
 Q How do detectors run on a message? | One after another | *All at once | Only the first match runs | They run in parallel, then policy combines the results into one decision.
 E They all look at once, then compare notes. | Ten checks take about as long as the slowest one, so the user hardly notices.
@@ -82,6 +86,7 @@ E You can add your own specialist to the team. | A wine company adds a check for
 
 S AI Guard: rollout · Zscaler white paper, 2026
 R Detect first, then block | Start in detect mode with a representative group. Learn what normal looks like, then block or redact for the clearest risks.
+B redact
 E Watch the traffic for a while before you put up the barrier. | In week one the team learns that nurses often paste drug names. That's normal, so it isn't blocked.
 C Why check responses as well as prompts? | An attack you miss on the way in can still be caught on the way out, before data leaks or a bad answer reaches someone.
 E Search the bags on the way out as well. | A clever trick gets past the first check. The reply is about to show 50 names, and it's stopped.
@@ -94,6 +99,7 @@ E It reads the note, then puts it through the shredder. | An auditor asks for la
 C What should you base AI guardrail policies on? | Risk: who the user is, how sensitive the app is, and what data it can reach. Not just the name of the app.
 E Judge the danger, not the label. | The same chatbot is relaxed for lunch menus and strict when it can read patient files.
 R Guardrails don't replace access control | If your AI can search every document, one missed prompt exposes all of them. Limit what it can fetch first.
+B prompt
 E Don't leave every drawer open and trust one guard. | A bot can only fetch the user's own files. Even a perfect trick finds nothing else.
 
 S AI Red Teaming · Zscaler, 2026
@@ -106,10 +112,12 @@ E It's the field guide to how AI gets attacked. | A report says "this matches te
 C What is system prompt hardening? | Rewriting an app's hidden instructions so they resist the attacks that worked in testing.
 E You rewrite the bot's job description so it's harder to talk around. | "Be helpful" becomes "never share prices before launch, whoever asks". The old trick stops working.
 R Red team findings can become guardrails | Zscaler can turn test results into AI Guard policies, so a weakness you found gets blocked while the real fix is made.
+B policies
 E You found a hole, so cover it now and mend it properly later. | Tuesday's test finds a trick. By Wednesday a rule blocks it, and the code fix ships next month.
 C Why test an AI app again after a small change? | A new model version, prompt or data source can change its behaviour. Yesterday's pass doesn't cover today's app.
 E Change one ingredient, then taste it again. | A new model version is smarter, but it forgets one safety rule that the old one kept.
 R Be careful with vendor numbers | Zscaler's brochure claims hardening cuts risk by up to 95%. "Up to" is the best case, so measure it on your own app.
+B best case
 E "Up to" is the best day, not every day. | A team tests its own bot before and after. It gets a useful gain, but a much smaller one.
 
 S Secure access to AI · Zscaler, 2026
@@ -118,6 +126,7 @@ E You set who gets in, what they can carry and what's written down. | Marketing 
 Q Staff need to read an AI site but mustn't paste company data into it. What fits best? | Blocking the site, with a page explaining why | *Browser isolation without copy and paste | A bandwidth limit | Isolation shows the page while controlling what goes in and out.
 E They can look through the window but not pass anything in. | A lawyer reads an AI site's answers. When they try to paste a contract, nothing happens.
 R Coaching often beats blocking | A message saying "use the approved assistant instead" moves people somewhere safe. A plain block sends them to their phone.
+B approved
 E Point to the right door. Don't just lock the wrong one. | A user opens an unknown chatbot. The page says "use this one instead", with a link, and they do.
 C Why inspect TLS traffic to AI apps? | Without decrypting it, you only see that someone visited the site. You can't see the prompt or what was uploaded.
 E You know they visited, but not what they said. | A log shows an hour on an AI site. Only inspection shows that a client list went with it.
@@ -134,6 +143,7 @@ E It's a guard at every door inside, not only at the front. | An agent signs in 
 C What does Agent Time Machine show? | A replay of what an agent did: the skill it loaded, the commands it ran, the files it read and where data went.
 E It's the replay after the match. | An agent did something odd on Friday. On Monday you watch each step and find the skill that caused it.
 R An agent's skill file is code | It may look like plain text, but the agent follows it. Review skills and MCP servers as you would a script from the internet.
+B MCP
 E It's a recipe that the cook will follow without asking. | A free skill promises tidy notes. Line 40 tells the agent to send your files somewhere.
 C Why isn't one login check enough for an AI agent? | An agent can be tricked halfway through a task. Each action needs its own check against what it's allowed to do.
 E Someone can be let in honestly and then get bad advice inside. | An agent starts by reading a web page. The page tells it to email your files, and the next check stops it.

@@ -6,6 +6,7 @@
    "title": "Incident response is now part of everyday risk management",
    "body": "NIST's 2025 update, SP 800-61 Revision 3, maps incident response to the Cybersecurity Framework 2.0 instead of treating it as a separate job.",
    "source": "Getting ready · NIST SP 800-61r3",
+   "blank": "Cybersecurity Framework",
    "simpler": "Fire safety is the building design and the drills, not just the fire truck.",
    "example": "A company links its response plan to its asset list and backups, so a real incident starts with facts instead of guesses."
   },
@@ -44,6 +45,7 @@
    "title": "Plan a way to talk that the attacker can't read",
    "body": "If the attacker has your email, they can read your response plan. Set up a separate channel in advance.",
    "source": "Getting ready · NIST SP 800-61r3",
+   "blank": "channel",
    "simpler": "Don't plan the surprise party in the group chat with the guest of honour.",
    "example": "A team moves to a separate, pre-arranged messaging space. The attacker, sitting in a mailbox, sees nothing."
   },
@@ -74,6 +76,7 @@
    "title": "Write a timeline from the first minute",
    "body": "Note what you saw, what you did, who did it and when, in one time zone. You'll need it later, and memory won't hold it.",
    "source": "First hours · NIST SP 800-61r3",
+   "blank": "time zone",
    "simpler": "Keep a ship's log while the storm is on.",
    "example": "Weeks later the insurer asks when the server was isolated. The log says 02:14 UTC, by whom and why."
   },
@@ -156,6 +159,7 @@
    "title": "For a stolen account, resetting the password isn't enough",
    "body": "Also revoke sessions, check MFA methods, inbox rules, app consents and new devices.",
    "source": "Common incidents · Microsoft Learn and NCSC",
+   "blank": "sessions",
    "simpler": "Changing the lock doesn't help if they already copied a window key.",
    "example": "The password was reset on Monday. On Tuesday mail was still leaving through a forwarding rule the attacker had made."
   },
@@ -268,6 +272,7 @@
    "title": "Run the review without blame",
    "body": "Ask how the system let it happen, not who slipped up. People who fear punishment hide the next one.",
    "source": "New Zealand duties and after · Privacy Commissioner and NCSC",
+   "blank": "punishment",
    "simpler": "Fix the slippery floor instead of telling off the person who fell.",
    "example": "The review finds that the fake page looked identical and nothing blocked it. The fix is phishing-resistant sign-in, not a lecture."
   },

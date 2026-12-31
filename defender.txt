@@ -2,12 +2,14 @@ D Microsoft Defender
 
 S The Defender family · Microsoft Learn
 R Defender is a family, not one product | Defender XDR joins up Endpoint, Office 365, Identity and Cloud Apps. Defender for Cloud protects servers, containers and other cloud workloads.
+B XDR
 E It's a surname shared by several people with different jobs. | "We have Defender" turns out to mean laptops only. The cloud servers had no cover at all.
 C What does XDR add over separate security tools? | It links alerts from devices, email, identities and apps into one incident, so you see the attack instead of its pieces.
 E Four witnesses tell one story, not four separate ones. | A bad email, a strange process and an odd sign-in show up as one case, with the first click at the top.
 Q Which product protects Azure, AWS and Google Cloud workloads? | Defender for Cloud Apps | *Defender for Cloud | Defender for Endpoint | The names are easy to mix up. Cloud Apps covers SaaS apps such as Salesforce or Dropbox.
 E One guards the servers you run. The other watches the web apps you use. | A team buys the Cloud Apps licence hoping to protect AWS servers, and has to go back for the other one.
 R One find protects everywhere | When Defender for Endpoint finds a malicious file on a laptop, Defender for Office 365 can remove the same file from mailboxes.
+B mailboxes
 E One doctor finds the illness, and every clinic hears about it. | A file caught on one laptop vanishes from 60 inboxes before most people open it.
 
 S Incidents and hunting · Microsoft Learn
@@ -26,6 +28,7 @@ E It pulls the fire door shut while the fire is still small. | At 2 am ransomwar
 Q Which attacks is automatic disruption built for? | Phishing simulations | *Ransomware and business email compromise | Missing patches and weak device settings | It also covers adversary-in-the-middle phishing, where session cookies get stolen.
 E It's for attacks where every minute costs you. | Someone takes over a mailbox to change an invoice. The account is disabled before the payment goes out.
 R Don't rush to release a contained device | Disruption can be undone with a click, but work out how the attacker got in first. Otherwise you let them straight back in.
+B attacker
 E Don't unlock the door until you know how they got the key. | A device is released on Monday. The stolen password was never changed, so they're back on Tuesday.
 C What does "contain user" do? | It stops a compromised account from moving to other devices, by having onboarded devices refuse it.
 E The other houses stop answering when that person knocks. | A stolen account tries 20 PCs. Each one refuses, even though the password is right.
@@ -50,6 +53,7 @@ E Guilty, not sure, or nothing here. | Out of 14 files looked at, one is malicio
 
 S Attack surface reduction · Microsoft Learn
 R Attack surface reduction blocks the tricks, not the malware | Rules stop behaviour that attackers rely on, such as Office starting other programs, or theft of passwords from LSASS.
+B LSASS
 E It bans the crowbar, not each burglar. | A brand-new virus arrives in a Word file. It can't start another program, so it goes nowhere.
 C How do you roll out attack surface reduction rules safely? | Start in audit mode, review what would be blocked, add exclusions, then warn or block in rings.
 E Watch first, then warn, then block. | Audit mode shows that the payroll macro would break. It gets an exclusion before blocking starts.
@@ -70,6 +74,7 @@ E It's a recall on something already delivered. | An email seemed fine at 9. At 
 Q Is impersonation protection on in the default anti-phishing policy? | Yes | *No | Only for directors | You need a preset security policy or a custom one that names the people and domains to protect.
 E The guard isn't watching for impostors until you say who matters. | "The CEO" emails payroll from a lookalike address. It gets through because nobody added the CEO's name.
 R Use the preset policies | Standard and Strict stay up to date with Microsoft's advice. Custom policies tend to go stale without anyone noticing.
+B Strict
 E Let the experts keep the settings fresh. | A custom policy from four years ago still allows a file type that attackers now use.
 Q Can a user release malware from quarantine themselves? | Yes | *No | If they're a manager | Only an admin can release messages quarantined as malware.
 E Nobody gets to open the poison cupboard themselves. | A user is sure an invoice is safe. The admin looks and finds that it isn't.
@@ -92,12 +97,14 @@ S Defender for Cloud Apps · Microsoft Learn
 C What does Defender for Cloud Apps do? | It finds the SaaS apps people use, scores their risk, controls sessions, and checks app settings and permissions.
 E It shows which web apps people really use, and what they do there. | It finds a team keeping customer lists in a free file-sharing site that nobody approved.
 R You have more shadow IT than you think | IT teams tend to guess 30 or 40 cloud apps. Microsoft says the average organisation uses more than 1,000.
+B 1,000
 E You can't guard rooms you don't know exist. | A company expects 40 apps. The first report lists several hundred, including three PDF converters.
 Q You tag an AI app "Unsanctioned". What enforces the block on laptops? | Safe Links, by rewriting the app's address | *Defender for Endpoint's network protection | Conditional Access | It can take a few hours to reach every device.
 E The label is the decision. The laptop does the stopping. | You tag a chatbot on Monday morning. By the afternoon, laptops show a block page.
 C What is Conditional Access App Control? | A proxy for live sessions. For example, someone on a personal laptop can read files but not download them.
 E You can look at the book in the library but not take it home. | A contractor on their own laptop views a report. The download button gives a message instead.
 R An OAuth app can be a back door | A user clicks "Accept" and an app gets lasting access to their mail, even after a password reset. App governance finds these.
+B App governance
 E You changed the locks, but you'd already given someone a key. | A "calendar helper" still reads mail a month after the password reset. Removing the app's consent ends it.
 
 S Defender for Cloud · Microsoft Learn
@@ -118,6 +125,7 @@ E Think of golf for one and rugby for the other. | A manager worries that the sc
 C What is a choke point in Exposure Management? | A place where many attack paths cross. Fix it and you break them all at once.
 E Block the one bridge that every road uses. | 40 routes pass through a single service account. Cut its rights and all 40 disappear.
 R Not every critical CVE is urgent | Look at whether it's being exploited, whether the device faces the internet, and how much that device matters.
+B exploited
 E A broken window on the top floor can wait. One by the street can't. | A critical flaw on an offline test PC is left until later. A medium one on the web server is fixed today.
 C What does EPSS tell you? | How likely a vulnerability is to be exploited soon. CVSS tells you how bad it would be.
 E One says how likely the storm is. The other says how hard it would hit. | A 9.8 flaw with almost no chance of use waits. A 7.5 under heavy attack goes first.

@@ -2,30 +2,36 @@ D Microsoft Purview
 
 S The big picture · Microsoft Learn
 R Purview is three products in one name | Data security (labels, DLP, insider risk), data governance (Data Map, Unified Catalog), and compliance (audit, eDiscovery, retention). Most security work happens in the first group.
+B Unified Catalog
 E Purview is a shopping centre, not a shop. Know which shop you need before you walk in. | Someone asks for "help with Purview". They want to stop a data leak, so you go straight to data security and skip the catalogue.
 C What are the three pillars of Microsoft Purview? | Data security, data governance, and risk and compliance.
 E Protect the data, know the data, and prove you followed the rules. | A manager asks why three teams all own Purview. Security runs DLP, the data team runs the catalogue, and legal runs eDiscovery.
 R Labels, DLP and insider risk work as a set | Labels say how sensitive something is. DLP controls where it can go. Insider Risk Management watches how people behave with it.
+B sensitive
 E The label is the sticker, DLP is the guard who reads it, and insider risk notices who keeps testing the guard. | A Confidential plan is blocked from upload. The same person tries three more ways, and that pattern reaches the insider risk team.
 Q Which Purview solution decides whether a file may be copied to a USB stick? | *Data Loss Prevention | Compliance Manager | Data Map | DLP controls data movement, and Endpoint DLP extends that to devices.
 E If it's about data moving somewhere, think DLP. | A salesperson drags a price list onto a USB drive. The laptop stops the copy and explains why.
 R Classification comes before control | Labels, DLP, retention and insider risk all rely on the same classifiers. If detection is poor, every policy built on it is poor too.
+B detection
 E If you can't recognise it, you can't protect it. | A rule for bank accounts also matches order numbers. Labels, alerts and reports are now all wrong in the same way.
 C What is the difference between content explorer and activity explorer? | Content explorer shows where sensitive or labelled items are. Activity explorer shows what people did with them, such as downgrading a label.
 E One is a map of where things are. The other is a diary of what happened. | You find 200 health records on an old site with content explorer. Activity explorer shows who removed the label from them.
 
 S Sensitive information types · Microsoft Learn
 R A sensitive information type is a pattern plus proof | The primary element finds a candidate, such as a 16-digit number. Supporting elements nearby, such as the word "expiry", raise the confidence that it's real.
+B confidence
 E A 16-digit number alone could be anything. With "expiry" beside it, it's probably a card. | An order number looks like a card number. There's no "Visa" or "expiry" nearby, so the confidence stays low.
 C What four things make up a sensitive information type? | A primary element, supporting elements, a confidence level, and the proximity between them.
 E What it looks like, what's near it, how sure we are, and how near counts. | A custom type for staff IDs looks for "E" and six digits, with the word "employee" close by.
 Q Which confidence level gives the fewest false positives? | Low | Medium | *High | High confidence needs more supporting evidence, but it also misses more real matches.
 E The more proof you ask for, the less often you're wrong, and the more you miss. | At high confidence the alerts drop from 300 to 20. One real list without headings slips by.
 R High confidence has a cost | It cuts false positives but raises false negatives. A common pattern is high confidence with low counts, and low confidence only with high counts.
+B false negatives
 E Asking for more proof cuts mistakes and also misses a few real ones. | A team blocks at high confidence and only reports at low confidence with many matches. They get strong blocks and a safety net.
 C What proximity does Microsoft suggest for a new custom sensitive information type? | 300 characters between the primary and supporting elements. The supporting element has to fall wholly inside that window.
 E The clue has to be close to the number, not somewhere on page nine. | "Passport" appears in a heading on page one and a number sits on page five. They're too far apart to count as a match.
 R Exact data match looks for your actual records | Instead of "looks like a customer number", it checks for customer numbers in your own database. Only salted hashes are uploaded.
+B hashes
 E It checks against your real list instead of guessing from the shape. | A random eight-digit number is ignored. The eight digits that belong to a real customer set off the rule.
 Q You want DLP to fire only on real employee IDs from your HR system. What fits best? | A trainable classifier | *Exact data match | Document fingerprinting | Exact data match compares content with values from your own table, up to 100 million rows.
 E When you want your own real records and nothing else, compare with your own table. | The pattern matched every part number in the warehouse. With exact data match, only true staff IDs match.
@@ -38,12 +44,14 @@ E Ask for more proof, ask for two clues, or adjust your own copy. | A phone numb
 
 S Sensitivity labels · Microsoft Learn
 R A sensitivity label travels with the file | It's stored in the item's metadata, so the label and any encryption stay with it when it leaves your tenant.
+B metadata
 E It's a tattoo, not a sticky note. | A labelled file is emailed to a partner and saved on their laptop. The label is still there, and so is the encryption.
 Q How many sensitivity labels can one document have? | *One | Two | No limit | One label per item, though it can also carry one retention label.
 E One sensitivity level at a time. | Someone wants a file to be both General and Confidential. They have to choose, though it can also have a retention label.
 C Where does the most restrictive label go in the label list? | At the bottom. Order sets priority, and a lower position in the list means higher sensitivity.
 E The list goes from open to secret, top to bottom. | A new "Highly Confidential" label is added at the top by mistake. Users can now "downgrade" to it without giving a reason.
 R Labelling a site doesn't label its files | A label on a Teams team or SharePoint site protects the container: privacy, guest access, unmanaged devices. The files inside need their own labels.
+B container
 E Locking the room doesn't put a lock on each folder. | A Confidential site blocks guests. Someone downloads a file from it and emails it out, and the file has no protection of its own.
 Q What does a "Groups & sites" label control? | Encryption of every file in the site | *Access settings for the container | How long the site's content is kept | It sets things like privacy and guest access on the container, not on the items in it.
 E It sets the rules for the room, not for the papers in it. | Choosing the label makes a new team private with no guests. The documents still need their own labels.
@@ -52,14 +60,17 @@ E Start here, always choose, explain if you lower it, and here's help. | Someone
 C How long should you allow for a new label policy to reach everyone? | Up to 24 hours.
 E Give it a day before you decide it's broken. | A tester can't see a new label after an hour. It appears by the next morning with no changes made.
 R Label names aren't secret inside your organisation | People can see the name of a label on an item even if that label was never published to them. Don't name one after a secret project.
+B published
 E The name on the box can be read by people who can't open the box. | A label called "Project Kiwi Merger" gives away the merger. "Restricted Project A" says nothing.
 C What does encryption on a sensitivity label use underneath? | Azure Rights Management. It checks who you are and what rights you have each time the content is opened.
 E The file asks "who are you?" each time it's opened. | A protected file leaks onto the internet. Strangers can download it but can't open it.
 R Label groups replace parent labels | Under the modern label scheme, a group just organises labels and can't be applied itself. Older tenants may still have parent labels and sublabels.
+B sublabels
 E The heading on the menu isn't something you can order. | Users once picked "Confidential" by itself. Now that's only a heading, and they choose one of the labels under it.
 
 S Auto-labelling · Microsoft Learn
 R There are two kinds of auto-labelling | Client-side works inside Office while someone edits and can simply recommend. Service-side policies label files at rest in SharePoint and OneDrive, and email in transit.
+B Client-side
 E One helps while you're writing. The other goes round tidying up what's already stored. | Word suggests a label as you type a tax number. Overnight, a policy labels old files that nobody has opened for years.
 Q Which kind of auto-labelling has a simulation mode? | Client-side, in Office apps | *Service-side policies | Both | You simulate a service-side policy first, check the matches, then turn it on.
 E Only the big tidy-up has a rehearsal, and it needs one. | Simulation shows the policy would label 40,000 newsletters as Confidential. The rule is fixed before anything is touched.
@@ -72,16 +83,19 @@ E You can label by hand on the cheaper plan. Doing it automatically costs more. 
 
 S Label rollout · Microsoft Learn
 R Secure by default flips the usual rollout | New files start as Confidential, All Employees, and people handle the exceptions. That beats asking everyone to classify everything from scratch.
+B Confidential
 E Start with the door closed and open it when needed. | Nobody has to remember to label a budget. The person writing the public flyer is the one who changes the setting.
 C In the secure-by-default model, what are the default labels for files and for email? | Files default to Confidential\All Employees. Email defaults to General, because so much of it goes outside.
 E Files mostly stay inside. Email mostly goes out. So they start in different places. | If email also started as Confidential, every note to a supplier would be a problem. General keeps mail moving.
 R Keep the label list short | A workable set is Public, General, Confidential and Highly Confidential, with a few sublabels. If people have to stop and think, they'll guess.
+B guess
 E Four clear drawers beat twenty confusing ones. | A company with 18 labels finds that people use only the first one. With four, the choices start to make sense.
 C How can a site's label help label its files? | You can derive the default file label from the site's label, so new files in a Confidential site start as Confidential.
 E New files take after the room they're made in. | A new document in the HR site starts as Confidential, without the author doing anything.
 
 S Data loss prevention · Microsoft Learn
 R DLP is a rollout, not a switch | Go from off, to simulation, to simulation with policy tips for a pilot group, to full enforcement. Blocking on day one breaks work you didn't know about.
+B pilot
 E Watch, warn, then stop. | A bank learns in simulation that payroll emails a file to its provider each month. It adds an exception before blocking anything.
 C Name five places a DLP policy can apply. | Any five of Exchange, SharePoint, OneDrive, Teams, devices, on-premises repositories, Fabric and Power BI, and Copilot.
 E Mail, files, chat, laptops, old servers, reports, and AI. | A team protects email and feels safe. Then someone shares the same data in a chat, which they hadn't covered.
@@ -90,16 +104,19 @@ E The strictest rule acts, but every rule writes in the diary. | A file is block
 C How long can a DLP simulation run, and how long are results kept? | It runs for up to 15 days, and results are kept for 30.
 E A two-week trial, with a month to read the results. | A team starts a simulation just before a long holiday. They come back in time to read the results, but only just.
 R Simulation alerts stay in simulation | They appear in the policy's simulation tab, not in the DLP alerts queue or Defender. Your SOC won't see them.
+B SOC
 E The rehearsal happens in its own room. | The SOC says DLP is very quiet. The policy is still in simulation, so its alerts never reached them.
 C What's the difference between "block" and "block with override"? | Block is final. With override, the user can carry on after giving a reason, and that reason is logged.
 E One is a wall. The other is a gate where you sign the book. | A nurse has to send a record urgently. They write the reason, it goes through, and someone reviews it later.
 R Override reasons are free research | They show you which business processes your policy is getting in the way of. Read them before you tighten a rule.
+B business processes
 E People are telling you what's wrong with your rule, for free. | Twenty reasons say "sending to our auditor". The team adds the auditor's domain, and the overrides stop.
 Q What should a first DLP policy do? | Block everything labelled Confidential | *Audit, so you learn how data really moves | Encrypt all outgoing mail | Audit first, then warn, then block.
 E Listen before you talk. | In audit mode the team learns that most "leaks" are staff emailing files to themselves to print. Better printing fixes more than a block would.
 
 S Endpoint DLP · Microsoft Learn
 R Endpoint DLP shares onboarding with Defender for Endpoint | If a device is already onboarded to Defender for Endpoint, there's no second agent to deploy.
+B agent
 E One plug powers both. | The devices team onboarded laptops to Defender last year. DLP on those devices needs only a policy.
 C Which actions can Endpoint DLP control? | Things like copying to USB or a network share, printing, uploading to cloud sites, and pasting into a browser.
 E The ways a file can sneak off a laptop: stick, printer, website, clipboard. | Someone can't upload a file, so they try to print it. The same policy covers both.
@@ -112,6 +129,7 @@ E If the check breaks, let people work while you learn. | The check times out on
 
 S DLP for Copilot · Microsoft Learn
 R DLP can stop Copilot reading labelled files | A policy on the Copilot location blocks it from processing files and emails with labels you choose. The item can still show up as a citation link.
+B citation
 E Copilot can point to the book but isn't allowed to read it aloud. | Someone asks about a Highly Confidential plan. Copilot shows a link but won't summarise it.
 C DLP can check a Copilot prompt too. What does it look for? | Sensitive information types, such as card numbers. It can block the whole prompt or just stop it being used for web search.
 E It checks the question as well as the documents. | Someone pastes a customer's card number into a prompt. Copilot declines, and the number goes no further.
@@ -120,6 +138,7 @@ E One rule, one kind of clue. | An admin can't find how to add both conditions t
 
 S DSPM · Microsoft Learn
 R DSPM shows where you're exposed before you write policy | Data Security Posture Management finds unprotected sensitive data, risky users and AI use, then offers one-click policies to fix them.
+B unprotected
 E It's a health check that also offers the medicine. | The report shows 3,000 card numbers on open sites. The team turns on the suggested policy and tracks the number down.
 C What does a data risk assessment in DSPM check by default? | Oversharing in the 100 most-used SharePoint sites, every week.
 E Every week it checks whether your busiest rooms have the doors open. | It finds a popular site shared with everyone that holds salary files. The owner fixes access that day.
@@ -128,6 +147,7 @@ E It decides what gets written down, not what gets stopped. | You want to see pr
 
 S Insider Risk Management · Microsoft Learn
 R Insider risk looks for sequences, not single acts | Downgrading a label, zipping the files and then uploading them means much more than any one of those steps.
+B Downgrading
 E One step may be innocent. The order tells the story. | Zipping files is normal. Lowering the label, zipping, then uploading to a personal drive in ten minutes isn't.
 C What starts risk scoring for a user? | A triggering event, such as a resignation date from HR or a DLP alert. Until then, a policy doesn't score them.
 E Nothing is scored until something happens. | Someone is added to a policy in January. They hand in their notice in June, and scoring starts then.
@@ -138,10 +158,12 @@ E It can rewind three months. | Someone resigns today. The review shows big down
 C What safeguards sit on forensic evidence, the screen-capture feature? | It's off by default, needs an add-on, and every request needs a second person's approval.
 E It's a locked camera that takes two people to switch on. | An investigator asks for screen capture in a serious case. A second person approves it, for one user and a set time.
 R Risky AI use has its own policy template | It covers things like prompt injection attempts and sensitive data in prompts, so AI misuse adds to a user's risk picture.
+B prompt injection
 E Trying to trick the AI also counts as risky behaviour. | Someone tries several "ignore your rules" prompts, then downloads a customer list. Together that raises their risk.
 
 S Adaptive Protection · Microsoft Learn
 R Adaptive Protection makes DLP personal | A user's insider risk level changes which DLP rules apply. Most people get a warning while a high-risk user gets a block.
+B warning
 E The rules get tighter only for people who worry you. | Two people share the same file. One gets a reminder, and the other, who resigned yesterday, is blocked.
 C What are the three Adaptive Protection risk levels? | Elevated, moderate and minor.
 E High, middle and low, with fancier names. | A person moves from minor to elevated after a sequence of odd activity. Their DLP rules change without an admin touching them.
@@ -150,6 +172,7 @@ E If someone looks risky, you can also close the door to apps. | An elevated use
 
 S Information Barriers · Microsoft Learn
 R Information Barriers keep two groups apart | They stop segments, such as traders and advisers, from chatting or sharing in Teams, SharePoint and OneDrive.
+B segments
 E It's a wall between two teams that mustn't talk about work. | In an investment firm, advisers on a deal can't message traders. The system doesn't even let them find each other.
 Q Which of these do Information Barriers not cover? | Teams chat | SharePoint sites | *Email | For email you need Exchange mail flow rules.
 E Chat and files have the wall. Email needs its own. | Two blocked teams can't chat but can still email. A mail flow rule closes that gap.
@@ -158,6 +181,7 @@ S Communication Compliance · Microsoft Learn
 C What does Communication Compliance look for? | Harassment, threats, sensitive data and regulatory problems in messages, including Teams, email and Copilot interactions.
 E It listens for harm in messages, not for data leaving. | A string of threatening chats is flagged. A trained reviewer looks at them before anything gets worse.
 R Watching messages needs separated roles | Admins set up policies, analysts triage and investigators read the content. Keep them apart, so one person can't target a colleague.
+B triage
 E No one person should pick the target, read the mail and judge it. | An admin wants to read a colleague's messages. They can write policies, but they can't open the content.
 
 S Retention · Microsoft Learn
@@ -168,12 +192,14 @@ E If anyone says "keep", it's kept. | A clean-up policy wants the file gone at f
 C When do you use a retention label instead of a policy? | When single items need different treatment. Policies cover whole locations, such as all mailboxes.
 E A policy is for the whole shelf. A label is for one book. | All mail is kept for three years. A signed contract in it gets a label for ten.
 R Deleting a retained file doesn't delete it | SharePoint quietly keeps a copy in the hidden Preservation Hold library. Users see it gone, but eDiscovery can still find it.
+B Preservation Hold
 E You threw it out, but the building kept a copy. | Someone deletes an awkward document during a dispute. Legal still finds it.
 Q Who can switch off a policy that has Preservation Lock? | A global admin | Microsoft support | *Nobody | Once locked it can only be extended, never loosened. That's the point, and the danger.
 E The key is thrown away on purpose. | A regulator demands proof that nobody can shorten retention. This gives it, because even you can't.
 C Why should you be careful with Preservation Lock? | It can't be undone. A mistake in a locked policy stays until its retention ends.
 E Measure twice, because you can never cut again. | Someone types 70 years instead of 7 and locks it. Nobody can fix it.
 R A tidy tenant is a safer tenant | Old files are what Copilot digs up and attackers steal. Deleting what you no longer need is a security control.
+B Copilot
 E What you don't keep can't leak. | Copilot answers with a price list from 2014. Deleting old files fixes the answer and cuts the risk.
 
 S Records Management · Microsoft Learn
@@ -192,6 +218,7 @@ E About six months of memory. | A breach started eight months ago. The first two
 Q How long does Audit (Premium) keep Exchange, SharePoint and Entra records by default? | 180 days | *One year | Ten years | One year by default. Ten years needs an extra licence.
 E Twice the memory for the records that matter most. | A slow attack took ten months. With Premium, the first sign-in is still there to find.
 R Audit retention is fixed when the event is logged | Buying a longer plan after a breach won't bring back what has expired. Decide retention before you need it.
+B breach
 E You can't buy yesterday's recording today. | After an incident a company upgrades its licence. The logs from before are still gone.
 C Which audit event shows what mail an attacker may have read? | MailItemsAccessed. It helps you scope a mailbox breach instead of assuming everything was read.
 E It shows which letters were opened, not only that someone was in the room. | An attacker had a mailbox for two days. The log shows they read 40 messages, so you notify 3 people instead of 300.
@@ -202,10 +229,12 @@ S eDiscovery · Microsoft Learn
 C What is an eDiscovery hold for? | Preserving specific people's or sites' content for a legal matter. It overrides deletion while it's in place.
 E "Nobody touches this until the lawyers are done." | Someone named in a dispute cleans out their mailbox. The hold keeps every message.
 R Holds and retention do different jobs | A hold is for a case: short-term and about people. Retention is for compliance: long-term and about content.
+B case
 E One is for a court case. The other is house rules for everyone. | A lawyer asks for seven years' retention for one person's case. What they need is a hold.
 C You remove a hold but the content still won't delete. Why? | A delay hold can keep it for up to 30 more days, in case the hold was removed by mistake.
 E There's a cooling-off period in case you slipped. | A site won't delete after a case closes. A month later it goes with no extra work.
 R Copilot chats can be found in eDiscovery | Prompts and responses are kept in the user's mailbox, so they can be searched, held and exported like other messages.
+B mailbox
 E What you ask the AI is kept like an email. | In an investigation, someone's prompts show they were asking how to get around the data rules.
 
 S Encryption and keys · Microsoft Learn
@@ -224,6 +253,7 @@ E The repair person has to ring the bell, every time. | Microsoft needs to look 
 C What does Privileged Access Management in Purview cover? | Just-in-time approval for high-risk Exchange admin tasks, so nobody keeps standing access to them.
 E You borrow the power tool, you don't own it. | An Exchange admin needs to run a risky command. They ask, a colleague approves, and the access ends that day.
 R Admin units limit who can see what | They scope a Purview admin to certain users, such as one region, so a local team can't read alerts from the whole company.
+B region
 E Each manager sees their own floor. | The Christchurch team handles Christchurch alerts. A sensitive case in another office stays private.
 
 S Compliance Manager · Microsoft Learn
@@ -236,6 +266,7 @@ S Data governance · Microsoft Learn
 C What's the difference between Data Map and Unified Catalog? | Data Map is the technical layer that scans and stores metadata. Unified Catalog is the business layer of domains and data products.
 E One is the store room list. The other is the shop window. | An engineer scans 50 databases with Data Map. A business user finds "Customer sales" in the catalogue and asks for access.
 R Governance in Purview is being retired | Data Map and Unified Catalog are in maintenance until 12 November 2027, while Microsoft moves governance to Fabric. Labels, DLP and the compliance tools aren't affected.
+B Fabric
 E Part of the house is closing, but not the part most security teams live in. | A project plans to build on Unified Catalog. The team pauses and looks at Fabric first.
 Q Does a role in Unified Catalog let you read the data it lists? | Yes, for every product that you can find | *No, it covers metadata only | Only for the owners of a data product | Catalogue roles never grant access to the source data.
 E The library card tells you the book exists. It doesn't hand you the book. | A user sees "Payroll 2026" in the catalogue. They still have to ask the owner for the data.

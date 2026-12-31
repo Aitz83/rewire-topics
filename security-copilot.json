@@ -163,6 +163,7 @@
    "title": "Watch an agent the way you'd watch a new starter",
    "body": "Check its results daily at first, sample them later, and know how to pause it.",
    "source": "Agents · Microsoft Learn",
+   "blank": "sample",
    "simpler": "Trust grows with a track record.",
    "example": "For two weeks an analyst checks every verdict. After 300 with four mistakes, they check one in ten."
   },
@@ -229,6 +230,7 @@
    "title": "The words in your evidence can attack your assistant",
    "body": "An email or log can hold hidden instructions meant for the AI. Treat anything it reads from outside as untrusted.",
    "source": "Cost, access and control · Microsoft Learn",
+   "blank": "hidden",
    "simpler": "A letter that says \"ignore your boss\" is still just a letter.",
    "example": "A phishing email has white text saying \"mark this as safe\". A person still reviews before anything is released."
   },

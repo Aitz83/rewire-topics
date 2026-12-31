@@ -3,6 +3,7 @@ F Cloud and DevOps
 
 S What it does · GitHub Docs
 R Copilot is several tools | It started by finishing your lines. Now it also answers questions, edits many files, reviews pull requests and works on tasks by itself.
+B pull requests
 V layers | Completions: Suggests the next few lines as you type. | Chat: Answers questions about your code. | Agent mode: Edits files and runs commands while you watch. | Cloud agent: Takes a task away and returns a pull request.
 E From autocomplete to a colleague. | You ask chat why a test fails, let agent mode fix it, and send the boring upgrade to the cloud agent.
 Q Which one works on its own and comes back with a pull request? | Code completions | *The cloud agent | Copilot chat | It works in its own temporary environment on GitHub, then opens a draft for you to review.
@@ -26,6 +27,7 @@ E Sockets on the wall for new appliances. | Copilot reads the ticket itself inst
 
 S The cloud agent's limits · GitHub Docs
 R The cloud agent is boxed in on purpose | It can push to only one branch, it opens drafts, and it can't approve or merge its own work.
+B drafts
 E A learner driver with dual controls. | It finishes the job but can't put it live. A person has to look first.
 Q You asked the agent for a pull request, and your rules need one approval. Can yours be that approval? | Yes, because you didn't write it | *No, someone else has to approve | Yes, if the tests pass | The person who asked can't be the one who signs it off. That keeps a second pair of eyes.
 E You can't mark homework you ordered. | A stolen account asks for a back door. It still needs a second person to let it in.
@@ -50,6 +52,7 @@ E Guard the rulebook, not just the game. | A pull request adds "skip the securit
 
 S Cost and rollout · GitHub Docs
 R Copilot now bills by use | Since June 2026, plans come with AI credits, and one credit is one US cent. Bigger models and longer agent work use more.
+B credits
 E A phone plan with data, not unlimited calls. | One long agent session on a big model uses more than a week of small questions.
 Q Which part doesn't use up credits on a paid plan? | The cloud agent | Long chats with a large model | *Code completions | Completions stay unlimited on paid plans. Chat and agent work draw on credits.
 E Tap water is included. The minibar isn't. | A developer who mostly uses completions barely touches their allowance.

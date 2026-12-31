@@ -7,6 +7,7 @@
    "title": "John Williams reached Sapapāli‘i in August 1830",
    "body": "He came with the London Missionary Society and was guided by a Samoan couple, Fauea and Puaseisei, who had joined his ship on the way. They told him who to speak to and how.",
    "source": "The church arrives · John Williams and Malietoa overviews, Wikipedia",
+   "blank": "London Missionary Society",
    "simpler": "Two Samoans opened the door for the missionary.",
    "example": "Fauea could vouch for Williams because he knew the leading families himself."
   },
@@ -23,6 +24,7 @@
    "title": "Three churches arrived within 15 years",
    "body": "Each arrived at a different place, and speeches still name those places as the \"mornings\" of the gospel.",
    "source": "The church arrives · John Williams and Malietoa overviews, Wikipedia",
+   "blank": "mornings",
    "diagram": {
     "type": "compare",
     "parts": [
@@ -66,6 +68,7 @@
    "title": "Outsiders came for coconuts, land and harbours",
    "body": "The German firm Godeffroy began trading from Apia in 1855. Britain and the United States had interests too, and all three backed rival Samoan leaders.",
    "source": "Three powers and two wars · Samoan crisis and civil war overviews, Wikipedia",
+   "blank": "Godeffroy",
    "diagram": {
     "type": "hub",
     "parts": [
@@ -103,6 +106,7 @@
    "title": "Mata‘afa Iosefo beat German troops in 1888",
    "body": "After Laupepa's exile, Mata‘afa led the fight against the German-backed side. On 18 December 1888 his fighters defeated a German landing force at Vailele.",
    "source": "Three powers and two wars · Samoan crisis and civil war overviews, Wikipedia",
+   "blank": "Vailele",
    "simpler": "Samoan warriors beat the troops of a European empire.",
    "example": "Germany sent more warships, and so did the United States and Britain."
   },
@@ -125,6 +129,7 @@
    "title": "The three powers made a deal in Berlin in 1889",
    "body": "They agreed Samoa would be independent, with Laupepa as king again. In practice the three consuls held much of the power.",
    "source": "Three powers and two wars · Samoan crisis and civil war overviews, Wikipedia",
+   "blank": "consuls",
    "simpler": "It was independence on paper, with three minders.",
    "example": "Mata‘afa kept his own large following, and the quarrel started again."
   },
@@ -141,6 +146,7 @@
    "title": "Laupepa's death in 1898 brought a second war",
    "body": "Mata‘afa's supporters faced those of Malietoa Tanumafili, who was still young. British and American ships shelled villages in 1899, while Germany leaned towards Mata‘afa.",
    "source": "Three powers and two wars · Samoan crisis and civil war overviews, Wikipedia",
+   "blank": "Malietoa Tanumafili",
    "simpler": "The powers had swapped sides since the last war.",
    "example": "Ten years earlier, Mata‘afa had been fighting the Germans."
   },
@@ -164,6 +170,7 @@
    "title": "Samoa was divided without Samoans at the table",
    "body": "Germany, Britain and the United States signed the Tripartite Convention in December 1899. Germany took the west, the United States the east, and Britain took gains elsewhere, including Tonga and in the Solomons.",
    "source": "Divided and ruled · German Samoa overviews, Wikipedia",
+   "blank": "Tripartite Convention",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -207,6 +214,7 @@
    "title": "Governor Solf studied customs so he could control them",
    "body": "Wilhelm Solf learnt about Samoan titles and ceremony, and ruled partly through them. At the same time he weakened the orator groups, Tumua and Pule, that had chosen leaders.",
    "source": "Divided and ruled · German Samoa overviews, Wikipedia",
+   "blank": "Tumua",
    "simpler": "Knowing a culture isn't the same as respecting it.",
    "example": "The old greeting for all Samoa named Tumua and Pule. Solf's new version put the Kaiser on top."
   },
@@ -223,6 +231,7 @@
    "title": "German plantations brought workers from China",
    "body": "By 1914 more than 2,000 Chinese labourers were in Samoa on contracts, often under harsh conditions. Others came from Melanesia.",
    "source": "Divided and ruled · German Samoa overviews, Wikipedia",
+   "blank": "Melanesia",
    "simpler": "Samoans mostly grew their own crops, so the firms brought in other people.",
    "example": "Many Samoan families today have Chinese ancestors from this time."
   },
@@ -231,6 +240,7 @@
    "title": "The Oloa was a company Samoans tried to own",
    "body": "In about 1905 Samoans set up their own copra company to get a fairer price. The German government shut it down and cut back the Samoan side of government.",
    "source": "Lauaki and the Mau a Pule · Te Papa, and AUT thesis on Samoan history",
+   "blank": "copra",
    "simpler": "They wanted to sell their own coconuts for a fair price.",
    "example": "Putting down the company turned a money problem into a political one."
   },
@@ -239,6 +249,7 @@
    "title": "Lauaki was the great orator of his day",
    "body": "Lauaki Namulau‘ulu Mamoe was a tulāfale from Safotulafai, on Savai‘i. He was known for his grasp of history, his speaking and his skill in war and negotiation.",
    "source": "Lauaki and the Mau a Pule · Te Papa, and AUT thesis on Samoan history",
+   "blank": "Safotulafai",
    "simpler": "People who heard him talked about it for the rest of their lives.",
    "example": "He's a good person to study if you want to learn how lāuga can move people."
   },
@@ -269,6 +280,7 @@
    "title": "Lauaki faced the Governor at Safotulafai",
    "body": "On 18 December 1908 he spoke to Solf on the malae Fuifatu, in the hot sun. He spoke for so long that a man stood holding a tree branch over him for shade.",
    "source": "Lauaki and the Mau a Pule · Te Papa, and AUT thesis on Samoan history",
+   "blank": "malae",
    "simpler": "Someone became a human umbrella so the speech could go on.",
    "example": "He began with thanks to God and greetings, just as a lāuga does today."
   },

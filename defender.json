@@ -6,6 +6,7 @@
    "title": "Defender is a family, not one product",
    "body": "Defender XDR joins up Endpoint, Office 365, Identity and Cloud Apps. Defender for Cloud protects servers, containers and other cloud workloads.",
    "source": "The Defender family · Microsoft Learn",
+   "blank": "XDR",
    "simpler": "It's a surname shared by several people with different jobs.",
    "example": "\"We have Defender\" turns out to mean laptops only. The cloud servers had no cover at all."
   },
@@ -36,6 +37,7 @@
    "title": "One find protects everywhere",
    "body": "When Defender for Endpoint finds a malicious file on a laptop, Defender for Office 365 can remove the same file from mailboxes.",
    "source": "The Defender family · Microsoft Learn",
+   "blank": "mailboxes",
    "simpler": "One doctor finds the illness, and every clinic hears about it.",
    "example": "A file caught on one laptop vanishes from 60 inboxes before most people open it."
   },
@@ -104,6 +106,7 @@
    "title": "Don't rush to release a contained device",
    "body": "Disruption can be undone with a click, but work out how the attacker got in first. Otherwise you let them straight back in.",
    "source": "Attack disruption · Microsoft Learn",
+   "blank": "attacker",
    "simpler": "Don't unlock the door until you know how they got the key.",
    "example": "A device is released on Monday. The stolen password was never changed, so they're back on Tuesday."
   },
@@ -196,6 +199,7 @@
    "title": "Attack surface reduction blocks the tricks, not the malware",
    "body": "Rules stop behaviour that attackers rely on, such as Office starting other programs, or theft of passwords from LSASS.",
    "source": "Attack surface reduction · Microsoft Learn",
+   "blank": "LSASS",
    "simpler": "It bans the crowbar, not each burglar.",
    "example": "A brand-new virus arrives in a Word file. It can't start another program, so it goes nowhere."
   },
@@ -286,6 +290,7 @@
    "title": "Use the preset policies",
    "body": "Standard and Strict stay up to date with Microsoft's advice. Custom policies tend to go stale without anyone noticing.",
    "source": "Defender for Office 365 · Microsoft Learn",
+   "blank": "Strict",
    "simpler": "Let the experts keep the settings fresh.",
    "example": "A custom policy from four years ago still allows a file type that attackers now use."
   },
@@ -370,6 +375,7 @@
    "title": "You have more shadow IT than you think",
    "body": "IT teams tend to guess 30 or 40 cloud apps. Microsoft says the average organisation uses more than 1,000.",
    "source": "Defender for Cloud Apps · Microsoft Learn",
+   "blank": "1,000",
    "simpler": "You can't guard rooms you don't know exist.",
    "example": "A company expects 40 apps. The first report lists several hundred, including three PDF converters."
   },
@@ -400,6 +406,7 @@
    "title": "An OAuth app can be a back door",
    "body": "A user clicks \"Accept\" and an app gets lasting access to their mail, even after a password reset. App governance finds these.",
    "source": "Defender for Cloud Apps · Microsoft Learn",
+   "blank": "App governance",
    "simpler": "You changed the locks, but you'd already given someone a key.",
    "example": "A \"calendar helper\" still reads mail a month after the password reset. Removing the app's consent ends it."
   },
@@ -476,6 +483,7 @@
    "title": "Not every critical CVE is urgent",
    "body": "Look at whether it's being exploited, whether the device faces the internet, and how much that device matters.",
    "source": "Exposure and vulnerabilities · Microsoft Learn",
+   "blank": "exploited",
    "simpler": "A broken window on the top floor can wait. One by the street can't.",
    "example": "A critical flaw on an offline test PC is left until later. A medium one on the web server is fixed today."
   },

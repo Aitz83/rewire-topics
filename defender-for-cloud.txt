@@ -14,6 +14,7 @@ E One guards the buildings you run. The other watches the shops you visit. | An 
 C Where do you use Defender for Cloud now? | In the Azure portal and in the Microsoft Defender portal, where the integration became generally available in May 2026.
 E The same tool now has two doors. | Cloud engineers open it in Azure. The security team sees the same alerts next to its laptop alerts.
 R Turning on a plan isn't the finish line | A plan needs its extensions, permissions and an owner for its alerts. Check coverage as well as the on switch.
+B extensions
 E Buying a smoke alarm isn't the same as fitting the battery. | The Servers plan is on, but half the machines are missing the agent, so they're not covered.
 
 S CSPM plans · Microsoft Learn
@@ -36,6 +37,7 @@ S Secure score · Microsoft Learn
 C What does secure score tell you? | How well your resources meet security recommendations, as one number. A higher score means less identified risk.
 E It's a health score for your cloud settings. | Turning on MFA for admins lifts it by several points in one afternoon.
 R There are now two secure scores | The classic one is in the Azure portal. The new risk-based Cloud secure score is in the Defender portal. They're calculated differently, so don't compare them.
+B risk-based
 E Two thermometers with different scales. | A report shows 70 in one portal and 45 in the other. Nothing broke. They measure different things.
 C What does the Cloud secure score add over the classic one? | It counts how risky and how critical each asset is, so fixing a serious problem on a key system moves it more.
 E A hole in the bank counts for more than a hole in the shed. | Fixing one flaw on the payment database moves the score more than ten fixes on test machines.
@@ -44,6 +46,7 @@ E They added questions to the exam, so your mark changed. | A team spends a day 
 Q Do preview recommendations affect the classic secure score? | Yes, fully | *No | Only in AWS | Fix them anyway if you can. They start to count once the preview ends.
 E Practice questions don't count until the real exam. | A preview item is fixed early. When it goes live, the score doesn't move, while others' scores drop.
 R Don't manage to the score | You can lift the number with easy fixes while an open path to your crown jewels stays put. Fix by risk, then watch the score follow.
+B crown jewels
 E Don't tidy the hallway while the back door's open. | A team closes 50 easy items and celebrates. The public server that reaches customer data is still there.
 
 S Risk and attack paths · Microsoft Learn
@@ -60,6 +63,7 @@ E How easy is it to reach, and what's behind it? | The same weak setting is low 
 Q Two servers have the same critical flaw. Which do you fix first? | The one with the older name | *The internet-facing one that can read customer data | The one that's easiest to patch without any downtime | Same flaw, different risk. That context is what you pay for in Defender CSPM.
 E Fix the window by the street with the jewels behind it. | Server A sits on a private network. Server B faces the internet and reads orders. B goes first.
 R Break the path at its cheapest point | You don't have to fix every step. Closing a public port or removing one permission can end the whole attack path.
+B port
 E Pull out one stone and nobody crosses. | Patching would take weeks. Closing the public port took five minutes and ended the path.
 Q A recommendation shows "Not evaluated" for risk. Why might that be? | It's harmless | *The resource isn't covered by Defender CSPM | It was already fixed and will disappear soon | Risk levels depend on the paid plan covering that resource.
 E It wasn't looked at, which isn't the same as safe. | A subscription bought in a merger shows "Not evaluated". It turns out nobody had turned the plan on there.
@@ -78,6 +82,7 @@ E It uses the labels your organisation already has. | Purview already knows what
 C What does AI security posture management find? | The AI models, services and agents you've built in the cloud, along with their weak settings and the attack paths that reach them.
 E It lists your AI and checks its locks. | It finds a chatbot made by a trial team, open to the internet, with access to a customer index.
 R Workload identities need the same care as people | A virtual machine's managed identity can be the bridge from a hacked web server to your data. Check what each one can reach.
+B managed identity
 E Machines have keys too, and those can be stolen. | A hacked web server uses its own identity to read a vault. No person's password was needed.
 
 S Agentless scanning · Microsoft Learn
@@ -120,6 +125,7 @@ E To see inside the room, you need a camera inside the room. | Image scans are c
 C Why scan an image again after it passed? | New vulnerabilities are published every day. An image that was clean last month may not be now, so Microsoft rescans daily.
 E Food that was safe last month may be recalled today. | An image passes on Monday. On Thursday a new flaw is published, and the rescan catches it.
 R Fix the image, not the container | Patching a running container is lost when it restarts. Rebuild from a fixed base image and redeploy.
+B restarts
 E Fix the mould, not the biscuit. | Someone patches a live container by hand. It restarts overnight and the flaw is back.
 
 S Storage, databases and other plans · Microsoft Learn
@@ -160,6 +166,7 @@ E Follow the crumbs back to the kitchen. | A weak setting in production leads to
 Q Which platform doesn't support pull request annotations from Defender for Cloud? | GitHub | Azure DevOps | *GitLab | GitLab findings still show in Defender for Cloud, just not as comments on merge requests.
 E One noticeboard doesn't take pinned notes, so read the list in the office. | A GitLab team wonders why it gets no comments. The findings are there, in the portal.
 R Scan templates before they become infrastructure | One bad setting in a Terraform or Bicep file can be deployed a hundred times. It's cheapest to fix in the pull request.
+B pull request
 E Fix the stamp before you stamp a hundred pages. | A comment on a pull request flags public storage. The developer changes one word, and it's never deployed.
 
 S Governance and compliance · Microsoft Learn
@@ -174,6 +181,7 @@ E It ticks the auditor's boxes that a computer can tick. | Before a PCI audit, a
 Q A compliance control is greyed out. What does it mean? | You passed it and don't need to look again | You failed it more than 30 days ago | *It can't be checked automatically | You need to assess it yourself and attach evidence.
 E The machine can't tell, so a person has to. | "Staff are trained each year" is grey. Someone uploads the training record as proof.
 R A green dashboard isn't a certificate | Defender for Cloud checks technical settings. Auditors also look at people, process and proof.
+B proof
 E A clean kitchen isn't a food licence. | Every technical check is green, but the auditor finds nobody reviews who has access.
 C When should you use an exemption? | When a risk is accepted or handled another way. Record the reason and set an end date, so it gets looked at again.
 E It's a signed note saying "we know", with a date on it. | A public website is meant to be public. The exemption says so, and comes up again in a year.

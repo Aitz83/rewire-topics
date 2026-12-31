@@ -12,6 +12,11 @@
    "answer": "Senior management",
    "body": "Tasks can be handed down, but accountability can't.",
    "source": "Risk, governance and assets · Domains 1 and 2",
+   "whys": [
+    "The CISO runs the programme and auditors check it. Neither owns the final responsibility.",
+    "",
+    "They do the work, but the people at the top answer for it."
+   ],
    "simpler": "The captain answers for the ship.",
    "example": "After a breach, the board asks the chief executive to explain, not the firewall admin."
   },
@@ -26,6 +31,11 @@
    "answer": "A policy",
    "body": "Policies set direction, standards give specifics, procedures give the steps, and guidelines advise.",
    "source": "Risk, governance and assets · Domains 1 and 2",
+   "whys": [
+    "A guideline is advice, so nobody has to follow it.",
+    "",
+    "A procedure is mandatory too, but it's the step-by-step part."
+   ],
    "simpler": "The rule, not the recipe.",
    "example": "\"All laptops must be encrypted\" is the policy. The clicks to do it are the procedure."
   },
@@ -40,6 +50,11 @@
    "answer": "$10,000",
    "body": "Single loss ($2,000) times how often it happens in a year (five).",
    "source": "Risk, governance and assets · Domains 1 and 2",
+   "whys": [
+    "",
+    "That's the cost of losing one laptop. You lose five a year.",
+    "That divides by five. You need to multiply."
+   ],
    "simpler": "Cost of one, times how many.",
    "example": "A $3,000 tracking service that halves the losses would save $5,000 a year, so it pays for itself."
   },
@@ -54,6 +69,11 @@
    "answer": "Which processes matter most, and how long each can be down",
    "body": "Recovery targets come from it.",
    "source": "Risk, governance and assets · Domains 1 and 2",
+   "whys": [
+    "",
+    "That's choosing a control, which comes later and rests on this analysis.",
+    "That's the job of an investigation after an incident."
+   ],
    "simpler": "Ask what hurts first, and how soon.",
    "example": "Orders can stop for two hours before customers leave. The newsletter can stop for a month."
   },
@@ -68,6 +88,11 @@
    "answer": "Residual risk",
    "body": "Management has to accept it, or ask for more to be done.",
    "source": "Risk, governance and assets · Domains 1 and 2",
+   "whys": [
+    "",
+    "Inherent risk is what you start with, before any treatment.",
+    "Total risk is also the figure before controls are in place."
+   ],
    "simpler": "What's still there after you've done your best.",
    "example": "MFA cuts account theft sharply. The small chance that's left is written down and signed off."
   },
@@ -82,6 +107,11 @@
    "answer": "The data owner",
    "body": "The owner is usually a business leader, and the custodian carries out their decisions.",
    "source": "Risk, governance and assets · Domains 1 and 2",
+   "whys": [
+    "",
+    "A custodian looks after the data day to day, such as backups, but doesn't classify it.",
+    "Users follow the rules for each class. They don't set them."
+   ],
    "simpler": "The person who owns the diary decides who can read it.",
    "example": "The head of HR says salary data is confidential. IT sets up the controls."
   },
@@ -96,6 +126,11 @@
    "answer": "The controller",
    "body": "A processor acts on the controller's instructions.",
    "source": "Risk, governance and assets · Domains 1 and 2",
+   "whys": [
+    "A processor handles data for someone else, and only as told.",
+    "That's the person the data is about.",
+    ""
+   ],
    "simpler": "One gives the orders. The other does the work.",
    "example": "A shop is the controller. The company that sends its email newsletter is the processor."
   },
@@ -110,6 +145,11 @@
    "answer": "Destroy the encryption keys",
    "body": "Cryptographic erase leaves only scrambled data, if the encryption was strong and always on.",
    "source": "Risk, governance and assets · Domains 1 and 2",
+   "whys": [
+    "Formatting often leaves data behind, and a new name changes nothing.",
+    "That only removes the pointers. The data can still be recovered.",
+    ""
+   ],
    "simpler": "Throw away the only key to a safe nobody can crack.",
    "example": "A cloud provider retires your disk. You've deleted the key, so what's left is noise."
   },
@@ -124,6 +164,11 @@
    "answer": "Someone else does the job, so fraud can come to light",
    "body": "It's a detective control as much as a kindness.",
    "source": "Risk, governance and assets · Domains 1 and 2",
+   "whys": [
+    "That's a handy side effect, but the control is there to uncover fraud.",
+    "",
+    "Less email isn't a security goal."
+   ],
    "simpler": "Tricks that need daily care fall apart when you're away.",
    "example": "A stand-in finds invoices from a company that doesn't exist."
   },
@@ -139,6 +184,11 @@
    "answer": "Explain the risk and options so senior management can decide",
    "body": "Security advises. The business owns the risk.",
    "source": "Risk, governance and assets · Domains 1 and 2",
+   "whys": [
+    "Blocking it takes a decision that belongs to the business.",
+    "",
+    "Staying quiet hides a risk that management needs to accept or refuse."
+   ],
    "simpler": "Be the adviser, not the police.",
    "example": "The manager offers three options with costs. Leaders choose to delay one feature by a month."
   },
@@ -153,6 +203,11 @@
    "answer": "Brewer-Nash (Chinese Wall)",
    "body": "Access changes with what you've already seen.",
    "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "",
+    "It protects secrecy by clearance level. It doesn't track which clients you've seen.",
+    "Biba protects integrity, so that poor data doesn't spoil good data."
+   ],
    "simpler": "Once you've seen one side's cards, you can't look at the other's.",
    "example": "A consultant opens Bank A's files, and Bank B's disappear from their list."
   },
@@ -167,6 +222,11 @@
    "answer": "Controlled programs and separation of duties",
    "body": "Users can't change data directly, only through approved transactions.",
    "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "Labels are how mandatory models such as Bell-LaPadula and Biba work.",
+    "",
+    "Encryption hides data. It doesn't control how people change it."
+   ],
    "simpler": "Use the till. Don't reach into the drawer.",
    "example": "A clerk can enter a payment only through the app, and someone else approves it."
   },
@@ -181,6 +241,11 @@
    "answer": "The reference monitor",
    "body": "The security kernel is what puts the idea into practice.",
    "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "A TPM stores keys and checks that a machine starts up safely. It doesn't judge each request.",
+    "The scheduler shares out processor time between virtual machines.",
+    ""
+   ],
    "simpler": "The one guard who sees everyone, every time.",
    "example": "A program asks for a file. Nothing reaches the disk until the check says yes."
   },
@@ -195,6 +260,11 @@
    "answer": "Fresh, temporary keys for each session",
    "body": "Stealing the server's private key later won't open old recordings.",
    "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "",
+    "A longer key is harder to break, but if it's stolen, old recordings can still be opened.",
+    "If one key covers every session, losing it opens them all."
+   ],
    "simpler": "Burn the key after each conversation.",
    "example": "An attacker records traffic for a year, then steals the server key. The recordings stay unreadable."
   },
@@ -209,6 +279,11 @@
    "answer": "A collision",
    "body": "It's why MD5 and SHA-1 are no longer trusted for signatures.",
    "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "",
+    "A salt is random data added before hashing a password. Reusing one is a different mistake.",
+    "A nonce is a number used only once, often to stop old messages being replayed."
+   ],
    "simpler": "Two people with the same fingerprint.",
    "example": "Someone makes a harmful file that matches the hash of a safe one, and the check passes."
   },
@@ -223,6 +298,11 @@
    "answer": "45",
    "body": "n(n−1)/2, so 10 × 9 ÷ 2.",
    "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "That's one key each, but every pair needs its own.",
+    "That's how many keys they'd need with public key encryption: two each.",
+    ""
+   ],
    "simpler": "Every pair needs its own secret.",
    "example": "With 100 people it's 4,950 keys. That's why public keys took over the job of sharing them."
   },
@@ -237,6 +317,11 @@
    "answer": "ARP poisoning",
    "body": "It links the attacker's MAC address to someone else's IP address.",
    "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "It floods a victim with ping replies, by sending pings that look as if they came from them.",
+    "It attacks a database through what's typed into an app.",
+    ""
+   ],
    "simpler": "Changing the name on the letterbox.",
    "example": "A laptop in a meeting room starts receiving traffic meant for the router."
   },
@@ -251,6 +336,11 @@
    "answer": "A clean agent gas that's safe for people",
    "body": "Carbon dioxide can kill people in a closed room.",
    "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "",
+    "Water puts out the fire, but it also ruins the equipment.",
+    "It's safe for equipment but pushes out the air that people need to breathe."
+   ],
    "simpler": "Put out the fire without drowning the servers or the staff.",
    "example": "The alarm sounds, gas is released, and everyone can still walk out."
   },
@@ -265,6 +355,11 @@
    "answer": "It remembers connections and lets matching replies back in",
    "body": "It judges a packet by the conversation it belongs to.",
    "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "A firewall only judges what it can see: addresses, ports and connections.",
+    "",
+    "Encryption is a job for TLS or a VPN."
+   ],
    "simpler": "It remembers who you were talking to.",
    "example": "A reply gets in because someone inside asked. The same packet with no request is dropped."
   },
@@ -280,6 +375,11 @@
    "answer": "A site-to-site IPsec VPN in tunnel mode",
    "body": "Tunnel mode wraps the whole original packet, so inside addresses are hidden too.",
    "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "It shows you one computer's screen. It doesn't protect all traffic between two offices.",
+    "",
+    "Transport mode protects only the contents, and is meant for one machine talking to another."
+   ],
    "simpler": "Put the letter, envelope and all, into another envelope.",
    "example": "Someone watching the line sees two gateways talking and nothing else."
   },
@@ -294,6 +394,11 @@
    "answer": "Smart card and PIN",
    "body": "It needs two different kinds: something you know, have or are.",
    "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "Both are things you know, so it's one factor used twice.",
+    "",
+    "Both are things you are, so that's one factor too."
+   ],
    "simpler": "Two of the same kind only counts once.",
    "example": "Someone steals the card. Without the PIN, it's a piece of plastic."
   },
@@ -308,6 +413,11 @@
    "answer": "The authentication service in the key distribution centre",
    "body": "The ticket-granting ticket is then swapped for service tickets.",
    "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "The file server accepts tickets. It doesn't hand them out.",
+    "",
+    "DNS helps you find the server, but it doesn't issue tickets."
+   ],
    "simpler": "Get the wristband at the gate, then use it for the rides.",
    "example": "You sign in once in the morning, and the printer, mail and files all just work."
   },
@@ -322,6 +432,11 @@
    "answer": "Single sign-on between organisations in a browser",
    "body": "The identity provider sends a signed statement to the service.",
    "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "SAML carries proof of who someone is. It doesn't encrypt files.",
+    "Port scanning looks for open services on a machine.",
+    ""
+   ],
    "simpler": "A signed note from someone the shop trusts.",
    "example": "You open the HR website and it never asks for a password, because your company vouched for you."
   },
@@ -336,6 +451,11 @@
    "answer": "ABAC",
    "body": "Rules combine facts about the user, the resource and the situation.",
    "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "RBAC goes by your role. It doesn't look at the time or where you are.",
+    "",
+    "MAC goes by labels and clearances that the system sets."
+   ],
    "simpler": "Not just who you are, but where, when and on what.",
    "example": "A nurse can open records on shift, on a hospital device, and not from home."
   },
@@ -350,6 +470,11 @@
    "answer": "People keep old access as they change jobs",
    "body": "Regular reviews and a good process for movers fix it.",
    "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "",
+    "That's a performance problem, not one about access.",
+    "Resetting passwords doesn't add any access."
+   ],
    "simpler": "Collecting keys and never handing any back.",
    "example": "Someone has been in four teams in nine years and can still approve payments from the first."
   },
@@ -364,6 +489,11 @@
    "answer": "White box",
    "body": "It finds more in less time, but it's less like a real attack.",
    "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "The testers start with no inside knowledge, like a stranger would.",
+    "A red team acts like a real attacker and usually starts with little information.",
+    ""
+   ],
    "simpler": "Hand over the blueprints before the break-in test.",
    "example": "The testers spot a flaw in one line that they'd never have found from outside."
   },
@@ -378,6 +508,11 @@
    "answer": "That controls worked over a period of time",
    "body": "Type I only looks at the design on one day.",
    "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "Neither report says what the service costs.",
+    "No report can promise that. It covers chosen controls over a set period.",
+    ""
+   ],
    "simpler": "A video, not a photo.",
    "example": "A supplier's Type I looks fine. The Type II shows access reviews were skipped for four months."
   },
@@ -392,6 +527,11 @@
    "answer": "Memory, then disk, then backups",
    "body": "Take what disappears soonest first.",
    "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "Memory is lost as soon as the power goes, so it can't wait until last.",
+    "",
+    "Backups will still be there next week. Memory won't."
+   ],
    "simpler": "Photograph the footprints before it rains.",
    "example": "The memory holds an encryption key that would've been gone after a restart."
   },
@@ -406,6 +546,11 @@
    "answer": "The chain of custody",
    "body": "It lists everyone who held it, when and why.",
    "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "A password limits who can open it, but doesn't record who has held it.",
+    "The ticket tracks the work, not each person who handled the evidence.",
+    ""
+   ],
    "simpler": "A parcel that's signed for at every stop.",
    "example": "One missing signature on a Tuesday, and the drive is thrown out of the case."
   },
@@ -420,6 +565,11 @@
    "answer": "Incremental",
    "body": "You need the last full backup and every increment since.",
    "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "It takes a long time to make, but it's the quickest to restore: just one set.",
+    "You need only two sets: the last full backup and the latest differential.",
+    ""
+   ],
    "simpler": "More pieces to put back together, in order.",
    "example": "On Friday you need Sunday's full backup and five more sets. A differential would need two."
   },
@@ -434,6 +584,11 @@
    "answer": "Parallel test",
    "body": "It proves recovery works without putting the business at risk.",
    "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "",
+    "A tabletop is only a discussion. Nothing gets run.",
+    "That shuts down the main site, so it's the riskiest test."
+   ],
    "simpler": "Start the spare engine without stopping the first.",
    "example": "The recovery site handles copies of today's orders. Nobody outside notices."
   },
@@ -449,6 +604,11 @@
    "answer": "Contain it, so it can't spread",
    "body": "Bringing systems back too early can put the attacker back too.",
    "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "If it's still spreading, the new server can be hit as well.",
+    "Lessons come at the end, when you know what happened.",
+    ""
+   ],
    "simpler": "Stop the leak before you mop the floor.",
    "example": "Two servers are isolated within minutes. The rebuild starts once the way in is known."
   },
@@ -463,6 +623,11 @@
    "answer": "At the start, with the other requirements",
    "body": "Late fixes cost far more, and some can't be made at all.",
    "source": "Secure software and mindset · Domain 8",
+   "whys": [
+    "By then the design is fixed, and changes are slow and costly.",
+    "Users would already be at risk, and fixes cost the most.",
+    ""
+   ],
    "simpler": "Decide where the doors go before pouring the concrete.",
    "example": "\"Every payment is logged\" goes in the first document, so the design has room for it."
   },
@@ -477,6 +642,11 @@
    "answer": "Fuzzing",
    "body": "It's a kind of dynamic test and is good at finding crashes.",
    "source": "Secure software and mindset · Domain 8",
+   "whys": [
+    "",
+    "It reads the code without running it.",
+    "People read the code. The program isn't run."
+   ],
    "simpler": "Mash the keys and see what falls over.",
    "example": "A photo with a silly size crashes the app. An attacker could have used that."
   },
@@ -491,6 +661,11 @@
    "answer": "A list of the components inside it",
    "body": "When a library turns out to have a flaw, you know where you use it.",
    "source": "Secure software and mindset · Domain 8",
+   "whys": [
+    "It lists parts, not prices.",
+    "That's a licence record. This list is about what the software is made of.",
+    ""
+   ],
    "simpler": "The ingredients label.",
    "example": "News breaks about a logging library. In ten minutes you know which six apps contain it."
   },
@@ -505,6 +680,11 @@
    "answer": "CSRF",
    "body": "Anti-forgery tokens and SameSite cookies are the usual defence.",
    "source": "Secure software and mindset · Domain 8",
+   "whys": [
+    "",
+    "XSS runs an attacker's script inside a trusted page. CSRF only borrows the browser's sign-in.",
+    "It overfills a program's memory. The browser's sign-in isn't involved."
+   ],
    "simpler": "Someone else moves your hand while you hold the pen.",
    "example": "You're signed in to your bank. Another page quietly submits a transfer form."
   },
@@ -519,6 +699,11 @@
    "answer": "By individual effort, and it's unpredictable",
    "body": "Success depends on people being heroes.",
    "source": "Secure software and mindset · Domain 8",
+   "whys": [
+    "That's the top level, where work is measured and improved.",
+    "That's level 3, where processes are defined across the organisation.",
+    ""
+   ],
    "simpler": "It works when Sam's here.",
    "example": "A release goes well in May and badly in June, and nobody can say why."
   }

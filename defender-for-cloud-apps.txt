@@ -50,6 +50,7 @@ E It checks that the app's own doors are shut. | It finds that admins in a conne
 
 S Changes to plan for · Microsoft Learn
 R File policies here are ending | File policies for SharePoint and OneDrive retire on 6 January 2027, and for other apps on 30 April 2027. Microsoft Purview takes over that job.
+B Microsoft Purview
 E The document guard is moving to another building. | A company relies on one policy that finds public files with card numbers. It must be rebuilt in Purview before the date.
 Q Will your file policies move to Purview by themselves? | Yes, on the day they retire | *No, plan to recreate them | Only for customers with an E3 licence | Microsoft has a migration guide with the gaps listed, so check each action has a match.
 E Nobody's packing your boxes for you. | A team lists its nine policies, finds two are unused, and rebuilds seven as Purview DLP or auto-labelling.

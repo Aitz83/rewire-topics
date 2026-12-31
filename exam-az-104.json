@@ -20,6 +20,11 @@
    "answer": "Contributor",
    "body": "Owner can do both. Contributor can't assign roles.",
    "source": "Identities and governance · AZ-104 outline",
+   "whys": [
+    "An Owner can also give access to others, which is what you want to avoid.",
+    "This role is the opposite. It hands out access but doesn't manage the resources.",
+    ""
+   ],
    "simpler": "They can rearrange the furniture but not hand out keys.",
    "example": "A project lead can build servers, but asks you to add a teammate."
   },
@@ -34,6 +39,11 @@
    "answer": "Read and change resources",
    "body": "Role assignments add together and are inherited from above.",
    "source": "Identities and governance · AZ-104 outline",
+   "whys": [
+    "",
+    "There's no such rule. Azure adds the roles together, so the Contributor role still counts.",
+    "Roles never cancel each other out. Only a deny assignment takes access away."
+   ],
    "simpler": "Two keys open more doors than one.",
    "example": "They can look around the subscription but only change things in that group."
   },
@@ -48,6 +58,11 @@
    "answer": "A management group",
    "body": "Policies and roles set there pass down to everything inside.",
    "source": "Identities and governance · AZ-104 outline",
+   "whys": [
+    "A resource group sits inside one subscription, so it can't hold 20 of them.",
+    "",
+    "That groups users, groups and devices for admin roles. It doesn't hold subscriptions."
+   ],
    "simpler": "Put a notice in the lobby, not on every door.",
    "example": "One policy on the group limits where all 20 can create resources."
   },
@@ -62,6 +77,11 @@
    "answer": "An Azure Policy for allowed locations",
    "body": "The request is refused if the location isn't on the list.",
    "source": "Identities and governance · AZ-104 outline",
+   "whys": [
+    "",
+    "A tag is only a note on a resource. It doesn't stop one being made elsewhere.",
+    "A budget watches spending. It takes no notice of location."
+   ],
    "simpler": "The form won't accept another answer.",
    "example": "Someone picks Australia East by habit, and the deployment fails."
   },
@@ -76,6 +96,11 @@
    "answer": "View it, but not change it",
    "body": "They'd have to remove the lock first.",
    "source": "Identities and governance · AZ-104 outline",
+   "whys": [
+    "",
+    "That's the other kind, a delete lock. A read-only lock stops changes as well.",
+    "Locks apply to everyone, owners included. An Owner can remove the lock, but not work around it."
+   ],
    "simpler": "The cabinet is glass and locked.",
    "example": "Even changing a setting fails until the lock comes off."
   },
@@ -90,6 +115,11 @@
    "answer": "Not by default",
    "body": "A policy can copy tags down if you need that.",
    "source": "Identities and governance · AZ-104 outline",
+   "whys": [
+    "Tags don't pass down by themselves, which surprises many people.",
+    "No kind of resource gets them automatically.",
+    ""
+   ],
    "simpler": "A label on the box isn't a label on each book.",
    "example": "The cost report shows gaps until a policy adds the tag to each resource."
   },
@@ -104,6 +134,11 @@
    "answer": "A budget with an alert",
    "body": "It warns you. It doesn't stop anything by itself.",
    "source": "Identities and governance · AZ-104 outline",
+   "whys": [
+    "There's no lock you can put on spending like this. Locks stop changes and deletions.",
+    "",
+    "Advisor suggests ways to save. It doesn't watch a monthly plan and email you at 80%."
+   ],
    "simpler": "The fuel light, not the brake.",
    "example": "On the 19th the team gets an email and finds a forgotten test server."
   },
@@ -118,6 +153,11 @@
    "answer": "Suggests savings and improvements",
    "body": "It covers cost, security, reliability, performance and operations.",
    "source": "Identities and governance · AZ-104 outline",
+   "whys": [
+    "",
+    "Advisor only gives advice. It isn't a step in your change process.",
+    "Roles are given out with Azure role-based access control."
+   ],
    "simpler": "A free second opinion.",
    "example": "It points out a server that has used 3% of its CPU all month."
   },
@@ -132,6 +172,11 @@
    "answer": "Group-based licensing",
    "body": "People get the licence when they join the group and lose it when they leave.",
    "source": "Identities and governance · AZ-104 outline",
+   "whys": [
+    "",
+    "Azure roles control who can manage resources, not who has a licence.",
+    "People need their own accounts, or you can't tell who did what."
+   ],
    "simpler": "The uniform comes with the team.",
    "example": "A new hire joins the Sales group, and mail is ready in minutes."
   },
@@ -146,6 +191,11 @@
    "answer": "Invite them as a guest, then assign a role",
    "body": "They sign in with their own work account.",
    "source": "Identities and governance · AZ-104 outline",
+   "whys": [
+    "Sharing a password means you can't tell who used it, and you'd have to manage the account.",
+    "",
+    "That hands over control of the resources, when they only need a role."
+   ],
    "simpler": "A visitor pass, not a staff card.",
    "example": "When the job ends, you remove one guest account."
   },
@@ -160,6 +210,11 @@
    "answer": "Read-access geo-redundant (RA-GRS)",
    "body": "GRS copies to a second region, but you can't read it there until a failover.",
    "source": "Storage · AZ-104 outline",
+   "whys": [
+    "All its copies stay in one region, so losing the region means losing access.",
+    "",
+    "It copies to a second region, but you can't read that copy until a failover. No call to support changes that."
+   ],
    "simpler": "A spare copy you're allowed to open.",
    "example": "The main region is down, and the website still shows its images."
   },
@@ -174,6 +229,11 @@
    "answer": "Losing one data centre in the region",
    "body": "It keeps three copies in separate zones of one region.",
    "source": "Storage · AZ-104 outline",
+   "whys": [
+    "",
+    "The copies are all in one region. You need geo-redundancy for that.",
+    "A deletion is copied to all three zones. Soft delete or versioning helps there."
+   ],
    "simpler": "Three buildings in the same town.",
    "example": "One building loses power, and nobody notices."
   },
@@ -188,6 +248,11 @@
    "answer": "Cold",
    "body": "Archive is cheaper, but takes hours to bring back.",
    "source": "Storage · AZ-104 outline",
+   "whys": [
+    "Hot is the dearest tier to store files in. It suits files that are used often.",
+    "Even at high priority, bringing a file back can take up to an hour, so it doesn't open straight away.",
+    ""
+   ],
    "simpler": "The shelf in the garage, not the unit across town.",
    "example": "An old report opens at once, for a small reading fee."
   },
@@ -202,6 +267,11 @@
    "answer": "A lifecycle management policy",
    "body": "Rules act on a blob's age or last use.",
    "source": "Storage · AZ-104 outline",
+   "whys": [
+    "Replication copies blobs to another account. It doesn't change their tier or age them out.",
+    "",
+    "It might work, but it relies on a person, when a built-in rule does it for nothing."
+   ],
    "simpler": "A filing clerk who never forgets.",
    "example": "The storage bill falls without anyone touching it."
   },
@@ -216,6 +286,11 @@
    "answer": "A stored access policy",
    "body": "Change or delete the policy, and the links that use it stop working.",
    "source": "Storage · AZ-104 outline",
+   "whys": [
+    "A longer expiry keeps the link working for longer, which is the opposite of what you need.",
+    "",
+    "Versioning keeps older copies of a file. It doesn't cancel a link."
+   ],
    "simpler": "Cancel the guest list, not each ticket.",
    "example": "A link was forwarded by mistake. You delete the policy, and it's dead."
   },
@@ -230,6 +305,11 @@
    "answer": "Move the app to key 2, then regenerate key 1",
    "body": "That's why there are two keys.",
    "source": "Storage · AZ-104 outline",
+   "whys": [
+    "",
+    "The app is still using one of them, so it would stop working at once.",
+    "That takes the app and its data offline just to change a key."
+   ],
    "simpler": "Cut the new key before changing the lock.",
    "example": "The app never notices, and the old key is useless."
   },
@@ -244,6 +324,11 @@
    "answer": "AzCopy",
    "body": "It's built for fast transfers and can carry on after a break.",
    "source": "Storage · AZ-104 outline",
+   "whys": [
+    "Bastion gives you a safe remote session to a server. It isn't for copying to storage.",
+    "Resource Graph searches for resources you own. It doesn't move data.",
+    ""
+   ],
    "simpler": "A removal truck, not a shopping bag.",
    "example": "Two terabytes copy overnight, and a dropped connection doesn't start it again."
   },
@@ -258,6 +343,11 @@
    "answer": "Restore it from a share snapshot",
    "body": "Snapshots are read-only copies from a point in time.",
    "source": "Storage · AZ-104 outline",
+   "whys": [
+    "Failover moves you to another region. The deleted file would be missing there too.",
+    "Recovery is up to you, and a snapshot is far quicker.",
+    ""
+   ],
    "simpler": "Yesterday's photo of the shelf.",
    "example": "The user finds it under Previous Versions and copies it back."
   },
@@ -272,6 +362,11 @@
    "answer": "Put them in different availability zones",
    "body": "An availability set only spreads them across racks in one place.",
    "source": "Compute · AZ-104 outline",
+   "whys": [
+    "A set spreads servers across racks in one data centre, so losing the building loses both.",
+    "Bigger servers do more work, but they fail along with the building.",
+    ""
+   ],
    "simpler": "Two shops in different streets, not two tills in one shop.",
    "example": "Zone 1 loses power, and the site runs from zone 2."
   },
@@ -286,6 +381,11 @@
    "answer": "It restarts",
    "body": "If the size isn't available on its current hardware, you must stop it first.",
    "source": "Compute · AZ-104 outline",
+   "whys": [
+    "",
+    "The operating system and data disks are kept. Only the temporary disk may lose its contents.",
+    "A resize stays in the same region. Moving is a separate job."
+   ],
    "simpler": "Changing the engine means a short stop.",
    "example": "You do it at lunch, and it's back in a few minutes."
   },
@@ -300,6 +400,11 @@
    "answer": "Yes, until it's deallocated",
    "body": "Stop it from Azure to release the hardware. Disks still cost money either way.",
    "source": "Compute · AZ-104 outline",
+   "whys": [
+    "Windows is off, but Azure is still holding the hardware for you, so you still pay.",
+    "Charges don't depend on the day of the week.",
+    ""
+   ],
    "simpler": "The meter runs while the taxi waits.",
    "example": "A test server \"off\" since March has cost hundreds."
   },
@@ -314,6 +419,11 @@
    "answer": "A Virtual Machine Scale Set",
    "body": "It scales on a rule or a timetable.",
    "source": "Compute · AZ-104 outline",
+   "whys": [
+    "A set spreads out servers you already have. It doesn't add or remove any.",
+    "",
+    "Site Recovery is for disasters. It doesn't follow daily demand."
+   ],
    "simpler": "More tills open when the queue grows.",
    "example": "It runs two servers at night and ten at noon."
   },
@@ -328,6 +438,11 @@
    "answer": "Encryption of temp disks and caches too",
    "body": "Data is encrypted on the machine that hosts your VM, before it reaches storage.",
    "source": "Compute · AZ-104 outline",
+   "whys": [
+    "Encryption works quietly in the background, so nobody has to type anything.",
+    "",
+    "That's what zone redundancy does. Encryption doesn't make extra copies."
+   ],
    "simpler": "Lock the desk drawers, not only the filing room.",
    "example": "An audit asks about temporary data, and it's covered."
   },
@@ -342,6 +457,11 @@
    "answer": "Passing in a value at deployment",
    "body": "One file can then build test and production.",
    "source": "Compute · AZ-104 outline",
+   "whys": [
+    "Resources that already exist are referred to with the existing keyword.",
+    "Results come back as outputs, not parameters.",
+    ""
+   ],
    "simpler": "Blanks on a form.",
    "example": "The same file makes a small server for testing and a large one for real."
   },
@@ -356,6 +476,11 @@
    "answer": "They're deleted",
    "body": "Incremental, the default, leaves them alone.",
    "source": "Compute · AZ-104 outline",
+   "whys": [
+    "That's incremental mode, which is the default.",
+    "",
+    "A template never moves things out of the way. Complete mode removes them."
+   ],
    "simpler": "\"Only these things belong in this room.\"",
    "example": "Someone uses it without thinking, and a storage account disappears."
   },
@@ -370,6 +495,11 @@
    "answer": "What-if",
    "body": "It lists what would be created, changed or deleted.",
    "source": "Compute · AZ-104 outline",
+   "whys": [
+    "",
+    "That turns resources you already have into a template. It doesn't predict changes.",
+    "The activity log only shows what has already happened."
+   ],
    "simpler": "Measure twice, cut once.",
    "example": "It shows a delete you didn't expect, so you stop."
   },
@@ -384,6 +514,11 @@
    "answer": "Azure Container Instances",
    "body": "You pay for the seconds it runs.",
    "source": "Compute · AZ-104 outline",
+   "whys": [
+    "A cluster is a lot to run for one container that lasts ten minutes.",
+    "You'd have to look after the server and its updates yourself.",
+    ""
+   ],
    "simpler": "Hire a van for the hour, don't buy one.",
    "example": "A nightly job starts, converts some files and disappears."
   },
@@ -398,6 +533,11 @@
    "answer": "Azure Container Apps",
    "body": "It scales on web traffic or events. The registry only stores images.",
    "source": "Compute · AZ-104 outline",
+   "whys": [
+    "A registry stores container images. It doesn't run them.",
+    "The Free plan is for small web apps, and it doesn't scale at all.",
+    ""
+   ],
    "simpler": "The lights go off when the room is empty.",
    "example": "An app used on Mondays costs almost nothing for the rest of the week."
   },
@@ -412,6 +552,11 @@
    "answer": "Deployment slots",
    "body": "Swap staging with production, and swap back if it goes wrong.",
    "source": "Compute · AZ-104 outline",
+   "whys": [
+    "",
+    "A second plan gives you more servers, but not a built-in way to swap without downtime.",
+    "A backup helps you go back. It doesn't let you test first or avoid downtime."
+   ],
    "simpler": "Change the set behind the curtain.",
    "example": "The new version fails, and one click brings the old one back."
   },
@@ -426,6 +571,11 @@
    "answer": "Adding more instances",
    "body": "Up means bigger. Out means more.",
    "source": "Compute · AZ-104 outline",
+   "whys": [
+    "That's scaling up, because each instance gets bigger.",
+    "That changes the address and its security, not how much the app can handle.",
+    ""
+   ],
    "simpler": "Hire more waiters, not a stronger one.",
    "example": "Three instances share the load on sale day."
   },
@@ -440,6 +590,11 @@
    "answer": "A DNS record you create",
    "body": "You add the record it gives you, and then it maps the name.",
    "source": "Compute · AZ-104 outline",
+   "whys": [
+    "Azure doesn't phone anyone. It looks for a record in DNS.",
+    "Company papers don't prove who controls the domain's DNS.",
+    ""
+   ],
    "simpler": "Prove it's your letterbox by putting up a sign.",
    "example": "You add a TXT record, and it verifies in a few minutes."
   },
@@ -454,6 +609,11 @@
    "answer": "Not without extra setup",
    "body": "Peering doesn't pass along. Peer them directly, or route through a hub.",
    "source": "Virtual networking · AZ-104 outline",
+   "whys": [
+    "Peering only joins the two networks named in it. It doesn't pass along.",
+    "Being in the same region makes no difference to this.",
+    ""
+   ],
    "simpler": "Your friend's friend isn't your friend yet.",
    "example": "A test server in A can't reach C until a third peering is added."
   },
@@ -468,6 +628,11 @@
    "answer": "No, the ranges can't overlap",
    "body": "Plan addresses before you build.",
    "source": "Virtual networking · AZ-104 outline",
+   "whys": [
+    "Overlapping ranges are refused in any region, as traffic wouldn't know where to go.",
+    "",
+    "Direction doesn't matter. The peering can't be made at all."
+   ],
    "simpler": "Two houses with the same address confuse the post.",
    "example": "A company uses 10.0.0.0/16 everywhere, then can't connect anything."
   },
@@ -482,6 +647,11 @@
    "answer": "The port is allowed",
    "body": "The lowest number is checked first, and then it stops.",
    "source": "Virtual networking · AZ-104 outline",
+   "whys": [
+    "",
+    "The deny rule comes second, and checking stops at the first match.",
+    "Rules don't take turns. Every matching packet gets the same result."
+   ],
    "simpler": "First matching line on the list wins.",
    "example": "A deny rule does nothing because an older allow rule sits above it."
   },
@@ -496,6 +666,11 @@
    "answer": "A route table with a user-defined route",
    "body": "Send 0.0.0.0/0 to the firewall's address.",
    "source": "Virtual networking · AZ-104 outline",
+   "whys": [
+    "",
+    "It gives a subnet a direct route to an Azure service. It doesn't send traffic to a firewall.",
+    "An NSG allows or blocks traffic. It can't change where the traffic goes."
+   ],
    "simpler": "Put up a detour sign.",
    "example": "Every server's internet traffic now appears in the firewall's log."
   },
@@ -510,6 +685,11 @@
    "answer": "A private endpoint",
    "body": "A service endpoint gives a better route, but the storage keeps its public address.",
    "source": "Virtual networking · AZ-104 outline",
+   "whys": [
+    "Traffic takes a better route, but the storage account still has only its public address.",
+    "",
+    "The address is still public. The rule only limits who can use it."
+   ],
    "simpler": "Bring the shop into your building.",
    "example": "The name now resolves to 10.1.2.5, and public access is turned off."
   },
@@ -524,6 +704,11 @@
    "answer": "A private DNS zone linked to them",
    "body": "Auto-registration can add your servers for you.",
    "source": "Virtual networking · AZ-104 outline",
+   "whys": [
+    "A public zone would show your internal names to the internet.",
+    "",
+    "Every change would have to be made by hand on every server."
+   ],
    "simpler": "An internal phone book.",
    "example": "A server is rebuilt with a new address, and its name still works."
   },
@@ -538,6 +723,11 @@
    "answer": "Its health probe",
    "body": "If the probe fails, the server gets no traffic.",
    "source": "Virtual networking · AZ-104 outline",
+   "whys": [
+    "",
+    "The load balancer doesn't check licences.",
+    "A small server may be slow, but the load balancer decides on the probe alone."
+   ],
    "simpler": "No answer at roll call means no work.",
    "example": "The probe checks a page that was renamed last week."
   },
@@ -552,6 +742,11 @@
    "answer": "AzureBastionSubnet",
    "body": "It must have that exact name, and be /26 or larger.",
    "source": "Virtual networking · AZ-104 outline",
+   "whys": [
+    "",
+    "That name is for VPN and ExpressRoute gateways.",
+    "Azure looks for one exact name, and /30 is too small anyway."
+   ],
    "simpler": "Some parking spaces are marked.",
    "example": "The deployment fails until the subnet is renamed."
   },
@@ -566,6 +761,11 @@
    "answer": "An action group",
    "body": "One group can be used by many alerts.",
    "source": "Monitoring and recovery · AZ-104 outline",
+   "whys": [
+    "",
+    "A workbook is a report with charts. It doesn't send messages.",
+    "A processing rule changes how alerts are handled, such as muting them. The contacts live elsewhere."
+   ],
    "simpler": "The call list on the fridge.",
    "example": "The on-call number changes, and you update it in one place."
   },
@@ -580,6 +780,11 @@
    "answer": "An alert processing rule",
    "body": "It can hold back notifications on a timetable.",
    "source": "Monitoring and recovery · AZ-104 outline",
+   "whys": [
+    "It works, but it's slow, and easy to get wrong when you put them back.",
+    "",
+    "A lower severity still sends the message."
+   ],
    "simpler": "A \"do not disturb\" sign with an end time.",
    "example": "The upgrade sets off 50 alerts, and nobody's phone buzzes."
   },
@@ -594,6 +799,11 @@
    "answer": "The activity log",
    "body": "It records changes made to resources, and by whom.",
    "source": "Monitoring and recovery · AZ-104 outline",
+   "whys": [
+    "",
+    "Insights shows how a running server is performing, not who deleted it.",
+    "Metrics are numbers such as CPU use. They don't record people's actions."
+   ],
    "simpler": "The sign-out sheet.",
    "example": "It shows an account, a time and the delete action."
   },
@@ -608,6 +818,11 @@
    "answer": "In a Recovery Services vault",
    "body": "A policy sets how often, and how long to keep them.",
    "source": "Monitoring and recovery · AZ-104 outline",
+   "whys": [
+    "If the disk is lost, the backup goes with it.",
+    "A file share isn't where Azure Backup keeps servers. It uses a vault.",
+    ""
+   ],
    "simpler": "A bank's safe, not a drawer at home.",
    "example": "A bad update breaks a server, and you restore last night's copy."
   },
@@ -622,6 +837,11 @@
    "answer": "Azure Site Recovery",
    "body": "Backup brings back old data. Site Recovery keeps running copies ready to start.",
    "source": "Monitoring and recovery · AZ-104 outline",
+   "whys": [
+    "Backup keeps older copies to restore from. That takes longer than switching to a ready copy.",
+    "",
+    "Monitor tells you something is wrong. It doesn't keep a copy."
+   ],
    "simpler": "A spare office, not a photo of the old one.",
    "example": "The region fails, and the servers start in the other one within the hour."
   },
@@ -636,6 +856,11 @@
    "answer": "Run a test failover in a separate network",
    "body": "Clean up the test when you're done.",
    "source": "Monitoring and recovery · AZ-104 outline",
+   "whys": [
+    "That causes a real outage, and you'd be practising on your users.",
+    "",
+    "You'd overwrite live data just to run a test."
+   ],
    "simpler": "A fire drill, not a fire.",
    "example": "The test shows the app needs a DNS change that nobody had written down."
   }

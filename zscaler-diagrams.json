@@ -6,6 +6,7 @@
    "title": "How a request passes through Zscaler",
    "body": "Nothing connects straight to anything else. Each request stops at the exchange, gets checked, and is then joined to one app and not to a network.",
    "source": "Zero Trust Exchange · Zscaler Help and FAQ",
+   "blank": "network",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -43,6 +44,7 @@
    "title": "Zscaler's main parts at a glance",
    "body": "The exchange sits in the middle. Each product covers a different kind of traffic or question, and they share one identity and one set of policies.",
    "source": "Zero Trust Exchange · Zscaler Help and FAQ",
+   "blank": "identity",
    "diagram": {
     "type": "hub",
     "parts": [
@@ -84,6 +86,7 @@
    "title": "ZPA and a VPN solve the same problem differently",
    "body": "A VPN puts a device on the network, then tries to limit it. ZPA never puts it on the network at all.",
    "source": "Private Access (ZPA) · Zscaler Help",
+   "blank": "limit",
    "diagram": {
     "type": "compare",
     "parts": [
@@ -131,6 +134,7 @@
    "title": "Where AI Guard sits",
    "body": "It reads what goes into an AI model and what comes back, so a bad prompt or a leaking answer can be stopped on the way.",
    "source": "AI Guard: how it works · Zscaler Help",
+   "blank": "leaking",
    "diagram": {
     "type": "flow",
     "parts": [

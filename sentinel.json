@@ -14,6 +14,7 @@
    "title": "Sentinel is moving house",
    "body": "It's leaving the Azure portal for the Defender portal. Azure portal support ends after 31 March 2027, so plan any move now.",
    "source": "The big picture · Microsoft Learn",
+   "blank": "Defender portal",
    "simpler": "The shop is moving to a new address, and the old door will be locked.",
    "example": "A team lists its bookmarks, playbooks and training that point to the Azure portal, then moves them one at a time."
   },
@@ -52,6 +53,7 @@
    "title": "Sentinel and Defender XDR do different jobs",
    "body": "Defender XDR goes deep on Microsoft's own products. Sentinel goes wide, adding firewalls, other clouds and your own apps.",
    "source": "The big picture · Microsoft Learn",
+   "blank": "firewalls",
    "simpler": "One knows its own family very well. The other knows the whole street.",
    "example": "Defender spots malware on a laptop. Sentinel adds the firewall log showing where that laptop sent data."
   },
@@ -60,6 +62,7 @@
    "title": "Collect data for a reason",
    "body": "Start from the threats you need to detect, then find the logs that show them. Collecting everything gets you a big bill and few detections.",
    "source": "Collecting data · Microsoft Learn",
+   "blank": "threats",
    "simpler": "Decide what you're looking for before you fill the house with cameras.",
    "example": "To catch password spraying, a team needs sign-in logs. It skips the printer logs nobody would ever query."
   },
@@ -98,6 +101,7 @@
    "title": "Filter before you pay",
    "body": "An ingestion-time transformation can drop noisy rows or columns, or add detail, before the data is stored.",
    "source": "Collecting data · Microsoft Learn",
+   "blank": "transformation",
    "simpler": "Throw out the junk mail before you pay to store it.",
    "example": "A rule drops a chatty \"connection allowed\" event, and the daily volume falls by a third."
   },
@@ -172,6 +176,7 @@
    "title": "Lake data can come back",
    "body": "A KQL job can copy the rows you need from the lake to the analytics tier, so cheap storage doesn't mean lost evidence.",
    "source": "Tiers and storage · Microsoft Learn",
+   "blank": "KQL",
    "simpler": "You can fetch a box back from the warehouse.",
    "example": "Investigating an old account, you copy just that user's rows from last year and query them quickly."
   },
@@ -226,6 +231,7 @@
    "title": "New detections are moving to Defender",
    "body": "Microsoft now prefers custom detections in Defender over Sentinel analytics rules for new work. Your existing rules keep running.",
    "source": "Analytics rules · Microsoft Learn",
+   "blank": "custom detections",
    "simpler": "Build new things in the new workshop. The old ones still work.",
    "example": "A team writes its next rule as a custom detection and leaves its 80 older rules running."
   },
@@ -264,6 +270,7 @@
    "title": "Map rules to MITRE ATT&CK",
    "body": "Tag each rule with its technique, and the coverage map shows where you're blind.",
    "source": "Analytics rules · Microsoft Learn",
+   "blank": "technique",
    "simpler": "Colour in the map and the white patches show themselves.",
    "example": "The map shows plenty of rules for sign-ins and none for data theft, so that's next month's work."
   },
@@ -310,6 +317,7 @@
    "title": "Threat intelligence goes stale",
    "body": "An IP that was bad last year may belong to a cafe today. Give indicators an expiry date.",
    "source": "Tuning and threat intelligence · Microsoft Learn",
+   "blank": "expiry",
    "simpler": "Old \"wanted\" posters get innocent people stopped.",
    "example": "An indicator from two years ago blocks a customer whose provider was given that address last month."
   },
@@ -362,6 +370,7 @@
    "title": "Start automation with things you can undo",
    "body": "Adding context to an incident is safe. Disabling an account at 3 am on a weak signal isn't. Get approval for the risky steps.",
    "source": "Automation · Microsoft Learn",
+   "blank": "approval",
    "simpler": "Let the robot fetch the file, not fire the person.",
    "example": "A playbook adds the user's location at once. Disabling the account waits for a click from the analyst."
   },
@@ -394,6 +403,7 @@
    "title": "A good hunt ends in a detection",
    "body": "If you found it by hand once, write a rule so nobody has to look for it again.",
    "source": "Investigating · Microsoft Learn",
+   "blank": "rule",
    "simpler": "Don't find the same leak twice by hand.",
    "example": "A hunt finds odd scheduled tasks. By Friday there's a rule that spots the next one."
   },
@@ -484,6 +494,7 @@
    "title": "One workspace is the starting point",
    "body": "Split only for a real reason, such as data residency or separate billing. Every extra workspace makes queries and rules harder.",
    "source": "Access and design · Microsoft Learn",
+   "blank": "data residency",
    "simpler": "One kitchen is easier to run than five.",
    "example": "Two regions must keep data at home, so there are two workspaces. A third \"for tidiness\" is turned down."
   },
@@ -522,6 +533,7 @@
    "title": "Everything in a Sentinel workspace costs Sentinel rates",
    "body": "Put performance logs in the same workspace and you pay security prices for them. Consider a separate one.",
    "source": "Cost · Microsoft Learn",
+   "blank": "performance",
    "simpler": "Don't store garden tools in a bank vault.",
    "example": "Server performance counters move to a plain workspace, and Sentinel's bill drops with nothing lost."
   },

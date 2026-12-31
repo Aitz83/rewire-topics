@@ -2,8 +2,10 @@ D Samoan: Understanding a speech
 G Samoan
 S What a lāuga is · RNZ, Oratia Books and AUT thesis
 R A lāuga is a formal speech with a set shape | It's given at ceremonies, usually by a tulāfale on behalf of a chief, family or village. Church sermons are called lāuga too. Once you know the parts, you can follow along even when words go past you.
+B sermons
 E Learn the map first, then the words. | It's like knowing a church service: you can tell where you are even if you miss a line.
 R A lāuga and a tautalaga are different things | A lāuga is formal and follows set parts. A tautalaga is an informal talk in everyday words, shaped however the speaker likes.
+B informal
 V compare | Kind of speech: How it works | Lāuga: formal language and set parts, by a title holder | Tautalaga: everyday language and any shape, by anyone
 E One is a ceremony and the other is a talk. | A best man's speech or a birthday thank you is a tautalaga.
 Q Who gives a formal lāuga at a ceremony? | Whoever speaks Samoan best | The oldest person in the room | *Someone who holds an orator title | A tulāfale, or tulāfale-ali‘i, speaks for the group. It's most often men, but a woman with the title may speak too.
@@ -14,11 +16,13 @@ C Why does a tulāfale carry a fue and a to‘oto‘o? | The whisk and staff are
 E They're like a microphone that says "it's my turn". | The staff is used outside on the malae. Inside, the whisk is often enough.
 S The seven parts · AUT thesis, after Tu‘i and Muaiava
 R A full lāuga can have seven parts | Different orators use different names, change the order, or skip parts to suit the day. These seven are a good map.
+B map
 V flow | Tuvaoga: the opening, to catch attention | ‘Ava: the ‘ava and those sharing it | Fa‘afetai: thanks to God | Pa‘ia: greeting everyone's dignity | Taeao: great mornings of the past | ‘Auga o le aso: the reason we're here | Fa‘amatafiga o lagi: clear skies for all
 E Open, share, thank, greet, remember, explain, bless. | Try naming each part aloud as you watch a speech online.
 O Put these parts of a lāuga in the usual order | Tuvaoga, the opening | Fa‘afetai, thanks to God | Pa‘ia, greeting the dignitaries | Taeao, the mornings | Fa‘amatafiga o lagi, clearing the skies | This is the order in Tu‘i's book. Some speakers greet people before giving thanks.
 E Open, thank, greet, remember, bless. | If you hear people's titles being recited, the speech is still in its first half.
 R Tuvaoga: the opening grabs you | It's built from proverbs, old stories and images from fishing or pigeon catching. It doesn't have to say what the speech is about. It's also called the folasaga.
+B folasaga
 E It's a door knock done in poetry. | "Ua malumaunu le fogātia" says the pigeon-catching ground is full, meaning everyone who matters has come.
 C What does each side say about the ‘ava in a speech? | The hosts play theirs down as poor. The visitors reply by praising it. Both sides are being polite.
 E "Oh, it's nothing much." "No, it's wonderful." | It's the same as a host saying sorry for a table that's loaded with food.
@@ -27,15 +31,18 @@ E Gratitude comes before business. | A speaker may thank God that nobody was hur
 Q You hear the speaker reciting titles and greetings for each village. Which part is it? | Taeao | *Pa‘ia | Tuvaoga | Pa‘ia means sacred. The speaker greets the dignity of each group by its fa‘alupega, its set of honoured greetings, with the visitors first and then the hosts.
 E It's the roll call of honour. | If someone sits up straighter as a line is spoken, it's probably their family being named.
 R A fa‘alupega is a village's formal greeting | It lists the village's main titles, families and orator groups in set words. Orators must get it right, because it says who holds what standing.
+B standing
 E It's a village's identity in a few lines. | Leaving out a title can be taken as an insult, so speakers check before they stand.
 C What is the ‘auga o le aso? | The reason for the day: the main message. Everything before it builds up to this part.
 E Here's why we've all come. | At a wedding you might hear "ia fua tele le niu", may the coconut tree bear much fruit.
 R Fa‘amatafiga o lagi clears the skies | The ending wishes health, peace and good fortune to the visitors, then the hosts. It isn't a summary of the speech.
+B health
 E Blue skies for everyone as they leave. | A line such as "ia mamao ni timu tō" asks for heavy rain to stay far away.
 Q How do you know a formal lāuga is nearly over? | *You hear wishes for clear skies | You hear the titles being recited | You hear the mornings being named | Clearing the skies is the last part. Listen for lagi, the sky or heavens, and manuia, blessings.
 E When the weather turns good, the speech is ending. | Get ready to answer with "mālō" or join the thanks.
 S The mornings · AUT thesis, after Tu‘i and Muaiava
 R Taeao are the great mornings of Samoan history | An orator links today with a famous day in the past. Some mornings are ancient, and three mark the arrival of the churches.
+B churches
 V compare | Morning: What it remembers | Saua: the first ‘ava ceremony, in Manu‘a | Mātaniu ma Feagaimaleata: John Williams at Sapapāli‘i, 1830 | Faleū ma Utuagiagi: the Methodists on Manono, 1835 | Malaeola ma Gafoaga: the Catholics at Lealatele, 1845
 E Today becomes one more morning in the line. | "How many mornings like this has Samoa known?" is a common way in.
 C What are Mātaniu and Feagaimaleata? | The two malae of Sapapāli‘i. Together their names stand for the morning the London Missionary Society arrived.
@@ -46,6 +53,7 @@ Q A speaker names Faleū ma Utuagiagi. Which event are they recalling? | The Cat
 E Learn the pair and you know the church. | A speaker at a Methodist event is likely to give this one extra care.
 S Listening skills · AUT thesis, and general advice
 R Orators speak in pictures | Canoes, fishing nets, pigeons, rain and the moon stand in for people and events. Ask yourself what the picture says about today.
+B Canoes
 V compare | Picture: What it can mean | Full moon: everyone is here | Large canoe: the group that carries us | Rain far off: trouble kept away | Coconut in fruit: a growing family
 E Don't translate the words only. Translate the picture. | "Ua atoali‘o le masina", the moon is a full circle, can tell you both sides have gathered.
 P You're at a family event and can follow only about a third of the speech. | What's a good way to learn from it? | Ask your aunty to translate each line as it's spoken | Stop listening and wait for the food to be served | *Note which part you're in and one phrase to ask about | You stay with the shape of the speech, and you leave with one new phrase. Talking through a lāuga could seem rude.

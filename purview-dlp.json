@@ -117,6 +117,7 @@
    "title": "People see only one policy tip",
    "body": "When several rules match, the tip comes from the most restrictive rule with the highest priority. That stops a pile of messages.",
    "source": "Rules and priority · Microsoft Learn",
+   "blank": "restrictive",
    "simpler": "One clear sign works better than five.",
    "example": "A tester writes a friendly tip for their new rule and never sees it. A stricter rule matches the same file and shows its own."
   },
@@ -133,6 +134,7 @@
    "title": "Email leaves fast, files can be pulled back",
    "body": "A sent email is usually gone. A shared file can have its access removed later, so email rules need to act before sending.",
    "source": "Exchange, SharePoint and Teams · Microsoft Learn",
+   "blank": "access",
    "simpler": "You can lock a cupboard again, but you can't un-post a letter.",
    "example": "A salary file is shared by link and the link is closed in an hour. The same file sent as an attachment can't be called back."
   },
@@ -252,6 +254,7 @@
    "title": "File path exclusions are blind spots",
    "body": "Files in an excluded folder aren't audited and aren't protected. Keep exclusions few, narrow and reviewed.",
    "source": "Endpoint DLP in depth · Microsoft Learn",
+   "blank": "audited",
    "simpler": "It's a cupboard where the cameras never look.",
    "example": "A noisy build folder gets excluded with its whole parent folder. Someone notices that anything put there is never checked."
   },
@@ -290,6 +293,7 @@
    "title": "People leak data into AI by pasting",
    "body": "Most shadow AI leaks aren't file uploads. Someone pastes a paragraph to get help. Control paste and typed text, not only files.",
    "source": "AI and the browser · Microsoft Learn",
+   "blank": "uploads",
    "simpler": "It isn't stealing. It's asking a stranger for help with a private letter.",
    "example": "An analyst pastes customer complaints into a free chatbot to summarise them. The names and account numbers go too."
   },
@@ -320,6 +324,7 @@
    "title": "DLP for Copilot follows the person asking",
    "body": "A Copilot policy is scoped by who sends the prompt, not by who owns the file.",
    "source": "AI and the browser · Microsoft Learn",
+   "blank": "prompt",
    "simpler": "The rule sticks to the reader, not to the book.",
    "example": "A policy covers the finance team. A person in finance asks about an HR file and the finance rule applies, whoever owns the file."
   },
@@ -336,6 +341,7 @@
    "title": "An alert nobody reads is a cost, not a control",
    "body": "Set alerts for things someone will act on. Let everything else go to reports.",
    "source": "Alerts and investigation · Microsoft Learn",
+   "blank": "reports",
    "simpler": "If every car sets off the alarm, people stop looking out of the window.",
    "example": "A rule raises 900 alerts a week. After a threshold is set, there are 12, and each one gets read."
   },
@@ -374,6 +380,7 @@
    "title": "Collect evidence, but think about where it goes",
    "body": "DLP can copy the matched file to your own storage for investigators. That store now holds your most sensitive data, so lock it down.",
    "source": "Alerts and investigation · Microsoft Learn",
+   "blank": "storage",
    "simpler": "A box of evidence is also a box of secrets.",
    "example": "The storage account is open to all of IT. The team limits it to three investigators and sets a deletion date."
   },
@@ -419,6 +426,7 @@
    "title": "Rehearse with fake data",
    "body": "Use made-up card and ID numbers that pass the format checks. Never test with real customer records.",
    "source": "Running it day to day · Microsoft Learn",
+   "blank": "format",
    "simpler": "Practise with toy money.",
    "example": "A tester uses published test card numbers and sees the block. Nothing real was at risk, even if the rule had failed."
   },

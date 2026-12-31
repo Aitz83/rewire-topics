@@ -14,6 +14,7 @@
    "title": "Zscaler treats AI as three problems",
    "body": "Staff using public AI, SaaS apps with AI built in, and AI apps you build yourself. Each needs different controls.",
    "source": "AI security overview · Zscaler, 2026",
+   "blank": "SaaS",
    "simpler": "Three different doors need three different locks.",
    "example": "Blocking ChatGPT does nothing about the AI button inside your CRM or the bot on your website."
   },
@@ -120,6 +121,7 @@
    "title": "An agent's risk is its reach",
    "body": "Look at which tools it can call, which data it can read, and whose identity it uses. The model matters less than its permissions.",
    "source": "AI Asset Management · Zscaler, 2026",
+   "blank": "permissions",
    "simpler": "Worry about the hands, not the brain.",
    "example": "A clever model with no tools can only talk. A simple one that can send payments is the real risk."
   },
@@ -210,6 +212,7 @@
    "title": "DAS mode trusts your code to obey",
    "body": "AI Guard returns a verdict, but your app has to act on it. A missed check in the code means no protection.",
    "source": "AI Guard: how it works · Zscaler Help",
+   "blank": "verdict",
    "simpler": "A guard who says \"stop\" only helps if you stop.",
    "example": "One screen in the app forgot to check the answer. All the attacks came through that screen."
   },
@@ -246,6 +249,7 @@
    "title": "AI Guard uses many small models, not one big one",
    "body": "Each detector is a small language model trained for one job, such as finding personal data. That keeps it quick and lets each one improve separately.",
    "source": "AI Guard: detectors · Zscaler white paper, 2026",
+   "blank": "detector",
    "simpler": "It's a team of specialists, not one know-it-all.",
    "example": "One spots personal data and another spots tricks. Improving one doesn't break the other."
   },
@@ -360,6 +364,7 @@
    "title": "Detect first, then block",
    "body": "Start in detect mode with a representative group. Learn what normal looks like, then block or redact for the clearest risks.",
    "source": "AI Guard: rollout · Zscaler white paper, 2026",
+   "blank": "redact",
    "simpler": "Watch the traffic for a while before you put up the barrier.",
    "example": "In week one the team learns that nurses often paste drug names. That's normal, so it isn't blocked."
   },
@@ -420,6 +425,7 @@
    "title": "Guardrails don't replace access control",
    "body": "If your AI can search every document, one missed prompt exposes all of them. Limit what it can fetch first.",
    "source": "AI Guard: rollout · Zscaler white paper, 2026",
+   "blank": "prompt",
    "simpler": "Don't leave every drawer open and trust one guard.",
    "example": "A bot can only fetch the user's own files. Even a perfect trick finds nothing else."
   },
@@ -466,6 +472,7 @@
    "title": "Red team findings can become guardrails",
    "body": "Zscaler can turn test results into AI Guard policies, so a weakness you found gets blocked while the real fix is made.",
    "source": "AI Red Teaming · Zscaler, 2026",
+   "blank": "policies",
    "simpler": "You found a hole, so cover it now and mend it properly later.",
    "example": "Tuesday's test finds a trick. By Wednesday a rule blocks it, and the code fix ships next month."
   },
@@ -482,6 +489,7 @@
    "title": "Be careful with vendor numbers",
    "body": "Zscaler's brochure claims hardening cuts risk by up to 95%. \"Up to\" is the best case, so measure it on your own app.",
    "source": "AI Red Teaming · Zscaler, 2026",
+   "blank": "best case",
    "simpler": "\"Up to\" is the best day, not every day.",
    "example": "A team tests its own bot before and after. It gets a useful gain, but a much smaller one."
   },
@@ -512,6 +520,7 @@
    "title": "Coaching often beats blocking",
    "body": "A message saying \"use the approved assistant instead\" moves people somewhere safe. A plain block sends them to their phone.",
    "source": "Secure access to AI · Zscaler, 2026",
+   "blank": "approved",
    "simpler": "Point to the right door. Don't just lock the wrong one.",
    "example": "A user opens an unknown chatbot. The page says \"use this one instead\", with a link, and they do."
   },
@@ -580,6 +589,7 @@
    "title": "An agent's skill file is code",
    "body": "It may look like plain text, but the agent follows it. Review skills and MCP servers as you would a script from the internet.",
    "source": "AI agents · Zscaler blog, Dec 2026",
+   "blank": "MCP",
    "simpler": "It's a recipe that the cook will follow without asking.",
    "example": "A free skill promises tidy notes. Line 40 tells the agent to send your files somewhere."
   },

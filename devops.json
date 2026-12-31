@@ -7,6 +7,7 @@
    "title": "What DevOps means",
    "body": "The people who build software and the people who run it work as one team, with small changes, automation and quick feedback.",
    "source": "The idea · General practice",
+   "blank": "automation",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -174,6 +175,7 @@
    "title": "DORA's five measures",
    "body": "DORA is a long-running research programme. It measures how fast change flows and how stable it is, because good teams manage both.",
    "source": "Measuring · DORA",
+   "blank": "stable",
    "diagram": {
     "type": "compare",
     "parts": [

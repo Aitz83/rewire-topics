@@ -3,6 +3,7 @@ F Cloud and DevOps
 
 S The idea · General practice
 R What DevSecOps means | Security is part of building software from the first line, done by the same people with the same tools, not a gate at the end.
+B gate
 V flow | Plan: Ask what could go wrong. | Code: Catch mistakes and secrets while typing. | Build: Check the parts you borrowed. | Release: Prove what you're shipping. | Run: Watch it and feed back.
 E Taste as you cook, not when the plates are on the table. | A flaw found in a pull request takes ten minutes. The same flaw after launch took nine days.
 Q What does "shift left" mean? | Move security staff into another office | *Check for problems earlier in the work | Let developers skip the security checks | Earlier is cheaper, because the code is fresh in someone's mind. You still need checks in the running system.
@@ -38,6 +39,7 @@ E The lock that opens in a power cut. | The permission service times out. The ap
 
 S Supply chain · SLSA and GitHub
 R Your pipeline is a target | It has the code, the secrets and the right to change live systems. Protect it as carefully as the systems it deploys to.
+B secrets
 E Why rob the bank when you can bribe the van driver? | An attacker changes one build step. Every customer installs the result, signed and official.
 C What is SLSA? | A set of levels for how well you can prove where software came from and how it was built. Say it "salsa".
 E A sealed jar with a traceable label. | At Build level 3, even someone inside the project would struggle to fake where a package came from.

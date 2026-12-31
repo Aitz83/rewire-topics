@@ -6,6 +6,7 @@
    "title": "It watches the accounts, not the laptops",
    "body": "Defender for Identity spots attacks on identities: stolen credentials, privilege escalation and movement between machines. It reads what your domain controllers see and compares it with normal behaviour.",
    "source": "What it does · Microsoft Learn",
+   "blank": "domain controllers",
    "simpler": "Think of a guard on the key cabinet instead of on each door. It notices who takes which key, and when that looks odd.",
    "example": "A clerk's account starts listing every admin group at 2 am. No malware runs, so antivirus stays quiet, but the identity activity stands out."
   },
@@ -36,6 +37,7 @@
    "title": "Active Directory still matters in a cloud company",
    "body": "Most hybrid organisations sync Active Directory to Entra ID. An attacker who owns one can often reach the other, so on-premises identity attacks are cloud attacks too.",
    "source": "What it does · Microsoft Learn",
+   "blank": "Entra ID",
    "simpler": "If two buildings share a corridor, a break-in at one is a problem for both.",
    "example": "An attacker takes over the server that syncs passwords to the cloud, then uses it to reach Microsoft 365. The first alert came from on-premises."
   },
@@ -52,6 +54,7 @@
    "title": "The sensor sits on the servers that decide who you are",
    "body": "It covers domain controllers, and also AD FS, AD CS and Entra Connect servers. Those roles can issue or sync identity, so attackers want them as much as a domain controller.",
    "source": "Sensors · Microsoft Learn",
+   "blank": "Entra Connect",
    "simpler": "Put the camera where passes are printed, not only at the front gate.",
    "example": "A team covers every domain controller but forgets its certificate server. An attacker uses that server to issue a certificate for an admin."
   },
@@ -90,6 +93,7 @@
    "title": "One uncovered domain controller is a blind spot",
    "body": "Any domain controller can answer a sign-in. If one has no sensor, activity handled there may never be seen, so aim for full coverage, including read-only and remote sites.",
    "source": "Sensors · Microsoft Learn",
+   "blank": "read-only",
    "simpler": "Locking nine windows out of ten doesn't secure the house.",
    "example": "A small branch office has its own domain controller that nobody mentioned. An attacker's queries go there, and the timeline has a gap."
   },
@@ -106,6 +110,7 @@
    "title": "No audit events, no detections",
    "body": "Many detections depend on Windows events. If the advanced audit policy isn't set correctly, the sensor runs happily but misses things.",
    "source": "Auditing and health · Microsoft Learn",
+   "blank": "sensor",
    "simpler": "A camera pointed at the wall is still switched on.",
    "example": "Group changes made by an attacker never raise an alert. The sensor was healthy, but the domain controllers weren't logging group changes."
   },
@@ -136,6 +141,7 @@
    "title": "Treat a health issue like an outage",
    "body": "A broken sensor fails silently. Send health notifications to a team that owns them, with a time limit for fixing them.",
    "source": "Auditing and health · Microsoft Learn",
+   "blank": "silently",
    "simpler": "If the smoke alarm's battery is flat, that's urgent even when nothing's burning.",
    "example": "Health emails go to a shared inbox nobody reads. During an incident the team finds that the sensor on the key server had been down for a month."
   },
@@ -144,6 +150,7 @@
    "title": "Reconnaissance is the quiet first step",
    "body": "Attackers list users, groups and servers before they move. Normal users rarely ask Active Directory for every admin group, so this is a good early signal.",
    "source": "Attacks it spots · Microsoft Learn",
+   "blank": "Active Directory",
    "simpler": "A burglar walks the street before picking a house.",
    "example": "A marketing laptop sends queries that map every privileged group. Nothing has been stolen yet, which makes it the cheapest moment to step in."
   },
@@ -204,6 +211,7 @@
    "title": "Reset KRBTGT twice, with a pause between",
    "body": "Active Directory remembers the previous password too. One reset leaves old forged tickets working, so reset it again after the first change has replicated and normal tickets have expired.",
    "source": "Attacks it spots · Microsoft Learn",
+   "blank": "replicated",
    "simpler": "The lock accepts the current key and the last one. You have to change it twice before the stolen key stops working.",
    "example": "A responder resets it once and closes the case. The attacker's ticket still works the next day, because it was signed with the previous key."
   },
@@ -235,6 +243,7 @@
    "title": "A lateral movement path is a chain of borrowed logins",
    "body": "It shows how an attacker could hop from an ordinary account to a sensitive one, using credentials left on machines along the way.",
    "source": "Lateral movement and honeytokens · Microsoft Learn",
+   "blank": "credentials",
    "simpler": "It's a map of stepping stones from the front door to the safe.",
    "example": "A helpdesk user is a local admin on a server where a domain admin once signed in. Take the helpdesk account and you're one hop from the domain."
   },
@@ -287,6 +296,7 @@
    "title": "Posture assessments are fixes you can make today",
    "body": "They show weak settings attackers commonly use, and appear in Secure Score with the affected accounts. No attack is needed for them to be useful.",
    "source": "Posture and service accounts · Microsoft Learn",
+   "blank": "Secure Score",
    "simpler": "It's a home safety check, not a burglar alarm.",
    "example": "The report lists stale accounts, weak certificate templates and accounts with risky delegation. The team clears the list before anyone exploits it."
   },
@@ -325,6 +335,7 @@
    "title": "Service accounts are easy to profile",
    "body": "They should do the same thing from the same machines every day. A new destination or an interactive sign-in is worth a look.",
    "source": "Posture and service accounts · Microsoft Learn",
+   "blank": "interactive",
    "simpler": "A delivery van that always drives one route is easy to notice when it turns off.",
    "example": "A backup account that only talks to storage servers signs in to a manager's laptop. That one change is the alert."
   },
@@ -363,6 +374,7 @@
    "title": "Identity alerts join the wider incident",
    "body": "Defender groups them with related device, email and cloud alerts, so you read one story rather than four separate alerts.",
    "source": "Response and hunting · Microsoft Learn",
+   "blank": "story",
    "simpler": "It's one case file instead of notes on four desks.",
    "example": "A phishing email, a strange sign-in and a Kerberoasting alert land in one incident. The analyst can see they're the same attacker."
   },

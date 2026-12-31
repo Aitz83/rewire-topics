@@ -4,6 +4,7 @@ S Zero Trust Exchange · Zscaler Help and FAQ
 C What is the Zero Trust Exchange? | Zscaler's cloud platform. It sits between users, devices, workloads and apps like a switchboard, and connects each one only to what it's allowed.
 E It's an old telephone exchange that checks who you are before joining your call. | You open the payroll app. The exchange checks you and your laptop, then connects you to payroll only.
 R Zscaler connects people to apps, not networks | A VPN puts you on the network. Zscaler joins one user to one app, so there's no network to move around in.
+B VPN
 E A VPN gives you a key to the building. This walks you to one room. | A contractor needs one web app. They never see the file servers, not even by name.
 C What are the main Zscaler products, in one line each? | ZIA protects internet and SaaS use, ZPA gives access to private apps, and ZDX measures the user's experience.
 E One for the web, one for your own apps, one for "why is it slow?" | You browse the news through ZIA, open the HR system through ZPA, and ZDX explains the lag.
@@ -12,6 +13,7 @@ E You can't knock on a door that isn't there. | An attacker scans the company's 
 Q A company replaces its VPN gateway with ZPA. What attack surface goes away? | Phishing emails sent to your staff | *An internet-facing login box | Laptops stolen from staff cars | Exposed VPN gateways are a favourite target. ZPA's connectors only call out.
 E You take away the front door that everyone was picking. | A flaw in VPN boxes hits the news on Friday. A company that removed theirs has a quiet weekend.
 R Hiding an app isn't the same as securing it | ZPA removes the open door, but a stolen session or a weak app is still a risk. You still need MFA, device checks and patching.
+B MFA
 E A hidden house can still be robbed by someone with the key. | Someone steals a signed-in session from a laptop. A device check and MFA are what stop them.
 
 S Cloud architecture · Zscaler Help
@@ -30,6 +32,7 @@ E It's a live feed of the visitor log. | A user hits a phishing site at 10:01. Y
 C How do ZIA and ZPA stream logs differently? | ZIA uses the Nanolog Streaming Service. ZPA has its own Log Streaming Service. Plan for both when you connect a SIEM.
 E Two buildings, two sets of visitor books. | A team connects one feed and wonders where the private app logs are. They need the second one.
 R ZIA and ZPA run on separate infrastructure | Zscaler keeps them apart so your public and internal traffic never mix on the same device.
+B traffic
 E Two separate pipes, so the water never mixes. | A problem in the web service doesn't put your private app traffic on the same machine.
 
 S Client Connector · Zscaler Help
@@ -76,12 +79,14 @@ E It opens the letter, reads it, seals it again and sends it on. | A download fr
 Q Why must devices trust Zscaler's certificate, or your own custom one? | The certificate speeds up browsing | *Zscaler re-signs each site's certificate | To log in | Without that trust, browsers warn on every inspected site.
 E You have to know the guard's seal, or every letter looks tampered with. | A new Mac shows warnings on every site. Installing the certificate fixes them all.
 R No TLS inspection means very little security | Most web traffic and most malware is encrypted. Without inspection, DLP and sandboxing never see the content.
+B encrypted
 E It's a guard checking sealed envelopes by weight. | A user uploads a customer list to a personal site. Without inspection, the log only shows a visit.
 Q Which traffic can't ZIA inspect? | Webmail | *Sites that require mutual TLS | Large file downloads | The site expects the user's own client certificate, and a proxy can't present it.
 E The other side wants to see your ID, and the guard can't show it for you. | A supplier's site fails through the proxy. It asks for the laptop's own certificate, so it gets a bypass.
 C Why do some apps break under TLS inspection? | They use certificate pinning: they only trust their own certificate, so they refuse the proxy's. They need a bypass.
 E It only opens for one face and won't talk to the guard. | A banking app shows "no connection" while the browser works fine. It needs an exception.
 R Review your bypass list like firewall rules | Every bypass is a blind spot. Give each one an owner, a reason and a review date.
+B owner
 E Every gap in the fence needs a name on it. | A bypass added for a project in 2022 is still there. Nobody remembers why, so it goes.
 
 S Private Access (ZPA) · Zscaler Help
@@ -92,6 +97,7 @@ E It's a doorman who only makes calls and never answers the door. | You put one 
 C Walk through a ZPA connection. | The user asks for an app. The Service Edge checks policy. An App Connector near the app dials out, and the two sides are joined.
 E You ask, the rules are checked, and then both sides are joined. | You open the wiki. In a second or so, the connector near it has called out and you're reading.
 R The user never learns the app's real address | ZPA gives the device a synthetic IP. The real IP is never passed along the connection.
+B synthetic
 E You're given a room number that means nothing outside. | An attacker on the laptop sees an address that doesn't exist on the real network, so there's nothing to scan.
 C What is a Microtunnel? | A channel made on demand for one user reaching one app. It's carried inside the encrypted Z-Tunnel.
 E It's a private lane for one person going to one place. | You open two apps and get two separate lanes. Close one and the other isn't affected.
@@ -136,6 +142,7 @@ E It checks often, and the worst moment is what counts. | One bad reading at 10:
 C What's the difference between a Web probe and a Cloud Path probe? | A Web probe measures the app: page load, DNS and server response. A Cloud Path probe measures the network: delay, loss and hops.
 E One times the shop's service. The other checks the road to it. | The page is slow but the road is clear, so you call the app team, not the network team.
 R ZDX helps security keep its friends | When someone says "Zscaler is slow", ZDX can show whether it's really their Wi-Fi. That stops needless bypasses.
+B Wi-Fi
 E Proof stops the blame game. | A director wants security switched off. The chart shows their hotel Wi-Fi was the slow part.
 
 S Beyond users · Zscaler product pages
@@ -148,12 +155,14 @@ E Leave out a wallet with a bell on it. | A fake "backup-admin" login sits on a 
 
 S Rollout tips · Field practice, not from Zscaler's docs
 R Run App Connectors in pairs at least | One connector is a single point of failure for every app behind it. Add enough that you can lose one, or patch one, at peak time.
+B single point of failure
 E Never have only one bridge. | One connector is updated at noon and 12 apps go dark. With two, nobody notices.
 C A private app fails through ZPA for everyone. What should you check first? | Whether the App Connector itself can resolve the name and reach the app on that port. The connector makes the final connection.
 E Ask the person standing next to the door whether it opens. | From the connector, the app's name doesn't resolve. Fix the DNS and everyone's back.
 Q Where do most ZPA projects slow down? | Installing the agent on every laptop | *Working out who really uses which app | Buying licences | App discovery and owner sign-off take longer than the technology.
 E The locks are easy. Finding out who needs a key is hard. | The agent is installed in two weeks. Agreeing who uses 200 old apps takes six months.
 R Roll out TLS inspection in rings | Start with IT, then a friendly team, then everyone. Developer tools often keep their own certificate stores and break first.
+B certificate
 E Test the water with your own toe first. | IT finds that a coding tool breaks on day one. It's fixed before 500 developers ever see it.
 C What's your plan if the security cloud goes down? | Decide it now: which apps fail open, which fail closed, and who makes the call. Test it before you need it.
 E Know where the torch is before the power goes out. | The plan says email stays open, finance stays shut, and the duty manager decides.
@@ -162,6 +171,7 @@ S Post-quantum · Zscaler blog, Nov 2026
 C What did Zscaler add to ZIA for post-quantum encryption? | It can inspect TLS 1.3 sessions that use hybrid ML-KEM key exchange, then encrypt them again with post-quantum protection.
 E The guard learned to read the new kind of envelope. | A browser uses the newer handshake. The visit is still inspected, not skipped.
 R Post-quantum traffic is already on your network | Current browsers use hybrid key exchange by default. If your proxy can't handle it, sessions get downgraded, broken or skipped.
+B hybrid
 E The new traffic is already here, whether you planned for it or not. | A team thinks this is a 2030 problem. A log shows that half its visits already use it.
 C Why can post-quantum TLS break older firewalls? | The first message is much bigger and gets split over several packets. Some devices can't put it back together.
 E The hello got too big for one envelope. | A few sites won't load through one old firewall. It throws away the second half of the message.

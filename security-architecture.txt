@@ -2,6 +2,7 @@ D Security Architecture
 
 S The architect's job · Security architecture
 R Architecture is the decisions that are hard to change later | Picking a firewall rule is configuration. Deciding where trust begins and ends is architecture. Spend your effort on the second kind.
+B trust
 E Paint is easy to change. Where the walls go isn't. | A team can swap its log viewer in a week. Moving from one shared admin network to separate zones takes a year.
 C What does a security architect hand over? | Principles, reference designs, patterns, decisions with their reasons, and a view of the risk that's left.
 E They draw the plans and explain them. Others lay the bricks. | A project gets a one-page pattern for public web apps, so it doesn't have to invent its own login and logging.
@@ -10,6 +11,7 @@ E You can't choose a lock until you know what's in the room. | A lunch menu site
 C What's the difference between a policy, a standard and a pattern? | A policy says what must be true. A standard gives the measurable rule. A pattern shows a proven way to build it.
 E Policy: drive safely. Standard: 50 km/h. Pattern: a roundabout design that works. | Policy says protect data in transit. The standard says TLS 1.2 or later. The pattern shows a gateway that handles it.
 R Every control needs an owner | A design with a control nobody runs is a design without that control. Name who runs it, who watches it and who pays.
+B pays
 E An alarm with no one listening is just noise. | A design includes file monitoring. Two years on, alerts still go to a mailbox belonging to someone who left.
 Q A design meets every standard but the business can't use it. What is it? | A good design | *A failed design | A training problem | People work around controls that stop them doing their job, so the real security ends up worse.
 E A door so heavy that everyone props it open isn't secure. | File sharing is locked down so hard that staff send customer lists from personal email instead.
@@ -18,6 +20,7 @@ S Principles that last · NIST and Microsoft Learn
 C What are the three zero trust principles Microsoft uses? | Verify explicitly, use least privilege access, and assume breach.
 E Check everyone, give them only what they need, and plan as if someone's already in. | A finance app checks the user and device each time, shows only their region, and logs everything in case an account is stolen.
 R Defence in depth means different layers, not more of the same | Two firewalls from one vendor fail the same way. A firewall, strong sign-in and good logging fail in different ways.
+B vendor
 E A raincoat and an umbrella beat two umbrellas. | A bug lets attackers past the VPN. Phishing-resistant MFA on each app still stops them reading anything.
 C What does "secure by default" ask of a design? | The safe choice happens when nobody does anything. Opening things up takes a deliberate step.
 E The door locks itself, and you need a key to leave it open. | New storage accounts are private at creation. A team that wants public access has to ask, and that leaves a record.
@@ -28,6 +31,7 @@ E One part decides, another part holds the door. | Conditional Access weighs up 
 C In zero trust terms, what's a policy enforcement point? | The spot in the path that lets a request through, limits it or stops it, based on a decision made elsewhere.
 E It's the bouncer. The guest list is written in the office. | A user's laptop falls out of compliance. The decision changes, and the access proxy closes the session.
 R Separation of duties is an architecture choice | Build it so one person or one account can't both make a risky change and approve it.
+B approve
 E The person who writes the cheque shouldn't be the only one who signs it. | A pipeline won't deploy to production until someone other than the author approves the change.
 
 S Frameworks and maps · SABSA, TOGAF and Microsoft Learn
@@ -50,6 +54,7 @@ E It's a note to the future person asking "why on earth did they do that?" | Thr
 C What four questions sit behind any threat model? | What are we building? What can go wrong? What will we do about it? Did we do a good job?
 E It's planning a trip: where, what could go wrong, what to pack, how did it go. | Asking "what can go wrong?" of a file upload finds a path where one customer can fetch another's files.
 R Draw the trust boundaries first | Mark every place data crosses from one level of trust to another. Most of your real findings sit on those lines.
+B findings
 E Look hardest where the road crosses the border. | A diagram shows a supplier's server writing straight into the core database. Nobody had noticed the arrow.
 P You join a project two weeks before launch. The design has a shared admin account and no logging. | What do you do first? | Block the launch until the whole design has been redone and tested again | *Rank the risks, fix the worst before launch and agree dates for the rest | Sign it off, since it's too late to change | Clear ranking lets the business make a real choice. Blocking everything or nothing takes the choice away.
 E Stop the bleeding first, then book the surgery. | Named admin accounts and basic logs go in before launch. Network changes get an owner and a date next month.

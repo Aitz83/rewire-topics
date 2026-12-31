@@ -7,6 +7,7 @@
    "title": "Start with a small emergency fund",
    "body": "Sorted suggests a $1,000 starter fund, then building up to three to six months of expenses. It keeps a surprise bill from turning into debt.",
    "source": "Saving · Sorted, 2026",
+   "blank": "$1,000",
    "simpler": "It's a spare tyre for your money.",
    "example": "The car needs $600 of work. You pay from the fund, not a credit card."
   },
@@ -37,6 +38,7 @@
    "title": "$100 at 10% becomes $259 in ten years",
    "body": "Without compounding it would be $200. The extra $59 is interest earned on interest.",
    "source": "Saving · Sorted, 2026",
+   "blank": "compounding",
    "simpler": "It's a snowball, not a straight line.",
    "example": "In year one you gain $10. In year ten you gain about $24, without adding a cent."
   },
@@ -67,6 +69,7 @@
    "title": "A budget is three sums",
    "body": "Add up your income after tax. Add up what you spend and save. Take one from the other to see if you have money left or a gap.",
    "source": "Budgeting · Sorted, 2026",
+   "blank": "income",
    "simpler": "Money in, money out, and what's left.",
    "example": "$1,000 a week comes in and $940 goes out. You have $60 to plan with."
   },
@@ -121,6 +124,7 @@
    "title": "Debt compounds too",
    "body": "The same maths that grows savings also grows what you owe. That's why high-interest cards get expensive so quickly.",
    "source": "Debt · Sorted, 2026",
+   "blank": "high-interest",
    "simpler": "The snowball can roll towards you too.",
    "example": "You owe $1,000 at 20% and pay nothing. In a year it's about $1,200 or more."
   },
@@ -129,6 +133,7 @@
    "title": "Combining debts only helps if you stop borrowing",
    "body": "One loan at a lower rate can save money. If you then fill the empty credit card again, you end up owing more.",
    "source": "Debt · Sorted, 2026",
+   "blank": "credit card",
    "simpler": "Don't refill the bucket you just emptied.",
    "example": "Three cards become one loan. Cutting up two of the cards stops the old habit."
   },
@@ -183,6 +188,7 @@
    "title": "The government adds up to $260.72 a year",
    "body": "It pays 25 cents for each dollar you put in. You need to be 16 to 65 and earn $180,000 or less.",
    "source": "KiwiSaver · Inland Revenue and Sorted, 2026",
+   "blank": "25 cents",
    "simpler": "It's a small thank-you for saving.",
    "example": "You put in $400 this year. The government adds $100."
   },

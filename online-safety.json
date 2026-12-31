@@ -7,6 +7,7 @@
    "title": "Long beats complicated",
    "body": "Four or more random words make a strong password that you can still remember. Leave out family names, birthdays and addresses.",
    "source": "Passwords · Own Your Online (NCSC NZ)",
+   "blank": "random",
    "simpler": "A silly sentence beats a clever code.",
    "example": "\"teapot-glacier-violin-sock\" is easy to picture and very hard to guess. Make up your own, though."
   },
@@ -67,6 +68,7 @@
    "title": "Protect your email first",
    "body": "Whoever controls your email can reset your other passwords. Turn on the second step there, then for banking and social media.",
    "source": "Two-step sign-in · Own Your Online (NCSC NZ)",
+   "blank": "second step",
    "simpler": "It's the spare key to everything else.",
    "example": "Someone gets into your email and presses \"forgot password\" on your bank. The code goes to them."
   },
@@ -97,6 +99,7 @@
    "title": "Hang up, then call back",
    "body": "If a caller makes you unsure, end the call. Look up the organisation's official number and ring that instead.",
    "source": "Spotting scams · Own Your Online (NCSC NZ)",
+   "blank": "official",
    "simpler": "A real bank won't mind if you ring back.",
    "example": "\"This is the fraud team.\" You hang up and ring the number on your card. They never called you."
   },
@@ -113,6 +116,7 @@
    "title": "Updates are security fixes",
    "body": "They close holes that attackers already know about. Turn on automatic updates for your phone, computer and apps.",
    "source": "Looking after devices · Own Your Online (NCSC NZ)",
+   "blank": "automatic",
    "simpler": "It's fixing a broken window that burglars already know about.",
    "example": "An update comes out on Tuesday. By Friday, attackers are trying the old hole on everyone who waited."
   },

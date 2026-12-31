@@ -6,6 +6,7 @@
    "title": "Conditional Access is an if-then statement",
    "body": "If this user, on this app, in these conditions, then require this. It runs after the first sign-in step, so it isn't a defence against password guessing by itself.",
    "source": "How it works · Microsoft Learn",
+   "blank": "password guessing",
    "simpler": "It's a door host with a rule book: if you look like this, I need to see that.",
    "example": "If someone in finance opens the payroll app from outside the office, then they need MFA and a managed laptop."
   },
@@ -28,6 +29,7 @@
    "title": "No matching policy means access is allowed",
    "body": "If nothing applies to a sign-in, the token is issued. Leaving someone out of a policy isn't the same as blocking them.",
    "source": "How it works · Microsoft Learn",
+   "blank": "token",
    "simpler": "No rule about you means you walk straight in.",
    "example": "A policy requires MFA for \"All staff\". A contractor who isn't in that group signs in with only a password. A separate block or catch-all policy closes the gap."
   },
@@ -96,6 +98,7 @@
    "title": "Target all resources, then make exceptions",
    "body": "Listing apps one by one leaves new apps unprotected. Start with all resources and exclude only what you've tested.",
    "source": "Conditions and scope · Microsoft Learn",
+   "blank": "unprotected",
    "simpler": "Lock everything, then hand out the few exceptions.",
    "example": "A team protects 12 named apps. Someone adds a 13th on Friday, and it has no MFA until the next review."
   },
@@ -126,6 +129,7 @@
    "title": "User policies don't cover service principals",
    "body": "Policies aimed at users don't apply to an app signing in as itself. Conditional Access for workload identities covers that separately.",
    "source": "Conditions and scope · Microsoft Learn",
+   "blank": "workload identities",
    "simpler": "Rules for staff don't bind the robots.",
    "example": "Every person needs MFA. A script's leaked secret still works from any country, because no policy covers the app's own identity."
   },
@@ -180,6 +184,7 @@
    "title": "Approved client app has retired",
    "body": "That grant was retired in early March 2026. Use the app protection policy grant instead.",
    "source": "Grant controls · Microsoft Learn",
+   "blank": "app protection policy",
    "simpler": "An old kind of rule has gone. A better one does the job.",
    "example": "A policy from 2021 still asks for an approved client app. The team swaps it for the app protection grant and tests on both phone platforms."
   },
@@ -233,6 +238,7 @@
    "title": "Asking more often isn't always safer",
    "body": "Constant prompts teach people to approve without thinking. Keep short sign-in frequency for admins and risky situations.",
    "source": "Session controls · Microsoft Learn",
+   "blank": "approve",
    "simpler": "Cry wolf enough and people stop looking.",
    "example": "Staff are asked for MFA every hour. When an attacker's prompt arrives, someone taps approve out of habit."
   },
@@ -263,6 +269,7 @@
    "title": "Token protection ties the token to the device",
    "body": "It accepts only sign-in tokens bound to the device they were issued to. A copied token is useless elsewhere.",
    "source": "Session controls · Microsoft Learn",
+   "blank": "bound",
    "simpler": "The ticket only works in the hand it was given to.",
    "example": "Malware copies a session token to another machine. With token protection, that token is refused there."
   },
@@ -293,6 +300,7 @@
    "title": "Legacy authentication can't do MFA",
    "body": "Old protocols such as basic POP and IMAP only send a password. Blocking them is one of the first policies to build.",
    "source": "Risky sign-in methods · Microsoft Learn",
+   "blank": "password",
    "simpler": "An old door with no camera makes the new cameras pointless.",
    "example": "MFA is on for everyone, but an attacker signs in through an old mail protocol that never asks for it."
   },
@@ -346,6 +354,7 @@
    "title": "Keep two break-glass accounts",
    "body": "Have at least two cloud-only Global Administrator accounts for the day your normal sign-in breaks. Exclude them from policies that could lock them out.",
    "source": "Emergency access · Microsoft Learn",
+   "blank": "cloud-only",
    "simpler": "It's the spare key in the sealed box.",
    "example": "A bad policy blocks every admin on a Sunday. Someone opens the safe, signs in with the emergency account and turns the policy off."
   },
@@ -376,6 +385,7 @@
    "title": "Alert on every break-glass sign-in",
    "body": "Nobody should use these accounts day to day. Any sign-in is a test you planned, an emergency you know about, or an attack.",
    "source": "Emergency access · Microsoft Learn",
+   "blank": "attack",
    "simpler": "If the glass is broken, someone should come running.",
    "example": "An alert fires at 3 am. No test was booked, so the on-call engineer treats it as a break-in."
   },
@@ -384,6 +394,7 @@
    "title": "Start every policy in report-only",
    "body": "It records what would have happened without doing it. Give it at least a week, so you see month-end jobs and people on leave.",
    "source": "Rolling out safely · Microsoft Learn",
+   "blank": "week",
    "simpler": "It's a dress rehearsal with a real audience.",
    "example": "Report-only shows the new policy would block 14 people using an old app. The team fixes the app first."
   },
@@ -422,6 +433,7 @@
    "title": "Treat policies as code",
    "body": "Export them through Microsoft Graph, keep them in source control and review changes like software. You get history, approval and a way back.",
    "source": "Rolling out safely · Microsoft Learn",
+   "blank": "Microsoft Graph",
    "simpler": "Write the rules in a shared notebook where every change is signed.",
    "example": "Someone excludes a big group \"for a minute\". The next comparison with the saved version shows the change, and it's reversed."
   },
@@ -452,6 +464,7 @@
    "title": "Exclusions are where policies rot",
    "body": "Every exception is a hole. Put exclusions in one group, give it an owner, and review its members regularly.",
    "source": "Rolling out safely · Microsoft Learn",
+   "blank": "owner",
    "simpler": "One propped-open door undoes a good lock.",
    "example": "\"Temporary\" exclusions from a project two years ago still skip MFA. An access review finds nine people who no longer need it."
   },

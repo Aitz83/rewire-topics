@@ -6,6 +6,7 @@
    "title": "From your words to the next word",
    "body": "A language model does one thing over and over: guess the next small piece of text.",
    "source": "Inside the transformer · LLM fundamentals",
+   "blank": "guess",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -43,6 +44,7 @@
    "title": "RAG and fine-tuning fix different problems",
    "body": "If the model lacks facts, look them up. If it has the wrong habits, train it.",
    "source": "RAG and fine-tuning · LLM fundamentals",
+   "blank": "facts",
    "diagram": {
     "type": "compare",
     "parts": [

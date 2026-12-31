@@ -7,6 +7,7 @@
    "title": "What DSPM for AI is for",
    "body": "It shows how people use AI at work, what sensitive data is involved, and what to do about it. It covers Copilot, agents and outside AI sites.",
    "source": "The idea · Microsoft Learn",
+   "blank": "sensitive",
    "diagram": {
     "type": "hub",
     "parts": [
@@ -56,6 +57,7 @@
    "title": "DSPM for AI is now called classic",
    "body": "Microsoft has folded it into a new Data Security Posture Management that covers normal apps, AI apps and agents. New features mostly go there.",
    "source": "The idea · Microsoft Learn",
+   "blank": "Data Security Posture Management",
    "simpler": "Two shops merged. The old door still opens, but the new stock is next door.",
    "example": "A guide says to open DSPM for AI. In the portal it's listed as \"DSPM for AI (classic)\", with DSPM above it."
   },
@@ -122,6 +124,7 @@
    "title": "Copilot doesn't break permissions. It uses them",
    "body": "It only finds what a person can already open. If a file was shared with everyone years ago, Copilot makes it easy to find.",
    "source": "Oversharing · Microsoft Learn",
+   "blank": "open",
    "simpler": "The door was always unlocked. Now there's a guide who knows every door.",
    "example": "Someone asks about pay bands and gets a real answer, from a file nobody knew was open."
   },

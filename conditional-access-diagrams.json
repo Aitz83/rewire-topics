@@ -6,6 +6,7 @@
    "title": "What Conditional Access does with a sign-in",
    "body": "It runs after the password or passkey is accepted. Every policy that fits is applied, and the strictest result wins.",
    "source": "How it works · Microsoft Learn",
+   "blank": "strictest",
    "diagram": {
     "type": "flow",
     "parts": [

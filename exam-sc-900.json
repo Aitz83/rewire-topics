@@ -20,6 +20,11 @@
    "answer": "Their data, devices and accounts",
    "body": "Microsoft takes on more as you move from IaaS to SaaS, but never your data, devices or accounts.",
    "source": "Security and identity ideas · SC-900 outline",
+   "whys": [
+    "Microsoft owns the buildings, so guarding them is its job.",
+    "They're part of Microsoft's network, so it looks after them.",
+    ""
+   ],
    "simpler": "The landlord fixes the building. You still lock your own door.",
    "example": "A SaaS app is run entirely by the provider, but a weak password on your account is still your problem."
   },
@@ -34,6 +39,11 @@
    "answer": "Using several layers of protection",
    "body": "If one layer fails, the next one can still stop the attack.",
    "source": "Security and identity ideas · SC-900 outline",
+   "whys": [
+    "",
+    "If that one wall falls, nothing else is left.",
+    "That's a good habit, but it's only one check, after the event."
+   ],
    "simpler": "A castle has a moat, a wall and a guard.",
    "example": "A phishing email gets past the filter, but MFA stops the stolen password from working."
   },
@@ -48,6 +58,11 @@
    "answer": "Verify explicitly, use least privilege, assume breach",
    "body": "Being on the company network earns no trust by itself.",
    "source": "Security and identity ideas · SC-900 outline",
+   "whys": [
+    "It's the opposite. No place is trusted just because of where it is.",
+    "",
+    "These are useful jobs, but they aren't the three principles."
+   ],
    "simpler": "Everyone shows ID at every door, even staff.",
    "example": "Someone on office Wi-Fi still has to use MFA to open the payroll app."
   },
@@ -62,6 +77,11 @@
    "answer": "Hashing",
    "body": "A hash only goes one way. The same input always gives the same result.",
    "source": "Security and identity ideas · SC-900 outline",
+   "whys": [
+    "It can be turned back into the original with the key.",
+    "",
+    "One key undoes the other, so it can be read back too."
+   ],
    "simpler": "It's a fingerprint, not a locked box.",
    "example": "A download page lists a hash. You compute your own and compare the two."
   },
@@ -76,6 +96,11 @@
    "answer": "Authorisation",
    "body": "Authentication proves who you are. Authorisation decides what you can do.",
    "source": "Security and identity ideas · SC-900 outline",
+   "whys": [
+    "That comes first, and proves who the person is.",
+    "That lets one organisation trust another's sign-in.",
+    ""
+   ],
    "simpler": "Your ID gets you into the building. Your pass decides which floors.",
    "example": "Two people sign in the same way, but only one can open the finance folder."
   },
@@ -90,6 +115,11 @@
    "answer": "Signing in with an account from another trusted organisation",
    "body": "One identity provider trusts another, so people keep one account.",
    "source": "Security and identity ideas · SC-900 outline",
+   "whys": [
+    "Passwords aren't copied. Each side trusts the other's sign-in.",
+    "",
+    "That joins networks, not identities."
+   ],
    "simpler": "Your home gym's card also works at a partner gym.",
    "example": "A supplier's staff open your site using their own work accounts."
   },
@@ -104,6 +134,11 @@
    "answer": "A cloud identity and access service",
    "body": "It signs people in and controls which apps they can reach.",
    "source": "Microsoft Entra · SC-900 outline",
+   "whys": [
+    "That's Microsoft Defender.",
+    "",
+    "That's SharePoint or OneDrive."
+   ],
    "simpler": "It's the front desk for your cloud apps.",
    "example": "Staff sign in once in the morning, then open mail, files and an HR app without signing in again."
   },
@@ -118,6 +153,11 @@
    "answer": "A workload identity",
    "body": "Workload identities belong to software, not people.",
    "source": "Microsoft Entra · SC-900 outline",
+   "whys": [
+    "A guest is a person from outside your organisation.",
+    "",
+    "That stands for a phone or a computer, not an app."
+   ],
    "simpler": "The robot gets its own badge.",
    "example": "A nightly job uses a managed identity, so no password is saved in its code."
   },
@@ -132,6 +172,11 @@
    "answer": "Hybrid identity",
    "body": "People use one identity both on site and in the cloud.",
    "source": "Microsoft Entra · SC-900 outline",
+   "whys": [
+    "That's for people outside, such as partners and customers.",
+    "",
+    "That's a way of signing in, and has nothing to do with syncing users."
+   ],
    "simpler": "One staff card works at the old office and the new one.",
    "example": "Someone signs in to an office PC and to Microsoft 365 with the same username."
   },
@@ -146,6 +191,11 @@
    "answer": "A password and a prompt on your phone",
    "body": "MFA needs two different kinds of proof: something you know, have or are.",
    "source": "Microsoft Entra · SC-900 outline",
+   "whys": [
+    "Both are things you know, so it's one factor.",
+    "Two passwords are still only something you know.",
+    ""
+   ],
    "simpler": "Two keys cut from the same pattern aren't two kinds of lock.",
    "example": "A thief has the password from a leak, but not the phone."
   },
@@ -160,6 +210,11 @@
    "answer": "A passkey (FIDO2)",
    "body": "A passkey only works with the real site, so a fake one gets nothing.",
    "source": "Microsoft Entra · SC-900 outline",
+   "whys": [
+    "A fake site can ask for the code and use it at once.",
+    "It's still a password, so a fake page can collect it.",
+    ""
+   ],
    "simpler": "The key only fits the real door.",
    "example": "Someone clicks a fake sign-in link. Their passkey won't respond to it."
   },
@@ -174,6 +229,11 @@
    "answer": "Self-service password reset",
    "body": "People prove who they are and set a new password themselves.",
    "source": "Microsoft Entra · SC-900 outline",
+   "whys": [
+    "",
+    "It gives admins their roles for a short time. It doesn't reset passwords.",
+    "That checks who has access, and does nothing about forgotten passwords."
+   ],
    "simpler": "A spare key you can fetch without waking the landlord.",
    "example": "Someone locked out on Sunday night is working again in two minutes."
   },
@@ -188,6 +248,11 @@
    "answer": "Decides access from signals such as user, device and location",
    "body": "It works like an if-then rule: if these things are true, then allow, block or ask for more.",
    "source": "Microsoft Entra · SC-900 outline",
+   "whys": [
+    "",
+    "That's Defender for Office 365.",
+    "It does the opposite. What you get depends on the situation."
+   ],
    "simpler": "A doorman who looks at more than your ID.",
    "example": "Someone signs in from a new country, so they're asked for MFA first."
   },
@@ -202,6 +267,11 @@
    "answer": "People get only the rights their job needs",
    "body": "Rights come with a role, so they're easy to give and take away.",
    "source": "Microsoft Entra · SC-900 outline",
+   "whys": [
+    "People still have to sign in. Roles only decide what they can do.",
+    "",
+    "The point is to give each person less, not everything."
+   ],
    "simpler": "A cleaner's key opens the rooms they clean, not the safe.",
    "example": "A helpdesk worker can reset passwords but can't delete accounts."
   },
@@ -216,6 +286,11 @@
    "answer": "Privileged Identity Management",
    "body": "Fewer standing admins means less for an attacker to steal.",
    "source": "Microsoft Entra · SC-900 outline",
+   "whys": [
+    "",
+    "They turn on basic protection such as MFA for everyone. They don't give out roles.",
+    "It syncs users from on-premises AD."
+   ],
    "simpler": "Sign the master key out, then hand it back.",
    "example": "An admin turns on their role for two hours to fix a problem, then loses it automatically."
   },
@@ -230,6 +305,11 @@
    "answer": "Access reviews",
    "body": "Reviewers approve or remove each person, and results can apply automatically.",
    "source": "Microsoft Entra · SC-900 outline",
+   "whys": [
+    "It blocks weak passwords. It doesn't check who has access.",
+    "They mark places on a network, such as an office.",
+    ""
+   ],
    "simpler": "A regular check of who still has a key.",
    "example": "A contractor finished in March. Their manager removes them in the April review."
   },
@@ -244,6 +324,11 @@
    "answer": "Entra ID Protection",
    "body": "It scores the risk of users and sign-ins, and policies can act on that.",
    "source": "Microsoft Entra · SC-900 outline",
+   "whys": [
+    "",
+    "It watches the health of your sync and sign-in servers.",
+    "It's for reaching servers safely. It doesn't score sign-ins."
+   ],
    "simpler": "A bank that texts you about an odd purchase.",
    "example": "Someone's password shows up in a leak, and they're made to change it."
   },
@@ -258,6 +343,11 @@
    "answer": "Floods of traffic that aim to knock a service offline",
    "body": "It absorbs the flood so real visitors still get through.",
    "source": "Security solutions · SC-900 outline",
+   "whys": [
+    "",
+    "That's phishing, and email protection deals with it.",
+    "That's a data leak, and Endpoint DLP deals with it."
+   ],
    "simpler": "Crowd control when thousands of fake customers block the shop door.",
    "example": "A ticket site stays up on sale day despite a flood from a botnet."
   },
@@ -272,6 +362,11 @@
    "answer": "Web Application Firewall",
    "body": "It inspects web requests for common attack patterns.",
    "source": "Security solutions · SC-900 outline",
+   "whys": [
+    "It gives admins remote access. It doesn't check web requests.",
+    "",
+    "It sees addresses and ports, not what's inside a request."
+   ],
    "simpler": "A guard who reads the letters, not just the envelopes.",
    "example": "Someone types database commands into a search box, and the request is blocked."
   },
@@ -286,6 +381,11 @@
    "answer": "Allows or denies traffic with simple rules",
    "body": "Rules use the source, destination, port and protocol.",
    "source": "Security solutions · SC-900 outline",
+   "whys": [
+    "",
+    "Storage encryption does that.",
+    "That's a Microsoft 365 group or a shared mailbox."
+   ],
    "simpler": "A guest list for each part of the network.",
    "example": "The database subnet accepts traffic from the app servers and nothing else."
   },
@@ -300,6 +400,11 @@
    "answer": "It connects through the browser, so servers need no public address",
    "body": "Servers stay hidden from people scanning the internet.",
    "source": "Security solutions · SC-900 outline",
+   "whys": [
+    "It's the other way round. They don't need one.",
+    "",
+    "Just-in-time access is closer to that. Bastion has no opening hours."
+   ],
    "simpler": "Visitors go through reception instead of a side door.",
    "example": "An admin opens a server from the Azure portal. Port 3389 was never exposed."
   },
@@ -314,6 +419,11 @@
    "answer": "In Azure Key Vault",
    "body": "Access is controlled and logged, and secrets can be changed in one place.",
    "source": "Security solutions · SC-900 outline",
+   "whys": [
+    "Anyone who can see the code can see the comment.",
+    "A document can be copied, and it doesn't record which app used what.",
+    ""
+   ],
    "simpler": "A safe with a sign-in sheet.",
    "example": "A developer leaves. The database password is changed in one spot, and the app picks it up."
   },
@@ -328,6 +438,11 @@
    "answer": "Finds weak settings and suggests fixes",
    "body": "It compares your cloud with good practice and points out the gaps.",
    "source": "Security solutions · SC-900 outline",
+   "whys": [
+    "That's a job for antivirus or Defender for Endpoint.",
+    "Attack simulation training does that.",
+    ""
+   ],
    "simpler": "A building inspector with a checklist.",
    "example": "It reports a storage account that's open to the internet before anyone else finds it."
   },
@@ -342,6 +457,11 @@
    "answer": "How well your setup follows the recommendations",
    "body": "Fixing recommendations raises it.",
    "source": "Security solutions · SC-900 outline",
+   "whys": [
+    "",
+    "It measures your setup, not the attacks you've had.",
+    "Cost Management shows that."
+   ],
    "simpler": "A warrant of fitness for your cloud.",
    "example": "Turning on MFA for admins lifts the score by a few points."
   },
@@ -356,6 +476,11 @@
    "answer": "Cloud workload protection plans",
    "body": "You turn plans on for the kinds of resources you have.",
    "source": "Security solutions · SC-900 outline",
+   "whys": [
+    "It's a number that rates your settings. It doesn't watch for attacks.",
+    "They look for weak settings. Threat detection needs a paid plan.",
+    ""
+   ],
    "simpler": "An alarm for each kind of room.",
    "example": "The storage plan raises an alert when someone uploads malware."
   },
@@ -370,6 +495,11 @@
    "answer": "SIEM collects and detects, SOAR automates the response",
    "body": "Microsoft Sentinel does both.",
    "source": "Security solutions · SC-900 outline",
+   "whys": [
+    "",
+    "Both work for any of them. The difference is what they do.",
+    "A SIEM mostly watches and alerts. SOAR takes action."
+   ],
    "simpler": "One is the alarm. The other is the sprinkler.",
    "example": "Sentinel spots an odd sign-in, and a playbook locks the account."
   },
@@ -384,6 +514,11 @@
    "answer": "Joining signals from many products into one incident",
    "body": "It connects email, devices, identities and apps into one story.",
    "source": "Security solutions · SC-900 outline",
+   "whys": [
+    "",
+    "That's a backup service.",
+    "The Microsoft 365 admin centre does that."
+   ],
    "simpler": "One detective instead of four who never talk.",
    "example": "A phishing email, a new process and an odd sign-in appear as a single incident."
   },
@@ -398,6 +533,11 @@
    "answer": "Defender for Office 365",
    "body": "It also covers files and links in Teams and SharePoint.",
    "source": "Security solutions · SC-900 outline",
+   "whys": [
+    "It watches Active Directory for attacks on accounts.",
+    "It protects the device, after the email has already arrived.",
+    ""
+   ],
    "simpler": "A mail room that opens parcels safely first.",
    "example": "An attachment is tested in a sandbox before it reaches the inbox."
   },
@@ -412,6 +552,11 @@
    "answer": "Defender for Identity",
    "body": "Sensors on domain controllers look for signs such as stolen tickets.",
    "source": "Security solutions · SC-900 outline",
+   "whys": [
+    "",
+    "It watches the use of cloud apps, not your own domain controllers.",
+    "It protects email and files."
+   ],
    "simpler": "A camera on the key cabinet.",
    "example": "It raises an alert when someone tries to copy every password hash."
   },
@@ -426,6 +571,11 @@
    "answer": "Defender for Cloud Apps",
    "body": "Discovery lists the apps in use and rates how risky they are.",
    "source": "Security solutions · SC-900 outline",
+   "whys": [
+    "",
+    "It protects devices and can pass on what it sees, but the list and ratings are in Defender for Cloud Apps.",
+    "It finds weak software on devices, not cloud apps in use."
+   ],
    "simpler": "Finding out which side doors people have been using.",
    "example": "It turns out 40 people upload files to a free converter site."
   },
@@ -440,6 +590,11 @@
    "answer": "Defender Vulnerability Management",
    "body": "It looks at how likely a weakness is to be used, not only how severe it is.",
    "source": "Security solutions · SC-900 outline",
+   "whys": [
+    "It protects email, not software on devices.",
+    "",
+    "They chart log data. They don't check for missing patches."
+   ],
    "simpler": "A repair list with the worst leaks at the top.",
    "example": "One old PDF reader on 200 laptops comes out ahead of 50 minor issues."
   },
@@ -454,6 +609,11 @@
    "answer": "The Service Trust Portal",
    "body": "It holds independent reports, such as ISO and SOC.",
    "source": "Compliance solutions · SC-900 outline",
+   "whys": [
+    "",
+    "It shows what Azure costs.",
+    "It shows attacks in your own organisation."
+   ],
    "simpler": "The framed certificates on the wall.",
    "example": "An auditor asks whether Azure is ISO 27001 certified. You download the proof."
   },
@@ -468,6 +628,11 @@
    "answer": "A score and actions to improve compliance",
    "body": "It turns a regulation into tasks and tracks your progress.",
    "source": "Compliance solutions · SC-900 outline",
+   "whys": [
+    "It's about controls and tasks, not about blaming people.",
+    "",
+    "It gives guidance, but it isn't a lawyer."
+   ],
    "simpler": "A to-do list written from the rule book.",
    "example": "It shows which steps for a privacy law are done and who owns the rest."
   },
@@ -482,6 +647,11 @@
    "answer": "Marks content and can protect it, for example with encryption",
    "body": "The protection travels with the file.",
    "source": "Compliance solutions · SC-900 outline",
+   "whys": [
+    "That's a retention label or policy.",
+    "",
+    "Labels don't count readers."
+   ],
    "simpler": "A \"confidential\" stamp that also locks the envelope.",
    "example": "A labelled contract is emailed to the wrong person, who can't open it."
   },
@@ -496,6 +666,11 @@
    "answer": "Data loss prevention",
    "body": "DLP finds sensitive content and can warn, block or report.",
    "source": "Compliance solutions · SC-900 outline",
+   "whys": [
+    "It keeps or deletes content. It doesn't stop an email going out.",
+    "It checks who has access, and doesn't read emails.",
+    ""
+   ],
    "simpler": "A guard who checks bags on the way out.",
    "example": "A message pops up before sending, and the user removes the numbers."
   },
@@ -510,6 +685,11 @@
    "answer": "A retention policy",
    "body": "It keeps a copy for the set time, then can delete it.",
    "source": "Compliance solutions · SC-900 outline",
+   "whys": [
+    "It protects the content, but doesn't keep it if it's deleted.",
+    "",
+    "It shows where sensitive items are. It doesn't keep anything."
+   ],
    "simpler": "A filing rule that nobody can skip.",
    "example": "Someone empties their mailbox, but the emails can still be found for an audit."
   },
@@ -524,6 +704,11 @@
    "answer": "Activity explorer",
    "body": "Content explorer shows where sensitive items are. Activity explorer shows what happened to them.",
    "source": "Compliance solutions · SC-900 outline",
+   "whys": [
+    "",
+    "It shows where the items are, not what people did to them.",
+    "It measures how you're doing against regulations."
+   ],
    "simpler": "One is the map. The other is the diary.",
    "example": "It shows that 12 labels were lowered in one afternoon by one person."
   },
@@ -538,6 +723,11 @@
    "answer": "Keeping important items unchanged and proving what was deleted",
    "body": "A record can be locked, and its disposal can need approval.",
    "source": "Compliance solutions · SC-900 outline",
+   "whys": [
+    "Teams has its own recording settings.",
+    "Intune keeps the list of devices.",
+    ""
+   ],
    "simpler": "An archive with a strict librarian.",
    "example": "A signed contract is declared a record. Nobody can edit it."
   },
@@ -552,6 +742,11 @@
    "answer": "Insider risk management",
    "body": "It looks for patterns that suggest a leak, with names hidden at first.",
    "source": "Compliance solutions · SC-900 outline",
+   "whys": [
+    "It finds content for a legal case. It doesn't watch behaviour.",
+    "",
+    "It tracks regulations, not what people download."
+   ],
    "simpler": "Noticing that someone is packing more than their own desk.",
    "example": "An alert links a resignation date to 3,000 downloads."
   },
@@ -566,6 +761,11 @@
    "answer": "eDiscovery",
    "body": "It searches, preserves and exports content for a case.",
    "source": "Compliance solutions · SC-900 outline",
+   "whys": [
+    "",
+    "It shows who did what. It doesn't collect or hold emails.",
+    "It looks for risky behaviour, not emails for a court case."
+   ],
    "simpler": "Gathering the evidence box and sealing it.",
    "example": "A hold stops anyone deleting messages about the project while the case runs."
   }

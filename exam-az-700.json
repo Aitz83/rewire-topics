@@ -20,6 +20,11 @@
    "answer": "Five",
    "body": "The first four and the last one are reserved.",
    "source": "Core networking · AZ-700 outline",
+   "whys": [
+    "",
+    "That's the rule on an ordinary network. Azure keeps three more for its own services.",
+    "The number is fixed. It doesn't grow as you add servers."
+   ],
    "simpler": "Some seats are kept for the staff.",
    "example": "A /29 has eight addresses, so only three are left for you."
   },
@@ -34,6 +39,11 @@
    "answer": "GatewaySubnet",
    "body": "The name is fixed, and /27 or larger is recommended.",
    "source": "Core networking · AZ-700 outline",
+   "whys": [
+    "",
+    "Azure won't put a gateway in a subnet with any other name.",
+    "The name is wrong, and /30 is much too small for a gateway."
+   ],
    "simpler": "Only this parking space fits the truck.",
    "example": "You make \"gw-subnet\", and the gateway won't deploy."
   },
@@ -48,6 +58,11 @@
    "answer": "Lets a named Azure service place resources in it",
    "body": "Some services need a subnet set aside for them.",
    "source": "Core networking · AZ-700 outline",
+   "whys": [
+    "You'd use Azure roles to share out admin work.",
+    "The subnet stays where it is. Delegation only sets who can use it.",
+    ""
+   ],
    "simpler": "Reserving a room for one supplier.",
    "example": "A subnet is delegated to a managed database, so it can deploy there."
   },
@@ -62,6 +77,11 @@
    "answer": "A public IP prefix",
    "body": "It's a fixed, unbroken block that you draw addresses from.",
    "source": "Core networking · AZ-700 outline",
+   "whys": [
+    "That turns names into private addresses. It doesn't give you public ones.",
+    "",
+    "The partner would have to change their firewall every time."
+   ],
    "simpler": "Book a whole row of seats, not one at a time.",
    "example": "You add a server next year, and the partner changes nothing."
   },
@@ -76,6 +96,11 @@
    "answer": "Azure DNS Private Resolver",
    "body": "It has inbound and outbound endpoints, so there are no DNS servers to run.",
    "source": "Core networking · AZ-700 outline",
+   "whys": [
+    "That would put your private names on the internet.",
+    "It's always a day behind, and every machine needs a copy.",
+    ""
+   ],
    "simpler": "An interpreter between two phone books.",
    "example": "An Azure server finds files.corp.local, and a laptop finds a private endpoint."
   },
@@ -90,6 +115,11 @@
    "answer": "Adds records for the virtual machines",
    "body": "A VNet can have only one zone that does this.",
    "source": "Core networking · AZ-700 outline",
+   "whys": [
+    "",
+    "It doesn't buy anything. The zone is private, so you don't need to own the name.",
+    "Private zones stay private. Nothing is copied to public DNS."
+   ],
    "simpler": "New tenants are added to the building's directory.",
    "example": "A server called web3 can be found by name a moment after it starts."
   },
@@ -104,6 +134,11 @@
    "answer": "Turn on gateway transit in the hub and remote gateways in the spoke",
    "body": "These are settings on each side of the peering.",
    "source": "Core networking · AZ-700 outline",
+   "whys": [
+    "You'd pay for many gateways when one can be shared.",
+    "That exposes the servers to the internet and still doesn't use the VPN.",
+    ""
+   ],
    "simpler": "Share one driveway to the main road.",
    "example": "Six spokes reach the office through one gateway."
   },
@@ -118,6 +153,11 @@
    "answer": "Azure Virtual Network Manager",
    "body": "It can build a mesh or a hub and spoke for a whole group.",
    "source": "Core networking · AZ-700 outline",
+   "whys": [
+    "Route Server swaps routes with network appliances. It doesn't group or connect VNets.",
+    "",
+    "You'd be building and looking after something that Azure already offers."
+   ],
    "simpler": "Seat the whole party at once.",
    "example": "A new VNet with the right tag joins by itself."
   },
@@ -132,6 +172,11 @@
    "answer": "The user-defined route",
    "body": "First the most specific prefix wins. On a tie it's user-defined, then BGP, then system.",
    "source": "Core networking · AZ-700 outline",
+   "whys": [
+    "System routes are the defaults, so they give way to yours.",
+    "",
+    "Age doesn't matter. Azure looks at the prefix, then the kind of route."
+   ],
    "simpler": "Your own sign beats the default one.",
    "example": "Traffic goes to the firewall instead of straight out."
   },
@@ -146,6 +191,11 @@
    "answer": "Sending internet traffic back through your office",
    "body": "Often done so on-site tools can inspect it.",
    "source": "Core networking · AZ-700 outline",
+   "whys": [
+    "Forced tunnelling is about where traffic goes, not whether it's encrypted.",
+    "",
+    "That's a firewall or NSG rule."
+   ],
    "simpler": "Everyone leaves through the head office door.",
    "example": "A server's web request goes over the VPN and out through the office proxy."
   },
@@ -160,6 +210,11 @@
    "answer": "Azure Route Server",
    "body": "It exchanges routes with the appliance using BGP.",
    "source": "Core networking · AZ-700 outline",
+   "whys": [
+    "Traffic Manager answers DNS lookups to send users to a region. It doesn't swap routes.",
+    "Route tables are kept by hand, so they don't change by themselves.",
+    ""
+   ],
    "simpler": "They swap maps, so you don't redraw them.",
    "example": "The appliance learns of a new subnet without anyone editing a route."
   },
@@ -174,6 +229,11 @@
    "answer": "A NAT gateway",
    "body": "New VNets no longer give outbound access by default, so set it up on purpose.",
    "source": "Core networking · AZ-700 outline",
+   "whys": [
+    "It isn't there for new VNets, and its address could change without warning.",
+    "",
+    "You'd have many addresses, and every server would be open to the internet."
+   ],
    "simpler": "One shared exit with a known number on it.",
    "example": "A supplier allows one address, and all 30 servers use it."
   },
@@ -188,6 +248,11 @@
    "answer": "Next hop in Network Watcher",
    "body": "It tells you the next stop and which route table chose it.",
    "source": "Core networking · AZ-700 outline",
+   "whys": [
+    "It breaks down what you spend.",
+    "It records changes to resources, not where packets go.",
+    ""
+   ],
    "simpler": "Ask for directions at the first corner.",
    "example": "It says \"None\", so a route is dropping the traffic."
   },
@@ -202,6 +267,11 @@
    "answer": "Your office's VPN device and addresses",
    "body": "It holds the office's public address and ranges.",
    "source": "Connectivity · AZ-700 outline",
+   "whys": [
+    "That's the virtual network gateway.",
+    "A backup would be a second instance of the gateway, or a zone-redundant one.",
+    ""
+   ],
    "simpler": "The contact card for the other end.",
    "example": "The office changes its internet provider, so you update this."
   },
@@ -216,6 +286,11 @@
    "answer": "Route-based",
    "body": "Policy-based is limited and mainly kept for older devices.",
    "source": "Connectivity · AZ-700 outline",
+   "whys": [
+    "",
+    "It allows only one tunnel, with no point-to-site and no BGP.",
+    "They differ a lot. Only route-based can do these three things."
+   ],
    "simpler": "The flexible one.",
    "example": "A second office is added without building a new gateway."
   },
@@ -230,6 +305,11 @@
    "answer": "Use a zone-redundant SKU in active-active mode",
    "body": "Both instances have live tunnels, in separate zones.",
    "source": "Connectivity · AZ-700 outline",
+   "whys": [
+    "",
+    "Basic can't use zones or active-active mode, and it isn't meant for production.",
+    "A restart drops the tunnels, and doesn't make the gateway more reliable."
+   ],
    "simpler": "Two bridges, both open.",
    "example": "One instance is updated, and calls don't drop."
   },
@@ -244,6 +324,11 @@
    "answer": "Entra ID authentication over OpenVPN",
    "body": "It uses the Azure VPN Client, and Conditional Access can apply.",
    "source": "Connectivity · AZ-700 outline",
+   "whys": [
+    "A shared certificate doesn't show who is connecting, and there's no MFA.",
+    "A shared key belongs to a team, so nobody signs in as themselves.",
+    ""
+   ],
    "simpler": "The VPN uses the same front desk as everything else.",
    "example": "Someone leaves, and their VPN access ends with their account."
   },
@@ -258,6 +343,11 @@
    "answer": "The address ranges don't match at each end",
    "body": "Check the ranges in the local network gateway and any route tables.",
    "source": "Connectivity · AZ-700 outline",
+   "whys": [
+    "",
+    "Names have no effect on how traffic flows.",
+    "Printers don't affect the tunnel."
+   ],
    "simpler": "The bridge is open, but the signs point the wrong way.",
    "example": "The office added a new range that Azure was never told about."
   },
@@ -272,6 +362,11 @@
    "answer": "Private peering",
    "body": "Microsoft peering is for public services, such as Microsoft 365 and Storage.",
    "source": "Connectivity · AZ-700 outline",
+   "whys": [
+    "",
+    "That one reaches Microsoft's public services, not your VNets.",
+    "Public peering has been retired, and it was never for virtual networks."
+   ],
    "simpler": "One lane goes to your house, the other to the shops.",
    "example": "Private peering carries traffic to servers in your VNets."
   },
@@ -286,6 +381,11 @@
    "answer": "Global Reach",
    "body": "It links two circuits together.",
    "source": "Connectivity · AZ-700 outline",
+   "whys": [
+    "It speeds up traffic from your office to Azure by skipping the gateway. It doesn't join two offices.",
+    "",
+    "That lets spoke networks share a gateway. It doesn't link circuits."
+   ],
    "simpler": "Join the two private roads.",
    "example": "Auckland talks to Sydney without a separate link."
   },
@@ -300,6 +400,11 @@
    "answer": "Speed, by skipping the gateway for data",
    "body": "Data goes straight to the virtual machines. The gateway still swaps routes.",
    "source": "Connectivity · AZ-700 outline",
+   "whys": [
+    "",
+    "FastPath doesn't encrypt anything. MACsec or a VPN does that.",
+    "It doesn't make the circuit cheaper. It needs one of the larger gateways."
+   ],
    "simpler": "An express lane past the toll booth.",
    "example": "A trading app gets a steadier, faster connection."
   },
@@ -314,6 +419,11 @@
    "answer": "No, you add it if you need it",
    "body": "You can run a VPN over it, or use MACsec with ExpressRoute Direct.",
    "source": "Connectivity · AZ-700 outline",
+   "whys": [
+    "",
+    "It's private, but private isn't the same as encrypted.",
+    "Region makes no difference. The circuit itself doesn't encrypt."
+   ],
    "simpler": "A private road isn't an armoured truck.",
    "example": "A bank runs IPsec over the circuit to meet its rules."
   },
@@ -328,6 +438,11 @@
    "answer": "Bidirectional Forwarding Detection",
    "body": "Without it, BGP can take minutes to notice.",
    "source": "Connectivity · AZ-700 outline",
+   "whys": [
+    "That watches spending, not the link.",
+    "",
+    "Checking every five minutes is far too slow for under a second."
+   ],
    "simpler": "Tap the line constantly to check it's alive.",
    "example": "The backup path takes over before a call drops."
   },
@@ -342,6 +457,11 @@
    "answer": "Azure Virtual WAN",
    "body": "Microsoft runs the hubs and the routing.",
    "source": "Connectivity · AZ-700 outline",
+   "whys": [
+    "",
+    "Then you have 30 networks to connect and look after yourself.",
+    "It links ExpressRoute circuits, so all 30 branches would need a costly private line."
+   ],
    "simpler": "Use the airline's hubs, don't build airports.",
    "example": "A new branch connects to the nearest hub in an afternoon."
   },
@@ -356,6 +476,11 @@
    "answer": "Use ExpressRoute and link hubs together",
    "body": "Basic only does site-to-site VPN.",
    "source": "Connectivity · AZ-700 outline",
+   "whys": [
+    "Basic can already do that. It's the only thing it does.",
+    "Names have nothing to do with the type you choose.",
+    ""
+   ],
    "simpler": "The full membership.",
    "example": "You start with Basic, then upgrade when ExpressRoute arrives."
   },
@@ -370,6 +495,11 @@
    "answer": "Azure Load Balancer",
    "body": "It works on addresses and ports, and never looks at web pages.",
    "source": "Application delivery · AZ-700 outline",
+   "whys": [
+    "",
+    "It's only for web traffic, and it reads the requests.",
+    "Front Door is for web traffic too, and it works worldwide, not inside one region."
+   ],
    "simpler": "It sorts mail by postcode and doesn't open it.",
    "example": "A game server and a database cluster both use it."
   },
@@ -384,6 +514,11 @@
    "answer": "Application Gateway",
    "body": "It understands web requests, including paths.",
    "source": "Application delivery · AZ-700 outline",
+   "whys": [
+    "It sees addresses and ports, so it can't tell /images from /api.",
+    "It works on DNS names, before any path is known.",
+    ""
+   ],
    "simpler": "A receptionist who asks what you came for.",
    "example": "One address serves the shop, and /api goes to different servers."
   },
@@ -398,6 +533,11 @@
    "answer": "It answers DNS lookups",
    "body": "Traffic then goes straight to the endpoint, not through Traffic Manager.",
    "source": "Application delivery · AZ-700 outline",
+   "whys": [
+    "It never sees the traffic. It only tells the user's device which address to use.",
+    "",
+    "Servers stay where they are. It sends people to the closest one."
+   ],
    "simpler": "It gives directions, but doesn't drive you.",
    "example": "A region fails, but some users wait for their old DNS answer to run out."
   },
@@ -412,6 +552,11 @@
    "answer": "Premium",
    "body": "Private Link to the origin needs Premium.",
    "source": "Application delivery · AZ-700 outline",
+   "whys": [
+    "",
+    "It has caching and a global address, but no Private Link to your origin.",
+    "Classic is the older version that's being retired, and it has no Private Link."
+   ],
    "simpler": "The tier with the hidden back entrance.",
    "example": "The web app has no public access, and Front Door still reaches it."
   },
@@ -426,6 +571,11 @@
    "answer": "Use a NAT gateway",
    "body": "It gives far more ports (SNAT) and shares them as needed.",
    "source": "Application delivery · AZ-700 outline",
+   "whys": [
+    "They run out again the next day, and users get cut off each night.",
+    "",
+    "The probe checks health. Removing it doesn't add any ports."
+   ],
    "simpler": "Too many calls, not enough phone lines.",
    "example": "Errors at peak time stop once the subnet uses it."
   },
@@ -440,6 +590,11 @@
    "answer": "Whether the backend is healthy",
    "body": "Often the probe path, host name or certificate is wrong.",
    "source": "Application delivery · AZ-700 outline",
+   "whys": [
+    "An expired domain means people can't find the gateway at all. A 502 means it was reached.",
+    "",
+    "The error comes from the gateway, not the browser."
+   ],
    "simpler": "The waiter is fine, but the kitchen isn't answering.",
    "example": "The probe checks /health, which now needs a sign-in."
   },
@@ -454,6 +609,11 @@
    "answer": "End-to-end TLS",
    "body": "The gateway decrypts, inspects and encrypts again.",
    "source": "Application delivery · AZ-700 outline",
+   "whys": [
+    "That's when encryption stops at the gateway, so the last stretch is open.",
+    "That's another name for ending encryption early, to save the servers some work.",
+    ""
+   ],
    "simpler": "Reseal the envelope after checking it.",
    "example": "An auditor asks about traffic inside the VNet, and it's encrypted."
   },
@@ -468,6 +628,11 @@
    "answer": "An inbound NAT rule",
    "body": "It maps one front port to one server.",
    "source": "Application delivery · AZ-700 outline",
+   "whys": [
+    "You don't need another one. The same load balancer can map a port to one server.",
+    "Outbound rules are for traffic leaving, not for reaching a server.",
+    ""
+   ],
    "simpler": "Dial an extension.",
    "example": "Port 5001 goes to server 1, and 5002 goes to server 2."
   },
@@ -482,6 +647,11 @@
    "answer": "A private endpoint",
    "body": "It has an address in your VNet. Service endpoints don't work from on site.",
    "source": "Private access · AZ-700 outline",
+   "whys": [
+    "It only works from inside a VNet, not from an office.",
+    "That goes to the public address, so it doesn't use private peering.",
+    ""
+   ],
    "simpler": "Give the service a desk in your office.",
    "example": "A laptop in the office opens it at 10.2.0.7."
   },
@@ -496,6 +666,11 @@
    "answer": "The private DNS zone or its link",
    "body": "For blobs, the zone is privatelink.blob.core.windows.net.",
    "source": "Private access · AZ-700 outline",
+   "whys": [
+    "",
+    "One endpoint uses one address. Size has no effect on names.",
+    "Route tables go on subnets, and they don't change how names are looked up."
+   ],
    "simpler": "You moved in, but the phone book has your old address.",
    "example": "Linking the zone to the VNet fixes it."
   },
@@ -510,6 +685,11 @@
    "answer": "A Private Link service",
    "body": "It sits behind a Standard load balancer, and customers make a private endpoint to it.",
    "source": "Private access · AZ-700 outline",
+   "whys": [
+    "Peering opens whole networks to each other, and address ranges may clash.",
+    "That's still a public address on the internet, not a private connection.",
+    ""
+   ],
    "simpler": "Let them build a door into your shop.",
    "example": "A customer with the same address range as you can still connect."
   },
@@ -524,6 +704,11 @@
    "answer": "A limit on which storage accounts can be reached",
    "body": "It helps stop data being copied to someone else's account.",
    "source": "Private access · AZ-700 outline",
+   "whys": [
+    "",
+    "Storage already encrypts its traffic with HTTPS.",
+    "You need a private endpoint for that."
+   ],
    "simpler": "You may use the bank, but only our branch.",
    "example": "A server can reach your storage account but not an attacker's."
   },
@@ -538,6 +723,11 @@
    "answer": "Nothing extra",
    "body": "Private endpoints charge by the hour and by the data.",
    "source": "Private access · AZ-700 outline",
+   "whys": [
+    "Private endpoints charge by the hour. Service endpoints don't.",
+    "",
+    "There's no charge for the data either."
+   ],
    "simpler": "The free footpath, not the toll road.",
    "example": "A small project picks this to lock storage to one subnet."
   },
@@ -552,6 +742,11 @@
    "answer": "Both must allow it",
    "body": "Inbound checks the subnet first, then the card.",
    "source": "Network security · AZ-700 outline",
+   "whys": [
+    "If there's an NSG on the network card, it's checked as well.",
+    "",
+    "If either one blocks the traffic, it's stopped."
+   ],
    "simpler": "Two doors, and you need to get through both.",
    "example": "The subnet allows 443, but the card's NSG doesn't, so it fails."
   },
@@ -566,6 +761,11 @@
    "answer": "Virtual network flow logs",
    "body": "They cover the whole VNet, not one NSG at a time.",
    "source": "Network security · AZ-700 outline",
+   "whys": [
+    "",
+    "They record changes to resources, not network traffic.",
+    "Capture is for a short look at one problem. All day would create huge files."
+   ],
    "simpler": "One camera for the building, not one for each door.",
    "example": "You switch it on once, and new subnets are included."
   },
@@ -580,6 +780,11 @@
    "answer": "DNAT rules",
    "body": "The order is DNAT, then network, then application.",
    "source": "Network security · AZ-700 outline",
+   "whys": [
+    "They come last, after the network rules.",
+    "",
+    "Network rules come second, and names don't set the order."
+   ],
    "simpler": "Redirect the parcel, check the address, then check the name.",
    "example": "A broad network rule lets traffic through before your web filter sees it."
   },
@@ -594,6 +799,11 @@
    "answer": "Parent and child policies in Firewall Manager",
    "body": "Children inherit the parent's rules.",
    "source": "Network security · AZ-700 outline",
+   "whys": [
+    "Copies drift apart, and every change has to be made many times.",
+    "That costs far more, and still doesn't give you a shared base.",
+    ""
+   ],
    "simpler": "National law, with local rules on top.",
    "example": "A blocked address is added once and applies in every region."
   },
@@ -608,6 +818,11 @@
    "answer": "Azure Firewall or another security service in it",
    "body": "It's managed through Firewall Manager.",
    "source": "Network security · AZ-700 outline",
+   "whys": [
+    "A name doesn't protect anything.",
+    "",
+    "A better key helps one VPN, but it doesn't inspect the traffic in the hub."
+   ],
    "simpler": "Put the guard at the main junction.",
    "example": "Traffic between branches is checked on its way through."
   },
@@ -622,6 +837,11 @@
    "answer": "Detection mode, then tune it",
    "body": "Detection logs matches without blocking them.",
    "source": "Network security · AZ-700 outline",
+   "whys": [
+    "That's the quickest way to block real customers.",
+    "",
+    "Without rules you learn nothing, and you're open to attack."
+   ],
    "simpler": "Watch the door for a week before turning people away.",
    "example": "You find a search box that sets off a rule, and add an exclusion."
   },
@@ -636,6 +856,11 @@
    "answer": "A rate limit rule",
    "body": "It's a custom rule that counts requests from each address.",
    "source": "Network security · AZ-700 outline",
+   "whys": [
+    "Managed rules look for known attacks, not for how often someone asks.",
+    "",
+    "A redirect sends people elsewhere, but doesn't count or slow them."
+   ],
    "simpler": "One free sample each, please.",
    "example": "A password-guessing bot is cut off after 100 tries."
   }

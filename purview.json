@@ -6,6 +6,7 @@
    "title": "Purview is three products in one name",
    "body": "Data security (labels, DLP, insider risk), data governance (Data Map, Unified Catalog), and compliance (audit, eDiscovery, retention). Most security work happens in the first group.",
    "source": "The big picture · Microsoft Learn",
+   "blank": "Unified Catalog",
    "simpler": "Purview is a shopping centre, not a shop. Know which shop you need before you walk in.",
    "example": "Someone asks for \"help with Purview\". They want to stop a data leak, so you go straight to data security and skip the catalogue."
   },
@@ -22,6 +23,7 @@
    "title": "Labels, DLP and insider risk work as a set",
    "body": "Labels say how sensitive something is. DLP controls where it can go. Insider Risk Management watches how people behave with it.",
    "source": "The big picture · Microsoft Learn",
+   "blank": "sensitive",
    "simpler": "The label is the sticker, DLP is the guard who reads it, and insider risk notices who keeps testing the guard.",
    "example": "A Confidential plan is blocked from upload. The same person tries three more ways, and that pattern reaches the insider risk team."
   },
@@ -44,6 +46,7 @@
    "title": "Classification comes before control",
    "body": "Labels, DLP, retention and insider risk all rely on the same classifiers. If detection is poor, every policy built on it is poor too.",
    "source": "The big picture · Microsoft Learn",
+   "blank": "detection",
    "simpler": "If you can't recognise it, you can't protect it.",
    "example": "A rule for bank accounts also matches order numbers. Labels, alerts and reports are now all wrong in the same way."
   },
@@ -60,6 +63,7 @@
    "title": "A sensitive information type is a pattern plus proof",
    "body": "The primary element finds a candidate, such as a 16-digit number. Supporting elements nearby, such as the word \"expiry\", raise the confidence that it's real.",
    "source": "Sensitive information types · Microsoft Learn",
+   "blank": "confidence",
    "simpler": "A 16-digit number alone could be anything. With \"expiry\" beside it, it's probably a card.",
    "example": "An order number looks like a card number. There's no \"Visa\" or \"expiry\" nearby, so the confidence stays low."
   },
@@ -90,6 +94,7 @@
    "title": "High confidence has a cost",
    "body": "It cuts false positives but raises false negatives. A common pattern is high confidence with low counts, and low confidence only with high counts.",
    "source": "Sensitive information types · Microsoft Learn",
+   "blank": "false negatives",
    "simpler": "Asking for more proof cuts mistakes and also misses a few real ones.",
    "example": "A team blocks at high confidence and only reports at low confidence with many matches. They get strong blocks and a safety net."
   },
@@ -106,6 +111,7 @@
    "title": "Exact data match looks for your actual records",
    "body": "Instead of \"looks like a customer number\", it checks for customer numbers in your own database. Only salted hashes are uploaded.",
    "source": "Sensitive information types · Microsoft Learn",
+   "blank": "hashes",
    "simpler": "It checks against your real list instead of guessing from the shape.",
    "example": "A random eight-digit number is ignored. The eight digits that belong to a real customer set off the rule."
   },
@@ -152,6 +158,7 @@
    "title": "A sensitivity label travels with the file",
    "body": "It's stored in the item's metadata, so the label and any encryption stay with it when it leaves your tenant.",
    "source": "Sensitivity labels · Microsoft Learn",
+   "blank": "metadata",
    "simpler": "It's a tattoo, not a sticky note.",
    "example": "A labelled file is emailed to a partner and saved on their laptop. The label is still there, and so is the encryption."
   },
@@ -182,6 +189,7 @@
    "title": "Labelling a site doesn't label its files",
    "body": "A label on a Teams team or SharePoint site protects the container: privacy, guest access, unmanaged devices. The files inside need their own labels.",
    "source": "Sensitivity labels · Microsoft Learn",
+   "blank": "container",
    "simpler": "Locking the room doesn't put a lock on each folder.",
    "example": "A Confidential site blocks guests. Someone downloads a file from it and emails it out, and the file has no protection of its own."
   },
@@ -220,6 +228,7 @@
    "title": "Label names aren't secret inside your organisation",
    "body": "People can see the name of a label on an item even if that label was never published to them. Don't name one after a secret project.",
    "source": "Sensitivity labels · Microsoft Learn",
+   "blank": "published",
    "simpler": "The name on the box can be read by people who can't open the box.",
    "example": "A label called \"Project Kiwi Merger\" gives away the merger. \"Restricted Project A\" says nothing."
   },
@@ -236,6 +245,7 @@
    "title": "Label groups replace parent labels",
    "body": "Under the modern label scheme, a group just organises labels and can't be applied itself. Older tenants may still have parent labels and sublabels.",
    "source": "Sensitivity labels · Microsoft Learn",
+   "blank": "sublabels",
    "simpler": "The heading on the menu isn't something you can order.",
    "example": "Users once picked \"Confidential\" by itself. Now that's only a heading, and they choose one of the labels under it."
   },
@@ -244,6 +254,7 @@
    "title": "There are two kinds of auto-labelling",
    "body": "Client-side works inside Office while someone edits and can simply recommend. Service-side policies label files at rest in SharePoint and OneDrive, and email in transit.",
    "source": "Auto-labelling · Microsoft Learn",
+   "blank": "Client-side",
    "simpler": "One helps while you're writing. The other goes round tidying up what's already stored.",
    "example": "Word suggests a label as you type a tax number. Overnight, a policy labels old files that nobody has opened for years."
   },
@@ -296,6 +307,7 @@
    "title": "Secure by default flips the usual rollout",
    "body": "New files start as Confidential, All Employees, and people handle the exceptions. That beats asking everyone to classify everything from scratch.",
    "source": "Label rollout · Microsoft Learn",
+   "blank": "Confidential",
    "simpler": "Start with the door closed and open it when needed.",
    "example": "Nobody has to remember to label a budget. The person writing the public flyer is the one who changes the setting."
   },
@@ -312,6 +324,7 @@
    "title": "Keep the label list short",
    "body": "A workable set is Public, General, Confidential and Highly Confidential, with a few sublabels. If people have to stop and think, they'll guess.",
    "source": "Label rollout · Microsoft Learn",
+   "blank": "guess",
    "simpler": "Four clear drawers beat twenty confusing ones.",
    "example": "A company with 18 labels finds that people use only the first one. With four, the choices start to make sense."
   },
@@ -328,6 +341,7 @@
    "title": "DLP is a rollout, not a switch",
    "body": "Go from off, to simulation, to simulation with policy tips for a pilot group, to full enforcement. Blocking on day one breaks work you didn't know about.",
    "source": "Data loss prevention · Microsoft Learn",
+   "blank": "pilot",
    "simpler": "Watch, warn, then stop.",
    "example": "A bank learns in simulation that payroll emails a file to its provider each month. It adds an exception before blocking anything."
   },
@@ -366,6 +380,7 @@
    "title": "Simulation alerts stay in simulation",
    "body": "They appear in the policy's simulation tab, not in the DLP alerts queue or Defender. Your SOC won't see them.",
    "source": "Data loss prevention · Microsoft Learn",
+   "blank": "SOC",
    "simpler": "The rehearsal happens in its own room.",
    "example": "The SOC says DLP is very quiet. The policy is still in simulation, so its alerts never reached them."
   },
@@ -382,6 +397,7 @@
    "title": "Override reasons are free research",
    "body": "They show you which business processes your policy is getting in the way of. Read them before you tighten a rule.",
    "source": "Data loss prevention · Microsoft Learn",
+   "blank": "business processes",
    "simpler": "People are telling you what's wrong with your rule, for free.",
    "example": "Twenty reasons say \"sending to our auditor\". The team adds the auditor's domain, and the overrides stop."
   },
@@ -404,6 +420,7 @@
    "title": "Endpoint DLP shares onboarding with Defender for Endpoint",
    "body": "If a device is already onboarded to Defender for Endpoint, there's no second agent to deploy.",
    "source": "Endpoint DLP · Microsoft Learn",
+   "blank": "agent",
    "simpler": "One plug powers both.",
    "example": "The devices team onboarded laptops to Defender last year. DLP on those devices needs only a policy."
   },
@@ -456,6 +473,7 @@
    "title": "DLP can stop Copilot reading labelled files",
    "body": "A policy on the Copilot location blocks it from processing files and emails with labels you choose. The item can still show up as a citation link.",
    "source": "DLP for Copilot · Microsoft Learn",
+   "blank": "citation",
    "simpler": "Copilot can point to the book but isn't allowed to read it aloud.",
    "example": "Someone asks about a Highly Confidential plan. Copilot shows a link but won't summarise it."
   },
@@ -486,6 +504,7 @@
    "title": "DSPM shows where you're exposed before you write policy",
    "body": "Data Security Posture Management finds unprotected sensitive data, risky users and AI use, then offers one-click policies to fix them.",
    "source": "DSPM · Microsoft Learn",
+   "blank": "unprotected",
    "simpler": "It's a health check that also offers the medicine.",
    "example": "The report shows 3,000 card numbers on open sites. The team turns on the suggested policy and tracks the number down."
   },
@@ -516,6 +535,7 @@
    "title": "Insider risk looks for sequences, not single acts",
    "body": "Downgrading a label, zipping the files and then uploading them means much more than any one of those steps.",
    "source": "Insider Risk Management · Microsoft Learn",
+   "blank": "Downgrading",
    "simpler": "One step may be innocent. The order tells the story.",
    "example": "Zipping files is normal. Lowering the label, zipping, then uploading to a personal drive in ten minutes isn't."
   },
@@ -562,6 +582,7 @@
    "title": "Risky AI use has its own policy template",
    "body": "It covers things like prompt injection attempts and sensitive data in prompts, so AI misuse adds to a user's risk picture.",
    "source": "Insider Risk Management · Microsoft Learn",
+   "blank": "prompt injection",
    "simpler": "Trying to trick the AI also counts as risky behaviour.",
    "example": "Someone tries several \"ignore your rules\" prompts, then downloads a customer list. Together that raises their risk."
   },
@@ -570,6 +591,7 @@
    "title": "Adaptive Protection makes DLP personal",
    "body": "A user's insider risk level changes which DLP rules apply. Most people get a warning while a high-risk user gets a block.",
    "source": "Adaptive Protection · Microsoft Learn",
+   "blank": "warning",
    "simpler": "The rules get tighter only for people who worry you.",
    "example": "Two people share the same file. One gets a reminder, and the other, who resigned yesterday, is blocked."
   },
@@ -600,6 +622,7 @@
    "title": "Information Barriers keep two groups apart",
    "body": "They stop segments, such as traders and advisers, from chatting or sharing in Teams, SharePoint and OneDrive.",
    "source": "Information Barriers · Microsoft Learn",
+   "blank": "segments",
    "simpler": "It's a wall between two teams that mustn't talk about work.",
    "example": "In an investment firm, advisers on a deal can't message traders. The system doesn't even let them find each other."
   },
@@ -630,6 +653,7 @@
    "title": "Watching messages needs separated roles",
    "body": "Admins set up policies, analysts triage and investigators read the content. Keep them apart, so one person can't target a colleague.",
    "source": "Communication Compliance · Microsoft Learn",
+   "blank": "triage",
    "simpler": "No one person should pick the target, read the mail and judge it.",
    "example": "An admin wants to read a colleague's messages. They can write policies, but they can't open the content."
   },
@@ -668,6 +692,7 @@
    "title": "Deleting a retained file doesn't delete it",
    "body": "SharePoint quietly keeps a copy in the hidden Preservation Hold library. Users see it gone, but eDiscovery can still find it.",
    "source": "Retention · Microsoft Learn",
+   "blank": "Preservation Hold",
    "simpler": "You threw it out, but the building kept a copy.",
    "example": "Someone deletes an awkward document during a dispute. Legal still finds it."
   },
@@ -698,6 +723,7 @@
    "title": "A tidy tenant is a safer tenant",
    "body": "Old files are what Copilot digs up and attackers steal. Deleting what you no longer need is a security control.",
    "source": "Retention · Microsoft Learn",
+   "blank": "Copilot",
    "simpler": "What you don't keep can't leak.",
    "example": "Copilot answers with a price list from 2014. Deleting old files fixes the answer and cuts the risk."
   },
@@ -766,6 +792,7 @@
    "title": "Audit retention is fixed when the event is logged",
    "body": "Buying a longer plan after a breach won't bring back what has expired. Decide retention before you need it.",
    "source": "Audit · Microsoft Learn",
+   "blank": "breach",
    "simpler": "You can't buy yesterday's recording today.",
    "example": "After an incident a company upgrades its licence. The logs from before are still gone."
   },
@@ -804,6 +831,7 @@
    "title": "Holds and retention do different jobs",
    "body": "A hold is for a case: short-term and about people. Retention is for compliance: long-term and about content.",
    "source": "eDiscovery · Microsoft Learn",
+   "blank": "case",
    "simpler": "One is for a court case. The other is house rules for everyone.",
    "example": "A lawyer asks for seven years' retention for one person's case. What they need is a hold."
   },
@@ -820,6 +848,7 @@
    "title": "Copilot chats can be found in eDiscovery",
    "body": "Prompts and responses are kept in the user's mailbox, so they can be searched, held and exported like other messages.",
    "source": "eDiscovery · Microsoft Learn",
+   "blank": "mailbox",
    "simpler": "What you ask the AI is kept like an email.",
    "example": "In an investigation, someone's prompts show they were asking how to get around the data rules."
   },
@@ -882,6 +911,7 @@
    "title": "Admin units limit who can see what",
    "body": "They scope a Purview admin to certain users, such as one region, so a local team can't read alerts from the whole company.",
    "source": "Admin controls · Microsoft Learn",
+   "blank": "region",
    "simpler": "Each manager sees their own floor.",
    "example": "The Christchurch team handles Christchurch alerts. A sensitive case in another office stays private."
   },
@@ -920,6 +950,7 @@
    "title": "Governance in Purview is being retired",
    "body": "Data Map and Unified Catalog are in maintenance until 12 November 2027, while Microsoft moves governance to Fabric. Labels, DLP and the compliance tools aren't affected.",
    "source": "Data governance · Microsoft Learn",
+   "blank": "Fabric",
    "simpler": "Part of the house is closing, but not the part most security teams live in.",
    "example": "A project plans to build on Unified Catalog. The team pauses and looks at Fabric first."
   },

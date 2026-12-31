@@ -66,6 +66,7 @@
    "title": "Turning on a plan isn't the finish line",
    "body": "A plan needs its extensions, permissions and an owner for its alerts. Check coverage as well as the on switch.",
    "source": "The big picture · Microsoft Learn",
+   "blank": "extensions",
    "simpler": "Buying a smoke alarm isn't the same as fitting the battery.",
    "example": "The Servers plan is on, but half the machines are missing the agent, so they're not covered."
   },
@@ -156,6 +157,7 @@
    "title": "There are now two secure scores",
    "body": "The classic one is in the Azure portal. The new risk-based Cloud secure score is in the Defender portal. They're calculated differently, so don't compare them.",
    "source": "Secure score · Microsoft Learn",
+   "blank": "risk-based",
    "simpler": "Two thermometers with different scales.",
    "example": "A report shows 70 in one portal and 45 in the other. Nothing broke. They measure different things."
   },
@@ -200,6 +202,7 @@
    "title": "Don't manage to the score",
    "body": "You can lift the number with easy fixes while an open path to your crown jewels stays put. Fix by risk, then watch the score follow.",
    "source": "Secure score · Microsoft Learn",
+   "blank": "crown jewels",
    "simpler": "Don't tidy the hallway while the back door's open.",
    "example": "A team closes 50 easy items and celebrates. The public server that reaches customer data is still there."
   },
@@ -268,6 +271,7 @@
    "title": "Break the path at its cheapest point",
    "body": "You don't have to fix every step. Closing a public port or removing one permission can end the whole attack path.",
    "source": "Risk and attack paths · Microsoft Learn",
+   "blank": "port",
    "simpler": "Pull out one stone and nobody crosses.",
    "example": "Patching would take weeks. Closing the public port took five minutes and ended the path."
   },
@@ -344,6 +348,7 @@
    "title": "Workload identities need the same care as people",
    "body": "A virtual machine's managed identity can be the bridge from a hacked web server to your data. Check what each one can reach.",
    "source": "Identity, data and AI posture · Microsoft Learn",
+   "blank": "managed identity",
    "simpler": "Machines have keys too, and those can be stolen.",
    "example": "A hacked web server uses its own identity to read a vault. No person's password was needed."
   },
@@ -524,6 +529,7 @@
    "title": "Fix the image, not the container",
    "body": "Patching a running container is lost when it restarts. Rebuild from a fixed base image and redeploy.",
    "source": "Defender for Containers · Microsoft Learn",
+   "blank": "restarts",
    "simpler": "Fix the mould, not the biscuit.",
    "example": "Someone patches a live container by hand. It restarts overnight and the flaw is back."
   },
@@ -696,6 +702,7 @@
    "title": "Scan templates before they become infrastructure",
    "body": "One bad setting in a Terraform or Bicep file can be deployed a hundred times. It's cheapest to fix in the pull request.",
    "source": "DevOps security · Microsoft Learn",
+   "blank": "pull request",
    "simpler": "Fix the stamp before you stamp a hundred pages.",
    "example": "A comment on a pull request flags public storage. The developer changes one word, and it's never deployed."
   },
@@ -762,6 +769,7 @@
    "title": "A green dashboard isn't a certificate",
    "body": "Defender for Cloud checks technical settings. Auditors also look at people, process and proof.",
    "source": "Governance and compliance · Microsoft Learn",
+   "blank": "proof",
    "simpler": "A clean kitchen isn't a food licence.",
    "example": "Every technical check is green, but the auditor finds nobody reviews who has access."
   },

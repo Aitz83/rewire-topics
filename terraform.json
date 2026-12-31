@@ -7,6 +7,7 @@
    "title": "What Terraform does",
    "body": "You write down the cloud setup you want. Terraform compares that with what exists, shows you the difference, then makes it so.",
    "source": "The idea · HashiCorp",
+   "blank": "difference",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -78,6 +79,7 @@
    "title": "State is Terraform's memory",
    "body": "It links your code to the real resources. Lose it and Terraform forgets it built them. Leak it and you may leak secrets.",
    "source": "State · HashiCorp",
+   "blank": "secrets",
    "simpler": "It's the wedding seating plan. Without it, nobody knows who belongs where.",
    "example": "Someone deletes the state file. The next plan offers to build everything again."
   },
@@ -130,6 +132,7 @@
    "title": "Newer versions can keep secrets out of state",
    "body": "Ephemeral values, from 1.10, are used and never saved. Write-only arguments, from 1.11, send a secret to a resource without recording it.",
    "source": "State · HashiCorp",
+   "blank": "Ephemeral",
    "simpler": "Whisper it, don't write it down.",
    "example": "A database password goes from the vault to the server. Afterwards, the state file holds no trace of it."
   },

@@ -6,6 +6,7 @@
    "title": "The stages of an incident",
    "body": "Real incidents loop back. You often find something new while cleaning up, and return to containing it.",
    "source": "First hours · NIST SP 800-61r3",
+   "blank": "containing",
    "diagram": {
     "type": "flow",
     "parts": [

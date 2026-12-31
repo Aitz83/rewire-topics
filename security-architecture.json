@@ -6,6 +6,7 @@
    "title": "Architecture is the decisions that are hard to change later",
    "body": "Picking a firewall rule is configuration. Deciding where trust begins and ends is architecture. Spend your effort on the second kind.",
    "source": "The architect's job · Security architecture",
+   "blank": "trust",
    "simpler": "Paint is easy to change. Where the walls go isn't.",
    "example": "A team can swap its log viewer in a week. Moving from one shared admin network to separate zones takes a year."
   },
@@ -44,6 +45,7 @@
    "title": "Every control needs an owner",
    "body": "A design with a control nobody runs is a design without that control. Name who runs it, who watches it and who pays.",
    "source": "The architect's job · Security architecture",
+   "blank": "pays",
    "simpler": "An alarm with no one listening is just noise.",
    "example": "A design includes file monitoring. Two years on, alerts still go to a mailbox belonging to someone who left."
   },
@@ -74,6 +76,7 @@
    "title": "Defence in depth means different layers, not more of the same",
    "body": "Two firewalls from one vendor fail the same way. A firewall, strong sign-in and good logging fail in different ways.",
    "source": "Principles that last · NIST and Microsoft Learn",
+   "blank": "vendor",
    "simpler": "A raincoat and an umbrella beat two umbrellas.",
    "example": "A bug lets attackers past the VPN. Phishing-resistant MFA on each app still stops them reading anything."
   },
@@ -126,6 +129,7 @@
    "title": "Separation of duties is an architecture choice",
    "body": "Build it so one person or one account can't both make a risky change and approve it.",
    "source": "Principles that last · NIST and Microsoft Learn",
+   "blank": "approve",
    "simpler": "The person who writes the cheque shouldn't be the only one who signs it.",
    "example": "A pipeline won't deploy to production until someone other than the author approves the change."
   },
@@ -216,6 +220,7 @@
    "title": "Draw the trust boundaries first",
    "body": "Mark every place data crosses from one level of trust to another. Most of your real findings sit on those lines.",
    "source": "Reviews and decisions · Security architecture",
+   "blank": "findings",
    "simpler": "Look hardest where the road crosses the border.",
    "example": "A diagram shows a supplier's server writing straight into the core database. Nobody had noticed the arrow."
   },

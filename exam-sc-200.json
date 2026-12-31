@@ -20,6 +20,11 @@
    "answer": "Keep recent data in the analytics tier and longer retention in the data lake",
    "body": "The analytics tier runs alerts and hunting. The data lake holds data for up to 12 years at a lower cost.",
    "source": "Running a security operations centre · SC-200 outline",
+   "whys": [
+    "It costs far more, and that tier only goes up to two years.",
+    "Alert rules need the analytics tier, so today's alerts wouldn't work.",
+    ""
+   ],
    "simpler": "Recent papers on the desk, old ones in the basement.",
    "example": "Firewall logs stay fast for 90 days, then sit in the lake in case an old breach comes to light."
   },
@@ -34,6 +39,11 @@
    "answer": "Analytics rules",
    "body": "Real-time features need the analytics tier. You can still query the lake and run jobs.",
    "source": "Running a security operations centre · SC-200 outline",
+   "whys": [
+    "",
+    "KQL still works on the lake.",
+    "Jobs can run on the lake. It's the live detections that need the analytics tier."
+   ],
    "simpler": "You can visit the archive, but no alarm is wired to it.",
    "example": "A team saves money by moving proxy logs, then finds its proxy rule has gone quiet."
   },
@@ -48,6 +58,11 @@
    "answer": "Microsoft Sentinel Responder",
    "body": "Reader looks, Responder works incidents, and Contributor changes the setup.",
    "source": "Running a security operations centre · SC-200 outline",
+   "whys": [
+    "A Reader can look at incidents, but can't change or close them.",
+    "",
+    "A Contributor can close incidents, but can change the rules too."
+   ],
    "simpler": "Look, act, build.",
    "example": "A new analyst gets Responder, so they can work alerts without breaking a rule."
   },
@@ -62,6 +77,11 @@
    "answer": "Windows Security Events via AMA",
    "body": "It uses the Azure Monitor Agent and data collection rules.",
    "source": "Running a security operations centre · SC-200 outline",
+   "whys": [
+    "",
+    "It was retired in August 2024.",
+    "Syslog is for Linux and network devices."
+   ],
    "simpler": "The new meter reader, with a list of what to read.",
    "example": "A rule collects only sign-in and account events, which cuts the bill."
   },
@@ -76,6 +96,11 @@
    "answer": "A data collection rule",
    "body": "It can filter before the data is stored, so you don't pay for noise.",
    "source": "Running a security operations centre · SC-200 outline",
+   "whys": [
+    "It handles alerts and incidents after they've been made.",
+    "",
+    "A workbook shows data as charts. It doesn't choose what's collected."
+   ],
    "simpler": "Tell the courier which parcels to pick up.",
    "example": "Event 4624 for service accounts is left out, and the volume drops by half."
   },
@@ -90,6 +115,11 @@
    "answer": "Through a Linux log forwarder running the Azure Monitor Agent",
    "body": "The forwarder receives syslog messages and sends them on.",
    "source": "Running a security operations centre · SC-200 outline",
+   "whys": [
+    "A playbook responds to alerts. It doesn't take in logs.",
+    "Sentinel doesn't read mailboxes for logs, and an hour is too slow.",
+    ""
+   ],
    "simpler": "A translator who stands between two people.",
    "example": "The firewall points at one Linux server, which passes everything to the workspace."
   },
@@ -104,6 +134,11 @@
    "answer": "Windows Event Forwarding to a collector",
    "body": "The PCs send events to one server, which has the agent.",
    "source": "Running a security operations centre · SC-200 outline",
+   "whys": [
+    "That decides who can sign in. It doesn't collect events.",
+    "",
+    "You'd have hundreds of workspaces, and still no way to get the events out of the PCs."
+   ],
    "simpler": "Everyone drops letters in one box, and one courier collects them.",
    "example": "A factory's machines forward to a collector, and nothing new is installed on them."
   },
@@ -118,6 +153,11 @@
    "answer": "Assign an Azure Policy that sets up the diagnostic settings",
    "body": "A policy also covers subscriptions created later.",
    "source": "Running a security operations centre · SC-200 outline",
+   "whys": [
+    "It works today, but the next new subscription gets missed.",
+    "",
+    "You'd always be a month behind, and Sentinel couldn't raise alerts from it."
+   ],
    "simpler": "A house rule, not a reminder.",
    "example": "A new project subscription appears on Friday and is already sending logs."
   },
@@ -132,6 +172,11 @@
    "answer": "Near-real-time (NRT)",
    "body": "NRT rules check about once a minute, with a few limits on the query.",
    "source": "Running a security operations centre · SC-200 outline",
+   "whys": [
+    "The most often a scheduled rule can run is every five minutes.",
+    "These learn what's normal over days. They aren't made for speed.",
+    ""
+   ],
    "simpler": "A guard who never sits down.",
    "example": "Turning off MFA for an admin raises an alert within about a minute."
   },
@@ -146,6 +191,11 @@
    "answer": "The rule decides when, and the playbook does the steps",
    "body": "Automation rules can also do simple things alone, such as assigning an incident.",
    "source": "Running a security operations centre · SC-200 outline",
+   "whys": [
+    "It's the other way round.",
+    "They're separate, and they often work together.",
+    ""
+   ],
    "simpler": "The rule is the trigger. The playbook is the recipe.",
    "example": "Every high incident is assigned to the on-call person, and a playbook posts in Teams."
   },
@@ -160,6 +210,11 @@
    "answer": "Its identity lacks permission in Entra ID",
    "body": "A playbook acts as its own identity, so that identity needs the right role.",
    "source": "Running a security operations centre · SC-200 outline",
+   "whys": [
+    "",
+    "A playbook can still act on a user when the incident is closed.",
+    "Playbooks can make changes, as long as their identity is allowed to."
+   ],
    "simpler": "The robot has the instructions but not the key.",
    "example": "Granting its managed identity a user role fixes it."
   },
@@ -174,6 +229,11 @@
    "answer": "Create a tuning rule limited to that server",
    "body": "Narrow tuning removes noise and keeps the detection for everything else.",
    "source": "Running a security operations centre · SC-200 outline",
+   "whys": [
+    "",
+    "You'd miss the same attack on every real server.",
+    "It takes time every day, and people start closing alerts without looking."
+   ],
    "simpler": "Tell the smoke alarm about the toaster, not the whole house.",
    "example": "The rule hides one scanner's activity, and real attacks still show."
   },
@@ -188,6 +248,11 @@
    "answer": "Contains devices and accounts during an attack",
    "body": "It acts at machine speed when Defender is very confident.",
    "source": "Running a security operations centre · SC-200 outline",
+   "whys": [
+    "It stops the attack from spreading. Restoring files is a separate job.",
+    "",
+    "Defender decides by itself, which is why it's so fast."
+   ],
    "simpler": "It shuts the fire doors while you're still running down the hall.",
    "example": "Ransomware starts on one PC, and the stolen account is disabled within minutes."
   },
@@ -202,6 +267,11 @@
    "answer": "Audit",
    "body": "Audit records what would have been blocked.",
    "source": "Running a security operations centre · SC-200 outline",
+   "whys": [
+    "",
+    "That enforces it, so real work could stop.",
+    "A warning interrupts everyone, and that's already a change for users."
+   ],
    "simpler": "A dress rehearsal.",
    "example": "Audit shows that a finance macro would break, so it gets an exclusion first."
   },
@@ -216,6 +286,11 @@
    "answer": "Whether fixes need approval",
    "body": "Full automation fixes threats at once. Other levels wait for a person.",
    "source": "Running a security operations centre · SC-200 outline",
+   "whys": [
+    "",
+    "Scans are set in the antivirus policy.",
+    "Sign-in is controlled by Entra ID and Windows."
+   ],
    "simpler": "Self-driving, or hands on the wheel.",
    "example": "Laptops are set to full, and servers wait for an analyst."
   },
@@ -230,6 +305,11 @@
    "answer": "The MITRE ATT&CK page in Sentinel",
    "body": "It maps your rules to techniques so you can see what isn't covered.",
    "source": "Running a security operations centre · SC-200 outline",
+   "whys": [
+    "It shows what has been detected, not what you'd miss.",
+    "It shows which data comes in, not which techniques your rules cover.",
+    ""
+   ],
    "simpler": "A map with the unguarded streets left blank.",
    "example": "You have ten rules for initial access and none for exfiltration."
   },
@@ -244,6 +324,11 @@
    "answer": "Threat intelligence indicators",
    "body": "Built-in rules can then match the indicators to your data.",
    "source": "Running a security operations centre · SC-200 outline",
+   "whys": [
+    "Labels protect files and emails.",
+    "A workbook shows charts. It doesn't match lists against logs.",
+    ""
+   ],
    "simpler": "Wanted posters that the guards check automatically.",
    "example": "An address from a partner's report matches an old firewall log."
   },
@@ -258,6 +343,11 @@
    "answer": "Better use of your data and wider coverage",
    "body": "It points to data you pay for but don't use, and to missing detections.",
    "source": "Running a security operations centre · SC-200 outline",
+   "whys": [
+    "",
+    "It's about your data and detections, not who works when.",
+    "It looks at the workspace, not at old hardware."
+   ],
    "simpler": "An efficiency check on your alarm system.",
    "example": "One table costs hundreds a month, and no rule has ever read it."
   },
@@ -273,6 +363,11 @@
    "answer": "Isolate the device from the network",
    "body": "Containment comes first. The device can still talk to Defender while isolated.",
    "source": "Responding to incidents · SC-200 outline",
+   "whys": [
+    "You'll want it, but files are being encrypted while you collect it.",
+    "Every minute spent waiting for a reply costs more files.",
+    ""
+   ],
    "simpler": "Shut the door on the fire, then look for the cause.",
    "example": "Isolation stops it reaching the file server while you investigate."
   },
@@ -287,6 +382,11 @@
    "answer": "Live response",
    "body": "It opens a remote shell for collecting files and running scripts.",
    "source": "Responding to incidents · SC-200 outline",
+   "whys": [
+    "Hunting searches the data that devices have already sent. It doesn't run commands on them.",
+    "Isolation cuts the device off from the network. It doesn't give you a shell.",
+    ""
+   ],
    "simpler": "Reaching into the room without walking there.",
    "example": "An analyst pulls a suspicious file from a laptop in another city."
   },
@@ -301,6 +401,11 @@
    "answer": "Forensic details such as processes and connections",
    "body": "It's a zip of system information to look at offline.",
    "source": "Responding to incidents · SC-200 outline",
+   "whys": [
+    "",
+    "A whole disk would be huge. The package is a small set of useful details.",
+    "Email isn't in it. It covers the device, not the mailbox."
+   ],
    "simpler": "Photos of the scene, not the whole house.",
    "example": "It shows a scheduled task that keeps restarting the malware."
   },
@@ -315,6 +420,11 @@
    "answer": "The device timeline",
    "body": "You can filter it and jump to the moment of an alert.",
    "source": "Responding to incidents · SC-200 outline",
+   "whys": [
+    "It shows how alerts, devices and people are linked, not every event in order.",
+    "",
+    "That lists installed software and its weaknesses, not events."
+   ],
    "simpler": "Security camera footage for a single room.",
    "example": "At 10:02 a document opens, and at 10:03 PowerShell runs."
   },
@@ -330,6 +440,11 @@
    "answer": "Revoke the sessions and reset the credentials",
    "body": "A password change alone can leave existing sessions alive.",
    "source": "Responding to incidents · SC-200 outline",
+   "whys": [
+    "",
+    "The attacker is already in, and next week is far too late.",
+    "That protects other people, but this attacker stays signed in."
+   ],
    "simpler": "Change the locks and also ask everyone to leave.",
    "example": "The attacker's browser is signed out, and the old password no longer works."
   },
@@ -344,6 +459,11 @@
    "answer": "New inbox and forwarding rules",
    "body": "Attackers use rules to hide replies and copy mail out.",
    "source": "Responding to incidents · SC-200 outline",
+   "whys": [
+    "A full mailbox is a nuisance, not a sign of an attacker.",
+    "",
+    "These don't help an attacker hide or copy mail."
+   ],
    "simpler": "Check whether they left a window open.",
    "example": "A rule sends anything with \"invoice\" to a hidden folder."
   },
@@ -358,6 +478,11 @@
    "answer": "Use threat explorer to delete it",
    "body": "Explorer finds every copy and can soft or hard delete them.",
    "source": "Responding to incidents · SC-200 outline",
+   "whys": [
+    "",
+    "Some people won't see the message, and others may click the link first.",
+    "That stops new ones, but 300 people can still click the old one."
+   ],
    "simpler": "A product recall, done from one desk.",
    "example": "All 300 copies are gone in minutes, and it lists the four people who clicked."
   },
@@ -372,6 +497,11 @@
    "answer": "Someone is asking for password data as if they were a domain controller",
    "body": "It's a way to steal password hashes for the whole domain.",
    "source": "Responding to incidents · SC-200 outline",
+   "whys": [
+    "That's a brute-force attack. DCSync asks for the password data directly.",
+    "",
+    "That's a replication fault. DCSync copies normal replication on purpose."
+   ],
    "simpler": "A stranger in a uniform asks for the master key list.",
    "example": "The request comes from a workstation, which should never ask."
   },
@@ -386,6 +516,11 @@
    "answer": "Microsoft Purview Audit",
    "body": "The unified audit log covers activity across Microsoft 365.",
    "source": "Responding to incidents · SC-200 outline",
+   "whys": [
+    "It shows what happened on one device, not in SharePoint.",
+    "",
+    "That reports on weaknesses in software, not on what people do with files."
+   ],
    "simpler": "The visitor book for your files.",
    "example": "It shows an account downloaded 400 files at 2 am."
   },
@@ -400,6 +535,11 @@
    "answer": "Microsoft Graph activity logs",
    "body": "They record calls to Graph, including which app made them.",
    "source": "Responding to incidents · SC-200 outline",
+   "whys": [
+    "",
+    "They record what happens on a Windows machine, not calls to Graph.",
+    "They show network connections, but not which app read which mailbox."
+   ],
    "simpler": "The phone records for your cloud.",
    "example": "One app read every mailbox in an hour, although it was meant to manage calendars."
   },
@@ -414,6 +554,11 @@
    "answer": "It summarises the incident and suggests next steps",
    "body": "You still check its answer against the evidence.",
    "source": "Responding to incidents · SC-200 outline",
+   "whys": [
+    "",
+    "A person still decides when an incident is finished.",
+    "It works from your logs and detections, so it needs them."
+   ],
    "simpler": "A quick colleague whose work you still read.",
    "example": "It turns 40 alerts into one paragraph, and the analyst confirms two key facts."
   },
@@ -429,6 +574,11 @@
    "answer": "Isolate it, then find how the attacker got in",
    "body": "Mining proves someone can run code there, which matters more than the mining.",
    "source": "Responding to incidents · SC-200 outline",
+   "whys": [
+    "A bigger machine just gives the attacker more power to use.",
+    "",
+    "Whoever is mining could steal data next, as they can already run code."
+   ],
    "simpler": "The free-loader on your power still broke in somehow.",
    "example": "An open management port turns out to be the way in."
   },
@@ -443,6 +593,11 @@
    "answer": "Disable it and revoke its permissions",
    "body": "A password reset doesn't remove an app's access.",
    "source": "Responding to incidents · SC-200 outline",
+   "whys": [
+    "That only changes how it looks to you. The app can still read your data.",
+    "",
+    "That tells everyone it's safe while it may be stealing data."
+   ],
    "simpler": "Take back the key you gave the fake tradesperson.",
    "example": "The app had asked 12 users for mailbox access."
   },
@@ -457,6 +612,11 @@
    "answer": "Tracking work that covers several incidents",
    "body": "A case holds tasks, notes and linked incidents.",
    "source": "Responding to incidents · SC-200 outline",
+   "whys": [
+    "Support requests go through a different page.",
+    "",
+    "That's asset management. This is for security work."
+   ],
    "simpler": "A folder for the whole investigation, not one alert.",
    "example": "Three incidents turn out to be one campaign, so they share a case."
   },
@@ -471,6 +631,11 @@
    "answer": "Review and approve actions on files and other items",
    "body": "Each item has a verdict and a pending or finished action.",
    "source": "Responding to incidents · SC-200 outline",
+   "whys": [
+    "",
+    "Licences are managed in the admin centre.",
+    "Logs can't be edited, and evidence should never be changed to fit a report."
+   ],
    "simpler": "Exhibits on a table, each with a tag.",
    "example": "Two files are marked malicious, and one waits for approval to be quarantined."
   },
@@ -485,6 +650,11 @@
    "answer": "DeviceProcessEvents",
    "body": "Table names tell you what's inside.",
    "source": "Threat hunting · SC-200 outline",
+   "whys": [
+    "",
+    "That one holds network connections made by devices.",
+    "That one holds sign-ins seen by Defender for Identity, not processes."
+   ],
    "simpler": "Look in the right drawer first.",
    "example": "You search it for PowerShell started by Word."
   },
@@ -499,6 +669,11 @@
    "answer": "SigninLogs",
    "body": "SecurityEvent holds Windows events, not cloud sign-ins.",
    "source": "Threat hunting · SC-200 outline",
+   "whys": [
+    "It holds events from Windows machines, not sign-ins to Entra ID.",
+    "",
+    "That shows people signing in to devices, not to Entra ID."
+   ],
    "simpler": "Cloud door, cloud visitor book.",
    "example": "You count failed sign-ins by country over a week."
   },
@@ -513,6 +688,11 @@
    "answer": "Keeps rows from the last hour",
    "body": "Put the time filter first, because it makes the rest faster.",
    "source": "Threat hunting · SC-200 outline",
+   "whys": [
+    "",
+    "Sorting is done by `sort by` or `top`.",
+    "It's a filter on time. It doesn't delay anything."
+   ],
    "simpler": "Only look at this hour's footage.",
    "example": "The query finishes in two seconds instead of two minutes."
   },
@@ -527,6 +707,11 @@
    "answer": "summarize",
    "body": "For example, `summarize count() by AccountName`.",
    "source": "Threat hunting · SC-200 outline",
+   "whys": [
+    "",
+    "project chooses which columns to show. It doesn't count.",
+    "extend adds a column to each row. It doesn't group them."
+   ],
    "simpler": "Sort the coins into piles and count each pile.",
    "example": "One account has 900 failures, and everyone else has fewer than five."
   },
@@ -541,6 +726,11 @@
    "answer": "A custom detection rule",
    "body": "It runs your query on a schedule and can also take action.",
    "source": "Threat hunting · SC-200 outline",
+   "whys": [
+    "",
+    "A workbook shows data as charts. It doesn't raise alerts.",
+    "Tuning rules quieten alerts. They don't make them."
+   ],
    "simpler": "Turn a one-off search into a standing guard.",
    "example": "Your query for odd remote tools now runs every hour."
   },
@@ -555,6 +745,11 @@
    "answer": "What an attacker could reach from one place",
    "body": "It follows the links between accounts, devices and data.",
    "source": "Threat hunting · SC-200 outline",
+   "whys": [
+    "Severity tells you how serious an alert is. The graph is about reach.",
+    "",
+    "That's location data. The graph is about where they could go next."
+   ],
    "simpler": "If this domino falls, which others go too?",
    "example": "One helpdesk account leads to an admin server in two steps."
   },
@@ -569,6 +764,11 @@
    "answer": "A KQL job",
    "body": "Jobs can look back as far as 12 years and save results to the analytics tier.",
    "source": "Threat hunting · SC-200 outline",
+   "whys": [
+    "NRT rules look at the last minute or so, not two years.",
+    "",
+    "A watchlist is a small list to look things up in. It doesn't search old data."
+   ],
    "simpler": "Send someone to the archive and have them bring back a summary.",
    "example": "A job finds an old connection to an address that was only named as bad this week."
   },
@@ -583,6 +783,11 @@
    "answer": "To store small totals from very large tables",
    "body": "Queries on the summary are quick and cheap.",
    "source": "Threat hunting · SC-200 outline",
+   "whys": [
+    "Security Copilot can do that. Summary rules work on log tables.",
+    "Retention settings decide when rows are removed.",
+    ""
+   ],
    "simpler": "Keep the monthly statement, not every receipt.",
    "example": "Billions of firewall rows become one line per address per hour."
   },
@@ -597,6 +802,11 @@
    "answer": "To combine data with Python analysis",
    "body": "Notebooks add code, charts and machine learning to your queries.",
    "source": "Threat hunting · SC-200 outline",
+   "whys": [
+    "The incidents page already shows that.",
+    "You'd add an indicator in Defender for that.",
+    ""
+   ],
    "simpler": "A workshop instead of a single tool.",
    "example": "A hunter clusters sign-in times to find accounts that behave like bots."
   }

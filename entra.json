@@ -6,6 +6,7 @@
    "title": "Entra is a family, and Entra ID is one member",
    "body": "Entra ID, once called Azure AD, handles sign-in. The family also covers identity governance, private and internet access, external users, workload identities and verified credentials.",
    "source": "The big picture · Microsoft Learn",
+   "blank": "Azure AD",
    "simpler": "Entra is the brand on the building. Entra ID is the front desk.",
    "example": "A job ad asks for \"Entra experience\". One candidate has only managed users. Another has also run access reviews and secured app identities."
   },
@@ -36,6 +37,7 @@
    "title": "Identity is the new front door",
    "body": "People work from anywhere on any network, so who you are matters more than where you plug in. That makes Entra ID a prime target.",
    "source": "The big picture · Microsoft Learn",
+   "blank": "network",
    "simpler": "When there's no office wall, the ID check is the wall.",
    "example": "An attacker never touches the company network. They steal one password and one MFA approval, and read email from a café."
   },
@@ -82,6 +84,7 @@
    "title": "Guard the sync server like a domain controller",
    "body": "Entra Connect holds powerful rights in both worlds. Whoever controls it can affect on-premises and cloud accounts.",
    "source": "Hybrid identity · Microsoft Learn",
+   "blank": "Entra Connect",
    "simpler": "It's the bridge between two islands, so put guards on it.",
    "example": "A sync server is treated as an ordinary server and shared with other tools. An attacker gets in through one of those tools and reaches both directories."
   },
@@ -112,6 +115,7 @@
    "title": "Not all MFA is equal",
    "body": "Text messages and simple approvals can be phished or worn down. Passkeys, security keys and certificates resist phishing.",
    "source": "Sign-in methods · Microsoft Learn",
+   "blank": "Passkeys",
    "simpler": "A code can be read out to a scammer. A key that checks the address can't.",
    "example": "A fake sign-in page passes the victim's code to the real site within seconds. A colleague with a passkey clicks the same link and nothing happens."
   },
@@ -150,6 +154,7 @@
    "title": "Protect the moment someone registers a method",
    "body": "If an attacker with a password can add their own phone, MFA now protects the attacker. Put conditions on registration.",
    "source": "Sign-in methods · Microsoft Learn",
+   "blank": "phone",
    "simpler": "Don't let a stranger cut themselves a key while they're standing in your kitchen.",
    "example": "A new account has no MFA yet. An attacker with the default password registers first, and the real person is locked out."
   },
@@ -180,6 +185,7 @@
    "title": "ID Protection scores every sign-in",
    "body": "It looks for things like leaked passwords, anonymous networks and password spray, then gives a risk level that your policies can act on.",
    "source": "Risk and protection · Microsoft Learn",
+   "blank": "password spray",
    "simpler": "It's a bank noticing a card payment that doesn't look like you.",
    "example": "A sign-in arrives from an anonymising network. The user is asked for MFA, and an attacker with only the password stops there."
   },
@@ -269,6 +275,7 @@
    "title": "Consent phishing doesn't need your password",
    "body": "An attacker's app asks for access and the user clicks Accept. Resetting the password doesn't remove the app's permission.",
    "source": "Apps and consent · Microsoft Learn",
+   "blank": "Accept",
    "simpler": "You didn't lose your key. You signed a form letting someone in.",
    "example": "A \"document viewer\" asks to read mail and stay signed in. The password is reset, but the app keeps reading until its consent is removed."
   },
@@ -299,6 +306,7 @@
    "title": "An app's owner is as powerful as the app",
    "body": "Owners can add a new secret and sign in as the app. Check who owns anything with strong permissions.",
    "source": "Apps and consent · Microsoft Learn",
+   "blank": "secret",
    "simpler": "Whoever can cut keys for the van can drive the van.",
    "example": "A junior developer owns an app that can write to the whole directory. Nobody meant to give them that power."
   },
@@ -329,6 +337,7 @@
    "title": "Bind federated credentials tightly",
    "body": "Name the exact repository and environment. A broad match lets any branch, or anyone who can open one, act as your app.",
    "source": "Apps and consent · Microsoft Learn",
+   "blank": "repository",
    "simpler": "\"Anyone from that company\" is too loose. Name the person.",
    "example": "A trust accepts any branch of a repository. A contributor makes a branch and deploys to production from it."
   },
@@ -337,6 +346,7 @@
    "title": "Aim for fewer than five Global Administrators",
    "body": "That role can do nearly anything. Most daily tasks have a smaller role that fits.",
    "source": "Roles and admin accounts · Microsoft Learn",
+   "blank": "smaller",
    "simpler": "Not everyone in the kitchen needs the safe code.",
    "example": "Eleven people hold the role \"just in case\". A review finds that nine need only user, Exchange or security roles."
   },
@@ -367,6 +377,7 @@
    "title": "Some roles are stronger than they sound",
    "body": "Roles that manage apps or authentication methods can lead to full control. Protect them like Global Administrator.",
    "source": "Roles and admin accounts · Microsoft Learn",
+   "blank": "authentication methods",
    "simpler": "The person who makes the badges can make themselves any badge.",
    "example": "An application admin adds a secret to an app that has high permissions, then signs in as the app."
   },
@@ -397,6 +408,7 @@
    "title": "Guests pile up quietly",
    "body": "Projects end but guest accounts stay. Set an expiry or a regular access review, and give each guest a sponsor.",
    "source": "External users and devices · Microsoft Learn",
+   "blank": "sponsor",
    "simpler": "Visitors rarely hand back their passes.",
    "example": "A review finds 400 guests, most silent for a year. Removing them closes doors nobody was watching."
   },
@@ -435,6 +447,7 @@
    "title": "Watch non-interactive sign-ins too",
    "body": "Apps refresh tokens in the background, and a stolen token shows up there, not in the interactive log. Many teams never collect it.",
    "source": "Network access and logs · Microsoft Learn",
+   "blank": "refresh",
    "simpler": "The front door camera won't show someone using the side door.",
    "example": "An investigation finds nothing in the normal log. The background log shows a stolen token used for days from another country."
   },

@@ -12,6 +12,11 @@
    "answer": "A dynamic membership group",
    "body": "A rule on user attributes adds and removes people. It needs Entra ID P1.",
    "source": "User identities · SC-300 outline",
+   "whys": [
+    "Somebody has to add and remove its members by hand.",
+    "",
+    "It's for sending email, and in this case you'd have to keep it up to date by hand."
+   ],
    "simpler": "A guest list that updates itself.",
    "example": "Someone moves from Sales to Finance, and by the afternoon they've lost one set of apps and gained the other."
   },
@@ -26,6 +31,11 @@
    "answer": "Entra Cloud Sync",
    "body": "Its settings live in the cloud, and only small agents run on site.",
    "source": "User identities · SC-300 outline",
+   "whys": [
+    "",
+    "It handles sign-in, needs servers of its own, and doesn't sync accounts.",
+    "That sends cloud password changes back to on-premises AD. It doesn't sync users."
+   ],
    "simpler": "Several small messengers instead of one big server.",
    "example": "A company buys a firm with its own separate forest and syncs it without joining the networks."
   },
@@ -40,6 +50,11 @@
    "answer": "A further-processed hash of the hash",
    "body": "The password itself never leaves, and the original hash isn't sent as it is.",
    "source": "User identities · SC-300 outline",
+   "whys": [
+    "",
+    "Neither your servers nor the sync tool ever sends it.",
+    "It's hashed again first, so the cloud copy can't be used on site."
+   ],
    "simpler": "A fingerprint of a fingerprint.",
    "example": "Someone who copied the cloud value couldn't use it to sign in on site."
   },
@@ -54,6 +69,11 @@
    "answer": "Self-service password reset with password writeback",
    "body": "Writeback carries the new password to on-premises AD.",
    "source": "User identities · SC-300 outline",
+   "whys": [
+    "Staged rollout is for testing a move from federation. It doesn't let users reset a password.",
+    "It signs people in without asking on office PCs. It doesn't reset passwords.",
+    ""
+   ],
    "simpler": "Change it in one place, and the other place hears about it.",
    "example": "Someone resets at 10 pm from their phone and signs in to their office PC in the morning."
   },
@@ -68,6 +88,11 @@
    "answer": "External collaboration settings",
    "body": "They hold the allow or deny list and say who can invite.",
    "source": "User identities · SC-300 outline",
+   "whys": [
+    "That sets what guests must do when they sign in, not who can be invited.",
+    "They have no guest section. They turn on basic protection for everyone.",
+    ""
+   ],
    "simpler": "Decide which companies get visitor badges at all.",
    "example": "An invitation to a personal email address is refused, but one to an approved partner goes through."
   },
@@ -82,6 +107,11 @@
    "answer": "Cross-tenant access settings",
    "body": "Inbound trust can accept their MFA and device claims, so guests aren't asked twice.",
    "source": "User identities · SC-300 outline",
+   "whys": [
+    "They mark places, such as your office's addresses.",
+    "",
+    "That chooses which methods your own users can use."
+   ],
    "simpler": "Accept the check done at the other front desk.",
    "example": "A partner's staff open your site without registering for MFA a second time."
   },
@@ -96,6 +126,11 @@
    "answer": "Bulk create with the CSV template",
    "body": "The admin centre has a template to fill in and upload.",
    "source": "User identities · SC-300 outline",
+   "whys": [
+    "",
+    "It works, but 400 by hand takes days and brings in mistakes.",
+    "It syncs from Active Directory. It can't read a spreadsheet."
+   ],
    "simpler": "Fill in the form once for everyone.",
    "example": "New term starts Monday. The school uploads one file on Friday."
   },
@@ -111,6 +146,11 @@
    "answer": "An administrative unit with a role limited to it",
    "body": "The unit sets where the role applies.",
    "source": "User identities · SC-300 outline",
+   "whys": [
+    "The role would still work on everyone. A written limit doesn't stop anything.",
+    "",
+    "You can't tell who did what, and its rights wouldn't be limited to one office."
+   ],
    "simpler": "The key only fits the doors on one floor.",
    "example": "They can reset a password in Wellington, but the same button fails for someone in Auckland."
   },
@@ -125,6 +165,11 @@
    "answer": "Authentication strength",
    "body": "A grant control can ask for a strength, not just \"MFA\".",
    "source": "Authentication and access · SC-300 outline",
+   "whys": [
+    "",
+    "They have no strict setting. They're either on or off.",
+    "Those describe where a sign-in comes from, not how it's done."
+   ],
    "simpler": "Not just any ID. A passport.",
    "example": "Reading email accepts an app prompt. Opening the finance system needs a security key."
   },
@@ -139,6 +184,11 @@
    "answer": "Turn security defaults off, and have policies ready to replace them",
    "body": "They can't be used together, so plan for no gap.",
    "source": "Authentication and access · SC-300 outline",
+   "whys": [
+    "You can't switch on a policy while security defaults are on.",
+    "One tenant can use either. You just need to swap them carefully.",
+    ""
+   ],
    "simpler": "Don't take down the old fence until the new one is up.",
    "example": "Policies are ready in report-only mode. They go live in the same hour the defaults go off."
   },
@@ -153,6 +203,11 @@
    "answer": "Both",
    "body": "Every policy that applies must be satisfied, and a block always wins.",
    "source": "Authentication and access · SC-300 outline",
+   "whys": [
+    "Meeting one isn't enough. All policies that apply are added together.",
+    "",
+    "Age doesn't matter. Every policy counts."
+   ],
    "simpler": "Every bouncer has to say yes.",
    "example": "Someone passes MFA on a home PC and is still stopped, because the second policy wants a managed device."
   },
@@ -167,6 +222,11 @@
    "answer": "Session control with app-enforced restrictions or Defender for Cloud Apps",
    "body": "Session controls limit what happens after sign-in.",
    "source": "Authentication and access · SC-300 outline",
+   "whys": [
+    "Then they can't read the files at all.",
+    "",
+    "They'd sign in more often, but could still download everything."
+   ],
    "simpler": "You can look, but you can't take it home.",
    "example": "On a hotel PC, a report opens in the browser and the download button is missing."
   },
@@ -181,6 +241,11 @@
    "answer": "Legacy authentication",
    "body": "Old protocols such as basic auth for IMAP skip modern checks.",
    "source": "Authentication and access · SC-300 outline",
+   "whys": [
+    "Browsers support MFA.",
+    "",
+    "Modern mobile apps support MFA as well."
+   ],
    "simpler": "Brick up the old back door nobody guards.",
    "example": "Password-spray attempts fall sharply the day after the policy goes live."
   },
@@ -195,6 +260,11 @@
    "answer": "Their user risk, so a policy can make them reset the password",
    "body": "Reporting suspicious activity can mark them as high risk.",
    "source": "Authentication and access · SC-300 outline",
+   "whys": [
+    "",
+    "It means someone has the password, so it matters.",
+    "The phone isn't the problem. The stolen password is."
+   ],
    "simpler": "The person noticed first, so let that count.",
    "example": "They tap \"No, it's not me\". Their next sign-in makes them change the password."
   },
@@ -209,6 +279,11 @@
    "answer": "Near real-time cut-off when something critical changes",
    "body": "Disabling a user or resetting a password no longer waits for the token to run out.",
    "source": "Authentication and access · SC-300 outline",
+   "whys": [
+    "Some tokens do last longer with it, but the point is cutting access off quickly.",
+    "",
+    "It acts within minutes. It doesn't write reports."
+   ],
    "simpler": "The ticket can be cancelled mid-journey.",
    "example": "An account is disabled at 3:00 pm, and Outlook stops working within minutes instead of an hour."
   },
@@ -223,6 +298,11 @@
    "answer": "Entra Private Access",
    "body": "It's part of Global Secure Access, and Conditional Access applies to it.",
    "source": "Authentication and access · SC-300 outline",
+   "whys": [
+    "It gives older servers in Azure a managed domain. It isn't a way in for remote users.",
+    "",
+    "It saves people on the office network from signing in twice. It doesn't reach private apps."
+   ],
    "simpler": "A key to one room, not to the whole building.",
    "example": "A contractor reaches the timesheet server and can't even see the others."
   },
@@ -238,6 +318,11 @@
    "answer": "Emergency access accounts left out of the policy",
    "body": "Break-glass accounts exist for this. Test them often, and alert on any use.",
    "source": "Authentication and access · SC-300 outline",
+   "whys": [
+    "Another policy adds more rules. It can't let you back in.",
+    "",
+    "Policies have no grace period. They apply as soon as they're on."
+   ],
    "simpler": "The spare key you hoped never to need.",
    "example": "The team opens the safe, signs in with the emergency account and fixes the policy in ten minutes."
   },
@@ -252,6 +337,11 @@
    "answer": "User-assigned managed identity",
    "body": "It's a resource of its own that you can attach to several others.",
    "source": "Workload identities · SC-300 outline",
+   "whys": [
+    "",
+    "It belongs to one resource and is deleted along with it.",
+    "Then there's a password to store and change."
+   ],
    "simpler": "A pool car, not a personal one.",
    "example": "One app is deleted and rebuilt. The identity and its permissions are still there."
   },
@@ -266,6 +356,11 @@
    "answer": "Application",
    "body": "The app acts as itself, often across the whole tenant.",
    "source": "Workload identities · SC-300 outline",
+   "whys": [
+    "A delegated permission needs a signed-in user, and the app acts for them.",
+    "",
+    "A guest is a kind of user, not a kind of permission."
+   ],
    "simpler": "It has its own staff card and works through the night.",
    "example": "A backup app reads every mailbox at 2 am, when nobody is signed in."
   },
@@ -280,6 +375,11 @@
    "answer": "Automatic provisioning, usually with SCIM",
    "body": "Entra creates, updates and disables the accounts for you.",
    "source": "Workload identities · SC-300 outline",
+   "whys": [
+    "",
+    "You can't tell who used it, and people who leave still know the password.",
+    "Somebody still has to load it, and a leaver keeps access until then."
+   ],
    "simpler": "HR tells Entra, and Entra tells the app.",
    "example": "On someone's last day, their account in the CRM is switched off with no ticket."
   },
@@ -294,6 +394,11 @@
    "answer": "App governance in Defender for Cloud Apps",
    "body": "It shows what OAuth apps can do and flags unusual behaviour.",
    "source": "Workload identities · SC-300 outline",
+   "whys": [
+    "",
+    "It checks how Azure resources are set up, not what apps can read.",
+    "It blocks weak passwords. It doesn't look at apps."
+   ],
    "simpler": "Find out who holds spare keys you'd forgotten about.",
    "example": "A calendar add-on nobody uses still has the right to read all files."
   },
@@ -308,6 +413,11 @@
    "answer": "A certificate, or federation with no secret",
    "body": "Secrets get pasted into places. Federation removes them.",
    "source": "Workload identities · SC-300 outline",
+   "whys": [
+    "A vault helps, but a long-lived secret can still be copied once it's taken out.",
+    "The app would act as a person, can't do MFA, and breaks when the password changes.",
+    ""
+   ],
    "simpler": "Fewer keys to lose.",
    "example": "A GitHub workflow signs in with a token that lasts minutes, and there's nothing to store."
   },
@@ -322,6 +432,11 @@
    "answer": "Yes, for single-tenant ones, with Workload ID Premium",
    "body": "You can block sign-ins from outside known locations.",
    "source": "Workload identities · SC-300 outline",
+   "whys": [
+    "",
+    "Policies for workload identities cover some service principals as well.",
+    "Microsoft's own apps aren't covered, and neither are multi-tenant ones."
+   ],
    "simpler": "Even robots can be told to stay on site.",
    "example": "A stolen app secret is tried from abroad and refused."
   },
@@ -337,6 +452,11 @@
    "answer": "Check if it's needed, cut its rights, change the secret and find a new owner",
    "body": "It could be vital or forgotten, so check before you cut.",
    "source": "Workload identities · SC-300 outline",
+   "whys": [
+    "Someone with that secret can read all your mail, and nobody is watching.",
+    "",
+    "Something important may depend on one of them."
+   ],
    "simpler": "Find out who feeds the dog before you rehome it.",
    "example": "It turns out to run invoicing. It keeps one mailbox instead of 900."
   },
@@ -351,6 +471,11 @@
    "answer": "A recurring access review",
    "body": "It asks the reviewers, records answers and can remove access by itself.",
    "source": "Identity governance · SC-300 outline",
+   "whys": [
+    "A reminder doesn't show the list, record the answers or remove anyone.",
+    "",
+    "It would collect the guests together, but nobody would be asked about them."
+   ],
    "simpler": "Ask regularly \"do they still need the key?\"",
    "example": "Forty guests from an old project lose access without anyone chasing them."
   },
@@ -365,6 +490,11 @@
    "answer": "Access is removed by itself",
    "body": "Expiry is part of the policy, so nothing lingers.",
    "source": "Identity governance · SC-300 outline",
+   "whys": [
+    "",
+    "The end date is there so that it doesn't.",
+    "It's done for you. Nobody has to remember."
+   ],
    "simpler": "A parking ticket that runs out.",
    "example": "The auditor's access ends on the last day of the audit."
   },
@@ -379,6 +509,11 @@
    "answer": "Separation of duties, with incompatible packages",
    "body": "Entitlement management can refuse a request that clashes with one they already have.",
    "source": "Identity governance · SC-300 outline",
+   "whys": [
+    "A name tells people what a package does, but doesn't stop them having both.",
+    "That sets how often people sign in, not what they can have.",
+    ""
+   ],
    "simpler": "The person who writes the cheque doesn't sign it.",
    "example": "A request for \"Payment approver\" is refused, because they already hold \"Payment creator\"."
   },
@@ -393,6 +528,11 @@
    "answer": "Send a Temporary Access Pass and add them to groups",
    "body": "Tasks run by themselves around the joining, moving and leaving dates.",
    "source": "Identity governance · SC-300 outline",
+   "whys": [
+    "Workflows act on accounts and groups in Entra, not on orders and bookings.",
+    "",
+    "Contracts are for HR. Workflows handle access."
+   ],
    "simpler": "The welcome pack makes itself.",
    "example": "At 8 am the manager gets a pass for the new starter, who sets up a passkey straight away."
   },
@@ -407,6 +547,11 @@
    "answer": "Roles given out outside PIM, or too many global admins",
    "body": "The alerts show where standing access has crept back.",
    "source": "Identity governance · SC-300 outline",
+   "whys": [
+    "PIM watches roles. It doesn't measure speed.",
+    "Mailbox sizes are shown in Exchange.",
+    ""
+   ],
    "simpler": "It tells you when someone props the door open.",
    "example": "An alert shows a permanent admin that someone added during a weekend outage."
   },
@@ -421,6 +566,11 @@
    "answer": "PIM audit history",
    "body": "It records who, when, how long and the reason they gave.",
    "source": "Identity governance · SC-300 outline",
+   "whys": [
+    "They show that the admin signed in, but not which role they turned on or why.",
+    "",
+    "It rates your settings. It doesn't record what people did."
+   ],
    "simpler": "The key cabinet's sign-out book.",
    "example": "An auditor asks about 14 May. The entry shows two hours, a ticket number and the approver."
   }

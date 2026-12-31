@@ -7,6 +7,7 @@
    "title": "What Azure Policy does",
    "body": "It compares every resource with rules you've written, then reports, blocks, changes or repairs what doesn't match.",
    "source": "The idea · Microsoft Learn",
+   "blank": "rules",
    "diagram": {
     "type": "layers",
     "parts": [
@@ -229,6 +230,7 @@
    "title": "Deny is the last step, not the first",
    "body": "Assign, watch, fix, then enforce. A deny that surprises a live system does more harm than the thing it was meant to stop.",
    "source": "Rolling out safely · Microsoft Learn",
+   "blank": "enforce",
    "diagram": {
     "type": "flow",
     "parts": [

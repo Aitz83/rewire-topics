@@ -2,6 +2,7 @@ D Incident Response
 
 S First hours · NIST SP 800-61r3
 R The stages of an incident | Real incidents loop back. You often find something new while cleaning up, and return to containing it.
+B containing
 V flow | Prepare: Plans, contacts, logs and backups, all tested. | Detect: Work out if it's real and how big it is. | Contain: Stop it spreading, and keep the evidence. | Remove: Close the way in and clear out what was left. | Recover: Bring things back in order, and watch closely. | Learn: Fix the cause while people still remember.
 E Get ready, notice, stop, clean, restart, improve. | While removing malware, a team finds a second stolen account. They go back and contain that too.
 

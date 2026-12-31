@@ -7,6 +7,7 @@
    "title": "What DevSecOps means",
    "body": "Security is part of building software from the first line, done by the same people with the same tools, not a gate at the end.",
    "source": "The idea · General practice",
+   "blank": "gate",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -180,6 +181,7 @@
    "title": "Your pipeline is a target",
    "body": "It has the code, the secrets and the right to change live systems. Protect it as carefully as the systems it deploys to.",
    "source": "Supply chain · SLSA and GitHub",
+   "blank": "secrets",
    "simpler": "Why rob the bank when you can bribe the van driver?",
    "example": "An attacker changes one build step. Every customer installs the result, signed and official."
   },

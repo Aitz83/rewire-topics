@@ -2,6 +2,7 @@ D Detection Engineering and KQL
 
 S Thinking in detections · Practice
 R A detection is a product, not a query | It has a purpose, an owner, tests, and a plan for what the analyst does next. A query without those is just noise waiting to happen.
+B owner
 E Don't just build the alarm. Decide who answers it. | A clever rule fires at 3 am. The alert says "suspicious" and nothing else, so the analyst closes it.
 C What are the usual stages in a detection's life? | Idea, research, build, test, deploy, tune, and retire.
 E Detections are born, grow up, and eventually need to retire. | A rule for an old VPN still runs a year after the VPN was switched off. Nobody ever planned its end.
@@ -10,6 +11,7 @@ E Decide what you're fishing for before you buy the net. | The team fears stolen
 C Why map detections to MITRE ATT&CK? | It gives you a common language and shows which attacker techniques you can't see.
 E It's a map with your blind spots coloured in. | The map shows 14 rules for the first break-in and none for data leaving. The next month's work is clear.
 R Coverage maps can flatter you | One weak rule turns a box green. Ask whether the rule would catch a real attacker, not whether it exists.
+B green
 E A smoke alarm in the hallway doesn't mean every room is covered. | A technique has a green box. A test shows the rule catches only one old tool by name.
 Q Which is hardest for an attacker to change? | An IP address | A file hash | *How they behave | Detect the behaviour and swapping tools won't help them.
 E They can change their coat, but not the way they walk. | A rule looks for one tool's name and the attacker renames it. A rule for "reads every password store" still fires.
@@ -20,6 +22,7 @@ E It's a guard who checks the tapes every hour. | Every hour, the rule looks at 
 Q A rule runs every hour but looks back only 30 minutes. What's wrong? | Nothing, since the runs overlap and cover it | *Half of each hour is never checked | It alerts twice for every single event | The lookback has to be at least as long as the gap between runs.
 E If the guard checks every hour but watches only half the tape, burglars have a favourite time. | An attack at 10:10 is never seen. The rule ran at 11:00 and looked back to 10:30.
 R Logs arrive late | Events can take minutes to show up. If you look only at when the event happened, late ones slip between runs. Use the ingestion time as well.
+B ingestion
 E The letter is dated Monday but arrives on Wednesday. | A cloud log lands 20 minutes late, after the rule has passed. Checking ingestion_time() catches it on the next run.
 C How do near-real-time rules differ from scheduled ones? | They run every minute with a small delay, and there's a limit on how many you can have.
 E It's a guard who never sits down, so you can't afford many. | Use one for break-glass sign-ins, where minutes matter. A weekly report rule doesn't need it.
@@ -28,6 +31,7 @@ E It puts name tags on the evidence. | Two alerts mention the same laptop. Becau
 Q What are watchlists good for? | Storing the passwords and keys that your playbooks need to run | *Bringing your own lists, such as VIPs or approved scanners, into queries | Watching videos | They let a rule know your business without hard-coding names.
 E It's a list by the guard's desk: these people are fine, watch those ones. | The scanner's address changes. Someone updates the watchlist, and 12 rules pick it up at once.
 R New rules may belong in Defender | Microsoft now recommends custom detections in Defender XDR for new rules. Check where your team should build before you add more.
+B custom detections
 E The workshop is moving, so don't build new shelves in the old one. | A team planned 20 new Sentinel rules. It tries the first three as custom detections and compares them.
 C What does a workbook do that a rule doesn't? | It shows data as charts and tables for people to explore. It doesn't raise alerts.
 E A rule rings the bell. A workbook is the window you look through. | A manager wants to see MFA use by month. That's a workbook, because nobody should be paged for it.
@@ -52,6 +56,7 @@ E Write the guest list at the top of the page, not in every sentence. | Three pa
 
 S Tuning and testing · Practice
 R False positives cost trust | Each one teaches analysts to click "close". Fix a noisy rule quickly, or turn it off until you can.
+B noisy
 E The boy who cried wolf wasn't wrong every time, only often enough. | A rule fires 200 times a week and is always harmless. The one real case is closed in four seconds.
 Q A rule fires on a known backup server every night. What's the best fix? | Delete the rule | *Exclude that server from that behaviour only, and write down why | Raise the threshold for every server until the alerts stop | A narrow exception keeps the rule sharp everywhere else.
 E Excuse one person, don't cancel the exam. | The server is on a watchlist with a review date. A month later the rule catches the same behaviour from a laptop.
@@ -60,6 +65,7 @@ E Press the test button on the smoke alarm. | The simulation runs and nothing fi
 C Why keep detections in source control? | You get history, review and an easy way back. You can also deploy the same rules everywhere.
 E If someone breaks the recipe, you can see who, when and how to undo it. | A small edit makes a rule silent. The history shows the change, and it's reversed in a minute.
 R A silent rule needs checking too | No alerts can mean no attacks, or broken data. Alert when a log source goes quiet.
+B log source
 E If the baby monitor makes no sound at all, check the battery. | Firewall logs stop on a Sunday. The "no data" alert means someone fixes it on Monday, not in March.
 
 S Useful detections · Practice

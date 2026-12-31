@@ -6,100 +6,145 @@ E If AZ-104 is the whole house, this is the plumbing. | Draw each question as a 
 
 S Core networking · AZ-700 outline
 Q How many addresses in each Azure subnet can't you use? | Two | *Five | Eight, plus one for each server | The first four and the last one are reserved.
+N That's the rule on an ordinary network. Azure keeps three more for its own services. | The number is fixed. It doesn't grow as you add servers.
 E Some seats are kept for the staff. | A /29 has eight addresses, so only three are left for you.
 Q What must a VPN gateway's subnet be called? | *GatewaySubnet | VpnSubnet | AzureGatewaySubnet, sized /30 | The name is fixed, and /27 or larger is recommended.
+N Azure won't put a gateway in a subnet with any other name. | The name is wrong, and /30 is much too small for a gateway.
 E Only this parking space fits the truck. | You make "gw-subnet", and the gateway won't deploy.
 Q What does delegating a subnet do? | Lets another admin manage its rules | *Lets a named Azure service place resources in it | Moves the subnet into another virtual network | Some services need a subnet set aside for them.
+N You'd use Azure roles to share out admin work. | The subnet stays where it is. Delegation only sets who can use it.
 E Reserving a room for one supplier. | A subnet is delegated to a managed database, so it can deploy there.
 Q A partner wants one line in their firewall for all your outgoing addresses, now and later. What do you create? | A private DNS zone | *A public IP prefix | A new address each time, sent by email | It's a fixed, unbroken block that you draw addresses from.
+N That turns names into private addresses. It doesn't give you public ones. | The partner would have to change their firewall every time.
 E Book a whole row of seats, not one at a time. | You add a server next year, and the partner changes nothing.
 Q Azure and your office each need to look up private names held by the other. What do you use? | A public DNS zone | *Azure DNS Private Resolver | A hosts file that's updated each night | It has inbound and outbound endpoints, so there are no DNS servers to run.
+N That would put your private names on the internet. | It's always a day behind, and every machine needs a copy.
 E An interpreter between two phone books. | An Azure server finds files.corp.local, and a laptop finds a private endpoint.
 Q You link a private DNS zone to a VNet. What does auto-registration do? | Buys the domain name for you | *Adds records for the virtual machines | Copies the zone to your public DNS | A VNet can have only one zone that does this.
+N It doesn't buy anything. The zone is private, so you don't need to own the name. | Private zones stay private. Nothing is copied to public DNS.
 E New tenants are added to the building's directory. | A server called web3 can be found by name a moment after it starts.
 Q In a hub-and-spoke design, how do spokes use the VPN gateway in the hub? | Each spoke gets its own small gateway | *Turn on gateway transit in the hub and remote gateways in the spoke | Give every server in the spokes a public address | These are settings on each side of the peering.
+N You'd pay for many gateways when one can be shared. | That exposes the servers to the internet and still doesn't use the VPN.
 E Share one driveway to the main road. | Six spokes reach the office through one gateway.
 Q You want to group hundreds of VNets and connect them all in one go. What do you use? | Azure Route Server | *Azure Virtual Network Manager | A script that checks for new networks | It can build a mesh or a hub and spoke for a whole group.
+N Route Server swaps routes with network appliances. It doesn't group or connect VNets. | You'd be building and looking after something that Azure already offers.
 E Seat the whole party at once. | A new VNet with the right tag joins by itself.
 Q A user-defined route and a system route have the same prefix. Which one wins? | The system route | *The user-defined route | The one that was created most recently | First the most specific prefix wins. On a tie it's user-defined, then BGP, then system.
+N System routes are the defaults, so they give way to yours. | Age doesn't matter. Azure looks at the prefix, then the kind of route.
 E Your own sign beats the default one. | Traffic goes to the firewall instead of straight out.
 Q What is forced tunnelling? | Encrypting traffic between two subnets | *Sending internet traffic back through your office | Blocking every port except for 443 | Often done so on-site tools can inspect it.
+N Forced tunnelling is about where traffic goes, not whether it's encrypted. | That's a firewall or NSG rule.
 E Everyone leaves through the head office door. | A server's web request goes over the VPN and out through the office proxy.
 Q A network appliance in your VNet must share routes with Azure automatically. What helps? | *Azure Route Server | Azure Traffic Manager | A longer route table on each subnet | It exchanges routes with the appliance using BGP.
+N Traffic Manager answers DNS lookups to send users to a region. It doesn't swap routes. | Route tables are kept by hand, so they don't change by themselves.
 E They swap maps, so you don't redraw them. | The appliance learns of a new subnet without anyone editing a route.
 Q A private subnet needs to reach the internet from one steady address. What's the recommended choice? | Default outbound access | *A NAT gateway | A public address on every server | New VNets no longer give outbound access by default, so set it up on purpose.
+N It isn't there for new VNets, and its address could change without warning. | You'd have many addresses, and every server would be open to the internet.
 E One shared exit with a known number on it. | A supplier allows one address, and all 30 servers use it.
 Q Which tool shows the path a packet will take from a virtual machine? | *Next hop in Network Watcher | Cost analysis | The activity log of the resource group | It tells you the next stop and which route table chose it.
+N It breaks down what you spend. | It records changes to resources, not where packets go.
 E Ask for directions at the first corner. | It says "None", so a route is dropping the traffic.
 
 S Connectivity · AZ-700 outline
 Q In a site-to-site VPN, what does the local network gateway stand for? | The VPN device in Azure | *Your office's VPN device and addresses | A backup gateway in a second zone | It holds the office's public address and ranges.
+N That's the virtual network gateway. | A backup would be a second instance of the gateway, or a zone-redundant one.
 E The contact card for the other end. | The office changes its internet provider, so you update this.
 Q You need two offices, point-to-site users and BGP on one gateway. Which VPN type? | Policy-based | *Route-based | Either one, as they work the same way | Policy-based is limited and mainly kept for older devices.
+N It allows only one tunnel, with no point-to-site and no BGP. | They differ a lot. Only route-based can do these three things.
 E The flexible one. | A second office is added without building a new gateway.
 Q How do you get the most reliable VPN gateway? | Use the Basic SKU in two regions | *Use a zone-redundant SKU in active-active mode | Restart the gateway every month | Both instances have live tunnels, in separate zones.
+N Basic can't use zones or active-active mode, and it isn't meant for production. | A restart drops the tunnels, and doesn't make the gateway more reliable.
 E Two bridges, both open. | One instance is updated, and calls don't drop.
 Q VPN users should sign in with their work account and MFA. Which setup do you need? | *Entra ID authentication over OpenVPN | A certificate shared by everyone | IKEv2 with a pre-shared key for each team | It uses the Azure VPN Client, and Conditional Access can apply.
+N A shared certificate doesn't show who is connecting, and there's no MFA. | A shared key belongs to a team, so nobody signs in as themselves.
 E The VPN uses the same front desk as everything else. | Someone leaves, and their VPN access ends with their account.
 Q The VPN connects, but no traffic flows. What's a common cause? | The gateway's name is too long | *The address ranges don't match at each end | The office has too many printers | Check the ranges in the local network gateway and any route tables.
+N Names have no effect on how traffic flows. | Printers don't affect the tunnel.
 E The bridge is open, but the signs point the wrong way. | The office added a new range that Azure was never told about.
 Q Which ExpressRoute peering reaches your virtual networks? | Microsoft peering | *Private peering | Public peering through the provider | Microsoft peering is for public services, such as Microsoft 365 and Storage.
+N That one reaches Microsoft's public services, not your VNets. | Public peering has been retired, and it was never for virtual networks.
 E One lane goes to your house, the other to the shops. | Private peering carries traffic to servers in your VNets.
 Q You have ExpressRoute in two cities and want the offices to talk through Microsoft's network. What do you turn on? | FastPath | *Global Reach | Gateway transit on both circuits | It links two circuits together.
+N It speeds up traffic from your office to Azure by skipping the gateway. It doesn't join two offices. | That lets spoke networks share a gateway. It doesn't link circuits.
 E Join the two private roads. | Auckland talks to Sydney without a separate link.
 Q What does FastPath improve? | *Speed, by skipping the gateway for data | Security, by encrypting the circuit | Cost, by using a smaller circuit | Data goes straight to the virtual machines. The gateway still swaps routes.
+N FastPath doesn't encrypt anything. MACsec or a VPN does that. | It doesn't make the circuit cheaper. It needs one of the larger gateways.
 E An express lane past the toll booth. | A trading app gets a steadier, faster connection.
 Q Is traffic over ExpressRoute encrypted by default? | Yes, always | *No, you add it if you need it | Only when it crosses to another region | You can run a VPN over it, or use MACsec with ExpressRoute Direct.
+N It's private, but private isn't the same as encrypted. | Region makes no difference. The circuit itself doesn't encrypt.
 E A private road isn't an armoured truck. | A bank runs IPsec over the circuit to meet its rules.
 Q A failed ExpressRoute link should be noticed in under a second. What do you set up? | A budget alert | *Bidirectional Forwarding Detection | Connection Monitor every five minutes | Without it, BGP can take minutes to notice.
+N That watches spending, not the link. | Checking every five minutes is far too slow for under a second.
 E Tap the line constantly to check it's alive. | The backup path takes over before a call drops.
 Q Thirty branches need to connect to Azure and to each other, with little to manage. What do you recommend? | *Azure Virtual WAN | A VNet for each branch | ExpressRoute Global Reach at every branch | Microsoft runs the hubs and the routing.
+N Then you have 30 networks to connect and look after yourself. | It links ExpressRoute circuits, so all 30 branches would need a costly private line.
 E Use the airline's hubs, don't build airports. | A new branch connects to the nearest hub in an afternoon.
 Q What can a Standard Virtual WAN do that a Basic one can't? | Connect with a site-to-site VPN | *Use ExpressRoute and link hubs together | Have a name with more than 20 letters | Basic only does site-to-site VPN.
+N Basic can already do that. It's the only thing it does. | Names have nothing to do with the type you choose.
 E The full membership. | You start with Basic, then upgrade when ExpressRoute arrives.
 
 S Application delivery · AZ-700 outline
 Q Which load balancer works with any TCP or UDP traffic inside a region? | Application Gateway | *Azure Load Balancer | Azure Front Door on its Premium tier | It works on addresses and ports, and never looks at web pages.
+N It's only for web traffic, and it reads the requests. | Front Door is for web traffic too, and it works worldwide, not inside one region.
 E It sorts mail by postcode and doesn't open it. | A game server and a database cluster both use it.
 Q You need to send /images to one pool and /api to another, inside one region. What do you use? | Azure Load Balancer | *Application Gateway | Traffic Manager with weighted routing | It understands web requests, including paths.
+N It sees addresses and ports, so it can't tell /images from /api. | It works on DNS names, before any path is known.
 E A receptionist who asks what you came for. | One address serves the shop, and /api goes to different servers.
 Q How does Traffic Manager send people to the right region? | It passes on every packet | *It answers DNS lookups | It moves the servers closer to users | Traffic then goes straight to the endpoint, not through Traffic Manager.
+N It never sees the traffic. It only tells the user's device which address to use. | Servers stay where they are. It sends people to the closest one.
 E It gives directions, but doesn't drive you. | A region fails, but some users wait for their old DNS answer to run out.
 Q You want caching, one global address and private access to your origin. Which tier of Front Door? | Standard | *Premium | Classic, with a custom rule | Private Link to the origin needs Premium.
+N It has caching and a global address, but no Private Link to your origin. | Classic is the older version that's being retired, and it has no Private Link.
 E The tier with the hidden back entrance. | The web app has no public access, and Front Door still reaches it.
 Q Servers behind a Standard load balancer run out of outbound connections. What's the best fix? | Restart them each night | *Use a NAT gateway | Remove the health probe for now | It gives far more ports (SNAT) and shares them as needed.
+N They run out again the next day, and users get cut off each night. | The probe checks health. Removing it doesn't add any ports.
 E Too many calls, not enough phone lines. | Errors at peak time stop once the subnet uses it.
 Q Application Gateway shows a 502 error. What do you check first? | *Whether the backend is healthy | Whether the domain has expired | Whether the browser needs an update | Often the probe path, host name or certificate is wrong.
+N An expired domain means people can't find the gateway at all. A 502 means it was reached. | The error comes from the gateway, not the browser.
 E The waiter is fine, but the kitchen isn't answering. | The probe checks /health, which now needs a sign-in.
 Q You want traffic encrypted from the user right through to the server. What's this called? | TLS termination | *End-to-end TLS | Offloading to the load balancer | The gateway decrypts, inspects and encrypts again.
+N That's when encryption stops at the gateway, so the last stretch is open. | That's another name for ending encryption early, to save the servers some work.
 E Reseal the envelope after checking it. | An auditor asks about traffic inside the VNet, and it's encrypted.
 Q You need to reach one server behind a load balancer on its own port. What do you create? | A second load balancer | *An inbound NAT rule | An outbound rule with fixed ports | It maps one front port to one server.
+N You don't need another one. The same load balancer can map a port to one server. | Outbound rules are for traffic leaving, not for reaching a server.
 E Dial an extension. | Port 5001 goes to server 1, and 5002 goes to server 2.
 
 S Private access · AZ-700 outline
 Q On-site users must reach a storage account over ExpressRoute private peering. What do you use? | A service endpoint | *A private endpoint | A public address with IP rules | It has an address in your VNet. Service endpoints don't work from on site.
+N It only works from inside a VNet, not from an office. | That goes to the public address, so it doesn't use private peering.
 E Give the service a desk in your office. | A laptop in the office opens it at 10.2.0.7.
 Q You made a private endpoint, but the name still resolves to a public address. What's missing? | *The private DNS zone or its link | A larger subnet for the endpoint | A route table on the storage account | For blobs, the zone is privatelink.blob.core.windows.net.
+N One endpoint uses one address. Size has no effect on names. | Route tables go on subnets, and they don't change how names are looked up.
 E You moved in, but the phone book has your old address. | Linking the zone to the VNet fixes it.
 Q You want customers to reach your own service privately from their VNets. What do you create? | A peering with each customer | *A Private Link service | A public load balancer with a list of addresses | It sits behind a Standard load balancer, and customers make a private endpoint to it.
+N Peering opens whole networks to each other, and address ranges may clash. | That's still a public address on the internet, not a private connection.
 E Let them build a door into your shop. | A customer with the same address range as you can still connect.
 Q What does a service endpoint policy add? | Encryption for each request | *A limit on which storage accounts can be reached | A private address for the storage account | It helps stop data being copied to someone else's account.
+N Storage already encrypts its traffic with HTTPS. | You need a private endpoint for that.
 E You may use the bank, but only our branch. | A server can reach your storage account but not an attacker's.
 Q What does a service endpoint cost? | *Nothing extra | A fee for each hour | A fee for each gigabyte that you send | Private endpoints charge by the hour and by the data.
+N Private endpoints charge by the hour. Service endpoints don't. | There's no charge for the data either.
 E The free footpath, not the toll road. | A small project picks this to lock storage to one subnet.
 
 S Network security · AZ-700 outline
 Q NSGs are set on both the subnet and the network card. How is incoming traffic checked? | Only the subnet's NSG counts | *Both must allow it | Either one is enough to let it in | Inbound checks the subnet first, then the card.
+N If there's an NSG on the network card, it's checked as well. | If either one blocks the traffic, it's stopped.
 E Two doors, and you need to get through both. | The subnet allows 443, but the card's NSG doesn't, so it fails.
 Q What replaces NSG flow logs for new setups? | Activity logs | *Virtual network flow logs | Packet capture that runs all day | They cover the whole VNet, not one NSG at a time.
+N They record changes to resources, not network traffic. | Capture is for a short look at one problem. All day would create huge files.
 E One camera for the building, not one for each door. | You switch it on once, and new subnets are included.
 Q Which rules does Azure Firewall check first? | Application rules | *DNAT rules | Network rules, sorted by name | The order is DNAT, then network, then application.
+N They come last, after the network rules. | Network rules come second, and names don't set the order.
 E Redirect the parcel, check the address, then check the name. | A broad network rule lets traffic through before your web filter sees it.
 Q Many firewalls must share one base set of rules, and teams add their own. What do you use? | Copy the rules to each firewall | *Parent and child policies in Firewall Manager | One firewall for each application | Children inherit the parent's rules.
+N Copies drift apart, and every change has to be made many times. | That costs far more, and still doesn't give you a shared base.
 E National law, with local rules on top. | A blocked address is added once and applies in every region.
 Q What makes a Virtual WAN hub a secured hub? | *Azure Firewall or another security service in it | A longer name for the hub | A VPN with a stronger shared key | It's managed through Firewall Manager.
+N A name doesn't protect anything. | A better key helps one VPN, but it doesn't inspect the traffic in the hub.
 E Put the guard at the main junction. | Traffic between branches is checked on its way through.
 Q A new WAF might block real customers. How do you start? | Prevention mode, with every rule on | *Detection mode, then tune it | With no rules until the first attack | Detection logs matches without blocking them.
+N That's the quickest way to block real customers. | Without rules you learn nothing, and you're open to attack.
 E Watch the door for a week before turning people away. | You find a search box that sets off a rule, and add an exclusion.
 Q Which rule on a WAF slows down someone sending 1,000 requests a minute? | A managed rule set | *A rate limit rule | A redirect to another page | It's a custom rule that counts requests from each address.
+N Managed rules look for known attacks, not for how often someone asks. | A redirect sends people elsewhere, but doesn't count or slow them.
 E One free sample each, please. | A password-guessing bot is cut off after 100 tries.

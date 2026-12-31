@@ -13,249 +13,273 @@
   {
    "name": "ARTEX and AI attack agents",
    "cards": 45,
-   "version": "00ceddd5",
+   "version": "5126b452",
    "files": [
     "artex.json"
    ],
    "group": "Security",
+   "blanked": 11,
    "explained": 45
   },
   {
    "name": "Azure Network and Platform Security",
    "cards": 32,
-   "version": "024c7175",
+   "version": "8590945b",
    "files": [
     "azure-security.json"
    ],
    "group": "Security",
+   "blanked": 2,
    "explained": 32
   },
   {
    "name": "Azure Policy",
    "cards": 24,
-   "version": "43c71cb9",
+   "version": "34de56d2",
    "files": [
     "azure-policy.json"
    ],
    "group": "Security",
    "folder": "Cloud and DevOps",
+   "blanked": 2,
    "pictured": 3,
    "explained": 23
   },
   {
    "name": "Conditional Access",
    "cards": 52,
-   "version": "5f58f49a",
+   "version": "c946de1f",
    "files": [
     "conditional-access-diagrams.json",
     "conditional-access.json"
    ],
    "group": "Security",
+   "blanked": 14,
    "pictured": 2,
    "explained": 51
   },
   {
    "name": "CSPM: Cloud security posture",
    "cards": 26,
-   "version": "54fa1c9c",
+   "version": "f9186245",
    "files": [
     "cspm.json"
    ],
    "group": "Security",
    "folder": "Cloud and DevOps",
+   "blanked": 4,
    "pictured": 3,
    "explained": 25
   },
   {
    "name": "Defender for Cloud",
    "cards": 82,
-   "version": "a6b5d3d2",
+   "version": "8695e197",
    "files": [
     "defender-for-cloud-diagrams.json",
     "defender-for-cloud.json"
    ],
    "group": "Security",
+   "blanked": 9,
    "pictured": 1,
    "explained": 82
   },
   {
    "name": "Defender for Cloud Apps",
    "cards": 23,
-   "version": "9df4a07c",
+   "version": "2687c38c",
    "files": [
     "defender-for-cloud-apps.json"
    ],
    "group": "Security",
+   "blanked": 1,
    "explained": 23
   },
   {
    "name": "Defender for Office 365",
    "cards": 25,
-   "version": "d9ac139e",
+   "version": "87ae83fa",
    "files": [
     "defender-for-office-365.json"
    ],
    "group": "Security",
+   "blanked": 1,
    "explained": 25
   },
   {
    "name": "Detection Engineering and KQL",
    "cards": 33,
-   "version": "0996fa3c",
+   "version": "cd1cb762",
    "files": [
     "detection-engineering.json"
    ],
    "group": "Security",
+   "blanked": 6,
    "explained": 33
   },
   {
    "name": "DevOps",
    "cards": 24,
-   "version": "8b4a41ee",
+   "version": "d132e6de",
    "files": [
     "devops.json"
    ],
    "group": "Security",
    "folder": "Cloud and DevOps",
+   "blanked": 2,
    "pictured": 3,
    "explained": 23
   },
   {
    "name": "DevSecOps",
    "cards": 24,
-   "version": "b51ae423",
+   "version": "ce09ed28",
    "files": [
     "devsecops.json"
    ],
    "group": "Security",
    "folder": "Cloud and DevOps",
+   "blanked": 2,
    "pictured": 2,
    "explained": 23
   },
   {
    "name": "DSPM for AI",
    "cards": 24,
-   "version": "b905694d",
+   "version": "d2f42824",
    "files": [
     "dspm-ai.json"
    ],
    "group": "Security",
    "folder": "Data protection",
+   "blanked": 3,
    "pictured": 2,
    "explained": 23
   },
   {
    "name": "Exam: AB-650",
    "cards": 41,
-   "version": "8cc43ddd",
+   "version": "9d21acba",
    "files": [
     "exam-ab-650.json"
    ],
    "group": "Security",
+   "reasoned": 40,
    "explained": 41
   },
   {
    "name": "Exam: AZ-104",
    "cards": 46,
-   "version": "d0d26df7",
+   "version": "4e38735f",
    "files": [
     "exam-az-104.json"
    ],
    "group": "Security",
+   "reasoned": 45,
    "explained": 46
   },
   {
    "name": "Exam: AZ-305",
    "cards": 42,
-   "version": "e7313e26",
+   "version": "2ebd7b8f",
    "files": [
     "exam-az-305.json"
    ],
    "group": "Security",
+   "reasoned": 41,
    "explained": 42
   },
   {
    "name": "Exam: AZ-700",
    "cards": 46,
-   "version": "2e72bfb0",
+   "version": "25ceb74a",
    "files": [
     "exam-az-700.json"
    ],
    "group": "Security",
+   "reasoned": 45,
    "explained": 46
   },
   {
    "name": "Exam: CISSP",
    "cards": 68,
-   "version": "4bffee9c",
+   "version": "314a1bd9",
    "files": [
     "exam-cissp-2.json",
     "exam-cissp.json"
    ],
    "group": "Security",
+   "reasoned": 55,
    "explained": 68
   },
   {
    "name": "Exam: SC-100",
    "cards": 55,
-   "version": "a828523f",
+   "version": "b0efe06e",
    "files": [
     "exam-sc-100-2.json",
     "exam-sc-100.json"
    ],
    "group": "Security",
-   "explained": 55
+   "reasoned": 45,
+   "explained": 55,
+   "blanked": 1
   },
   {
    "name": "Exam: SC-200",
    "cards": 43,
-   "version": "7f572c2d",
+   "version": "020e27d3",
    "files": [
     "exam-sc-200.json"
    ],
    "group": "Security",
+   "reasoned": 42,
    "explained": 43
   },
   {
    "name": "Exam: SC-300",
    "cards": 57,
-   "version": "4deca748",
+   "version": "032fbea7",
    "files": [
     "exam-sc-300-2.json",
     "exam-sc-300.json"
    ],
    "group": "Security",
+   "reasoned": 47,
    "explained": 57
   },
   {
    "name": "Exam: SC-401",
    "cards": 56,
-   "version": "dd8cf883",
+   "version": "b018e677",
    "files": [
     "exam-sc-401-2.json",
     "exam-sc-401.json"
    ],
    "group": "Security",
+   "reasoned": 45,
    "explained": 56
   },
   {
    "name": "Exam: SC-500",
    "cards": 47,
-   "version": "3e091b5e",
+   "version": "ee38e52e",
    "files": [
     "exam-sc-500.json"
    ],
    "group": "Security",
+   "reasoned": 46,
    "explained": 47
   },
   {
    "name": "Exam: SC-900",
    "cards": 41,
-   "version": "1a90ef46",
+   "version": "815511b3",
    "files": [
     "exam-sc-900.json"
    ],
    "group": "Security",
+   "reasoned": 40,
    "explained": 41
   },
   {
@@ -271,71 +295,77 @@
   {
    "name": "Fa‘a Sāmoa: the Samoan way",
    "cards": 19,
-   "version": "f08e9151",
+   "version": "5771b6a0",
    "files": [
     "samoa-culture.json"
    ],
    "group": "Samoan",
+   "blanked": 6,
    "pictured": 3,
    "explained": 18
   },
   {
    "name": "Fa‘amatai: the chiefly system",
    "cards": 20,
-   "version": "deac0069",
+   "version": "7ffc59ca",
    "files": [
     "samoa-faamatai.json"
    ],
    "group": "Samoan",
+   "blanked": 6,
    "pictured": 5,
    "explained": 19
   },
   {
    "name": "GitHub Copilot",
    "cards": 24,
-   "version": "57968af8",
+   "version": "48173b56",
    "files": [
     "github-copilot.json"
    ],
    "group": "Security",
    "folder": "Cloud and DevOps",
+   "blanked": 3,
    "pictured": 1,
    "explained": 24
   },
   {
    "name": "Identity Governance",
    "cards": 29,
-   "version": "c9da4b50",
+   "version": "cb3afe57",
    "files": [
     "identity-governance-diagrams.json",
     "identity-governance.json"
    ],
    "group": "Security",
    "pictured": 1,
-   "explained": 29
+   "explained": 29,
+   "blanked": 6
   },
   {
    "name": "Incident Response",
    "cards": 30,
-   "version": "81f6fd30",
+   "version": "6b24bee3",
    "files": [
     "incident-response-diagrams.json",
     "incident-response.json"
    ],
    "group": "Security",
+   "blanked": 6,
    "pictured": 2,
    "explained": 29
   },
   {
    "name": "Large language models",
    "cards": 148,
-   "version": "03690bff",
+   "version": "bcd1318d",
    "files": [
     "llms-diagrams.json",
     "llms-lessons.json",
     "llms.json"
    ],
    "group": "Security",
+   "blanked": 38,
    "pictured": 12,
    "explained": 147,
    "taught": 61
@@ -343,290 +373,316 @@
   {
    "name": "Microsoft Defender",
    "cards": 51,
-   "version": "e6bd242c",
+   "version": "47d15794",
    "files": [
     "defender.json"
    ],
    "group": "Security",
+   "blanked": 8,
    "explained": 51
   },
   {
    "name": "Microsoft Defender for Identity",
    "cards": 39,
-   "version": "4026825c",
+   "version": "28b47aca",
    "files": [
     "defender-for-identity.json"
    ],
    "group": "Security",
+   "blanked": 12,
    "explained": 39
   },
   {
    "name": "Microsoft Entra",
    "cards": 47,
-   "version": "bdaa7cf6",
+   "version": "292aca6e",
    "files": [
     "entra-diagrams.json",
     "entra.json"
    ],
    "group": "Security",
+   "blanked": 14,
    "pictured": 2,
    "explained": 47
   },
   {
    "name": "Microsoft Intune",
    "cards": 39,
-   "version": "6046979e",
+   "version": "df33a5a3",
    "files": [
     "intune.json"
    ],
    "group": "Security",
+   "blanked": 10,
    "explained": 39
   },
   {
    "name": "Microsoft Purview",
    "cards": 134,
-   "version": "9fd0f053",
+   "version": "35eda33e",
    "files": [
     "purview-2.json",
     "purview-diagrams.json",
     "purview.json"
    ],
    "group": "Security",
+   "blanked": 41,
    "explained": 133,
    "pictured": 4
   },
   {
    "name": "Microsoft Sentinel",
    "cards": 57,
-   "version": "6ee201ad",
+   "version": "640301f0",
    "files": [
     "sentinel-diagrams.json",
     "sentinel.json"
    ],
    "group": "Security",
    "pictured": 1,
-   "explained": 57
+   "explained": 57,
+   "blanked": 12
   },
   {
    "name": "Money basics",
    "cards": 22,
-   "version": "ba4dc0c6",
+   "version": "89d0f705",
    "files": [
     "money-basics.json"
    ],
    "group": "Everyday",
+   "blanked": 6,
    "explained": 22
   },
   {
    "name": "Post-quantum cryptography",
    "cards": 36,
-   "version": "e39e3639",
+   "version": "60619b35",
    "files": [
     "pqc-diagrams.json",
     "pqc.json"
    ],
    "group": "Security",
+   "blanked": 5,
    "pictured": 2,
    "explained": 35
   },
   {
    "name": "Privacy and AI Law",
    "cards": 29,
-   "version": "69b6addf",
+   "version": "ae815e43",
    "files": [
     "privacy-ai-law.json"
    ],
    "group": "Security",
+   "blanked": 2,
    "explained": 29
   },
   {
    "name": "Purview: Data Loss Prevention",
    "cards": 43,
-   "version": "47e7caa1",
+   "version": "44f448c5",
    "files": [
     "purview-dlp-diagrams.json",
     "purview-dlp.json"
    ],
    "group": "Security",
+   "blanked": 9,
    "pictured": 1,
    "explained": 43
   },
   {
    "name": "Purview: Insider Risk Management",
    "cards": 42,
-   "version": "3533a446",
+   "version": "9e13a649",
    "files": [
     "purview-insider-risk-diagrams.json",
     "purview-insider-risk.json"
    ],
    "group": "Security",
+   "blanked": 13,
    "pictured": 2,
    "explained": 42
   },
   {
    "name": "Samoa: Ceremony and protocol",
    "cards": 22,
-   "version": "140e281e",
+   "version": "f7cb7c6e",
    "files": [
     "samoa-ceremony.json"
    ],
    "group": "Samoan",
+   "blanked": 6,
    "pictured": 6,
    "explained": 20
   },
   {
    "name": "Samoa: Church, wars and German rule",
    "cards": 26,
-   "version": "2cb75e6c",
+   "version": "eb75c7eb",
    "files": [
     "samoa-colonial.json"
    ],
    "group": "Samoan",
+   "blanked": 12,
    "pictured": 5,
    "explained": 24
   },
   {
    "name": "Samoa: History",
    "cards": 25,
-   "version": "42cc1b08",
+   "version": "c5c5b4bb",
    "files": [
     "samoa-history.json"
    ],
    "group": "Samoan",
+   "blanked": 8,
    "pictured": 3,
    "explained": 24
   },
   {
    "name": "Samoa: How it all ties together",
    "cards": 9,
-   "version": "524b90df",
+   "version": "2c415196",
    "files": [
     "samoa-connections.json"
    ],
    "group": "Samoan",
+   "blanked": 3,
    "pictured": 4,
    "explained": 8
   },
   {
    "name": "Samoa: New Zealand rule and the Mau",
    "cards": 25,
-   "version": "a50aa811",
+   "version": "7c604970",
    "files": [
     "samoa-mau.json"
    ],
    "group": "Samoan",
+   "blanked": 8,
    "pictured": 5,
    "explained": 24
   },
   {
    "name": "Samoa: Origins and legends",
    "cards": 26,
-   "version": "1cb6704b",
+   "version": "01ac6a3a",
    "files": [
     "samoa-origins.json"
    ],
    "group": "Samoan",
+   "blanked": 12,
    "pictured": 7,
    "explained": 24
   },
   {
    "name": "Samoan: First words",
    "cards": 56,
-   "version": "14de6adc",
+   "version": "cba142e0",
    "files": [
     "samoan-first-words-lessons.json",
     "samoan-first-words.json"
    ],
    "group": "Samoan",
    "taught": 33,
+   "blanked": 22,
    "pictured": 11,
    "explained": 54
   },
   {
    "name": "Samoan: Giving a speech",
    "cards": 29,
-   "version": "6618f974",
+   "version": "7d2dfae8",
    "files": [
     "samoan-lauga-practice.json"
    ],
    "group": "Samoan",
+   "blanked": 5,
    "pictured": 7,
    "explained": 26
   },
   {
    "name": "Samoan: Proverbs (alagā‘upu)",
    "cards": 31,
-   "version": "e45e4957",
+   "version": "8abce399",
    "files": [
     "samoan-proverbs.json"
    ],
    "group": "Samoan",
+   "blanked": 6,
    "pictured": 1,
    "explained": 31
   },
   {
    "name": "Samoan: Respect and proverbs",
    "cards": 11,
-   "version": "f81b2bbe",
+   "version": "593feb5f",
    "files": [
     "samoan-respect.json"
    ],
    "group": "Samoan",
+   "blanked": 5,
    "pictured": 2,
    "explained": 11
   },
   {
    "name": "Samoan: Understanding a speech",
    "cards": 22,
-   "version": "375d7076",
+   "version": "484e0380",
    "files": [
     "samoan-lauga.json"
    ],
    "group": "Samoan",
+   "blanked": 8,
    "pictured": 5,
    "explained": 21
   },
   {
    "name": "Securing Copilot and AI",
    "cards": 126,
-   "version": "2731c647",
+   "version": "fa572923",
    "files": [
     "securing-ai-2.json",
     "securing-ai-diagrams.json",
     "securing-ai.json"
    ],
    "group": "Security",
+   "blanked": 34,
    "explained": 126,
    "pictured": 3
   },
   {
    "name": "Security Architecture",
    "cards": 27,
-   "version": "9bb02eba",
+   "version": "3b81bd98",
    "files": [
     "security-architecture.json"
    ],
    "group": "Security",
+   "blanked": 5,
    "explained": 27
   },
   {
    "name": "Security Copilot",
    "cards": 23,
-   "version": "f0db4374",
+   "version": "9e55560e",
    "files": [
     "security-copilot.json"
    ],
    "group": "Security",
+   "blanked": 2,
    "explained": 23
   },
   {
    "name": "Security Frameworks and NZISM",
    "cards": 30,
-   "version": "182c8fb7",
+   "version": "9a4261dd",
    "files": [
     "security-frameworks.json"
    ],
    "group": "Security",
+   "blanked": 5,
    "explained": 30
   },
   {
@@ -642,59 +698,64 @@
   {
    "name": "Staying safe online",
    "cards": 18,
-   "version": "d8d940b5",
+   "version": "1bdbb37e",
    "files": [
     "online-safety.json"
    ],
    "group": "Everyday",
+   "blanked": 4,
    "explained": 18
   },
   {
    "name": "Terraform",
    "cards": 25,
-   "version": "fa249c1c",
+   "version": "67d7624a",
    "files": [
     "terraform.json"
    ],
    "group": "Security",
    "folder": "Cloud and DevOps",
+   "blanked": 3,
    "pictured": 2,
    "explained": 24
   },
   {
    "name": "The solar system",
    "cards": 19,
-   "version": "9f69d9dc",
+   "version": "92f42bad",
    "files": [
     "solar-system.json"
    ],
    "group": "Everyday",
+   "blanked": 7,
    "explained": 19
   },
   {
    "name": "Vulnerability Management",
    "cards": 26,
-   "version": "b1e7e32e",
+   "version": "1212242d",
    "files": [
     "vulnerability-management.json"
    ],
    "group": "Security",
+   "blanked": 6,
    "explained": 26
   },
   {
    "name": "Windows Autopilot",
    "cards": 26,
-   "version": "61ec5850",
+   "version": "077e821a",
    "files": [
     "autopilot.json"
    ],
    "group": "Security",
+   "blanked": 6,
    "explained": 26
   },
   {
    "name": "Zscaler",
    "cards": 197,
-   "version": "4f927425",
+   "version": "eab66080",
    "files": [
     "zscaler-ai.json",
     "zscaler-diagrams.json",
@@ -702,6 +763,7 @@
     "zscaler-platform.json"
    ],
    "group": "Security",
+   "blanked": 53,
    "explained": 195,
    "pictured": 15,
    "taught": 57

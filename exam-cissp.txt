@@ -4,70 +4,88 @@ S About the exam · ISC2
 R CISSP is wide, and it thinks like a manager | It covers eight domains. These cards are original practice based on the public outline, not real exam questions.
 E It's a mile wide, and it wants the adviser's answer, not the technician's. | Two answers fix the server. The better one checks the policy, the risk and the people first.
 Q Which outline applies if you sit the exam in May 2027? | The 2024 outline, since it lasts three full years | *The new outline, in force from 15 April 2027 | Either one | Still eight domains, but weights and topics shift. Check your study guide matches your date.
+N The outline that counts is the one in force on your exam day, and the new one starts in April 2027. | You don't get a choice. It depends on your date.
 E Study for the exam you'll sit, not the one before. | Someone booked for June has a 2024 book. They add the new topics: AI, post-quantum cryptography and supply chain.
 C What's the format under the current outline? | An adaptive test of 100 to 150 questions in up to three hours. You need 700 out of 1,000.
 E The test changes as you go, and it stops when it's sure. | It ends at question 103. That alone doesn't mean a pass or a fail.
 Q Can you go back to change an answer in the adaptive exam? | Yes, at the end if there's time | *No, answers are final | Only once, on the last question | So decide, move on, and keep about a minute and a bit for each question.
+N There's no review at the end. Each answer decides which question comes next. | No question can be changed once you've moved on.
 E It's a one-way street. | A hard question eats six minutes. That time comes straight out of the ones that follow.
 C What experience do you need for CISSP? | Five years of paid work in at least two of the domains. A degree or an approved credential can cover one year.
 E Passing the test is half of it. The other half is time served. | Someone with three years passes and becomes an Associate of ISC2 while they earn the rest.
 
 S Risk, governance and assets · Domains 1 and 2
 Q What comes first in the ISC2 code of ethics? | Your employer, who pays for your work | *Society, the common good and public trust | The profession | The order of the canons matters: society, then honour, then your principals, then the profession.
+N Serving your employer matters, but it's third, after society and honour. | The profession is the last of the four.
 E People first, boss third. | An employer asks you to hide a flaw that endangers the public. The order tells you which duty wins.
 C What's the difference between due care and due diligence? | Due diligence is finding out and checking. Due care is doing what a sensible person would do about it.
 E Look before you buy, then look after it. | Checking a vendor's security is diligence. Fixing the hole you found is care.
 Q An asset is worth $200,000. A flood would destroy half, once every 10 years. What's the annual loss expectancy? | $100,000 | *$10,000 | $20,000 | Single loss is 200,000 × 0.5 = 100,000. Multiply by 0.1 a year.
+N That's the loss from one flood. It only happens once in ten years. | That's the full value times 0.1, but a flood destroys only half.
 E Spread the bad day across the years. | A flood barrier costs $25,000 a year. On these numbers alone, it isn't worth it.
 C What are the four ways to treat a risk? | Avoid it, reduce it, transfer it or accept it.
 E Don't go, wear a helmet, buy insurance, or take the chance. | A firm drops a risky feature, patches another, insures a third and signs off a fourth.
 Q Does buying cyber insurance remove your responsibility for a breach? | Yes, the insurer becomes accountable for the data | *No, it moves some of the cost, not the accountability | Only for small breaches | Customers and regulators will still look to you.
+N An insurer pays some of the costs. The data is still your responsibility. | The size of the breach doesn't change who answers for it.
 E Car insurance doesn't drive for you. | The insurer pays for the investigation. The company still has to face its customers.
 C What's the difference between a data owner and a data custodian? | The owner decides how it's classified and who gets it. The custodian looks after it day to day.
 E One decides who can read the diary. The other keeps it locked up. | The head of HR sets access to pay data. IT runs the backups.
 Q A drive held secret data and will be reused outside the company. What's best? | Delete the files | Do a quick format, then delete the partitions | *Purge it, for example by cryptographic erase | Deleting only removes the pointers. Purging makes recovery infeasible, even in a lab.
+N Deleted files can be brought back with simple tools. | A quick format leaves nearly all of the data in place.
 E Tearing out the contents page doesn't remove the chapters. | A buyer of second-hand drives runs a free tool. The purged ones give up nothing.
 
 S Engineering and networks · Domains 3 and 4
 C What does the Bell-LaPadula model protect? | Confidentiality: no reading up, and no writing down.
 E Don't peek above your level, and don't let secrets drip below it. | A user cleared for Secret can't read Top Secret, or copy Secret text into a public file.
 Q Which model is about integrity, with "no read down, no write up"? | Bell-LaPadula | *Biba | Brewer-Nash | It stops trusted data being spoiled by less trusted data.
+N That one protects secrecy, with the opposite rules: no read up, no write down. | It stops conflicts of interest between competing clients.
 E Don't let muddy water into the clean tank. | A safety system won't take readings from an unverified sensor.
 C When do you use symmetric and when asymmetric encryption? | Symmetric is fast, for bulk data. Asymmetric is slower, for swapping keys and signing. Most systems use both.
 E Use the slow, careful courier to deliver the key, then the fast truck for the goods. | A website uses key exchange to agree a secret, then AES for the pages.
 Q You sign a message with your private key. What does that prove? | Only the receiver can read it | *It came from you and wasn't changed | It was sent today | Anyone with your public key can check it. For secrecy, encrypt with the receiver's public key.
+N A signature doesn't hide anything. Anyone with your public key can check it. | A signature alone doesn't prove when it was sent. That takes a trusted timestamp.
 E A wax seal shows who sent it, but doesn't hide the letter. | A contract is altered after signing. The check fails, and everyone can see it.
 Q At which OSI layer do routers mainly work? | Layer 2 | *Layer 3 | Layer 7 | Layer 2 is switches and MAC addresses. Layer 3 is IP. Layer 7 is applications.
+N Switches and MAC addresses work there. | That's where applications such as web and email work.
 E Layer 2 is the street. Layer 3 is the postal system between towns. | A fault stops traffic between two sites, but each site works inside. Look at layer 3.
 C What does fail-safe mean, compared with fail-secure? | Fail-safe protects people, so doors unlock. Fail-secure protects assets, so doors stay locked.
 E If the power goes, do we save the people or the vault? | Fire exits fail safe. A server cage may fail secure, as long as people inside can get out.
 Q What should always come first in a physical security question? | Data | Buildings | *Human life | If an option protects people, it beats one that protects equipment.
+N Data matters, but it can be restored. A life can't. | Buildings can be repaired, so people come first.
 E People can't be restored from a backup. | A gas system that puts out fires could suffocate staff. Evacuation comes before release.
 
 S Identity, testing and operations · Domains 5, 6 and 7
 Q Which access control model lets the owner of a file decide who gets in? | Mandatory, using labels | *Discretionary | Role-based, using job titles | Mandatory uses labels and clearances set by the system. Role-based follows your job.
+N The system decides by labels and clearances, and an owner can't change that. | Access follows your job, set by admins, not by a file's owner.
 E Your house, your guest list. | Someone shares their own folder with a colleague. That's discretionary access.
 C In biometrics, what's the crossover error rate? | The point where false accepts and false rejects are equal. Lower is better when you compare systems.
 E It's where letting in strangers and locking out friends balance. | System A crosses at 2% and system B at 5%. A is the more accurate one.
 Q Which biometric error is worse for a high-security door? | False rejection | *False acceptance | They're equal | Type 2 lets the wrong person in. Type 1 only annoys the right one.
+N It's annoying, but the right person can try again. | For high security, letting in the wrong person does far more harm.
 E Turning a friend away is awkward. Letting a burglar in is a disaster. | The vault's reader is set to be strict, and staff sometimes have to try twice.
 C What's the difference between a vulnerability scan and a penetration test? | A scan lists possible weaknesses. A penetration test tries to use them, with permission and rules.
 E One checks which windows are unlocked. The other climbs in. | The scan finds 300 items. The test shows three of them together reach the payroll database.
 Q What must you have before a penetration test begins? | A new firewall and a full set of backups | *Written permission and an agreed scope | A full list of the company's passwords | Without them, it may be a crime, and nobody knows when to stop.
+N Backups are wise, but they don't give anyone permission to attack the system. | Testers may be given some details, but not every password.
 E Get the note from the owner before you pick the lock. | The testers find a partner's system on the network. It's out of scope, so they stop and ask.
 C What's the difference between RTO and RPO? | RTO is how long you can be down. RPO is how much data, measured in time, you can lose.
 E How long until the shop opens, and how many sales slips are gone? | Backups run each night. A crash at 5 pm loses a day's work, so a one-hour RPO isn't being met.
 Q You have a four-hour RTO and need the cheapest recovery site that can meet it. Which is likely? | Cold site | *Warm site | Hot site | A cold site takes days or weeks. A hot site is quicker but costs far more.
+N It's cheaper, but it would take days or weeks to get running. | It easily meets four hours, but you'd pay much more than you need to.
 E An empty room, a half-set table, or dinner already served. | The warm site has equipment and links ready. Staff restore the latest data and start up.
 
 S Secure software and mindset · Domain 8
 C Where is it cheapest to fix a security flaw? | At the requirements or design stage. It costs more with every step after that.
 E Move the wall while it's still a pencil line. | Adding a role check in design takes an hour. After launch, it takes a patch, tests and an apology.
 Q What's the best defence against SQL injection? | Hiding error messages | *Parameterised queries | A longer database password | They keep the data apart from the command. Checking input helps as a second layer.
+N It tells attackers less, but the flaw is still there. | The app signs in to the database for the attacker, so its password doesn't matter.
 E Never let a customer write on your instruction sheet. | Someone types code in the name box. The database treats it as a very odd name.
 Q A developer wants to push a fix straight to production during an outage. What does good practice ask for? | Never allow it | *An emergency change: quick approval, a record and a later review | Let them do it, and record it only if something goes wrong | Emergencies need a faster process, not none.
+N Refusing would drag out the outage. There should be a quick path for this. | Without a record, nobody can check it or undo it later.
 E Ambulances may speed, but they still follow rules. | The on-call manager approves by phone, the change is logged, and it's reviewed on Monday.
 P You find that a colleague has been reading customer records out of curiosity. | What would CISSP expect you to do first? | Confront them yourself before telling anyone | Delete their account | *Follow the incident and reporting process | It protects the evidence, the customers and the colleague's right to a fair process.
+N That could warn them, damage the evidence and put you in the wrong. | That destroys evidence and skips a fair process.
 E Call the referee instead of starting a fight. | HR and security act on the logs. The customers affected are identified and told.
 P Two answers both look right. One is a technical fix and the other is "assess the risk". | Which way should you lean? | Always the technical fix, since the exam tests technical skill | *Usually the step that comes first, unless harm is happening now | Always the longest | CISSP rewards the right order: understand, decide, then act. Live danger comes first.
+N A fix chosen before you know the risk may be the wrong one. CISSP tests judgement. | Length tells you nothing about which answer is right.
 E Measure twice, cut once, unless something's on fire. | "What should you do FIRST about a new cloud service?" Work out the risk before you choose the control.

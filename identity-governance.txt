@@ -2,6 +2,7 @@ D Identity Governance
 
 S Why it matters · Microsoft Learn
 R The right access, for the right people, for only as long as needed | Governance answers four questions: who has access, should they, what are they doing with it, and can you prove it?
+B prove
 E It's the housekeeping that stops old keys from piling up. | An auditor asks who can approve payments and why. A governed team answers in minutes, while others open a spreadsheet from last year.
 C What is privilege creep? | Access that grows as people change jobs, because the new access is added and the old is never removed.
 E Every new job adds a key, and nobody takes one back. | After four roles in ten years, one person can both raise and approve an invoice. Nobody decided that. It just built up.
@@ -12,6 +13,7 @@ E The person who writes the cheque isn't the person who signs it. | A system ref
 
 S Privileged Identity Management · Microsoft Learn
 R Eligible beats permanent | With PIM, an admin is eligible for a role and turns it on when needed, for a set time. A stolen account is then usually an ordinary one.
+B PIM
 E The power tool stays in the locker until you sign it out. | An admin's session is stolen at lunch. The role isn't active, and activating it needs a passkey the attacker doesn't have.
 C What can PIM ask for when someone activates a role? | MFA, a reason, a ticket number, and approval from someone else.
 E Prove it's you, say why, and for big things get a yes. | An engineer enters a change number and activates a role for two hours. The log now explains itself.
@@ -20,6 +22,7 @@ E Directory power, cloud resource power, and group membership. | A database team
 C What happens to eligible roles if the PIM licence expires? | Eligible assignments are removed. Permanent ones stay.
 E The sign-out desk closes, and only people with permanent keys can still get in. | A trial ends over a weekend. On Monday admins can't activate anything, and the emergency account gets its first real use.
 R Require approval for the few roles that can end you | Approval on everything becomes a rubber stamp. Keep it for the most powerful roles, with approvers who are awake and know why.
+B rubber stamp
 E If everything needs a signature, nobody reads what they sign. | Forty requests a day are all approved in seconds. After a trim there are two a week, and one gets questioned.
 Q You use a group to grant an Entra role. What must that group be? | Dynamic | *Role-assignable | Mail-enabled | These groups have extra protection, so an ordinary group admin can't add themselves.
 E If a list hands out master keys, be strict about who can edit the list. | A group admin could have joined an ordinary group and gained its power. On a role-assignable group, they're refused.
@@ -40,6 +43,7 @@ E Shut the door first, and tidy the room later. | A workflow is run by hand at 2
 Q How can a workflow do something outside Entra, such as closing a ticket? | It can't | *A custom task extension calls a Logic App | It emails the ticket's owner and waits for them | The Logic App then does the outside work.
 E The checklist can phone a helper for jobs it can't do. | On someone's last day, the Logic App tells the building system to cancel their door card.
 R Leavers have more than one account | Think of admin accounts, app logins, API keys, shared mailboxes and personal devices. The main account is only the start.
+B API keys
 E Taking back the front door key doesn't get you the garage remote. | A leaver's normal account is closed. Their separate admin account stays open for a year, because it has a different name.
 
 S Access reviews and packages · Microsoft Learn
@@ -50,6 +54,7 @@ E Nobody reads a list of 500 names carefully. | A manager gets 12 names, and fou
 C What is an access package? | A bundle of groups, apps and sites people can request together, with approval and an end date.
 E One order for the whole meal instead of ordering each ingredient. | A project package gives a contractor the site, the app and the group. All of it ends with the contract.
 R Set an end date from the start | Access that expires by itself needs no clean-up. Asking for an extension is easy, but remembering to remove access isn't.
+B extension
 E Milk has a date on it for good reason. | Every contractor gets 90 days. Those who still work here extend in a minute, and the others simply fade out.
 Q What should happen if nobody answers an access review? | Keep all access until they do | *Remove it, for sensitive access | Send it to HR | Choose this setting on purpose. For high-risk access, silence shouldn't mean yes.
 E If nobody will vouch for the key, take it back. | A reviewer is on leave and the review closes. Admin access is removed, and one person asks for it back the next day.
@@ -60,6 +65,7 @@ E This person, this job, in this area. | "The app team, Contributor, on this res
 Q Where should you assign Azure roles? | As high as possible, so that nothing is missed | *At the smallest scope that works, and to groups | Always to single users | Roles flow down, so a grant at the top reaches everything beneath it.
 E Water poured at the top of the hill reaches every house. | A supplier needed one storage account but got a role on the whole subscription. They could also read the backups.
 R Owner and User Access Administrator can hand out power | Anyone with these roles can give themselves, or others, more access. Treat them as privileged and put them under PIM.
+B PIM
 E It's one thing to have a key. It's another to own the key-cutting machine. | A developer with Owner adds a friend "for a minute". Nobody notices until the next review.
 C What should every service account or app identity have? | A named owner, a purpose, the least access it needs, and a date to check it again.
 E Every robot needs a person who answers for it. | An app identity with strong rights has no owner. Nobody dares to delete it, so it stays, and that's exactly the problem.

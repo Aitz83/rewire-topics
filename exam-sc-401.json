@@ -36,6 +36,11 @@
    "answer": "Exact data match",
    "body": "It compares content with a protected copy of your real values, which cuts false alarms.",
    "source": "Information protection · SC-401 outline",
+   "whys": [
+    "A list finds words. It can't check a number against your real records.",
+    "It learns kinds of document, so it can't recognise your exact numbers.",
+    ""
+   ],
    "simpler": "Check against the real guest list, not \"anyone in a suit\".",
    "example": "A random nine-digit number passes. A real customer's number is caught."
   },
@@ -58,6 +63,11 @@
    "answer": "Document fingerprinting",
    "body": "It turns the blank form into a pattern and looks for documents built on it.",
    "source": "Information protection · SC-401 outline",
+   "whys": [
+    "",
+    "Exact data match compares values from a database. It doesn't recognise a form.",
+    "It reads text in images. It doesn't know which form it's looking at."
+   ],
    "simpler": "Recognise the form by its shape, whatever's written on it.",
    "example": "A completed patent form is spotted in an email, though every answer is different."
   },
@@ -72,6 +82,11 @@
    "answer": "Optical character recognition",
    "body": "OCR reads text in images so your existing rules can see it.",
    "source": "Information protection · SC-401 outline",
+   "whys": [
+    "A fingerprint recognises a form's layout. It can't read a number in a picture.",
+    "",
+    "That locks files so that fewer people can open them. It doesn't find card numbers."
+   ],
    "simpler": "Give the scanner reading glasses.",
    "example": "A photo of a card is sent in Teams. With OCR on, the same card rule catches it."
   },
@@ -94,6 +109,11 @@
    "answer": "Service-side policy",
    "body": "Client-side works while a person is editing. Service-side works on stored files and email in transit.",
    "source": "Information protection · SC-401 outline",
+   "whys": [
+    "It suggests or applies a label while someone has the file open.",
+    "Service-side can do it, with files already stored in SharePoint.",
+    ""
+   ],
    "simpler": "One reminds the writer. The other sweeps the shelves.",
    "example": "A policy finds 60,000 old files with bank details. Run it in simulation first, then switch it on."
   },
@@ -116,6 +136,11 @@
    "answer": "Microsoft Purview Advanced Message Encryption",
    "body": "Basic Message Encryption protects the message. Advanced adds expiry and revoking, for messages read in the portal.",
    "source": "Information protection · SC-401 outline",
+   "whys": [
+    "DLP can block or encrypt a message as it's sent, but not take it back.",
+    "A disclaimer adds text. It can't take a message back.",
+    ""
+   ],
    "simpler": "A letter you can still tear up after posting it.",
    "example": "A quote goes to the wrong client. The sender's admin revokes it before it's opened."
   },
@@ -130,6 +155,11 @@
    "answer": "The Purview Information Protection scanner",
    "body": "It runs on your own Windows server and goes through file shares and SharePoint Server.",
    "source": "Information protection · SC-401 outline",
+   "whys": [
+    "It works on files in SharePoint, OneDrive and Exchange, not on a drive in your office.",
+    "",
+    "It shows what's in Microsoft 365. It can't scan your file server."
+   ],
    "simpler": "Send someone to walk the old warehouse.",
    "example": "Its first run, in discovery mode, finds 8,000 files with tax numbers."
   },
@@ -144,6 +174,11 @@
    "answer": "The most restrictive action applies",
    "body": "If they're equally strict, rule priority settles it.",
    "source": "DLP and retention · SC-401 outline",
+   "whys": [
+    "Age doesn't decide it. How strict each action is does.",
+    "",
+    "One always applies. Two matches don't cancel out."
+   ],
    "simpler": "The stricter parent wins.",
    "example": "A file has both a card number and a health record. The block applies, though the warning rule also matched."
   },
@@ -158,6 +193,11 @@
    "answer": "Endpoint DLP on onboarded devices",
    "body": "The device must be onboarded to Purview. Defender for Endpoint onboarding counts.",
    "source": "DLP and retention · SC-401 outline",
+   "whys": [
+    "It only covers email, not files copied from a laptop.",
+    "",
+    "A label says how long to keep content. It can't stop a copy."
+   ],
    "simpler": "Put a guard at the USB port, not just at the mailroom.",
    "example": "An employee drags a labelled file to a stick. It's blocked, with a note saying why."
   },
@@ -188,6 +228,11 @@
    "answer": "Kept for 7 years, then deleted",
    "body": "Retention wins over deletion, and the longest retention wins.",
    "source": "DLP and retention · SC-401 outline",
+   "whys": [
+    "Keeping always beats deleting, so it can't go yet.",
+    "The rules decide by themselves, in a fixed order.",
+    ""
+   ],
    "simpler": "When in doubt, it stays.",
    "example": "Someone fears a new clean-up policy will destroy tax records. The 7-year rule still protects them."
   },
@@ -210,6 +255,11 @@
    "answer": "A retention label that marks it as a record",
    "body": "Records limit what people can do. Regulatory records go further, and even admins can't remove the label.",
    "source": "DLP and retention · SC-401 outline",
+   "whys": [
+    "It keeps a copy, but people can still edit the original.",
+    "It stops data leaking. It doesn't stop editing.",
+    ""
+   ],
    "simpler": "Put it in a glass case.",
    "example": "An auditor opens a signed contract from 2024. It can be shown that nobody has changed it."
   },
@@ -224,6 +274,11 @@
    "answer": "Policy lookup",
    "body": "It shows which retention policies and labels apply to a user, site or group.",
    "source": "DLP and retention · SC-401 outline",
+   "whys": [
+    "",
+    "It shows which sensitive items you have, not why they're kept.",
+    "It shows what people did with files, not the policies on a mailbox."
+   ],
    "simpler": "Ask \"which rules cover this address?\"",
    "example": "It shows a forgotten policy from 2022 that covers every mailbox."
   },
@@ -238,6 +293,11 @@
    "answer": "Activity explorer",
    "body": "Content explorer shows what you have. Activity explorer shows what was done with it.",
    "source": "Risks, alerts and activities · SC-401 outline",
+   "whys": [
+    "It shows where sensitive files are now, not what happened to them.",
+    "It scores how well you meet regulations.",
+    ""
+   ],
    "simpler": "The stock list and the door camera.",
    "example": "It shows one user lowering 40 labels on a Friday afternoon."
   },
@@ -260,6 +320,11 @@
    "answer": "The HR connector",
    "body": "It brings in resignation dates, which start the \"data theft by departing users\" checks.",
    "source": "Risks, alerts and activities · SC-401 outline",
+   "whys": [
+    "It shows network traffic. It doesn't know who's leaving.",
+    "It publishes labels to people. It has no leaving dates.",
+    ""
+   ],
    "simpler": "The policy needs to know who's packing up.",
    "example": "A resignation on Monday adds weight to a big download the Friday before."
   },
@@ -274,6 +339,11 @@
    "answer": "The MailItemsAccessed event",
    "body": "It shows mail being read, which helps you work out what was exposed.",
    "source": "Risks, alerts and activities · SC-401 outline",
+   "whys": [
+    "They show that the attacker got in, but not which messages they opened.",
+    "",
+    "It shows how long mail is kept, not who read it."
+   ],
    "simpler": "It's the record of which letters were opened.",
    "example": "The attacker opened 31 emails, not the whole mailbox. That changes who has to be told."
   },
@@ -296,6 +366,11 @@
    "answer": "Data Security Posture Management for AI in Purview",
    "body": "It shows AI use and risky prompts, and offers ready-made policies.",
    "source": "Risks, alerts and activities · SC-401 outline",
+   "whys": [
+    "It manages mailboxes and mail flow, not AI use.",
+    "It could show visits to a site, but not what was typed.",
+    ""
+   ],
    "simpler": "It's the window onto what people tell the chatbots.",
    "example": "It shows tax numbers going into an outside AI site. The team starts from the suggested DLP policy."
   },
@@ -311,6 +386,11 @@
    "answer": "Go back to simulation, tune the conditions and confidence, and retest",
    "body": "An alert people ignore protects nothing.",
    "source": "Risks, alerts and activities · SC-401 outline",
+   "whys": [
+    "Then you'd miss the 5% that are real.",
+    "",
+    "It won't settle by itself, and real alerts get lost among the false ones."
+   ],
    "simpler": "Fix the smoke alarm, don't take out the battery.",
    "example": "Asking for a keyword near the number drops alerts from 400 a day to 12 real ones."
   }

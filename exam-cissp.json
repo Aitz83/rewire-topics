@@ -20,6 +20,11 @@
    "answer": "The new outline, in force from 15 April 2027",
    "body": "Still eight domains, but weights and topics shift. Check your study guide matches your date.",
    "source": "About the exam · ISC2",
+   "whys": [
+    "The outline that counts is the one in force on your exam day, and the new one starts in April 2027.",
+    "",
+    "You don't get a choice. It depends on your date."
+   ],
    "simpler": "Study for the exam you'll sit, not the one before.",
    "example": "Someone booked for June has a 2024 book. They add the new topics: AI, post-quantum cryptography and supply chain."
   },
@@ -42,6 +47,11 @@
    "answer": "No, answers are final",
    "body": "So decide, move on, and keep about a minute and a bit for each question.",
    "source": "About the exam · ISC2",
+   "whys": [
+    "There's no review at the end. Each answer decides which question comes next.",
+    "No question can be changed once you've moved on.",
+    ""
+   ],
    "simpler": "It's a one-way street.",
    "example": "A hard question eats six minutes. That time comes straight out of the ones that follow."
   },
@@ -64,6 +74,11 @@
    "answer": "Society, the common good and public trust",
    "body": "The order of the canons matters: society, then honour, then your principals, then the profession.",
    "source": "Risk, governance and assets · Domains 1 and 2",
+   "whys": [
+    "Serving your employer matters, but it's third, after society and honour.",
+    "The profession is the last of the four.",
+    ""
+   ],
    "simpler": "People first, boss third.",
    "example": "An employer asks you to hide a flaw that endangers the public. The order tells you which duty wins."
   },
@@ -86,6 +101,11 @@
    "answer": "$10,000",
    "body": "Single loss is 200,000 × 0.5 = 100,000. Multiply by 0.1 a year.",
    "source": "Risk, governance and assets · Domains 1 and 2",
+   "whys": [
+    "That's the loss from one flood. It only happens once in ten years.",
+    "",
+    "That's the full value times 0.1, but a flood destroys only half."
+   ],
    "simpler": "Spread the bad day across the years.",
    "example": "A flood barrier costs $25,000 a year. On these numbers alone, it isn't worth it."
   },
@@ -108,6 +128,11 @@
    "answer": "No, it moves some of the cost, not the accountability",
    "body": "Customers and regulators will still look to you.",
    "source": "Risk, governance and assets · Domains 1 and 2",
+   "whys": [
+    "An insurer pays some of the costs. The data is still your responsibility.",
+    "",
+    "The size of the breach doesn't change who answers for it."
+   ],
    "simpler": "Car insurance doesn't drive for you.",
    "example": "The insurer pays for the investigation. The company still has to face its customers."
   },
@@ -130,6 +155,11 @@
    "answer": "Purge it, for example by cryptographic erase",
    "body": "Deleting only removes the pointers. Purging makes recovery infeasible, even in a lab.",
    "source": "Risk, governance and assets · Domains 1 and 2",
+   "whys": [
+    "Deleted files can be brought back with simple tools.",
+    "",
+    "A quick format leaves nearly all of the data in place."
+   ],
    "simpler": "Tearing out the contents page doesn't remove the chapters.",
    "example": "A buyer of second-hand drives runs a free tool. The purged ones give up nothing."
   },
@@ -152,6 +182,11 @@
    "answer": "Biba",
    "body": "It stops trusted data being spoiled by less trusted data.",
    "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "That one protects secrecy, with the opposite rules: no read up, no write down.",
+    "It stops conflicts of interest between competing clients.",
+    ""
+   ],
    "simpler": "Don't let muddy water into the clean tank.",
    "example": "A safety system won't take readings from an unverified sensor."
   },
@@ -174,6 +209,11 @@
    "answer": "It came from you and wasn't changed",
    "body": "Anyone with your public key can check it. For secrecy, encrypt with the receiver's public key.",
    "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "",
+    "A signature doesn't hide anything. Anyone with your public key can check it.",
+    "A signature alone doesn't prove when it was sent. That takes a trusted timestamp."
+   ],
    "simpler": "A wax seal shows who sent it, but doesn't hide the letter.",
    "example": "A contract is altered after signing. The check fails, and everyone can see it."
   },
@@ -188,6 +228,11 @@
    "answer": "Layer 3",
    "body": "Layer 2 is switches and MAC addresses. Layer 3 is IP. Layer 7 is applications.",
    "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "",
+    "Switches and MAC addresses work there.",
+    "That's where applications such as web and email work."
+   ],
    "simpler": "Layer 2 is the street. Layer 3 is the postal system between towns.",
    "example": "A fault stops traffic between two sites, but each site works inside. Look at layer 3."
   },
@@ -210,6 +255,11 @@
    "answer": "Human life",
    "body": "If an option protects people, it beats one that protects equipment.",
    "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "Data matters, but it can be restored. A life can't.",
+    "",
+    "Buildings can be repaired, so people come first."
+   ],
    "simpler": "People can't be restored from a backup.",
    "example": "A gas system that puts out fires could suffocate staff. Evacuation comes before release."
   },
@@ -224,6 +274,11 @@
    "answer": "Discretionary",
    "body": "Mandatory uses labels and clearances set by the system. Role-based follows your job.",
    "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "The system decides by labels and clearances, and an owner can't change that.",
+    "Access follows your job, set by admins, not by a file's owner.",
+    ""
+   ],
    "simpler": "Your house, your guest list.",
    "example": "Someone shares their own folder with a colleague. That's discretionary access."
   },
@@ -246,6 +301,11 @@
    "answer": "False acceptance",
    "body": "Type 2 lets the wrong person in. Type 1 only annoys the right one.",
    "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "",
+    "It's annoying, but the right person can try again.",
+    "For high security, letting in the wrong person does far more harm."
+   ],
    "simpler": "Turning a friend away is awkward. Letting a burglar in is a disaster.",
    "example": "The vault's reader is set to be strict, and staff sometimes have to try twice."
   },
@@ -268,6 +328,11 @@
    "answer": "Written permission and an agreed scope",
    "body": "Without them, it may be a crime, and nobody knows when to stop.",
    "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "",
+    "Backups are wise, but they don't give anyone permission to attack the system.",
+    "Testers may be given some details, but not every password."
+   ],
    "simpler": "Get the note from the owner before you pick the lock.",
    "example": "The testers find a partner's system on the network. It's out of scope, so they stop and ask."
   },
@@ -290,6 +355,11 @@
    "answer": "Warm site",
    "body": "A cold site takes days or weeks. A hot site is quicker but costs far more.",
    "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "It's cheaper, but it would take days or weeks to get running.",
+    "It easily meets four hours, but you'd pay much more than you need to.",
+    ""
+   ],
    "simpler": "An empty room, a half-set table, or dinner already served.",
    "example": "The warm site has equipment and links ready. Staff restore the latest data and start up."
   },
@@ -312,6 +382,11 @@
    "answer": "Parameterised queries",
    "body": "They keep the data apart from the command. Checking input helps as a second layer.",
    "source": "Secure software and mindset · Domain 8",
+   "whys": [
+    "",
+    "It tells attackers less, but the flaw is still there.",
+    "The app signs in to the database for the attacker, so its password doesn't matter."
+   ],
    "simpler": "Never let a customer write on your instruction sheet.",
    "example": "Someone types code in the name box. The database treats it as a very odd name."
   },
@@ -326,6 +401,11 @@
    "answer": "An emergency change: quick approval, a record and a later review",
    "body": "Emergencies need a faster process, not none.",
    "source": "Secure software and mindset · Domain 8",
+   "whys": [
+    "",
+    "Refusing would drag out the outage. There should be a quick path for this.",
+    "Without a record, nobody can check it or undo it later."
+   ],
    "simpler": "Ambulances may speed, but they still follow rules.",
    "example": "The on-call manager approves by phone, the change is logged, and it's reviewed on Monday."
   },
@@ -341,6 +421,11 @@
    "answer": "Follow the incident and reporting process",
    "body": "It protects the evidence, the customers and the colleague's right to a fair process.",
    "source": "Secure software and mindset · Domain 8",
+   "whys": [
+    "That could warn them, damage the evidence and put you in the wrong.",
+    "",
+    "That destroys evidence and skips a fair process."
+   ],
    "simpler": "Call the referee instead of starting a fight.",
    "example": "HR and security act on the logs. The customers affected are identified and told."
   },
@@ -356,6 +441,11 @@
    "answer": "Usually the step that comes first, unless harm is happening now",
    "body": "CISSP rewards the right order: understand, decide, then act. Live danger comes first.",
    "source": "Secure software and mindset · Domain 8",
+   "whys": [
+    "A fix chosen before you know the risk may be the wrong one. CISSP tests judgement.",
+    "Length tells you nothing about which answer is right.",
+    ""
+   ],
    "simpler": "Measure twice, cut once, unless something's on fire.",
    "example": "\"What should you do FIRST about a new cloud service?\" Work out the risk before you choose the control."
   }

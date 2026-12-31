@@ -3,6 +3,7 @@ F Cloud and DevOps
 
 S The idea · General practice
 R What DevOps means | The people who build software and the people who run it work as one team, with small changes, automation and quick feedback.
+B automation
 V flow | Plan: Agree on the next small change. | Build: Write it and test it automatically. | Release: Ship it the same way every time. | Run: Watch how it behaves. | Learn: Feed that into the next plan.
 E The chef eats in the restaurant. | A developer who gets the 3 am call fixes the cause by Friday, not the symptom.
 Q Which of these is the best sign that a team really does DevOps? | It has a team, a budget and job titles with DevOps in them | It bought a pipeline tool | *It ships small changes often and fixes problems fast | Tools and titles help, but the point is how work flows and how quickly the team learns.
@@ -36,6 +37,7 @@ E Put out the fire before you look for the match. | Payments return in four minu
 
 S Measuring · DORA
 R DORA's five measures | DORA is a long-running research programme. It measures how fast change flows and how stable it is, because good teams manage both.
+B stable
 V compare | Lead time: How long a change takes to go live. | Deploy often: How frequently you release. | Recovery time: How fast you fix a failed release. | Fail rate: How many releases cause trouble. | Rework rate: How many releases were unplanned fixes.
 E Speed and brakes, on one dashboard. | A team ships daily but a third of releases need fixing. The second number explains the tired faces.
 Q Which two DORA measures are about instability? | Lead time and recovery time | *Change fail rate and rework rate | Deployment frequency and lead time | The other three are about throughput: how quickly change moves and how fast a failed release is put right.

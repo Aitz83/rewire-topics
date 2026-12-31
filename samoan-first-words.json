@@ -7,6 +7,7 @@
    "title": "The core Samoan alphabet has 14 letters",
    "body": "Five vowels (a, e, i, o, u) and nine consonants (f, g, l, m, n, p, s, t, v). H, K and R turn up too, mostly in words borrowed from other languages and in casual speech.",
    "source": "Sounds · Ministry for Pacific Peoples",
+   "blank": "nine",
    "simpler": "Learn 14 letters and you can read almost any Samoan word out loud.",
    "example": "Kirikiti, the word for cricket, uses a borrowed K and R."
   },
@@ -29,6 +30,7 @@
    "title": "The ‘ mark is a letter you can hear",
    "body": "The inverted comma is a glottal stop, and it counts as a consonant. It's the little catch in the middle of \"uh-oh\".",
    "source": "Sounds · Ministry for Pacific Peoples",
+   "blank": "glottal stop",
    "diagram": {
     "type": "compare",
     "parts": [
@@ -124,6 +126,7 @@
    "title": "Manuia opens up a whole set of good wishes",
    "body": "Manuia le taeao is good morning, manuia le afiafi is good evening, manuia le pō is goodnight, and manuia le aso is have a good day.",
    "source": "Greetings · Ministry for Pacific Peoples",
+   "blank": "taeao",
    "simpler": "Learn one word, then swap the end for the time of day.",
    "example": "Finish a Friday call with \"manuia le fa‘a‘i‘uga o le vaiaso\", have a good weekend."
   },
@@ -252,6 +255,7 @@
    "title": "Mālō does more than say hello",
    "body": "Mālō lava is well done. Mālō le galue is great work, and mālō le taumafai praises someone's effort.",
    "source": "Cheering people on · Ministry for Pacific Peoples",
+   "blank": "well done",
    "simpler": "One word covers hello, well done and thanks for trying.",
    "example": "Call out \"mālō lava!\" when your niece finishes her speech."
   },

@@ -7,6 +7,7 @@
    "title": "Sunlight is about eight minutes old",
    "body": "Light takes 8.35 minutes to cover the 150 million km from the Sun to Earth. You see the Sun as it was, not as it is.",
    "source": "Sun and Earth · NASA",
+   "blank": "150",
    "simpler": "It's like getting a postcard that was sent eight minutes ago.",
    "example": "If the Sun went out right now, you'd still have about eight minutes of daylight."
   },
@@ -67,6 +68,7 @@
    "title": "The Moon swings between extremes",
    "body": "It reaches about 127°C in full sun and drops to about -173°C in the dark, because it has almost no air to hold heat.",
    "source": "The Moon · NASA",
+   "blank": "air",
    "simpler": "It has no blanket of air.",
    "example": "A rock in the sun could boil water, while one in deep shadow is colder than anywhere on Earth."
   },
@@ -89,6 +91,7 @@
    "title": "A day on Venus is longer than its year",
    "body": "It takes 243 Earth days to spin once, but only 225 to go around the Sun. It also spins backwards compared with Earth.",
    "source": "Rocky planets · NASA",
+   "blank": "backwards",
    "simpler": "Your birthday would come round before the day was over.",
    "example": "A slow turn takes 243 of our days. A trip round the Sun takes only 225."
   },
@@ -113,6 +116,7 @@
    "title": "Mars has a volcano as wide as a US state",
    "body": "The base of Olympus Mons covers about the same area as Arizona. It's the largest volcano in the solar system.",
    "source": "Rocky planets · NASA",
+   "blank": "Olympus Mons",
    "simpler": "It's so wide you couldn't see it was a mountain.",
    "example": "If you stood at the edge, the rest would curve away past the horizon."
   },
@@ -135,6 +139,7 @@
    "title": "Jupiter's red spot is a giant storm",
    "body": "The Great Red Spot is bigger than Earth and has been raging for well over a century.",
    "source": "Giant planets · NASA",
+   "blank": "Earth",
    "simpler": "It's a hurricane that never seems to end.",
    "example": "People with early telescopes sketched a spot there long before anyone had a camera."
   },
@@ -165,6 +170,7 @@
    "title": "Neptune has the wildest winds",
    "body": "They blow at more than 1,900 km an hour. Neptune takes about 165 Earth years to go around the Sun.",
    "source": "Giant planets · NASA",
+   "blank": "165",
    "simpler": "Its wind would beat any plane you've flown on.",
    "example": "A passenger jet goes about 900 km an hour. The wind there can be twice as fast."
   },
@@ -181,6 +187,7 @@
    "title": "Pluto has a moon half its own size",
    "body": "Charon is the largest of Pluto's five known moons. Sunlight takes about 5.5 hours to reach them.",
    "source": "Pluto · NASA",
+   "blank": "Charon",
    "simpler": "It's more like a pair than a planet with a moon.",
    "example": "A video call to Pluto would be hopeless. You'd wait 11 hours for a reply to \"hello\"."
   }

@@ -2,6 +2,7 @@ D Microsoft Purview
 
 S The big picture · Microsoft Learn
 R Purview protects data in four moves | Most of Purview fits one line: know your data, protect it, stop it leaking, and keep or delete it on time.
+B leaking
 V flow | Know it: Sensitive information types and classifiers find what you have. | Protect it: Sensitivity labels mark files and can encrypt them. | Stop it leaking: DLP warns or blocks when it's shared the wrong way. | Govern it: Retention keeps what you must and deletes what you shouldn't.
 E Find it, lock it, watch the doors, clear it out. | A clinic finds patient files, labels them, blocks them from personal email and deletes them when the law allows.
 
@@ -11,6 +12,7 @@ E Look before you lock. | A team that turned on blocking first had 300 calls in 
 
 S Sensitivity labels · Microsoft Learn
 R Labels and retention labels do different jobs | They sound alike and both sit on files. One is about who can open something, and the other is about how long it lives.
+B open
 V compare | Sensitivity label: Retention label | Says how sensitive it is: Says how long to keep it | Can encrypt and add markings: Can stop deletion, then delete on time | Stays with the file when it leaves: Works inside Microsoft 365 | One for each file: Also one for each file, separate from the first
 E One is a lock. The other is a use-by date. | A contract is labelled "Confidential" and kept for seven years. It carries both.
 

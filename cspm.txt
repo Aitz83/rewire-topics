@@ -3,6 +3,7 @@ F Cloud and DevOps
 
 S The idea · General practice
 R What CSPM does all day | Cloud security posture management keeps checking how your cloud is set up, compares it with a standard and tells you what to fix.
+B standard
 V flow | Find: List every resource in every cloud account. | Check: Compare each setting with a standard. | Rank: Put the risky ones first, not the loudest. | Fix: Send it to the owner, or correct it automatically. | Prevent: Block the same mistake next time.
 E It's a building inspector who never goes home. | Overnight, someone makes a storage account public for a test. By morning it's on the list with the owner's name beside it.
 C What kind of problem does CSPM look for? | Settings, not break-ins. Public storage, open ports, weak encryption, missing logs and accounts with too much access.
@@ -20,6 +21,7 @@ S What goes wrong most · General practice
 Q Which one should worry you most? | A test server with no backup | *A public storage account with customer files | A virtual machine with an old name tag that breaks the naming rules | Anyone can reach it, and it holds something worth taking. Exposure plus sensitive data is the worst pairing.
 E An open door matters more when the safe is behind it. | Both findings are marked high. The team fixes the public files first and the backup on Friday.
 R A long-lived link can be worse than a public folder | A shared access signature is a link with permission built in. If it leaks, whoever has it gets in, and it's hard to see who's using it.
+B shared access signature
 E It's a master key printed on a postcard. | In 2023, researchers found a Microsoft AI team's link in a public code repository. It opened 38 terabytes of internal data.
 C Why do machine identities matter so much in CSPM? | Apps and servers have accounts too. If one is hacked, the attacker gets everything that account can reach.
 E Steal the cleaner's keys and you can open every room they clean. | A web server's identity can read every storage account in the subscription. It only ever needed one.
@@ -30,6 +32,7 @@ E It's the spare key you forgot you gave out. | A demo site from two years ago s
 
 S Choosing what to fix · General practice
 R Four things turn a finding into a real risk | Can an attacker reach it? Is it weak? Can they go further from it? Is there something valuable at the end? The more yeses, the sooner you fix it.
+B reach
 V flow | Reachable: It's open to the internet or a partner. | Weak: It has a flaw or a bad setting. | Connected: Its account can reach other things. | Valuable: Customer data or a key system is at the end.
 E One loose brick is a chore. Four in a row is a ladder. | Of 3,000 findings, eleven have all four. Those eleven are this week's work.
 Q You have 4,000 open findings and three engineers. What's the best start? | Fix them in the order they were found | *Close the paths that lead to sensitive data | Switch off the noisy rules until the number looks better to managers | Volume isn't risk. Breaking one attack path can be worth more than closing hundreds of small findings.
@@ -65,4 +68,5 @@ E Look, decide, share out, fix, then lock. | A team that blocked first broke thr
 Q Which number best shows CSPM is working? | How many findings the tool produces | *How long serious findings stay open | How many rules are turned on | Fewer days open means less time for an attacker. Counting findings mostly measures the tool.
 E Judge the fire brigade by how fast it arrives. | Serious findings went from 60 days open to 9. That's the line the board remembers.
 R Automatic fixing needs a short, safe list | Let the tool correct things that are never right, such as public access on private storage. Leave anything that could stop a service to a person.
+B public access
 E Let the machine close windows, not demolish walls. | Public access is removed within minutes. Changing a firewall rule still opens a ticket.

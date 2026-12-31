@@ -2,10 +2,12 @@ D Samoan: First words
 G Samoan
 S Sounds · Ministry for Pacific Peoples
 R The core Samoan alphabet has 14 letters | Five vowels (a, e, i, o, u) and nine consonants (f, g, l, m, n, p, s, t, v). H, K and R turn up too, mostly in words borrowed from other languages and in casual speech.
+B nine
 E Learn 14 letters and you can read almost any Samoan word out loud. | Kirikiti, the word for cricket, uses a borrowed K and R.
 Q How do you say the letter G in Samoan? | Like the "g" in "garden" | *Like the "ng" in "song" | Like the "j" in "jungle" | The G makes a soft "ng" sound, the same as "ng" in te reo Māori.
 E Hum the end of "sing". That's your G. | Gagana, meaning language, sounds like "nga-nga-na".
 R The ‘ mark is a letter you can hear | The inverted comma is a glottal stop, and it counts as a consonant. It's the little catch in the middle of "uh-oh".
+B glottal stop
 V compare | Without the mark: With the mark | fai (to do): fa‘i (banana) | ulu (head): ‘ulu (breadfruit) | mai (from): ma‘i (sickness)
 E Two words can look the same until you notice the small mark. | Tell someone your ulu hurts and it's your head. Your ‘ulu would be your breadfruit.
 Q What does a line over a vowel, as in ā, tell you? | Say it louder | Say it with a rising tone | *Hold the sound for longer | The line is called a macron. A long vowel is slightly drawn out, and it can change what a word means.
@@ -22,6 +24,7 @@ E Manuia is a good word to know, as it's in lots of well-wishes. | Turn it back 
 C How do you say goodbye? | Tōfā, or fā for short. Tōfā soifua is the more respectful way to say it.
 E Fā is "bye", tōfā is "goodbye", and tōfā soifua is "farewell, and be well". | You might call fā to your mates and say tōfā soifua to your minister.
 R Manuia opens up a whole set of good wishes | Manuia le taeao is good morning, manuia le afiafi is good evening, manuia le pō is goodnight, and manuia le aso is have a good day.
+B taeao
 E Learn one word, then swap the end for the time of day. | Finish a Friday call with "manuia le fa‘a‘i‘uga o le vaiaso", have a good weekend.
 S Manners · Ministry for Pacific Peoples
 Q You need to walk in front of people who are sitting and talking. What do you say? | Mālō lava | Fa‘afetai | *Tulou | Tulou means excuse me. Mālō lava is well done, and fa‘afetai is thank you.
@@ -50,6 +53,7 @@ C How do you say 20? | Lua sefulu, which is "two tens".
 E Put the small number first to count the tens. | Tolu sefulu is 30, built the same way.
 S Cheering people on · Ministry for Pacific Peoples
 R Mālō does more than say hello | Mālō lava is well done. Mālō le galue is great work, and mālō le taumafai praises someone's effort.
+B well done
 E One word covers hello, well done and thanks for trying. | Call out "mālō lava!" when your niece finishes her speech.
 C What does fa‘amālosi pea mean? | Keep going, or stay strong. Mālosi is strong.
 E It's what you'd shout from the sideline. | Send it to a friend halfway through their exams.

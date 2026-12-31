@@ -2,6 +2,7 @@ D Privacy and AI Law
 
 S New Zealand privacy · Privacy Commissioner
 R New Zealand privacy law is built on principles | The Privacy Act 2020 has 13 information privacy principles, plus 3A. They cover information from collection to disposal. This is general learning, not legal advice.
+B 13
 E They're road rules for people's information. | A gym asks for a passport number to sell a day pass. The first question is whether it needs it at all.
 C What does principle 1 ask? | Only collect personal information you need for a lawful purpose linked to what you do.
 E Don't pack things you won't use on the trip. | A newsletter form asks for a birth date. No one can say why, so the field goes.
@@ -54,6 +55,7 @@ E Put your badge on the car and you answer for the brakes. | A firm relabels a v
 
 S Putting it to work · Privacy and AI governance
 R There's no single AI law in New Zealand | Existing laws still apply to AI, including the Privacy Act, consumer law and human rights law.
+B consumer law
 E A new tool doesn't mean the old rules stop. | An AI system turns people down unfairly because of age. "The computer did it" isn't a defence.
 C What does ISO/IEC 42001 give you? | A management system for AI: roles, risk checks, controls and steady improvement. You can be certified against it.
 E It's ISO 27001's younger sibling, for AI. | A supplier shows its certificate. You still ask what the certificate covers.

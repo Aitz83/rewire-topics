@@ -2,12 +2,14 @@ D Microsoft Entra
 
 S The big picture · Microsoft Learn
 R Entra is a family, and Entra ID is one member | Entra ID, once called Azure AD, handles sign-in. The family also covers identity governance, private and internet access, external users, workload identities and verified credentials.
+B Azure AD
 E Entra is the brand on the building. Entra ID is the front desk. | A job ad asks for "Entra experience". One candidate has only managed users. Another has also run access reviews and secured app identities.
 C What's a tenant? | Your organisation's own separate instance of Entra ID, with its own users, apps and policies.
 E It's your flat in a big apartment block: same building, separate locks. | Two companies merge and each has a tenant. Staff can't simply share apps until the tenants are connected or combined.
 Q Is Entra ID just Active Directory in the cloud? | Yes, it's the same product running on Microsoft's own domain controllers | *No, it uses web protocols and has no group policy or domain controllers | Only in hybrid setups | Active Directory uses Kerberos and LDAP. Entra ID uses OAuth, OpenID Connect and SAML.
 E They do a similar job in different languages. | An old app only speaks LDAP. It can't sign in to Entra ID directly, so the team keeps a domain or adds a service that translates.
 R Identity is the new front door | People work from anywhere on any network, so who you are matters more than where you plug in. That makes Entra ID a prime target.
+B network
 E When there's no office wall, the ID check is the wall. | An attacker never touches the company network. They steal one password and one MFA approval, and read email from a café.
 C Entra roles and Azure roles: what's the difference? | Entra roles control the directory, such as users and apps. Azure roles control resources, such as virtual machines and storage.
 E One runs the staff list. The other runs the machinery. | Someone is an Owner of an Azure subscription but can't reset a password. That needs an Entra role.
@@ -20,6 +22,7 @@ E It's a spare tyre that also warns you about punctures. | A staff member reused
 C What is pass-through authentication? | Entra ID hands the password check to an agent on your own network, so Active Directory gives the answer.
 E The front desk phones head office to check every visitor. | The link to head office goes down and nobody can sign in, although Microsoft 365 is healthy.
 R Guard the sync server like a domain controller | Entra Connect holds powerful rights in both worlds. Whoever controls it can affect on-premises and cloud accounts.
+B Entra Connect
 E It's the bridge between two islands, so put guards on it. | A sync server is treated as an ordinary server and shared with other tools. An attacker gets in through one of those tools and reaches both directories.
 Q Should your cloud Global Administrators be synced from Active Directory? | Only the two that you use most often | *No, keep them cloud-only | Yes, so there's only one account to disable | If on-premises is breached, synced admin accounts give the attacker a path into the cloud.
 E Don't keep the cloud keys in the building most likely to be burgled. | An attacker takes over Active Directory and resets every password they can. The cloud-only admins aren't there to be reset.
@@ -28,6 +31,7 @@ E Several small helpers replace one heavy machine. | A company buys a business w
 
 S Sign-in methods · Microsoft Learn
 R Not all MFA is equal | Text messages and simple approvals can be phished or worn down. Passkeys, security keys and certificates resist phishing.
+B Passkeys
 E A code can be read out to a scammer. A key that checks the address can't. | A fake sign-in page passes the victim's code to the real site within seconds. A colleague with a passkey clicks the same link and nothing happens.
 C What does number matching stop? | Approving a prompt you didn't start. You have to type the number shown on the sign-in screen.
 E You can't say yes by accident if you have to know the number. | An attacker sends prompts at midnight. The sleepy user can't approve one, because they don't have the number.
@@ -36,6 +40,7 @@ E It's a day pass while your real badge is printed. | A new starter gets a pass 
 C Device-bound or synced passkey: what's the difference? | A device-bound passkey never leaves its hardware. A synced one is copied between your devices by a provider.
 E One is a key you carry. The other is a key with safe copies. | Admins get hardware keys that can't be copied. Other staff use synced passkeys, because a lost phone is then no drama.
 R Protect the moment someone registers a method | If an attacker with a password can add their own phone, MFA now protects the attacker. Put conditions on registration.
+B phone
 E Don't let a stranger cut themselves a key while they're standing in your kitchen. | A new account has no MFA yet. An attacker with the default password registers first, and the real person is locked out.
 Q What's the weak point of self-service password reset? | It's slow, so people call the help desk | *Weak reset methods, such as only an email or SMS | It needs a licence | A reset is another way in, so it should be as strong as sign-in.
 E A strong front door is no help if the spare key is under the mat. | A scammer takes over someone's phone number. With SMS as the only reset method, they get the account as well.
@@ -44,6 +49,7 @@ E It refuses the passwords everyone would guess first. | Half the staff would pi
 
 S Risk and protection · Microsoft Learn
 R ID Protection scores every sign-in | It looks for things like leaked passwords, anonymous networks and password spray, then gives a risk level that your policies can act on.
+B password spray
 E It's a bank noticing a card payment that doesn't look like you. | A sign-in arrives from an anonymising network. The user is asked for MFA, and an attacker with only the password stops there.
 C Name the three reports in ID Protection. | Risky users, risky sign-ins, and risk detections.
 E Who's in trouble, which sign-in was odd, and what exactly was noticed. | An analyst starts with a risky user, opens the odd sign-in, then sees the detection: a password spray.
@@ -62,28 +68,33 @@ E One is the recipe. The other is the dish on your table. | A supplier registers
 Q Delegated or application permission: which works with no user signed in? | Delegated | *Application | Neither | Application permissions act as the app itself, often across every mailbox or file, and always need admin consent.
 E Delegated borrows your hands. Application has hands of its own. | A tool asks for permission to read mail. As delegated, it reads one person's mail. As application, it can read everyone's.
 R Consent phishing doesn't need your password | An attacker's app asks for access and the user clicks Accept. Resetting the password doesn't remove the app's permission.
+B Accept
 E You didn't lose your key. You signed a form letting someone in. | A "document viewer" asks to read mail and stay signed in. The password is reset, but the app keeps reading until its consent is removed.
 C What's a sensible user consent setting? | Let users consent only to low-impact permissions from verified publishers, and send everything else to an admin.
 E Small, known things are fine. Anything bigger needs a grown-up. | A user wants a calendar add-on that asks for every file. They send a request, and a reviewer suggests a safer one.
 Q Why turn on the admin consent workflow? | It lets users approve apps themselves with a manager's help | *Blocked users can ask properly instead of working around you | It gives users admin rights | Named reviewers get the request, with the permissions listed.
 E If you lock a door, put a bell next to it. | Without the workflow, people used personal accounts for a tool. With it, requests arrive and most are answered the same day.
 R An app's owner is as powerful as the app | Owners can add a new secret and sign in as the app. Check who owns anything with strong permissions.
+B secret
 E Whoever can cut keys for the van can drive the van. | A junior developer owns an app that can write to the whole directory. Nobody meant to give them that power.
 Q Which is the best choice for an app hosted in Azure? | A client secret in the code | A certificate in a file | *A managed identity | Azure handles the credential, so there's nothing to leak or rotate.
 E The best secret is one nobody has to keep. | A secret in a config file is copied into a code repository. With a managed identity, there would have been nothing to copy.
 C What is workload identity federation? | Trusting a token from another system, such as GitHub, so your pipeline needs no stored secret.
 E You accept the other site's badge, but only for the exact person you named. | A build pipeline gets a short-lived token for each run. No long-lived key sits in its settings.
 R Bind federated credentials tightly | Name the exact repository and environment. A broad match lets any branch, or anyone who can open one, act as your app.
+B repository
 E "Anyone from that company" is too loose. Name the person. | A trust accepts any branch of a repository. A contributor makes a branch and deploys to production from it.
 
 S Roles and admin accounts · Microsoft Learn
 R Aim for fewer than five Global Administrators | That role can do nearly anything. Most daily tasks have a smaller role that fits.
+B smaller
 E Not everyone in the kitchen needs the safe code. | Eleven people hold the role "just in case". A review finds that nine need only user, Exchange or security roles.
 C What are administrative units for? | Limiting an admin role to part of the directory, such as one region or department.
 E You're the manager of this floor, not the whole building. | A school's IT person can reset passwords for their own school's staff only.
 Q Why keep admin accounts separate from everyday accounts? | Each account needs its own licence to be secure | *Email and web browsing put the account at risk | It saves licences | The account that opens attachments shouldn't also control the directory.
 E Don't wear the master key while you're out shopping. | An admin clicks a bad link in their normal mailbox. The attacker gets a normal account, not control of the tenant.
 R Some roles are stronger than they sound | Roles that manage apps or authentication methods can lead to full control. Protect them like Global Administrator.
+B authentication methods
 E The person who makes the badges can make themselves any badge. | An application admin adds a secret to an app that has high permissions, then signs in as the app.
 
 S External users and devices · Microsoft Learn
@@ -92,6 +103,7 @@ E They bring their own ID, and you decide which rooms they can enter. | A partne
 Q What do cross-tenant access settings control? | *Which organisations you work with, and whether you trust their MFA | Which country your data is stored in, and who can move it between regions | Licence sharing | You can set a strict default, then open up for named partners.
 E It's the list of companies whose badges you accept. | The default blocks everyone. Two named partners are allowed, and their MFA is trusted.
 R Guests pile up quietly | Projects end but guest accounts stay. Set an expiry or a regular access review, and give each guest a sponsor.
+B sponsor
 E Visitors rarely hand back their passes. | A review finds 400 guests, most silent for a year. Removing them closes doors nobody was watching.
 C Registered, joined, hybrid joined: which one suits a new company laptop? | Entra joined. Registered suits personal devices, and hybrid joined is for those that still need Active Directory.
 E Registered is a visitor's car, joined is a company car, and hybrid is a company car with two sets of papers. | A company still hybrid joins every new laptop from habit. When it tests, nothing it uses needs that any more.
@@ -102,6 +114,7 @@ E You're walked to one room instead of being given the building. | A contractor 
 Q What does Entra Internet Access add? | A private network link to each of your office sites | *Filtering of web traffic, with identity in the decision | Faster downloads | It's a secure web gateway that can work with Conditional Access.
 E It's a web filter that knows who's asking. | The marketing team can post on social media sites. Staff on finance machines can't.
 R Watch non-interactive sign-ins too | Apps refresh tokens in the background, and a stolen token shows up there, not in the interactive log. Many teams never collect it.
+B refresh
 E The front door camera won't show someone using the side door. | An investigation finds nothing in the normal log. The background log shows a stolen token used for days from another country.
 C How long does Entra keep sign-in logs by itself with a P1 or P2 licence? | 30 days. Send them to Log Analytics or storage if you need them longer.
 E The tape loops every month unless you save it. | A breach is found in week seven. The first sign-in has gone, because nobody exported the logs.

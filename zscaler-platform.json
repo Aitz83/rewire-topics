@@ -14,6 +14,7 @@
    "title": "Zscaler connects people to apps, not networks",
    "body": "A VPN puts you on the network. Zscaler joins one user to one app, so there's no network to move around in.",
    "source": "Zero Trust Exchange · Zscaler Help and FAQ",
+   "blank": "VPN",
    "simpler": "A VPN gives you a key to the building. This walks you to one room.",
    "example": "A contractor needs one web app. They never see the file servers, not even by name."
   },
@@ -52,6 +53,7 @@
    "title": "Hiding an app isn't the same as securing it",
    "body": "ZPA removes the open door, but a stolen session or a weak app is still a risk. You still need MFA, device checks and patching.",
    "source": "Zero Trust Exchange · Zscaler Help and FAQ",
+   "blank": "MFA",
    "simpler": "A hidden house can still be robbed by someone with the key.",
    "example": "Someone steals a signed-in session from a laptop. A device check and MFA are what stop them."
   },
@@ -134,6 +136,7 @@
    "title": "ZIA and ZPA run on separate infrastructure",
    "body": "Zscaler keeps them apart so your public and internal traffic never mix on the same device.",
    "source": "Cloud architecture · Zscaler Help",
+   "blank": "traffic",
    "simpler": "Two separate pipes, so the water never mixes.",
    "example": "A problem in the web service doesn't put your private app traffic on the same machine."
   },
@@ -342,6 +345,7 @@
    "title": "No TLS inspection means very little security",
    "body": "Most web traffic and most malware is encrypted. Without inspection, DLP and sandboxing never see the content.",
    "source": "TLS inspection · Zscaler Help",
+   "blank": "encrypted",
    "simpler": "It's a guard checking sealed envelopes by weight.",
    "example": "A user uploads a customer list to a personal site. Without inspection, the log only shows a visit."
   },
@@ -372,6 +376,7 @@
    "title": "Review your bypass list like firewall rules",
    "body": "Every bypass is a blind spot. Give each one an owner, a reason and a review date.",
    "source": "TLS inspection · Zscaler Help",
+   "blank": "owner",
    "simpler": "Every gap in the fence needs a name on it.",
    "example": "A bypass added for a project in 2022 is still there. Nobody remembers why, so it goes."
   },
@@ -404,6 +409,7 @@
    "title": "The user never learns the app's real address",
    "body": "ZPA gives the device a synthetic IP. The real IP is never passed along the connection.",
    "source": "Private Access (ZPA) · Zscaler Help",
+   "blank": "synthetic",
    "simpler": "You're given a room number that means nothing outside.",
    "example": "An attacker on the laptop sees an address that doesn't exist on the real network, so there's nothing to scan."
   },
@@ -594,6 +600,7 @@
    "title": "ZDX helps security keep its friends",
    "body": "When someone says \"Zscaler is slow\", ZDX can show whether it's really their Wi-Fi. That stops needless bypasses.",
    "source": "Digital Experience (ZDX) · Zscaler Help",
+   "blank": "Wi-Fi",
    "simpler": "Proof stops the blame game.",
    "example": "A director wants security switched off. The chart shows their hotel Wi-Fi was the slow part."
   },
@@ -626,6 +633,7 @@
    "title": "Run App Connectors in pairs at least",
    "body": "One connector is a single point of failure for every app behind it. Add enough that you can lose one, or patch one, at peak time.",
    "source": "Rollout tips · Field practice, not from Zscaler's docs",
+   "blank": "single point of failure",
    "simpler": "Never have only one bridge.",
    "example": "One connector is updated at noon and 12 apps go dark. With two, nobody notices."
   },
@@ -656,6 +664,7 @@
    "title": "Roll out TLS inspection in rings",
    "body": "Start with IT, then a friendly team, then everyone. Developer tools often keep their own certificate stores and break first.",
    "source": "Rollout tips · Field practice, not from Zscaler's docs",
+   "blank": "certificate",
    "simpler": "Test the water with your own toe first.",
    "example": "IT finds that a coding tool breaks on day one. It's fixed before 500 developers ever see it."
   },
@@ -680,6 +689,7 @@
    "title": "Post-quantum traffic is already on your network",
    "body": "Current browsers use hybrid key exchange by default. If your proxy can't handle it, sessions get downgraded, broken or skipped.",
    "source": "Post-quantum · Zscaler blog, Nov 2026",
+   "blank": "hybrid",
    "simpler": "The new traffic is already here, whether you planned for it or not.",
    "example": "A team thinks this is a 2030 problem. A log shows that half its visits already use it."
   },

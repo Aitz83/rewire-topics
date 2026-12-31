@@ -10,54 +10,70 @@ E Listen for the verb. | "Keep for seven years" means retention. "Stop it being 
 
 S Information protection · SC-401 outline
 Q You must detect your exact customer numbers, not just anything that looks like them. What do you use? | A keyword list | *Exact data match | A trainable classifier | It compares content with a protected copy of your real values, which cuts false alarms.
+N A list finds words. It can't check a number against your real records. | It learns kinds of document, so it can't recognise your exact numbers.
 E Check against the real guest list, not "anyone in a suit". | A random nine-digit number passes. A real customer's number is caught.
 C When is a trainable classifier the right choice? | When content is recognised by what it's about, not by a pattern, such as contracts or CVs.
 E You can't describe it with a rule, but you know it when you see it. | No pattern describes a legal agreement. A classifier learns from examples of them.
 Q Staff fill in a standard form. You want to detect filled-in copies. What fits? | Exact data match on the form's title | *Document fingerprinting | Optical character recognition | It turns the blank form into a pattern and looks for documents built on it.
+N Exact data match compares values from a database. It doesn't recognise a form. | It reads text in images. It doesn't know which form it's looking at.
 E Recognise the form by its shape, whatever's written on it. | A completed patent form is spotted in an email, though every answer is different.
 Q Card numbers are leaking inside screenshots. What do you need to turn on? | A fingerprint of each kind of card | *Optical character recognition | Double Key Encryption on every image | OCR reads text in images so your existing rules can see it.
+N A fingerprint recognises a form's layout. It can't read a number in a picture. | That locks files so that fewer people can open them. It doesn't find card numbers.
 E Give the scanner reading glasses. | A photo of a card is sent in Teams. With OCR on, the same card rule catches it.
 C What does a sensitivity label for containers control? | Settings on the Team, group or site, such as privacy, guests and unmanaged devices. It doesn't label the files inside.
 E It sets the rules for the room, not the papers in it. | A "Confidential" team blocks guests. Its documents still need their own labels.
 Q Which kind of auto-labelling works on files already sitting in SharePoint? | Client-side, in Word | *Service-side policy | Neither | Client-side works while a person is editing. Service-side works on stored files and email in transit.
+N It suggests or applies a label while someone has the file open. | Service-side can do it, with files already stored in SharePoint.
 E One reminds the writer. The other sweeps the shelves. | A policy finds 60,000 old files with bank details. Run it in simulation first, then switch it on.
 C How does label priority matter? | Higher priority means more sensitive. It decides which label wins and whether someone is lowering a label.
 E It's the order of the ladder. | Moving from Highly Confidential to General is a step down, so the user must give a reason.
 Q You need email that you can revoke or let expire for outside readers. What do you need? | DLP | *Microsoft Purview Advanced Message Encryption | A mail flow rule that adds a disclaimer to the message | Basic Message Encryption protects the message. Advanced adds expiry and revoking, for messages read in the portal.
+N DLP can block or encrypt a message as it's sent, but not take it back. | A disclaimer adds text. It can't take a message back.
 E A letter you can still tear up after posting it. | A quote goes to the wrong client. The sender's admin revokes it before it's opened.
 Q Files on an old file server need finding and labelling. What do you use? | Cloud auto-labelling with a mapped network drive | *The Purview Information Protection scanner | Content explorer | It runs on your own Windows server and goes through file shares and SharePoint Server.
+N It works on files in SharePoint, OneDrive and Exchange, not on a drive in your office. | It shows what's in Microsoft 365. It can't scan your file server.
 E Send someone to walk the old warehouse. | Its first run, in discovery mode, finds 8,000 files with tax numbers.
 
 S DLP and retention · SC-401 outline
 Q Two DLP rules match the same file. One warns, and the other blocks. What happens? | The rule that was created first applies | *The most restrictive action applies | Neither applies, and the admin is told | If they're equally strict, rule priority settles it.
+N Age doesn't decide it. How strict each action is does. | One always applies. Two matches don't cancel out.
 E The stricter parent wins. | A file has both a card number and a health record. The block applies, though the warning rule also matched.
 Q You need to stop files being copied to USB sticks. What do you use? | An Exchange DLP policy with a block action | *Endpoint DLP on onboarded devices | A retention label on every USB stick | The device must be onboarded to Purview. Defender for Endpoint onboarding counts.
+N It only covers email, not files copied from a laptop. | A label says how long to keep content. It can't stop a copy.
 E Put a guard at the USB port, not just at the mailroom. | An employee drags a labelled file to a stick. It's blocked, with a note saying why.
 C What does Adaptive Protection do? | It links insider risk levels to DLP and other controls, so stricter rules apply only to people whose risk has gone up.
 E The rules tighten for one person, not for everybody. | A leaver starts downloading heavily. Their DLP goes from "warn" to "block", and nobody else notices.
 C What's the difference between a retention policy and a retention label? | A policy covers whole places, such as all mailboxes. A label goes on single items and moves with them.
 E One is a rule for the room. The other is a sticker on the file. | All chats are kept for a year by policy. One contract has a label that keeps it for ten.
 Q One rule says delete after 3 years. Another says keep for 7. What happens to the item? | Deleted at 3 years | *Kept for 7 years, then deleted | An admin decides each time | Retention wins over deletion, and the longest retention wins.
+N Keeping always beats deleting, so it can't go yet. | The rules decide by themselves, in a fixed order.
 E When in doubt, it stays. | Someone fears a new clean-up policy will destroy tax records. The 7-year rule still protects them.
 C What's an adaptive scope? | A retention scope built from a query, such as department or country, that updates itself as people change.
 E The list keeps itself up to date. | A person moves to Legal. By the next update, Legal's retention settings apply to them.
 Q You need to prove a record hasn't been edited or deleted. What do you use? | A retention policy that covers the whole site | *A retention label that marks it as a record | A DLP policy | Records limit what people can do. Regulatory records go further, and even admins can't remove the label.
+N It keeps a copy, but people can still edit the original. | It stops data leaking. It doesn't stop editing.
 E Put it in a glass case. | An auditor opens a signed contract from 2024. It can be shown that nobody has changed it.
 Q Someone asks why a mailbox is keeping old email. Which tool answers fastest? | Content explorer | *Policy lookup | Activity explorer | It shows which retention policies and labels apply to a user, site or group.
+N It shows which sensitive items you have, not why they're kept. | It shows what people did with files, not the policies on a mailbox.
 E Ask "which rules cover this address?" | It shows a forgotten policy from 2022 that covers every mailbox.
 
 S Risks, alerts and activities · SC-401 outline
 Q You need to know what was labelled, copied or printed last week. Where do you look? | Content explorer | *Activity explorer | Compliance Manager | Content explorer shows what you have. Activity explorer shows what was done with it.
+N It shows where sensitive files are now, not what happened to them. | It scores how well you meet regulations.
 E The stock list and the door camera. | It shows one user lowering 40 labels on a Friday afternoon.
 C Why does Insider Risk Management hide names by default? | To protect privacy and keep the first look fair. Only people with the right role see who it is.
 E Look at the actions before you see the face. | An analyst sorts "User 7" on facts, not on whether they like the person.
 Q You want alerts on people who are leaving. Which connection makes the policy much better? | A firewall log | *The HR connector | A label policy | It brings in resignation dates, which start the "data theft by departing users" checks.
+N It shows network traffic. It doesn't know who's leaving. | It publishes labels to people. It has no leaving dates.
 E The policy needs to know who's packing up. | A resignation on Monday adds weight to a big download the Friday before.
 Q An investigation needs to know which emails an attacker opened. What do you check in Purview Audit? | The user's interactive sign-in logs | *The MailItemsAccessed event | The mailbox's retention policy | It shows mail being read, which helps you work out what was exposed.
+N They show that the attacker got in, but not which messages they opened. | It shows how long mail is kept, not who read it.
 E It's the record of which letters were opened. | The attacker opened 31 emails, not the whole mailbox. That changes who has to be told.
 C What's the job of a legal hold in eDiscovery? | To keep content exactly as it is for a case, even if people edit or delete it.
 E Freeze the scene. | A manager deletes a chat. The copy on hold is still there for the lawyers.
 Q You need to see sensitive data being typed into AI apps. Where do you start? | Exchange admin centre | *Data Security Posture Management for AI in Purview | Azure Monitor, with a workbook for web traffic | It shows AI use and risky prompts, and offers ready-made policies.
+N It manages mailboxes and mail flow, not AI use. | It could show visits to a site, but not what was typed.
 E It's the window onto what people tell the chatbots. | It shows tax numbers going into an outside AI site. The team starts from the suggested DLP policy.
 P Alerts from a new DLP policy are 95% false. | What do you do? | Turn it off | *Go back to simulation, tune the conditions and confidence, and retest | Tell analysts to ignore them until the policy has settled down | An alert people ignore protects nothing.
+N Then you'd miss the 5% that are real. | It won't settle by itself, and real alerts get lost among the false ones.
 E Fix the smoke alarm, don't take out the battery. | Asking for a keyword near the number drops alerts from 400 a day to 12 real ones.

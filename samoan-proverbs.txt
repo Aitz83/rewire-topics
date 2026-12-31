@@ -2,12 +2,14 @@ D Samoan: Proverbs (alagā‘upu)
 G Samoan
 S Using proverbs · Oratia Books and Samoan proverbs, Wikipedia
 R Alagā‘upu carry a story in one line | They come from fishing, pigeon catching, weather, wars and legends. Speakers use them to teach, praise or warn without being blunt.
+B legends
 V hub | Alagā‘upu: short sayings with a story behind them | Sea: canoes, reefs, nets and winds | Bush: birds, trees and planting | Legends: Nafanua, Pili, Tuna and Fata | Family: children, elders and home
 E Know the story and you'll know when to use it. | Many of these were written down by George Pratt in his 1862 dictionary.
 C Why might you see the same proverb written in different ways? | Older books leave out the macrons, families say things differently, and villages keep their own versions. Use the wording your elders use.
 E Different spelling, same wisdom. | "E lele le toloa" and "A lele le toloa" both start the saying about the duck and the water.
 S Unity and helping · Pratt's dictionary (1862), Seiuli (2017) and common sayings
 R E so‘o le fau i le fau | Join fibre to fibre. One strip of hibiscus bark snaps, but strips tied together make a strong rope. It's used to say our strength is in unity.
+B rope
 E Tie us together and we hold. | Good for a team, or two families joining at a wedding.
 C What does "Ua aofia i le futiafu e tasi" mean? | Gathered in one pool. When a river dries up, the only water left is in the basin under the waterfall. It describes people who are of one mind.
 E Everyone has ended up in the same place. | Use it when a long family meeting finally agrees.
@@ -19,6 +21,7 @@ C What does "E lē sili le tā‘i i lo le tapua‘i" teach? | Doing the work is
 E The people cheering are part of the win. | Elders on shore prayed while others drove the fish into the net.
 S Humility and care with words · Pratt's dictionary (1862), and Oratia Books
 R Ia lafoia i le alogalu | May my words be thrown onto the face of the wave, where swimming is easy. A speaker uses it to ask for kindness.
+B kindness
 E Please go easy on me. | Good near the start of your first speech.
 C What does "E pala le ma‘a, ‘ae lē pala ‘upu" warn about? | Stones rot, but words don't. Once you've said something, it can outlive you.
 E Think before you speak, and before you post. | It works for a family argument and for social media.
@@ -30,6 +33,7 @@ Q "E poto le tautai, ‘ae sesē lana atu i ama." Who is it about? | A lazy fish
 E Everyone misses one sometimes. | Say it to a colleague who's hard on themselves after an error.
 S Wisdom and leadership · Pratt's dictionary (1862), and AUT thesis
 R Se‘i lua‘i lou le ‘ulu taumamao | Pick the breadfruit on the far branches first. Do the hardest part while you're fresh, and leave the easy ones for later.
+B hardest
 E Hard thing first. | It works for study, for chores and for a difficult phone call.
 C What does "Se‘i moe le toa" advise? | Let the ironwood sleep. Tuna, Fata and Ulumasui couldn't agree how to cut up an anchor made of toa wood, so they left it on the beach until the next day.
 E Sleep on it. | Good advice before you reply to an angry message.
@@ -43,6 +47,7 @@ C What does "Talo lua Tuna ma Fata" ask of you? | To pray for both sides. Savea 
 E Don't pick a favourite. Care for both. | It suits a mediator, or a parent with two children fighting.
 S Home and belonging · Oratia Books, and Western Pacific Fishery Council
 R E lele le toloa, ‘ae ma‘au lava i le vai | The toloa, a wild duck, may fly far, but it always comes back to water. People living overseas stay tied to Samoa.
+B overseas
 E You can leave, but you still belong. | It's often used for Samoans in New Zealand, Australia and the United States.
 C Finish it: "E malu i fale, …" | "… e malu fo‘i i fafo." Safe at home, safe outside. If a family is strong inside, it'll be strong in the world.
 E Look after home first. | It's a good line for a parents' evening or a family meeting.
@@ -52,6 +57,7 @@ Q "‘O le mea uliuli i le mata o le tuagane ‘o lona tuafafine." What is a sis
 E She's the most precious part of how he sees. | You may hear it when a brother speaks at his sister's wedding.
 S Hard times and good ones · Pratt's dictionary (1862), and AUT thesis
 R E lutia i Puava, ‘ae māpū i Fagalele | It's hard paddling at Puava, but there's rest at Fagalele. Puava is a rough point at sea and Fagalele is a calm bay.
+B calm
 E Keep going. The calm bay is close. | It's a strong line for a graduation, or after a long illness.
 C What does "Ia pa‘ū se toa, ‘ae toe tū se toa" say? | When one warrior falls, let another stand. Others carry on the work of those we lose.
 E Someone picks up the staff. | It suits a funeral, a retirement or a story about the Mau.

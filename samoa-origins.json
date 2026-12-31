@@ -7,6 +7,7 @@
    "title": "There's more than one creation story",
    "body": "Tagaloa, god of the heavens, is in most of them, but families and districts tell the details differently. Missionary George Turner wrote down several versions side by side in the 1800s.",
    "source": "How the world began · George Turner, Samoa (1884)",
+   "blank": "Tagaloa",
    "simpler": "Different tellings aren't mistakes. Each belongs to someone.",
    "example": "If your family tells a story another way, that version is worth writing down."
   },
@@ -15,6 +16,7 @@
    "title": "Tagaloa rolled down stones to make the islands",
    "body": "In one telling he wanted a place to stand under the heavens, so he rolled down a rock that became Savai‘i, then another that became Upolu. Others say the islands were fished up from the sea.",
    "source": "How the world began · George Turner, Samoa (1884)",
+   "blank": "Upolu",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -80,6 +82,7 @@
    "title": "Manu‘a comes first in many traditions",
    "body": "The small eastern group of Manu‘a is remembered as the first land, and Tui Manu‘a as the oldest great title. Later power moved west to Upolu and Savai‘i.",
    "source": "First places and families · History of Samoa, Wikipedia",
+   "blank": "Upolu",
    "simpler": "The smallest islands hold the oldest honour.",
    "example": "The last Tui Manu‘a, Elisala, died in 1909. Manu‘a is part of American Samoa today."
   },
@@ -88,6 +91,7 @@
    "title": "Pili shared Upolu among his children",
    "body": "Pili came from Manu‘a and married the daughter of the Tui Ā‘ana. The districts of Upolu are named after their sons, and each son was given a tool and a skill.",
    "source": "First places and families · History of Samoa, Wikipedia",
+   "blank": "tool",
    "diagram": {
     "type": "compare",
     "parts": [
@@ -143,6 +147,7 @@
    "title": "The Pulemelei mound is one of Polynesia's biggest",
    "body": "On the Letolo plantation in Palauli, Savai‘i, stands a stone platform about 65 by 60 metres and up to 12 metres high. It was built around 1100 to 1400 and had fallen out of use by the 1700s or 1800s.",
    "source": "First places and families · History of Samoa, Wikipedia",
+   "blank": "platform",
    "simpler": "It's a flat-topped stone hill, made by hand.",
    "example": "Its base covers about half a rugby field."
   },
@@ -151,6 +156,7 @@
    "title": "Sina ma le Tuna explains the coconut",
    "body": "The Tui Fiti, old and in love, turned himself into an eel to be near Sina. When he was dying he asked her to plant his head, and the first coconut tree grew from it.",
    "source": "Legends to know · Samoan mythology overviews, Wikipedia",
+   "blank": "eel",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -188,6 +194,7 @@
    "title": "Leutogi was saved by bats",
    "body": "She was sent to marry the Tu‘i Tonga, then condemned to burn in the fork of a fetau tree after a child's death. Flying foxes put out the fire, and later brought her food on a desert island.",
    "source": "Legends to know · Samoan mythology overviews, Wikipedia",
+   "blank": "Flying foxes",
    "simpler": "The bats were her family's guardians when nobody else would help.",
    "example": "The great title Tonumaipe‘a comes from this story. Pe‘a is the word for flying fox."
   },
@@ -210,6 +217,7 @@
    "title": "Samoa broke free from Tongan rule",
    "body": "Tradition says the brothers Tuna and Fata led the fight against the Tu‘i Tonga, Talakaifaiki. As he sailed away he praised the warriors, and his words became a title.",
    "source": "Tonga, Malietoa and Nafanua · AUT thesis on Samoan history, and Wikipedia",
+   "blank": "title",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -262,6 +270,7 @@
    "title": "Nafanua freed her people, then stopped",
    "body": "She was the daughter of Saveasi‘uleo, ruler of the spirit world Pulotu. She came to free the people of Falealupo, who were forced to climb coconut trees feet first, and she led them to victory.",
    "source": "Tonga, Malietoa and Nafanua · AUT thesis on Samoan history, and Wikipedia",
+   "blank": "Pulotu",
    "simpler": "She fought to end cruelty, not to conquer everyone.",
    "example": "Her father told her to stop the war at the boundary of Fualaga, and she did."
   },
@@ -292,6 +301,7 @@
    "title": "Nafanua's prophecy linked her to Christianity",
    "body": "When a Malietoa asked her for a share of power, she's said to have told him to wait for a kingdom from heaven. Many Samoans saw that come true when missionaries arrived in 1830.",
    "source": "Tonga, Malietoa and Nafanua · AUT thesis on Samoan history, and Wikipedia",
+   "blank": "1830",
    "simpler": "An old goddess is remembered as pointing to the new faith.",
    "example": "Orators still tell this story to join the time before the church with the time after it."
   },
@@ -300,6 +310,7 @@
    "title": "Whoever held all four pāpā was Tafa‘ifā",
    "body": "Four great titles, the pāpā, came from different districts and families. Holding all four made someone Tafa‘ifā, \"four sided\", the highest standing in the land.",
    "source": "The four great titles · Salamāsina and Nafanua overviews, Wikipedia",
+   "blank": "districts",
    "diagram": {
     "type": "hub",
     "parts": [
@@ -333,6 +344,7 @@
    "title": "Salamāsina held all four in the 1500s",
    "body": "Her father was the Tui Ā‘ana Tamaalelagi and her mother Vaetoefaga was from Tonga. She was raised by Levalasi, who put her forward for the titles. Her time is remembered as peaceful.",
    "source": "The four great titles · Salamāsina and Nafanua overviews, Wikipedia",
+   "blank": "Tonga",
    "simpler": "She ruled by family ties instead of war.",
    "example": "Many families, titled and not, still trace their line back to her."
   },

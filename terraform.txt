@@ -3,6 +3,7 @@ F Cloud and DevOps
 
 S The idea · HashiCorp
 R What Terraform does | You write down the cloud setup you want. Terraform compares that with what exists, shows you the difference, then makes it so.
+B difference
 V flow | Write: Describe the resources in code. | Init: Download the providers it needs. | Plan: See what would change. | Apply: Make those changes. | State: Record what it built.
 E You hand over the floor plan, not a list of steps for the builder. | You ask for three servers. Two exist, so Terraform adds one.
 C What does a provider do? | It lets Terraform talk to a platform, such as Azure, AWS or GitHub. Each one is downloaded when you run init.
@@ -16,6 +17,7 @@ E A cake tin: same shape, different fillings. | The storage module always blocks
 
 S State · HashiCorp
 R State is Terraform's memory | It links your code to the real resources. Lose it and Terraform forgets it built them. Leak it and you may leak secrets.
+B secrets
 E It's the wedding seating plan. Without it, nobody knows who belongs where. | Someone deletes the state file. The next plan offers to build everything again.
 Q Why should a state file never go into a code repository? | It's too large for Git | *It can hold passwords in plain text | It changes the provider version | Marking a value as sensitive hides it on screen, but it can still be saved in state.
 E A blacked-out letter with the original stapled behind it. | A scan of old commits finds a state file from 2022 with a database password that still works.
@@ -26,6 +28,7 @@ E One key for the bathroom. | A run crashes and leaves the lock on. The team che
 C How should Terraform sign in to its Azure Storage backend? | With Microsoft Entra ID and a role on the container, not the account's access key. Keep the network private too.
 E A named badge, not a master key passed around. | A former contractor's access ends when the account closes. No shared key needs changing.
 R Newer versions can keep secrets out of state | Ephemeral values, from 1.10, are used and never saved. Write-only arguments, from 1.11, send a secret to a resource without recording it.
+B Ephemeral
 E Whisper it, don't write it down. | A database password goes from the vault to the server. Afterwards, the state file holds no trace of it.
 
 S Drift and change · HashiCorp

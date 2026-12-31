@@ -7,6 +7,7 @@
    "title": "A lāuga is a formal speech with a set shape",
    "body": "It's given at ceremonies, usually by a tulāfale on behalf of a chief, family or village. Church sermons are called lāuga too. Once you know the parts, you can follow along even when words go past you.",
    "source": "What a lāuga is · RNZ, Oratia Books and AUT thesis",
+   "blank": "sermons",
    "simpler": "Learn the map first, then the words.",
    "example": "It's like knowing a church service: you can tell where you are even if you miss a line."
   },
@@ -15,6 +16,7 @@
    "title": "A lāuga and a tautalaga are different things",
    "body": "A lāuga is formal and follows set parts. A tautalaga is an informal talk in everyday words, shaped however the speaker likes.",
    "source": "What a lāuga is · RNZ, Oratia Books and AUT thesis",
+   "blank": "informal",
    "diagram": {
     "type": "compare",
     "parts": [
@@ -70,6 +72,7 @@
    "title": "A full lāuga can have seven parts",
    "body": "Different orators use different names, change the order, or skip parts to suit the day. These seven are a good map.",
    "source": "The seven parts · AUT thesis, after Tu‘i and Muaiava",
+   "blank": "map",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -126,6 +129,7 @@
    "title": "Tuvaoga: the opening grabs you",
    "body": "It's built from proverbs, old stories and images from fishing or pigeon catching. It doesn't have to say what the speech is about. It's also called the folasaga.",
    "source": "The seven parts · AUT thesis, after Tu‘i and Muaiava",
+   "blank": "folasaga",
    "simpler": "It's a door knock done in poetry.",
    "example": "\"Ua malumaunu le fogātia\" says the pigeon-catching ground is full, meaning everyone who matters has come."
   },
@@ -164,6 +168,7 @@
    "title": "A fa‘alupega is a village's formal greeting",
    "body": "It lists the village's main titles, families and orator groups in set words. Orators must get it right, because it says who holds what standing.",
    "source": "The seven parts · AUT thesis, after Tu‘i and Muaiava",
+   "blank": "standing",
    "simpler": "It's a village's identity in a few lines.",
    "example": "Leaving out a title can be taken as an insult, so speakers check before they stand."
   },
@@ -180,6 +185,7 @@
    "title": "Fa‘amatafiga o lagi clears the skies",
    "body": "The ending wishes health, peace and good fortune to the visitors, then the hosts. It isn't a summary of the speech.",
    "source": "The seven parts · AUT thesis, after Tu‘i and Muaiava",
+   "blank": "health",
    "simpler": "Blue skies for everyone as they leave.",
    "example": "A line such as \"ia mamao ni timu tō\" asks for heavy rain to stay far away."
   },
@@ -202,6 +208,7 @@
    "title": "Taeao are the great mornings of Samoan history",
    "body": "An orator links today with a famous day in the past. Some mornings are ancient, and three mark the arrival of the churches.",
    "source": "The mornings · AUT thesis, after Tu‘i and Muaiava",
+   "blank": "churches",
    "diagram": {
     "type": "compare",
     "parts": [
@@ -265,6 +272,7 @@
    "title": "Orators speak in pictures",
    "body": "Canoes, fishing nets, pigeons, rain and the moon stand in for people and events. Ask yourself what the picture says about today.",
    "source": "Listening skills · AUT thesis, and general advice",
+   "blank": "Canoes",
    "diagram": {
     "type": "compare",
     "parts": [

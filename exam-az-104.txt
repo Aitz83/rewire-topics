@@ -6,100 +6,145 @@ E It asks you to run the place, not design it. | You may be shown a template and
 
 S Identities and governance · AZ-104 outline
 Q Which role lets someone manage all resources but not give access to others? | Owner | *Contributor | User Access Administrator | Owner can do both. Contributor can't assign roles.
+N An Owner can also give access to others, which is what you want to avoid. | This role is the opposite. It hands out access but doesn't manage the resources.
 E They can rearrange the furniture but not hand out keys. | A project lead can build servers, but asks you to add a teammate.
 Q Someone is a Reader on a subscription and a Contributor on one resource group in it. What can they do in that group? | Read only, since the higher level wins | *Read and change resources | Nothing, because the two roles conflict | Role assignments add together and are inherited from above.
+N There's no such rule. Azure adds the roles together, so the Contributor role still counts. | Roles never cancel each other out. Only a deny assignment takes access away.
 E Two keys open more doors than one. | They can look around the subscription but only change things in that group.
 Q You want a rule to apply to 20 subscriptions at once. What do you put them in? | A resource group | *A management group | An administrative unit in Entra ID | Policies and roles set there pass down to everything inside.
+N A resource group sits inside one subscription, so it can't hold 20 of them. | That groups users, groups and devices for admin roles. It doesn't hold subscriptions.
 E Put a notice in the lobby, not on every door. | One policy on the group limits where all 20 can create resources.
 Q New resources must be created in New Zealand North only. What enforces it? | A tag called "region" | *An Azure Policy for allowed locations | A budget with an alert at 80% | The request is refused if the location isn't on the list.
+N A tag is only a note on a resource. It doesn't stop one being made elsewhere. | A budget watches spending. It takes no notice of location.
 E The form won't accept another answer. | Someone picks Australia East by habit, and the deployment fails.
 Q A resource has a read-only lock. What can an Owner do to it? | *View it, but not change it | Change it, but not delete it | Anything, as locks don't apply to owners | They'd have to remove the lock first.
+N That's the other kind, a delete lock. A read-only lock stops changes as well. | Locks apply to everyone, owners included. An Owner can remove the lock, but not work around it.
 E The cabinet is glass and locked. | Even changing a setting fails until the lock comes off.
 Q Tags on a resource group: do the resources inside get them? | Yes, always | *Not by default | Only virtual machines and their disks | A policy can copy tags down if you need that.
+N Tags don't pass down by themselves, which surprises many people. | No kind of resource gets them automatically.
 E A label on the box isn't a label on each book. | The cost report shows gaps until a policy adds the tag to each resource.
 Q You want an email when spending reaches 80% of the monthly plan. What do you create? | A spending lock | *A budget with an alert | An Advisor recommendation for each resource | It warns you. It doesn't stop anything by itself.
+N There's no lock you can put on spending like this. Locks stop changes and deletions. | Advisor suggests ways to save. It doesn't watch a monthly plan and email you at 80%.
 E The fuel light, not the brake. | On the 19th the team gets an email and finds a forgotten test server.
 Q What does Azure Advisor do? | Approves changes before they go live | *Suggests savings and improvements | Assigns roles to new members of staff | It covers cost, security, reliability, performance and operations.
+N Advisor only gives advice. It isn't a step in your change process. | Roles are given out with Azure role-based access control.
 E A free second opinion. | It points out a server that has used 3% of its CPU all month.
 Q You want licences given out by department without doing it by hand. What do you use? | *Group-based licensing | A custom Azure role | A shared account for each department | People get the licence when they join the group and lose it when they leave.
+N Azure roles control who can manage resources, not who has a licence. | People need their own accounts, or you can't tell who did what.
 E The uniform comes with the team. | A new hire joins the Sales group, and mail is ready in minutes.
 Q You need to let a partner's consultant into one resource group. What's the right first step? | Create a normal user and share the password | *Invite them as a guest, then assign a role | Move the resource group into their tenant | They sign in with their own work account.
+N Sharing a password means you can't tell who used it, and you'd have to manage the account. | That hands over control of the resources, when they only need a role.
 E A visitor pass, not a staff card. | When the job ends, you remove one guest account.
 
 S Storage · AZ-104 outline
 Q Data must survive the loss of a whole region, and be readable from the second one at any time. Which redundancy? | Zone-redundant (ZRS) | *Read-access geo-redundant (RA-GRS) | Geo-redundant (GRS), after a call to support | GRS copies to a second region, but you can't read it there until a failover.
+N All its copies stay in one region, so losing the region means losing access. | It copies to a second region, but you can't read that copy until a failover. No call to support changes that.
 E A spare copy you're allowed to open. | The main region is down, and the website still shows its images.
 Q What does zone-redundant storage protect against? | *Losing one data centre in the region | Losing the whole region | Someone deleting the files by mistake | It keeps three copies in separate zones of one region.
+N The copies are all in one region. You need geo-redundancy for that. | A deletion is copied to all three zones. Soft delete or versioning helps there.
 E Three buildings in the same town. | One building loses power, and nobody notices.
 Q Files are rarely read, but must open straight away when needed. Which tier is cheapest to store them in? | Hot | *Cold | Archive, with high priority | Archive is cheaper, but takes hours to bring back.
+N Hot is the dearest tier to store files in. It suits files that are used often. | Even at high priority, bringing a file back can take up to an hour, so it doesn't open straight away.
 E The shelf in the garage, not the unit across town. | An old report opens at once, for a small reading fee.
 Q Logs should move to a cheaper tier after 30 days and be deleted after a year. What does that? | Object replication | *A lifecycle management policy | A script that an admin runs each month | Rules act on a blob's age or last use.
+N Replication copies blobs to another account. It doesn't change their tier or age them out. | It might work, but it relies on a person, when a built-in rule does it for nothing.
 E A filing clerk who never forgets. | The storage bill falls without anyone touching it.
 Q You gave out a SAS link and need to cancel it early. What makes that easy? | A longer expiry date | *A stored access policy | Blob versioning on the container | Change or delete the policy, and the links that use it stop working.
+N A longer expiry keeps the link working for longer, which is the opposite of what you need. | Versioning keeps older copies of a file. It doesn't cancel a link.
 E Cancel the guest list, not each ticket. | A link was forwarded by mistake. You delete the policy, and it's dead.
 Q You must change a storage account key without breaking the app. How? | Regenerate both keys at the same time | *Move the app to key 2, then regenerate key 1 | Delete the storage account and restore it from backup | That's why there are two keys.
+N The app is still using one of them, so it would stop working at once. | That takes the app and its data offline just to change a key.
 E Cut the new key before changing the lock. | The app never notices, and the old key is useless.
 Q Which tool copies a large amount of data to blob storage from the command line? | Azure Bastion | *AzCopy | Azure Resource Graph Explorer | It's built for fast transfers and can carry on after a break.
+N Bastion gives you a safe remote session to a server. It isn't for copying to storage. | Resource Graph searches for resources you own. It doesn't move data.
 E A removal truck, not a shopping bag. | Two terabytes copy overnight, and a dropped connection doesn't start it again.
 Q Someone deleted a file from an Azure file share an hour ago. What's the quickest way to get it back? | *Restore it from a share snapshot | Fail over the storage account | Ask Microsoft support to undo the change | Snapshots are read-only copies from a point in time.
+N Failover moves you to another region. The deleted file would be missing there too. | Recovery is up to you, and a snapshot is far quicker.
 E Yesterday's photo of the shelf. | The user finds it under Previous Versions and copies it back.
 
 S Compute · AZ-104 outline
 Q Two servers run the same app. How do you protect it from the loss of a data centre in the region? | Put both in one availability set | *Put them in different availability zones | Give both servers a larger size | An availability set only spreads them across racks in one place.
+N A set spreads servers across racks in one data centre, so losing the building loses both. | Bigger servers do more work, but they fail along with the building.
 E Two shops in different streets, not two tills in one shop. | Zone 1 loses power, and the site runs from zone 2.
 Q You resize a running virtual machine. What should you expect? | Its disks are wiped | *It restarts | It moves to another region on its own | If the size isn't available on its current hardware, you must stop it first.
+N The operating system and data disks are kept. Only the temporary disk may lose its contents. | A resize stays in the same region. Moving is a separate job.
 E Changing the engine means a short stop. | You do it at lunch, and it's back in a few minutes.
 Q A server has been shut down from inside Windows. Are you still paying for its compute? | *Yes, until it's deallocated | No, because it's turned off | Only on weekdays, at the standard rate | Stop it from Azure to release the hardware. Disks still cost money either way.
+N Windows is off, but Azure is still holding the hardware for you, so you still pay. | Charges don't depend on the day of the week.
 E The meter runs while the taxi waits. | A test server "off" since March has cost hundreds.
 Q Demand rises and falls through the day. What adds and removes identical servers for you? | An availability set | *A Virtual Machine Scale Set | Azure Site Recovery with a second region | It scales on a rule or a timetable.
+N A set spreads out servers you already have. It doesn't add or remove any. | Site Recovery is for disasters. It doesn't follow daily demand.
 E More tills open when the queue grows. | It runs two servers at night and ten at noon.
 Q What does encryption at host add? | A password prompt when the server starts | *Encryption of temp disks and caches too | A second copy of the data in another zone | Data is encrypted on the machine that hosts your VM, before it reaches storage.
+N Encryption works quietly in the background, so nobody has to type anything. | That's what zone redundancy does. Encryption doesn't make extra copies.
 E Lock the desk drawers, not only the filing room. | An audit asks about temporary data, and it's covered.
 Q In a Bicep file, what is a parameter for? | Listing the resources that already exist | *Passing in a value at deployment | Storing the result of the last deployment | One file can then build test and production.
+N Resources that already exist are referred to with the existing keyword. | Results come back as outputs, not parameters.
 E Blanks on a form. | The same file makes a small server for testing and a large one for real.
 Q You deploy an ARM template in complete mode. What happens to resources in the group that aren't in the template? | They're left alone | *They're deleted | They're moved to a new resource group | Incremental, the default, leaves them alone.
+N That's incremental mode, which is the default. | A template never moves things out of the way. Complete mode removes them.
 E "Only these things belong in this room." | Someone uses it without thinking, and a storage account disappears.
 Q What shows the effect of a template before you deploy it? | *What-if | Export template | The activity log for the resource group | It lists what would be created, changed or deleted.
+N That turns resources you already have into a template. It doesn't predict changes. | The activity log only shows what has already happened.
 E Measure twice, cut once. | It shows a delete you didn't expect, so you stop.
 Q You need to run one container for ten minutes, with nothing to manage. What's simplest? | An AKS cluster with one node | *Azure Container Instances | A virtual machine with Docker installed | You pay for the seconds it runs.
+N A cluster is a lot to run for one container that lasts ten minutes. | You'd have to look after the server and its updates yourself.
 E Hire a van for the hour, don't buy one. | A nightly job starts, converts some files and disappears.
 Q Your containers should scale to zero when idle, without you running Kubernetes. What fits? | Azure Container Registry | *Azure Container Apps | App Service on the Free plan | It scales on web traffic or events. The registry only stores images.
+N A registry stores container images. It doesn't run them. | The Free plan is for small web apps, and it doesn't scale at all.
 E The lights go off when the room is empty. | An app used on Mondays costs almost nothing for the rest of the week.
 Q You want to test a new version of a web app live, then switch with no downtime. What do you use? | *Deployment slots | A second App Service plan | A backup taken just before the change | Swap staging with production, and swap back if it goes wrong.
+N A second plan gives you more servers, but not a built-in way to swap without downtime. | A backup helps you go back. It doesn't let you test first or avoid downtime.
 E Change the set behind the curtain. | The new version fails, and one click brings the old one back.
 Q Which change to an App Service plan is scaling out? | Moving to a plan with more memory | *Adding more instances | Adding a custom domain and certificate | Up means bigger. Out means more.
+N That's scaling up, because each instance gets bigger. | That changes the address and its security, not how much the app can handle.
 E Hire more waiters, not a stronger one. | Three instances share the load on sale day.
 Q You add a custom domain to a web app. How does Azure check you own it? | A phone call to the owner | *A DNS record you create | A copy of your company registration | You add the record it gives you, and then it maps the name.
+N Azure doesn't phone anyone. It looks for a record in DNS. | Company papers don't prove who controls the domain's DNS.
 E Prove it's your letterbox by putting up a sign. | You add a TXT record, and it verifies in a few minutes.
 
 S Virtual networking · AZ-104 outline
 Q VNet A is peered with B, and B is peered with C. Can A reach C? | Yes, automatically | *Not without extra setup | Only if they're in the same region | Peering doesn't pass along. Peer them directly, or route through a hub.
+N Peering only joins the two networks named in it. It doesn't pass along. | Being in the same region makes no difference to this.
 E Your friend's friend isn't your friend yet. | A test server in A can't reach C until a third peering is added.
 Q Two virtual networks use the same address range. Can they be peered? | Yes, if they're in different regions | *No, the ranges can't overlap | Yes, but only one direction will work | Plan addresses before you build.
+N Overlapping ranges are refused in any region, as traffic wouldn't know where to go. | Direction doesn't matter. The peering can't be made at all.
 E Two houses with the same address confuse the post. | A company uses 10.0.0.0/16 everywhere, then can't connect anything.
 Q An NSG has a rule at priority 100 that allows a port and one at 200 that denies it. What happens? | *The port is allowed | The port is denied | Traffic is allowed half of the time | The lowest number is checked first, and then it stops.
+N The deny rule comes second, and checking stops at the first match. | Rules don't take turns. Every matching packet gets the same result.
 E First matching line on the list wins. | A deny rule does nothing because an older allow rule sits above it.
 Q You want traffic from a subnet to go through a firewall. What do you create? | A service endpoint | *A route table with a user-defined route | A second NSG on each network card | Send 0.0.0.0/0 to the firewall's address.
+N It gives a subnet a direct route to an Azure service. It doesn't send traffic to a firewall. | An NSG allows or blocks traffic. It can't change where the traffic goes.
 E Put up a detour sign. | Every server's internet traffic now appears in the firewall's log.
 Q A storage account should have a private address inside your VNet. What do you use? | *A private endpoint | A service endpoint | A public address with a firewall rule | A service endpoint gives a better route, but the storage keeps its public address.
+N Traffic takes a better route, but the storage account still has only its public address. | The address is still public. The rule only limits who can use it.
 E Bring the shop into your building. | The name now resolves to 10.1.2.5, and public access is turned off.
 Q You need names such as db1.corp.local to work inside your VNets. What do you set up? | A public DNS zone | *A private DNS zone linked to them | A hosts file copied to each server | Auto-registration can add your servers for you.
+N A public zone would show your internal names to the internet. | Every change would have to be made by hand on every server.
 E An internal phone book. | A server is rebuilt with a new address, and its name still works.
 Q Your load balancer sends no traffic to one healthy-looking server. What do you check first? | Its operating system licence | *Its health probe | The size of its disk and memory | If the probe fails, the server gets no traffic.
+N The load balancer doesn't check licences. | A small server may be slow, but the load balancer decides on the probe alone.
 E No answer at roll call means no work. | The probe checks a page that was renamed last week.
 Q Which subnet name does Azure Bastion need? | GatewaySubnet | *AzureBastionSubnet | BastionHostSubnet, sized /30 | It must have that exact name, and be /26 or larger.
+N That name is for VPN and ExpressRoute gateways. | Azure looks for one exact name, and /30 is too small anyway.
 E Some parking spaces are marked. | The deployment fails until the subnet is renamed.
 
 S Monitoring and recovery · AZ-104 outline
 Q You need to send a text and an email when an alert fires. What holds those contacts? | *An action group | A workbook | An alert processing rule | One group can be used by many alerts.
+N A workbook is a report with charts. It doesn't send messages. | A processing rule changes how alerts are handled, such as muting them. The contacts live elsewhere.
 E The call list on the fridge. | The on-call number changes, and you update it in one place.
 Q Alerts should stay quiet during a planned upgrade on Sunday. What do you use? | Delete the alerts and make them again | *An alert processing rule | A lower severity for each alert | It can hold back notifications on a timetable.
+N It works, but it's slow, and easy to get wrong when you put them back. | A lower severity still sends the message.
 E A "do not disturb" sign with an end time. | The upgrade sets off 50 alerts, and nobody's phone buzzes.
 Q Who deleted a virtual machine yesterday? Where do you look? | VM Insights | *The activity log | Metrics for the resource group | It records changes made to resources, and by whom.
+N Insights shows how a running server is performing, not who deleted it. | Metrics are numbers such as CPU use. They don't record people's actions.
 E The sign-out sheet. | It shows an account, a time and the delete action.
 Q Your virtual machines need daily backups. Where are they kept? | On the same disk as the server | *In a Recovery Services vault | In the archive tier of a file share | A policy sets how often, and how long to keep them.
+N If the disk is lost, the backup goes with it. | A file share isn't where Azure Backup keeps servers. It uses a vault.
 E A bank's safe, not a drawer at home. | A bad update breaks a server, and you restore last night's copy.
 Q Which service keeps a copy of your servers ready in another region? | Azure Backup | *Azure Site Recovery | Azure Monitor with an alert | Backup brings back old data. Site Recovery keeps running copies ready to start.
+N Backup keeps older copies to restore from. That takes longer than switching to a ready copy. | Monitor tells you something is wrong. It doesn't keep a copy.
 E A spare office, not a photo of the old one. | The region fails, and the servers start in the other one within the hour.
 Q How do you practise a failover without affecting users? | Turn the main region off for an hour | *Run a test failover in a separate network | Restore a backup over the live server | Clean up the test when you're done.
+N That causes a real outage, and you'd be practising on your users. | You'd overwrite live data just to run a test.
 E A fire drill, not a fire. | The test shows the app needs a DNS change that nobody had written down.

@@ -3,6 +3,7 @@ F Cloud and DevOps
 
 S The idea · Microsoft Learn
 R What Azure Policy does | It compares every resource with rules you've written, then reports, blocks, changes or repairs what doesn't match.
+B rules
 V layers | Definition: One rule, such as "storage must refuse public access". | Initiative: A bundle of rules with one goal. | Assignment: The rule or bundle, applied to a place. | Compliance: Which resources match and which don't.
 E It's the building code, checked on every new wall. | Someone tries to create a database in the wrong country. The request is refused with a reason.
 Q Someone has the Owner role on a subscription and creates a resource that breaks a deny policy. What happens? | It works, because Owner has full rights | *It's blocked anyway | It works, but an email is sent | Roles decide who may act. Policy judges the result, whoever is asking.
@@ -50,6 +51,7 @@ E A daily round, plus a look whenever something moves. | A fix made at 9 am may 
 
 S Rolling out safely · Microsoft Learn
 R Deny is the last step, not the first | Assign, watch, fix, then enforce. A deny that surprises a live system does more harm than the thing it was meant to stop.
+B enforce
 V flow | Audit: See what would fail. | Fix: Clear what's already there. | Small: Enforce in a test area or one region. | Wider: Add more, checking each time. | Everywhere: Enforce, with exemptions on record.
 E Post the sign before you start giving fines. | Audit shows a nightly job makes public storage for ten minutes. It would have failed at 2 am.
 C What does the DoNotEnforce mode do? | The assignment checks and reports, but its effect doesn't touch create or update requests.

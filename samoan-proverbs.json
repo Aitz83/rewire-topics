@@ -7,6 +7,7 @@
    "title": "Alagā‘upu carry a story in one line",
    "body": "They come from fishing, pigeon catching, weather, wars and legends. Speakers use them to teach, praise or warn without being blunt.",
    "source": "Using proverbs · Oratia Books and Samoan proverbs, Wikipedia",
+   "blank": "legends",
    "diagram": {
     "type": "hub",
     "parts": [
@@ -48,6 +49,7 @@
    "title": "E so‘o le fau i le fau",
    "body": "Join fibre to fibre. One strip of hibiscus bark snaps, but strips tied together make a strong rope. It's used to say our strength is in unity.",
    "source": "Unity and helping · Pratt's dictionary (1862), Seiuli (2017) and common sayings",
+   "blank": "rope",
    "simpler": "Tie us together and we hold.",
    "example": "Good for a team, or two families joining at a wedding."
   },
@@ -94,6 +96,7 @@
    "title": "Ia lafoia i le alogalu",
    "body": "May my words be thrown onto the face of the wave, where swimming is easy. A speaker uses it to ask for kindness.",
    "source": "Humility and care with words · Pratt's dictionary (1862), and Oratia Books",
+   "blank": "kindness",
    "simpler": "Please go easy on me.",
    "example": "Good near the start of your first speech."
   },
@@ -140,6 +143,7 @@
    "title": "Se‘i lua‘i lou le ‘ulu taumamao",
    "body": "Pick the breadfruit on the far branches first. Do the hardest part while you're fresh, and leave the easy ones for later.",
    "source": "Wisdom and leadership · Pratt's dictionary (1862), and AUT thesis",
+   "blank": "hardest",
    "simpler": "Hard thing first.",
    "example": "It works for study, for chores and for a difficult phone call."
   },
@@ -194,6 +198,7 @@
    "title": "E lele le toloa, ‘ae ma‘au lava i le vai",
    "body": "The toloa, a wild duck, may fly far, but it always comes back to water. People living overseas stay tied to Samoa.",
    "source": "Home and belonging · Oratia Books, and Western Pacific Fishery Council",
+   "blank": "overseas",
    "simpler": "You can leave, but you still belong.",
    "example": "It's often used for Samoans in New Zealand, Australia and the United States."
   },
@@ -232,6 +237,7 @@
    "title": "E lutia i Puava, ‘ae māpū i Fagalele",
    "body": "It's hard paddling at Puava, but there's rest at Fagalele. Puava is a rough point at sea and Fagalele is a calm bay.",
    "source": "Hard times and good ones · Pratt's dictionary (1862), and AUT thesis",
+   "blank": "calm",
    "simpler": "Keep going. The calm bay is close.",
    "example": "It's a strong line for a graduation, or after a long illness."
   },

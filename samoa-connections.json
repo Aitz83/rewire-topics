@@ -7,6 +7,7 @@
    "title": "Everything starts with service",
    "body": "Tautua connects the family, the title and the village. Serving leads to trust, and trust leads to a title, which brings more serving.",
    "source": "Service and leadership · Ministry for Pacific Peoples",
+   "blank": "Tautua",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -62,6 +63,7 @@
    "title": "Fa‘amatai carried the Mau",
    "body": "The movement spread through matai, their families and their villages. The system New Zealand had tried to weaken was the one that organised the protest.",
    "source": "Past and present · History of Samoa, Wikipedia",
+   "blank": "protest",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -113,6 +115,7 @@
    "title": "A saofa‘i brings the whole culture into one room",
    "body": "If you want to see how it all fits, watch a title ceremony. Nearly every part of fa‘a Sāmoa has a job to do.",
    "source": "One ceremony, every part · Samoan culture overviews, Wikipedia",
+   "blank": "title ceremony",
    "diagram": {
     "type": "hub",
     "parts": [

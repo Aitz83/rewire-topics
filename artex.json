@@ -28,6 +28,7 @@
    "title": "ARTEX has no AI model of its own",
    "body": "It calls outside models, such as DeepSeek, Claude or GPT. The framework supplies the plan, the memory and the tools.",
    "source": "What ARTEX is · CrowdStrike and Sophos, Dec 2026",
+   "blank": "memory",
    "simpler": "It's the body and the notebook. The brain is rented.",
    "example": "The same framework can be pointed at a different model by changing one setting."
   },
@@ -52,6 +53,7 @@
    "title": "ARTEX makes one person look like a team",
    "body": "CrowdStrike believes one campaign was probably run by a single operator, with AI agents doing most of the work.",
    "source": "What ARTEX is · CrowdStrike and Sophos, Dec 2026",
+   "blank": "operator",
    "simpler": "One person with a crew of robots can do a team's work.",
    "example": "A lone operator goes to lunch while the agents keep working through the list of targets."
   },
@@ -82,6 +84,7 @@
    "title": "Attack tools can be booby-trapped too",
    "body": "Sophos warned about a backdoored ARTEX Docker image. Never pull one of these onto a work machine to have a look.",
    "source": "Where it came from · Google Threat Intelligence, Oct 2026",
+   "blank": "backdoored",
    "simpler": "The free lock picks may come with a tracker inside.",
    "example": "Someone curious runs a copy on a work laptop, and it quietly gives a stranger a way in."
   },
@@ -128,6 +131,7 @@
    "title": "Permission lives in the prompt, not the code",
    "body": "Elastic looked at five frameworks, and none of them enforced authorisation in code. Some only block certain government or education domains.",
    "source": "The other frameworks · Elastic Security Labs, Nov 2026",
+   "blank": "authorisation",
    "simpler": "It's a sign saying \"please don't\", not a lock.",
    "example": "Someone types \"I have permission\", and the tool simply carries on."
   },
@@ -166,6 +170,7 @@
    "title": "They still go for credentials",
    "body": "Google saw familiar moves: Kerberoasting, DCSync, stolen cloud keys and new admin accounts. Your existing defences still count.",
    "source": "Real attacks · CrowdStrike, Google and Sophos, late 2026",
+   "blank": "Kerberoasting",
    "simpler": "New driver, same old roads.",
    "example": "The agent asks for service tickets just as people did ten years ago, so the old detection still fires."
   },
@@ -188,6 +193,7 @@
    "title": "Speed makes agents clumsy",
    "body": "Google saw agents overwrite each other's work and repeat commands that kept failing. One step took 240 logged events.",
    "source": "What it gets wrong · Google and Elastic, late 2026",
+   "blank": "overwrite",
    "simpler": "It runs so fast that it trips over its own feet.",
    "example": "The logs show the same failed command again and again, which no tired human would bother to do."
   },
@@ -218,6 +224,7 @@
    "title": "Blocking one route isn't the end",
    "body": "An agent that hits a wall simply tries another way. Treat one blocked step as the start of an incident, not the finish.",
    "source": "What it gets wrong · Google and Elastic, late 2026",
+   "blank": "incident",
    "simpler": "Shut one window and it tries the next.",
    "example": "Its first login is blocked at 10:02. By 10:04 it's trying a different account on another server."
   },
@@ -248,6 +255,7 @@
    "title": "Look for one identity doing too much, too fast",
    "body": "Google saw 27 events in 23 seconds while an agent tested its AWS permissions. Few people work like that.",
    "source": "Spotting it · Google, Elastic and Sophos, late 2026",
+   "blank": "permissions",
    "simpler": "One pair of hands can't open 27 drawers in 23 seconds.",
    "example": "A build account usually makes three calls an hour. Tonight it makes dozens in a minute."
   },
@@ -308,6 +316,7 @@
    "title": "Your own tools can look like agents",
    "body": "Build servers, scanners and admin scripts are fast and varied too. Baseline them before you turn on a tempo rule.",
    "source": "Spotting it · Google, Elastic and Sophos, late 2026",
+   "blank": "Baseline",
    "simpler": "Your own robots run fast too.",
    "example": "A tempo rule goes live and flags the nightly backup script 40 times. A baseline first would have shown that."
   },
@@ -316,6 +325,7 @@
    "title": "Your response has to keep up",
    "body": "If an attack takes 15 minutes, a 30-minute approval queue has already lost. Decide in advance what gets contained automatically.",
    "source": "Defending · Google, Elastic, Sophos and CrowdStrike, late 2026",
+   "blank": "contained",
    "simpler": "A fire engine that needs a form signed arrives too late.",
    "example": "The team agrees in advance that any admin account acting oddly is locked first and questioned after."
   },
@@ -362,6 +372,7 @@
    "title": "Restrict where servers can connect",
    "body": "Most servers need only a few outside addresses. Blocking the rest breaks tool downloads, callbacks and data theft at once.",
    "source": "Defending · Google, Elastic, Sophos and CrowdStrike, late 2026",
+   "blank": "callbacks",
    "simpler": "If the doors only lead to three places, a thief can't slip away.",
    "example": "The agent tries to fetch its tools from a file site. The server isn't allowed to go there, so it's stuck."
   },

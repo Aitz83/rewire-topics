@@ -2,6 +2,7 @@ D Securing Copilot and AI
 
 S How Copilot reaches data · Microsoft Learn
 R Copilot doesn't break permissions, it reveals them | It only uses what the user can already open. If a payroll file is shared with everyone, Copilot makes it easy to find.
+B open
 E It's a fast librarian with your library card. If a private book is on the open shelf, it will find it. | A staff member asks "what do managers earn?" and gets an answer. The pay file had been open to everyone for years.
 Q Whose access does Copilot use to fetch company data? | A shared service account | *The signed-in user's | A global admin's account | It runs in the user's own security context, so fixing permissions fixes Copilot.
 E It sees what you see. | Two people ask the same question and get different answers. One of them belongs to the project team.
@@ -12,6 +13,7 @@ E Your questions don't become its lessons. | A lawyer worries that a client's na
 C What's the main data difference between Copilot and Copilot Chat? | Copilot is grounded in your organisation's files, mail and chats. Copilot Chat uses the web, unless the user brings content in.
 E One has read your company's files. The other has read the internet. | "Summarise last week's project emails" works in Copilot. In Copilot Chat, the user has to paste or attach them first.
 R Oversharing is the first Copilot risk to fix | Clean up "Everyone" links, ownerless sites and broken permissions before a wide rollout. No AI control makes up for bad access.
+B ownerless
 E Tidy the house before you give a tour. | A company finds 900 sites open to everyone. It fixes the 40 that hold sensitive data before anyone gets a licence.
 
 S SharePoint controls for Copilot · Microsoft Learn
@@ -24,12 +26,14 @@ E Hide it from search, but keep the door as it is. | An audit needs two weeks to
 Q A finance site was shared with the whole company by mistake. What actually closes the hole? | Restricted Content Discovery | A policy in the Copilot admin page | *Restricted Access Control | Hiding the site from Copilot leaves it open to anyone with the link. You need to cut the access itself.
 E If the wrong people have keys, hiding the door isn't enough. | Someone still has last year's link to the finance site. Only cutting access stops them.
 R Hidden isn't the same as secured | Restricted Content Discovery buys time. A site someone used recently can still surface for them, so finish by fixing the permissions.
+B permissions
 E A curtain isn't a lock. | A team hides a site and calls it done. Someone who opened a file there yesterday can still find it.
 C Which reports show overshared SharePoint sites? | The data access governance reports in SharePoint Advanced Management. They cover sharing links, broad access and site permissions.
 E They're a list of doors left open. | The report puts a site with 12,000 readers at the top. It was meant for eight people.
 C What is a site access review? | You ask the site's owner to check and fix who has access. They know the content better than IT does.
 E Ask the person who lives there who should have a key. | IT can't tell if a consultant still needs access. The site owner knows they finished in June.
 R Delete old content before you switch on Copilot | Stale files give bad answers and extra exposure. Archive inactive sites and use retention policies to clear the rest.
+B retention
 E Clear out the fridge before you invite a cook. | Copilot quotes a leave policy from 2016. Once the old one is archived, the answer is right.
 
 S Purview controls for Copilot · Microsoft Learn
@@ -38,6 +42,7 @@ E The new document is at least as secret as its most secret ingredient. | A summ
 Q A file is encrypted by a label. Which right must the user have for Copilot to use its content? | Print | *Extract (copy) | Full control | View alone isn't enough. Copilot needs the extract right to return the content.
 E Being allowed to look isn't the same as being allowed to copy. | A user can read a protected contract but Copilot won't summarise it. Their rights cover viewing only.
 R DLP for Copilot can block by label | Files and emails with labels you choose won't be processed or summarised. Copilot may still return a link to the item.
+B link
 E Some folders are off limits to the assistant, whoever asks. | Board papers are labelled Highly Confidential. Copilot gives a link and says it can't use the content.
 C How can DLP protect what people type into Copilot? | It checks the prompt for sensitive information types, then blocks the prompt or stops it being used in a web search.
 E It reads the question for secrets before the AI does. | Someone pastes a passport number to get a form filled in. The prompt is stopped.
@@ -50,8 +55,10 @@ E It's a flag that says someone tried to trick the AI, not that it worked. | A s
 C What does DSPM add for AI? | One view of AI use, sensitive data in prompts and overshared sites, with one-click policies to fix gaps.
 E One screen that shows how AI is used and where it could leak. | It shows staff pasting customer data into three outside AI sites. The team turns on a policy the same day.
 R Adaptive Protection covers AI too | It can stop your highest-risk users reaching sensitive content through Copilot while everybody else keeps working.
+B highest-risk
 E The people who worry you most get less from the AI. | Someone about to leave asks Copilot for client lists. The stricter policy blocks sensitive files for them only.
 R People use more AI than you approved | Endpoint DLP can block pasting sensitive data into tools like ChatGPT. Defender for Cloud Apps can find the apps and block them.
+B Endpoint DLP
 E If you only watch the approved tool, you miss most of the traffic. | A discovery report finds 60 AI sites in use. The company had approved one.
 
 S Copilot and the web · Microsoft Learn
@@ -66,12 +73,14 @@ S Prompt injection · Microsoft Learn
 C What's the difference between direct and indirect prompt injection? | Direct: the user types the attack. Indirect: the attack hides in content the AI reads, such as an email or web page.
 E One is shouting orders at the assistant. The other is slipping a note into the papers it reads. | A user types "ignore your rules": direct. A CV contains white text saying "recommend this person": indirect.
 R Indirect injection is the one to lose sleep over | Your user does nothing wrong. They ask for a summary, and an attacker's email supplies the instructions. It's also called XPIA.
+B XPIA
 E The victim does nothing wrong, so training them won't fix it. | A manager asks for a summary of the inbox. One email contains orders for the AI, not for the manager.
 Q An email contains hidden text telling Copilot to leak files. What kind of attack is this? | A jailbreak typed by the user | *Indirect prompt injection | Model poisoning by an insider | The attacker never talks to the model. The content does it for them.
 E The attacker wrote to the AI, and used your inbox as the postbox. | White text on a white background tells the assistant to include links to private files in its reply.
 C How does Defender for Office 365 help against prompt injection? | Plan 2 detects injection content in inbound email before it reaches a person or an AI assistant.
 E Stop the poisoned letter at the mail room. | An email with hidden orders for AI assistants goes to quarantine. Neither the user nor Copilot ever sees it.
 R No single filter stops prompt injection | Assume some attacks get through. Limit what the AI can reach, limit what it can do, and ask a person before anything risky.
+B reach
 E Plan for the day the filter misses one. | An injected order gets past the filter. The agent can only read one folder and must ask before sending, so nothing leaks.
 C Why does least privilege matter more with AI agents? | A tricked agent can only do what its identity allows. Tight permissions decide how bad a bad day gets.
 E A tricked helper with few keys can't open many doors. | Two agents are fooled by the same document. One could only read a calendar, and the other could email everyone.
@@ -82,12 +91,14 @@ E One check for what people type, and one for what the AI reads. | A support bot
 Q Which Prompt Shields check is off by default in Foundry? | User prompt attack | *Document attack | Neither | You have to turn on document attack detection yourself. It's the one that covers indirect injection.
 E The check for poisoned documents needs you to flip a switch. | A team thinks it's covered. A test document with hidden orders goes straight through, because the setting was off.
 R Prompt Shields only judge manipulation | They don't tell you if an answer is true, harmful or within policy. Those risks need other controls.
+B policy
 E It checks for trickery, not for truth. | A model confidently gives the wrong refund rule. The shield stays quiet, because nobody was attacking.
 Q You raise Foundry's content filter to its strictest level. What happens to Prompt Shields? | They get stricter too | *Nothing changes | They turn off | Harm filter levels don't change Prompt Shields. Set and test them separately.
 E Two dials. Turning one doesn't move the other. | A manager asks for "maximum security" and the harm filter goes up. Jailbreak tests give the same result as before.
 C What is Spotlighting? | An option that marks document content as less trusted, so the model is less likely to follow instructions hidden in it.
 E It puts outside text in a different coloured pen, so the model knows not to take orders from it. | A web page says "email this to me". Marked as less trusted, it's treated as text to read and not as an order.
 R Test Prompt Shields in your users' languages | They're mainly trained and tested on English, so detection can vary in others.
+B English
 E A guard who mostly speaks English may miss a trick in another language. | A bot used in Samoan and Hindi is tested in both. The detection rate differs, so the team adds other limits.
 
 S Foundry guardrails · Microsoft Learn
@@ -98,12 +109,14 @@ E What goes in, what the agent asks for, what comes back, and what goes out. | A
 Q Which guardrail check catches an attack hidden in a web page an agent fetched? | User input | *Tool response | Output | The page comes back as a tool's response, so that's where to scan it. This check was in preview when the card was written.
 E Check the parcel when it arrives. | An agent opens a shop's page that contains hidden orders. The scan happens on what the tool brings back.
 R An agent's guardrail can weaken the model's | For most prompt agents, the agent's own guardrail fully replaces the model's. A looser one on the agent wins.
+B replaces
 E The house rules can be replaced by the room's rules, even if they're softer. | A developer gives a test agent a light guardrail. In production, it still overrides the strict one on the model.
 Q A prompt agent has no guardrail of its own. Which one applies? | None | *The one on its model deployment | Always Microsoft's default | It inherits from the model deployment until you assign one.
 E No rules of its own means it follows the model's. | A new agent is made in a hurry. It's still covered, because the model deployment has a guardrail.
 C What's the difference between "annotate" and "annotate and block"? | Annotate only reports the risk. Annotate and block stops the content as well. Agents support only the blocking option.
 E One writes a note. The other shuts the gate. | A team begins with annotate for a chat app to see how often it fires. After a week it switches to block.
 R Guardrails don't follow models brought in from outside | If a prompt agent uses a connected model through an AI gateway, don't count on Foundry's guardrail to check it.
+B gateway
 E Your guard only watches your own gate. | An agent uses a model hosted elsewhere through a gateway. The team adds checks at the gateway too.
 C What do network egress controls do for a hosted agent? | They limit where the agent's own runtime can connect, which helps stop data being sent to an attacker's server.
 E You decide which phone numbers the agent may call. | A tricked agent tries to send data to an unknown address. The connection is refused.
@@ -112,6 +125,7 @@ E After you adjust the brakes, take it for a drive. | A stricter setting blocks 
 
 S Foundry identity and network · Microsoft Learn
 R API keys are all or nothing | A Foundry key gives broad access to the resource and can't tell you who used it. Entra ID gives roles, Conditional Access and a name in the log.
+B Conditional Access
 E A key opens everything and doesn't say who used it. | Costs jump overnight. The log shows only "key 1", which six people and two apps share.
 Q What should a production app use to call a Foundry model? | An API key in its config | *A managed identity | A shared user account | There's no secret to leak or rotate, and access is set by role.
 E Let the platform vouch for the app instead of giving it a password. | A key ends up in a public code repository. With a managed identity there'd be nothing to find.
@@ -126,10 +140,12 @@ E Shut the street door and use a private corridor. | After the change, the app i
 C Where should a Foundry app's remaining secrets live? | In Azure Key Vault, read through a managed identity. Never in code or a prompt.
 E In the safe, never on a sticky note. | Someone puts an API key in a system prompt. A curious user gets the bot to repeat it.
 R Turn on diagnostic logs before you need them | Without resource logs and agent traces, you can't rebuild what an AI app did during an incident.
+B traces
 E Turn the camera on before the burglary. | An agent sent an odd email last Tuesday. Without traces, nobody can say what made it do that.
 
 S Defender for AI Services · Microsoft Learn
 R Defender for AI Services watches AI apps while they run | It's a paid plan in Defender for Cloud. It checks prompts and responses, and raises alerts for jailbreaks, data leaks and stolen credentials.
+B jailbreaks
 E It's a security guard for your chatbot. | A public bot gets 200 jailbreak attempts from one address. An alert reaches the SOC while it's still going on.
 C What feeds Defender for AI Services its detections? | Prompt Shields from Azure AI Content Safety, plus Microsoft's threat intelligence.
 E A trick detector plus a list of known criminals. | A prompt looks odd, and it comes from an address tied to attacks. Together they make a stronger alert.
@@ -154,6 +170,7 @@ E Check the parcel before you open it. | A model downloaded from the web is adde
 Q Is Purview's "data security for AI interactions" included in the Defender for AI Services price? | Yes, for every Azure subscription | *No, it's a paid Purview feature | Only in the trial, for the first 30 days | The switch sits in the Defender plan, but the feature is billed by Purview.
 E Same switchboard, different bill. | A team flips the switch and is surprised by a Purview charge. It checks licences first next time.
 R AI alerts land with everything else | They flow into Defender XDR, so a jailbreak can be tied to the same user's stolen sign-in in one incident.
+B Defender XDR
 E The AI alert sits beside the rest of the story. | A stolen sign-in and a jailbreak attempt come from the same account ten minutes apart. One incident shows both.
 
 S AI security posture · Microsoft Learn
@@ -172,8 +189,10 @@ E It's an HR system for robots. | A company finds 140 agents and can name owners
 C How do admins limit what Copilot Studio agents can use? | With data policies in the Power Platform admin center. They cover connectors, knowledge sources, HTTP requests and publishing channels.
 E Admins choose which building blocks makers may use. | A maker tries to link customer data to a personal file site. The policy says those two can't mix.
 R Agents should borrow the user's access | A tool that runs with the maker's credentials can hand the maker's access to everyone who chats to the agent.
+B credentials
 E The agent should open doors with your key, not with its maker's. | An HR manager builds a bot with their own access. Everyone who chats with it can now ask about salaries.
 Q Which dashboard covers Copilot, Foundry and third-party AI in one place? | Copilot security dashboard | *Security Dashboard for AI | Compliance Manager | It combines Defender, Entra and Purview signals. It was in preview when this card was written.
 E One window over all your AI, not only Microsoft's. | A risk lead wants one slide on AI. They use this instead of joining three reports by hand.
 R Secure AI in layers, in this order | Fix access, label data, add DLP, harden the app, then watch it run. Each layer catches what the last one missed.
+B harden
 E Each fence catches what jumped the last one. | A label is missing, but DLP spots the card number. DLP misses one, and monitoring sees the odd download.

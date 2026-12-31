@@ -7,6 +7,7 @@
    "title": "What CSPM does all day",
    "body": "Cloud security posture management keeps checking how your cloud is set up, compares it with a standard and tells you what to fix.",
    "source": "The idea · General practice",
+   "blank": "standard",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -100,6 +101,7 @@
    "title": "A long-lived link can be worse than a public folder",
    "body": "A shared access signature is a link with permission built in. If it leaks, whoever has it gets in, and it's hard to see who's using it.",
    "source": "What goes wrong most · General practice",
+   "blank": "shared access signature",
    "simpler": "It's a master key printed on a postcard.",
    "example": "In 2023, researchers found a Microsoft AI team's link in a public code repository. It opened 38 terabytes of internal data."
   },
@@ -138,6 +140,7 @@
    "title": "Four things turn a finding into a real risk",
    "body": "Can an attacker reach it? Is it weak? Can they go further from it? Is there something valuable at the end? The more yeses, the sooner you fix it.",
    "source": "Choosing what to fix · General practice",
+   "blank": "reach",
    "diagram": {
     "type": "flow",
     "parts": [
@@ -321,6 +324,7 @@
    "title": "Automatic fixing needs a short, safe list",
    "body": "Let the tool correct things that are never right, such as public access on private storage. Leave anything that could stop a service to a person.",
    "source": "Running it well · General practice",
+   "blank": "public access",
    "simpler": "Let the machine close windows, not demolish walls.",
    "example": "Public access is removed within minutes. Changing a firewall rule still opens a ticket."
   }

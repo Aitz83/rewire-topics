@@ -4,6 +4,7 @@ S The big picture · Microsoft Learn
 C What is Microsoft Sentinel? | A cloud-native SIEM. It collects security data from everywhere, detects threats, and helps you investigate and respond.
 E One place where every alarm and logbook in the company ends up. | A strange sign-in, a firewall alert and a new admin account appear side by side, so one analyst sees one story.
 R Sentinel is moving house | It's leaving the Azure portal for the Defender portal. Azure portal support ends after 31 March 2027, so plan any move now.
+B Defender portal
 E The shop is moving to a new address, and the old door will be locked. | A team lists its bookmarks, playbooks and training that point to the Azure portal, then moves them one at a time.
 Q Do you need Defender XDR or an E5 licence to use Sentinel in the Defender portal? | Yes, both | Only E5 | *No, neither | Sentinel works in the Defender portal by itself.
 E You can use the new building without buying everything in it. | A company with only firewall and Linux logs runs Sentinel in the Defender portal with no other Defender product.
@@ -12,10 +13,12 @@ E A desk for today's papers, and a cheap warehouse for the old ones. | Sign-ins 
 C What comes in a Content hub solution? | A bundle for one product or threat: connectors, analytics rules, workbooks, hunting queries and playbooks.
 E It's a starter kit for one product. | You install a firewall vendor's solution and get its connector, rules and a dashboard together.
 R Sentinel and Defender XDR do different jobs | Defender XDR goes deep on Microsoft's own products. Sentinel goes wide, adding firewalls, other clouds and your own apps.
+B firewalls
 E One knows its own family very well. The other knows the whole street. | Defender spots malware on a laptop. Sentinel adds the firewall log showing where that laptop sent data.
 
 S Collecting data · Microsoft Learn
 R Collect data for a reason | Start from the threats you need to detect, then find the logs that show them. Collecting everything gets you a big bill and few detections.
+B threats
 E Decide what you're looking for before you fill the house with cameras. | To catch password spraying, a team needs sign-in logs. It skips the printer logs nobody would ever query.
 C What do the Azure Monitor Agent and a data collection rule each do? | The agent collects logs from a machine. The rule says what to collect, how to change it and where to send it.
 E One is the courier. The other is the delivery instructions. | A rule tells the agent to send only failed logons from 40 servers to one workspace.
@@ -24,6 +27,7 @@ E Labelled parcels go to one shelf, and loose ones to another. | An analyst find
 C Why might the same event show up in both Syslog and CommonSecurityLog? | Both formats use the same syslog facility, so it's collected twice. Give CEF its own facility.
 E Two people were told to pick up the same mail. | A bill jumps after a new firewall is added. Moving CEF to its own facility stops the double copies.
 R Filter before you pay | An ingestion-time transformation can drop noisy rows or columns, or add detail, before the data is stored.
+B transformation
 E Throw out the junk mail before you pay to store it. | A rule drops a chatty "connection allowed" event, and the daily volume falls by a third.
 C What can you use when there's no ready-made connector? | The Codeless Connector Framework for APIs, or the Logs Ingestion API to push your own data.
 E If the shop has no adapter, build a simple one. | A small HR app has an API but no connector. A codeless connector pulls its audit log every few minutes.
@@ -40,6 +44,7 @@ E Keep it in case you need it, but don't stare at it all day. | After a breach, 
 Q How long is analytics tier data kept free with Sentinel? | 30 days | *90 days | One year | You can pay to extend analytics retention to two years.
 E The first three months of shelf space are included. | A team that needs a year of fast searches pays only for the nine months after the free period.
 R Lake data can come back | A KQL job can copy the rows you need from the lake to the analytics tier, so cheap storage doesn't mean lost evidence.
+B KQL
 E You can fetch a box back from the warehouse. | Investigating an old account, you copy just that user's rows from last year and query them quickly.
 C What is a summary rule for? | It boils a huge table down to small regular totals, so rules and dashboards run quickly and cheaply.
 E Keep the daily totals so you needn't recount every receipt. | A rule stores hourly traffic per IP address. The dashboard reads a few thousand rows, not billions.
@@ -54,6 +59,7 @@ E It's a guard who checks every minute. | Someone uses the emergency admin accou
 C What does Fusion do? | It links weak signals from different products into one high-confidence, multistage attack incident.
 E Three small oddities by the same person add up to one big worry. | An odd sign-in followed by a mass download is raised as one incident, though neither was alarming alone.
 R New detections are moving to Defender | Microsoft now prefers custom detections in Defender over Sentinel analytics rules for new work. Your existing rules keep running.
+B custom detections
 E Build new things in the new workshop. The old ones still work. | A team writes its next rule as a custom detection and leaves its 80 older rules running.
 C What is entity mapping, and why does it matter? | It tells Sentinel which columns are the user, host or IP. Without it, incidents can't be linked, grouped or investigated properly.
 E It puts name tags on the people in the story. | Two alerts both tag the user "j.smith", so Sentinel can join them into one case.
@@ -62,6 +68,7 @@ E A folder holds only so many pages before you start another. | A noisy rule fir
 C What's the safest default for grouping alerts into an incident? | Group them only when all the entities match. Looser grouping can mix unrelated attacks.
 E Only staple pages together when they're truly about the same thing. | Grouping by IP address alone puts 30 staff behind one office address into one confusing case.
 R Map rules to MITRE ATT&CK | Tag each rule with its technique, and the coverage map shows where you're blind.
+B technique
 E Colour in the map and the white patches show themselves. | The map shows plenty of rules for sign-ins and none for data theft, so that's next month's work.
 
 S Tuning and threat intelligence · Microsoft Learn
@@ -74,6 +81,7 @@ E Everyone fills in the same form, whatever language they speak. | One rule for 
 C What does UEBA add to Sentinel? | Normal behaviour for each user and device, so you can see what's unusual for that person.
 E It learns your usual routine and notices when you break it. | An accountant who never touches servers signs in to ten of them at midnight.
 R Threat intelligence goes stale | An IP that was bad last year may belong to a cafe today. Give indicators an expiry date.
+B expiry
 E Old "wanted" posters get innocent people stopped. | An indicator from two years ago blocks a customer whose provider was given that address last month.
 
 S Automation · Microsoft Learn
@@ -86,6 +94,7 @@ E A visitor's pass should stop working when the visit ends. | Test alerts are cl
 Q A playbook won't run from an automation rule. What permission is often missing? | *Sentinel's own access to the playbook's resource group | Global Administrator rights for the analyst who runs it | A Defender licence | Sentinel needs the Automation Contributor role on that resource group.
 E The helper has the instructions but not the key to the room. | The rule looks right but nothing happens. Giving Sentinel the role on the playbook's group fixes it.
 R Start automation with things you can undo | Adding context to an incident is safe. Disabling an account at 3 am on a weak signal isn't. Get approval for the risky steps.
+B approval
 E Let the robot fetch the file, not fire the person. | A playbook adds the user's location at once. Disabling the account waits for a click from the analyst.
 C Where do you look when automation fails quietly? | The SentinelHealth table. It records failed rules, playbook runs and connectors. Alert on it.
 E It's the smoke alarm for your smoke alarms. | A connector's password expired on Tuesday. A health alert catches it before a week of logs is lost.
@@ -96,6 +105,7 @@ E One is a single clue. The other is the case file. | "Odd sign-in" and "new mai
 C What is a hunt in Sentinel? | You start with a theory, query for proof, bookmark what you find, then turn it into an incident or a new rule.
 E You go looking for trouble instead of waiting for the bell. | "If someone were abusing remote tools, we'd see them on finance PCs." You search, and find one.
 R A good hunt ends in a detection | If you found it by hand once, write a rule so nobody has to look for it again.
+B rule
 E Don't find the same leak twice by hand. | A hunt finds odd scheduled tasks. By Friday there's a rule that spots the next one.
 C What are bookmarks for? | Saving interesting query results during a hunt, with notes, so you can add them to an incident.
 E A sticky tab on the page you'll want to show someone. | You save the odd sign-in row with a note, then attach it when the case is opened.
@@ -118,6 +128,7 @@ E It's permission to press the button, not to rewire it. | A Responder can't run
 C Where should you assign Sentinel roles? | On the resource group that holds the workspace, so they also cover its related resources.
 E Give the key to the whole flat, not just one cupboard. | Assigned only on the workspace, an analyst can't open related workbooks. The resource group fixes that.
 R One workspace is the starting point | Split only for a real reason, such as data residency or separate billing. Every extra workspace makes queries and rules harder.
+B data residency
 E One kitchen is easier to run than five. | Two regions must keep data at home, so there are two workspaces. A third "for tidiness" is turned down.
 C How can a service provider manage many customers' Sentinel workspaces? | With Azure Lighthouse, which gives delegated access without moving the data or making guest accounts.
 E The owner hands over a work pass and keeps the building. | A provider sees 12 customers' incidents from its own account, and any customer can end that access.
@@ -128,6 +139,7 @@ E You pay by weight, then for shelf time. | Turning on one debug log doubles the
 Q When does a commitment tier start to make sense? | From 10 GB a day | *From 100 GB a day | From 1 TB a day | You get a discount for committing. You can move up any time, but have to wait 31 days to move down.
 E Buy in bulk once you know you'll use it. | A company takes in about 120 GB a day, so it commits to 100 GB and pays less per GB.
 R Everything in a Sentinel workspace costs Sentinel rates | Put performance logs in the same workspace and you pay security prices for them. Consider a separate one.
+B performance
 E Don't store garden tools in a bank vault. | Server performance counters move to a plain workspace, and Sentinel's bill drops with nothing lost.
 C What does SOC optimisation do? | It suggests data you pay for but don't use, and detections you're missing for threats like yours.
 E It tells you what you're paying for and not using, and what you're missing. | It points out a large table that no rule reads, and suggests rules that would use it.

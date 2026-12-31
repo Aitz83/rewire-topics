@@ -7,6 +7,7 @@
    "title": "Fa‘a Sāmoa is a way of living, not a set of rules",
    "body": "It means \"the Samoan way\". It holds together language, family, titles, church and duties to each other, wherever Samoans live.",
    "source": "The big idea · Te Ara",
+   "blank": "titles",
    "diagram": {
     "type": "hub",
     "parts": [
@@ -88,6 +89,7 @@
    "title": "A fa‘alavelave brings the whole family together",
    "body": "It's an event that calls on everyone, such as a wedding, funeral or title ceremony. Relatives give money, food, fine mats and time.",
    "source": "Family events · Te Ara",
+   "blank": "fine mats",
    "simpler": "When something big happens, everyone chips in.",
    "example": "A funeral in Apia can have cousins in Auckland, Sydney and Los Angeles sending money that week."
   },
@@ -133,6 +135,7 @@
    "title": "The pe‘a and the malu are earned through pain",
    "body": "The pe‘a is the men's tatau, from the waist to the knees. The malu is the women's, from the upper thighs to the knees, and is finer and lighter.",
    "source": "Treasures · Samoan culture overviews, Wikipedia",
+   "blank": "tatau",
    "diagram": {
     "type": "compare",
     "parts": [
@@ -184,6 +187,7 @@
    "title": "Sharing ‘ava marks a serious occasion",
    "body": "‘Ava is a drink made from the dried root of a pepper plant. It opens important meetings and title ceremonies, and the order in which people are served shows their rank.",
    "source": "Ceremony and home · Samoan culture overviews, Wikipedia",
+   "blank": "pepper",
    "simpler": "It's a formal welcome in a coconut cup.",
    "example": "At a saofa‘i, the new matai's cup is a key moment."
   },
@@ -206,6 +210,7 @@
    "title": "A fale has no walls, and that says something",
    "body": "A traditional house is a domed roof on posts, open on every side. The parts are tied together with ‘afa, a cord plaited from coconut fibre, with no nails.",
    "source": "Ceremony and home · Samoan culture overviews, Wikipedia",
+   "blank": "coconut",
    "simpler": "An open house suits a life shared with others.",
    "example": "An ordinary fale could take 9 to 15 kilometres of ‘afa."
   },
@@ -236,6 +241,7 @@
    "title": "Samoans are the largest Pacific group in New Zealand",
    "body": "In the 2023 Census 213,069 people said they were Samoan. About half, 50.3 per cent, could speak the language.",
    "source": "Samoans in New Zealand · Stats NZ",
+   "blank": "half",
    "simpler": "That's more than the population of Samoa's capital several times over.",
    "example": "The share who speak Samoan has been falling, which is why learning it counts."
   },

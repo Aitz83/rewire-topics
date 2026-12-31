@@ -36,6 +36,11 @@
    "answer": "An administrative unit with a scoped role",
    "body": "The role applies only to the people inside that unit.",
    "source": "User identities · SC-300 outline",
+   "whys": [
+    "Owning a group lets you change its members. It doesn't let you reset passwords.",
+    "",
+    "That splits up the company just to limit one help desk."
+   ],
    "simpler": "Give them the keys to one floor.",
    "example": "The Dunedin help desk can reset Dunedin staff, and gets an error for anyone in Auckland."
   },
@@ -58,6 +63,11 @@
    "answer": "They need a separate attribute role",
    "body": "Even Global Administrators don't get this by default. They must assign the role first.",
    "source": "User identities · SC-300 outline",
+   "whys": [
+    "",
+    "It's on purpose, so that sensitive details stay with few people.",
+    "Waiting doesn't help. They need the role."
+   ],
    "simpler": "The boss has a key to the building, but not to this drawer.",
    "example": "An admin is given Attribute Assignment Reader, and the values appear."
   },
@@ -72,6 +82,11 @@
    "answer": "Cross-tenant synchronisation",
    "body": "It creates and removes B2B users in the other tenant as people come and go.",
    "source": "User identities · SC-300 outline",
+   "whys": [
+    "It copies passwords from on-premises AD to the cloud, not users between tenants.",
+    "That shares mail. It doesn't create accounts.",
+    ""
+   ],
    "simpler": "A guest list that updates itself.",
    "example": "Someone leaves company A. Their account in company B goes too, with no ticket raised."
   },
@@ -86,6 +101,11 @@
    "answer": "Password hash synchronisation",
    "body": "The check happens in the cloud, so it doesn't depend on your own servers.",
    "source": "User identities · SC-300 outline",
+   "whys": [
+    "",
+    "It needs several servers on site, and sign-in stops if they fail.",
+    "Every sign-in is checked by your own servers, so it fails when they do."
+   ],
    "simpler": "Keep a copy of the key at the office you're visiting.",
    "example": "The data centre loses power for a day. Staff keep using Teams."
   },
@@ -116,6 +136,11 @@
    "answer": "FIDO2 passkey",
    "body": "A passkey only works for the real site. Codes and approvals can be passed on by a fake page.",
    "source": "Authentication and access · SC-300 outline",
+   "whys": [
+    "",
+    "A fake page can ask for the code and use it straight away.",
+    "It's stronger than a plain prompt, but a fake page can show the user the number to type."
+   ],
    "simpler": "The key simply doesn't fit the fake door.",
    "example": "A user is fooled by a perfect copy of the sign-in page. The passkey won't respond, because the address is wrong."
   },
@@ -130,6 +155,11 @@
    "answer": "An authentication context",
    "body": "Tag the site with the context and point a Conditional Access policy at it.",
    "source": "Authentication and access · SC-300 outline",
+   "whys": [
+    "It describes where people sign in from. It can't point at one site.",
+    "They cover the whole tenant and can't be set for one site.",
+    ""
+   ],
    "simpler": "Ask for a second key at one door inside the building.",
    "example": "Staff open most sites as usual. The merger site asks for a security key."
   },
@@ -144,6 +174,11 @@
    "answer": "Report-only mode first, and exclude emergency accounts",
    "body": "You see who it would block before it blocks them.",
    "source": "Authentication and access · SC-300 outline",
+   "whys": [
+    "",
+    "If something's wrong, everyone finds out in the morning.",
+    "That's a good group to start with, but everyone else stays unprotected."
+   ],
    "simpler": "Try the fence with string before you put in the posts.",
    "example": "Report-only shows a warehouse scanner would have been locked out. It's fixed before the switch."
   },
@@ -166,6 +201,11 @@
    "answer": "A custom banned password list",
    "body": "It also catches simple swaps such as zero for \"o\". An agent extends it to on-premises Active Directory.",
    "source": "Authentication and access · SC-300 outline",
+   "whys": [
+    "That makes people choose weaker passwords more often.",
+    "",
+    "It slows down guessing, but doesn't stop anyone choosing a poor password."
+   ],
    "simpler": "Ban the guess everybody makes.",
    "example": "\"Harakeke2026!\" is refused because \"harakeke\" is on the list."
   },
@@ -180,6 +220,11 @@
    "answer": "They're blocked until the device is enrolled and compliant",
    "body": "Unless you choose \"require one of\", each required control has to be met.",
    "source": "Authentication and access · SC-300 outline",
+   "whys": [
+    "",
+    "Conditional Access doesn't just warn when a requirement isn't met.",
+    "MFA doesn't replace a compliant device unless the policy allows either."
+   ],
    "simpler": "No badge, no entry, however nicely they ask.",
    "example": "The user is shown how to enrol, does it in ten minutes, and gets in."
   },
@@ -202,6 +247,11 @@
    "answer": "A managed identity",
    "body": "Azure looks after the credential. You only grant the access.",
    "source": "Workload identities · SC-300 outline",
+   "whys": [
+    "A secret has to be stored somewhere, which is what you're avoiding.",
+    "",
+    "It has a password to store, and it isn't meant for machines."
+   ],
    "simpler": "The machine has its own badge.",
    "example": "The script asks Azure for a token and reads the secret. There's no password in it anywhere."
   },
@@ -216,6 +266,11 @@
    "answer": "Delegated acts as a signed-in user, and application acts as itself",
    "body": "An app with application permissions can reach data for everyone, so it needs admin consent.",
    "source": "Workload identities · SC-300 outline",
+   "whys": [
+    "They differ a lot: one is limited by a user, and the other isn't.",
+    "Either kind can be used by apps for anyone. It isn't about admins.",
+    ""
+   ],
    "simpler": "One borrows your hand. The other has its own.",
    "example": "Delegated Mail.Read reads your mailbox. Application Mail.Read can read every mailbox."
   },
@@ -239,6 +294,11 @@
    "answer": "Limit user consent to low-risk, verified apps, and add an admin request process",
    "body": "People can still ask for what they need, and somebody checks it.",
    "source": "Workload identities · SC-300 outline",
+   "whys": [
+    "Staff lose tools they need and look for ways around the rule.",
+    "",
+    "People stop reading warnings, and the pop-ups keep coming."
+   ],
    "simpler": "Let people order from the menu, and ask the chef for anything else.",
    "example": "A user wants a calendar tool. The request goes to an admin, who sees it asks for all mail and says no."
   },
@@ -253,6 +313,11 @@
    "answer": "App roles",
    "body": "Assign users or groups to them, and the app reads the role in the token.",
    "source": "Workload identities · SC-300 outline",
+   "whys": [
+    "They decide who can get into the app, not what they can do once inside.",
+    "They limit where admin roles apply, not rights in your own app.",
+    ""
+   ],
    "simpler": "The badge says \"editor\", and the app knows what editors can do.",
    "example": "Finance staff get the Approver role. The app shows them the Approve button."
   },
@@ -275,6 +340,11 @@
    "answer": "They can turn the role on when needed",
    "body": "Activation can ask for MFA, a reason and approval, and it runs out by itself.",
    "source": "Identity governance · SC-300 outline",
+   "whys": [
+    "They don't have it until they turn it on.",
+    "It's about activation, not licences.",
+    ""
+   ],
    "simpler": "They're allowed to borrow the key, but it isn't in their pocket.",
    "example": "An admin activates Exchange Administrator for two hours to fix one thing, and the reason is logged."
   },
@@ -289,6 +359,11 @@
    "answer": "Set what happens by default, such as removing access or using recommendations",
    "body": "Without a default, silence keeps access in place.",
    "source": "Identity governance · SC-300 outline",
+   "whys": [
+    "",
+    "You can choose what happens when nobody answers.",
+    "Then the access stays in place while you wait."
+   ],
    "simpler": "Decide in advance what no answer means.",
    "example": "A manager ignores the review. Forty unused guests are removed anyway, as set."
   },
@@ -303,6 +378,11 @@
    "answer": "Keep two cloud-only ones out of risky policies, and alert on every use",
    "body": "Give them phishing-resistant sign-in and test them regularly.",
    "source": "Identity governance · SC-300 outline",
+   "whys": [
+    "They have to work when other things fail, and one manager's phone might not.",
+    "",
+    "Too many people would have it, and you'd never know who used it."
+   ],
    "simpler": "It's a fire axe behind glass: ready, checked, and noisy when used.",
    "example": "A bad policy locks out every admin. An emergency account fixes it in ten minutes, and the alert reaches the whole team."
   },
@@ -317,6 +397,11 @@
    "answer": "Diagnostic settings that send logs to Log Analytics or storage",
    "body": "Entra keeps sign-in logs for 30 days with a P1 or P2 licence.",
    "source": "Identity governance · SC-300 outline",
+   "whys": [
+    "It keeps them for 30 days with P1 or P2, and only 7 without.",
+    "",
+    "You can't search a picture, and it misses almost everything."
+   ],
    "simpler": "Move the tapes to your own shelf before they're wiped.",
    "example": "An investigation needs a sign-in from last year. It's there because the logs went to storage."
   }

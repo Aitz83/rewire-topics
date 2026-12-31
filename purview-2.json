@@ -6,6 +6,7 @@
    "title": "Investigations that read the data for you",
    "body": "Data Security Investigations uses AI to work through large piles of leaked files and mail, so you learn what was in them, not only how many there were.",
    "source": "Data Security Investigations · Microsoft Learn",
+   "blank": "leaked",
    "simpler": "After a break-in, it tells you what was in the stolen boxes, not just that ten are missing.",
    "example": "An attacker copied 40,000 emails. The tool finds the 200 that hold passwords or personal data, so the team knows who to tell."
   },
@@ -44,6 +45,7 @@
    "title": "Old file shares can be labelled too",
    "body": "The information protection scanner finds, and can label, files on Windows shares and SharePoint Server. That's where a lot of forgotten data lives.",
    "source": "On-premises scanner · Microsoft Learn",
+   "blank": "SharePoint Server",
    "simpler": "It's a torch for the basement.",
    "example": "A company tidies its cloud and forgets a 15-year-old share. The scanner finds scans of passports there."
   },
@@ -96,6 +98,7 @@
    "title": "Encryption doesn't stop a camera",
    "body": "Rights can block copying and printing in supported apps, but someone can still photograph a screen. Treat it as a strong control with limits.",
    "source": "Encryption in practice · Microsoft Learn",
+   "blank": "photograph",
    "simpler": "You can lock the book to the desk, but not stop someone taking a picture.",
    "example": "A protected plan leaks as a phone photo. A visible watermark with the reader's name shows whose screen it was."
   },
@@ -127,6 +130,7 @@
    "title": "AI prompts are records too",
    "body": "You can keep or delete AI prompts and replies with retention policies, just as you do with chat.",
    "source": "Retention for AI · Microsoft Learn",
+   "blank": "chat",
    "simpler": "If you'd keep the email, think about keeping the question to the AI.",
    "example": "A regulator asks how a decision was made. The prompts from that week are still there, because a policy keeps them for a year."
   },
@@ -187,6 +191,7 @@
    "title": "Bad directory data makes bad scopes",
    "body": "An adaptive scope trusts attributes like department and country. If those are wrong, the wrong people are covered.",
    "source": "Adaptive scopes · Microsoft Learn",
+   "blank": "attributes",
    "simpler": "A smart list built on sloppy data is confidently wrong.",
    "example": "Half of finance has a blank department field. Their mail isn't kept, until HR data is cleaned up."
   },
@@ -195,6 +200,7 @@
    "title": "Labels work in meetings too",
    "body": "A label can protect a Teams meeting, for example by controlling who skips the lobby or who may record.",
    "source": "Labels in depth · Microsoft Learn",
+   "blank": "lobby",
    "simpler": "Put the sticker on the conversation, not only on the paper.",
    "example": "A board meeting gets a Highly Confidential label. Guests wait in the lobby, and nobody can hit record by habit."
   },
@@ -248,6 +254,7 @@
    "title": "Know what each tool is for before you're under pressure",
    "body": "Audit shows actions. eDiscovery finds content. Data Security Investigations works out the impact. DLP and insider risk raise the alarm.",
    "source": "Running an investigation · Microsoft Learn",
+   "blank": "eDiscovery",
    "simpler": "The alarm, the camera, the filing cabinet, and the damage report.",
    "example": "A file leaks at 4 pm. DLP shows the upload, audit shows the history, and eDiscovery finds the other copies."
   },
@@ -286,6 +293,7 @@
    "title": "Governance fails on people, not settings",
    "body": "Give every label, policy and exception an owner. Agree on who decides when the business and security disagree.",
    "source": "Making it work · Microsoft Learn",
+   "blank": "owner",
    "simpler": "A garden with no gardener becomes a jungle.",
    "example": "An exception from 2023 still lets one team bypass DLP. Nobody owns it, so nobody dares to remove it."
   },

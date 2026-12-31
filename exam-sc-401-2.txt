@@ -2,64 +2,93 @@ D Exam: SC-401
 
 S Information protection · SC-401 outline
 Q You need to match staff IDs in the form "EMP-" plus six digits. What do you create? | A trainable classifier shown 50 example forms | *A custom sensitive information type with a pattern | A retention label | A regular expression finds the shape, and nearby keywords raise confidence.
+N A classifier learns the look of a whole document. A fixed pattern doesn't need that. | A label says how long to keep something. It doesn't find IDs.
 E Teach it what your ID numbers look like. | "EMP-104233" next to the word "staff" gives a strong match. A random code on its own doesn't.
 Q Where do you see how many files match a sensitive information type, and open them? | Activity explorer | *Content explorer | Audit | Content explorer shows what exists now. You need special roles to see inside items.
+N It shows what people did with labelled files, not how many files match now. | It records actions, and doesn't open files.
 E One shows what's on the shelf. The other shows who touched it. | An admin finds 1,200 files with passport numbers, most of them in one old site.
 Q A label must encrypt files, but the legal team wants to choose who can open each one. Which setting? | Assign permissions now, for the whole team | *Let users assign permissions | No encryption, with a watermark | The person applying the label is asked who should have access.
+N That fixes who has access when you set up the label, so the legal team can't choose. | A watermark is only a mark on the page. Anyone can still open it.
 E The envelope locks, and you decide who gets a key. | A lawyer labels a contract and names just two people at the other firm.
 Q People should have to explain why they lowered a label. What do you turn on? | Mandatory labelling for files and emails | *Justification for removing or lowering a label | Auto-labelling | It's part of the label policy, and the reasons go in the logs.
+N That makes people choose a label. It doesn't ask why they lowered one. | That applies labels by itself. It doesn't ask for reasons.
 E You can do it, but say why. | "Published on our website today" is a fine reason. "Couldn't email it" starts a conversation.
 Q How do you make sure every new document has a label? | A reminder sent to staff each month, with a short video | *A default label, mandatory labelling, or both, in the label policy | Content explorer | A default covers the usual case, and mandatory asks for a choice.
+N Reminders help, but people still forget. | It shows you labelled files. It doesn't make anyone add one.
 E Everything starts with a sticker on it. | New files begin as "General". Staff only think about it when something is more sensitive.
 Q You published a new label, but users can't see it. What's the first thing to check? | The label's colour | *Whether they're in its label policy, and enough time has passed | Whether their antivirus is blocking the label from being shown | Labels do nothing until a policy publishes them, and that can take up to 24 hours.
+N Colour makes a label easier to spot. It doesn't affect who sees it. | Antivirus has nothing to do with Office labels.
 E Printing the stickers isn't the same as handing them out. | The label was made at 9 am but never added to a policy. Nobody could have seen it.
 Q Which encryption choice means Microsoft can't read the content, at the cost of features such as search? | Customer Key, with your own root keys | *Double Key Encryption | TLS for all connections | You hold the second key, so services can't open the file.
+N You choose the root keys, but Microsoft's services can still open the content to do their job. | It protects data as it travels. Microsoft can read it once it arrives.
 E A box with two locks, where one key never leaves your house. | A few top-secret files use it. Copilot and search can't read them, and that's the point.
 Q Before turning on service-side auto-labelling, what does Purview make you do? | Buy new licences | *Run it in simulation | Restart SharePoint | You see what would be labelled before anything changes.
+N A licence is needed, but it isn't a step before switching on a policy. | It's a cloud service, so there's nothing for you to restart.
 E A dress rehearsal before opening night. | The simulation shows 8,000 menus would be marked "Medical". The rule gets fixed first.
 Q You want outsiders to open protected email without a Microsoft account. What do they use? | Nothing works | *The encrypted message portal, with a one-time passcode | A password you send them in a separate email | Message encryption lets any recipient sign in or get a code.
+N The portal lets anyone read it. | A password in email can be read by anyone who gets into the mailbox.
 E They get a code, open the letter and read it. | A customer with a Gmail address opens a loan document in the browser.
 P Finance uses the label "Confidential". Staff in every team now put it on everything, including lunch menus. | What do you do? | Delete the label | *Clearer names, a sensible default, and auto-labelling for obvious cases | Block all sharing of Confidential files until people choose more carefully | When everything is confidential, the word means nothing.
+N Then truly confidential files have no label at all. | Work stops, and people find ways around it.
 E If every parcel says "fragile", nobody is careful. | The default becomes "General". Use of "Confidential" drops by two thirds, and people start to respect it.
 
 S DLP and retention · SC-401 outline
 Q You want to warn users but let them carry on if they give a reason. What do you choose? | Block, with a policy tip | *Block with override | Audit, with an alert | The person can go ahead, and the reason is recorded.
+N People can't carry on, even with a good reason. | That only records it. The user isn't warned or asked.
 E A speed bump, not a wall. | Someone sends bank details to an auditor and types "agreed with the audit team". It goes, and it's on record.
 Q Where should a new DLP policy start? | Turned on for everyone | *Simulation mode | On weekends only | You see the matches and tune the rules without getting in anyone's way.
+N A mistake would block everyone's work on the first day. | Hardly anyone works then, so you'd learn little.
 E Watch the traffic before you put up the barrier. | A week of simulation shows most matches come from one harmless report.
 Q Endpoint DLP needs what on Windows devices? | A separate DLP agent installed on each device | *Devices onboarded to Purview or Defender for Endpoint | A VPN | Onboarding is shared, so devices already in Defender for Endpoint are covered.
+N It's built into Windows. The device just has to be onboarded. | It works wherever the device is, with no VPN.
 E If the guard's already at the door, just give them the new list. | Defender is on 900 laptops. DLP for USB copying starts without new software.
 Q Staff paste customer data into public AI websites. Which control can stop it at the browser? | A retention label that deletes the text after a day | *Endpoint DLP, or browser DLP for AI sites | Journaling | It can block or warn as sensitive text is pasted or uploaded.
+N It sets how long content is kept. It can't stop someone pasting. | It keeps copies of email. It doesn't see websites.
 E Catch it as it leaves the clipboard. | Someone pastes a customer list into a chatbot. The paste is blocked, and a tip points to the approved tool.
 Q You need to stop Copilot using files labelled "Highly Confidential". What do you create? | A retention policy for Copilot chats | *A DLP policy for the Microsoft 365 Copilot location | An access review | Copilot then leaves the content of labelled files out of its answers.
+N That decides how long chats are kept, not what Copilot can use. | It checks who has access. Copilot could still use the file for those people.
 E The assistant is told not to open the red folders. | Someone asks for a summary of the merger plan and gets nothing from the labelled file.
 Q A file must be kept for seven years from the day a contract ends. Which kind of retention? | From when it was created | *Event-based retention | From when it was last changed | The clock starts when you record the event.
+N The contract may end years later, so the file could go too soon. | A small edit would move the date, and it still isn't when the contract ended.
 E Start the timer when the job finishes, not when it begins. | The contract ends on 30 June. Someone enters that date, and seven years starts then.
 Q What happens when someone deletes a SharePoint file that's under retention? | It's gone | *A copy goes to the Preservation Hold library | The delete is refused, and an admin is told | The user sees it vanish, but the organisation still has it.
+N Only the user's view changes. Retention keeps a copy. | The user can delete it as usual, and isn't told about the copy.
 E You put it in the bin, and someone quietly kept a copy. | Two years later, eDiscovery finds the file that everyone thought was deleted.
 Q Someone must check items before they're deleted at the end of retention. What do you use? | A longer period | *Disposition review | Auto-labelling | Reviewers approve, extend or relabel, and there's proof of what was destroyed.
+N Things are kept for longer, but nobody checks them. | It adds labels to content. It doesn't ask for approval.
 E Someone looks in the box before it goes to the shredder. | A reviewer spots a file that's part of a live dispute, and keeps it.
 Q What does Preservation Lock do to a retention policy? | Encrypts everything it covers, so that only admins can read it | *Stops anyone turning it off or making it weaker, including admins | Hides it | It can't be undone, so use it only when a rule demands it.
+N It doesn't change who can read the content. | The policy can still be seen. It just can't be made weaker.
 E Lock the rule and throw away the key. | A finance regulator asks for proof that records can't be cut short. The lock is the proof.
 P Your DLP rule for credit cards flags internal order numbers all day. | What's the best fix? | Turn the rule off | *Raise the confidence level, ask for nearby words, and exclude the order format | Tell staff to ignore the tips, and review the rule again at the end of the year | Tune the match before people learn to click past it.
+N Then real card numbers can leak without anyone knowing. | People learn to ignore every tip, including the real ones.
 E Fix the smoke alarm. Don't take out the battery. | Matches fall from 400 a day to nine, and seven of those are real.
 
 S Risks, alerts and activities · SC-401 outline
 Q Which signal should start a "data theft by departing users" policy? | A new laptop being ordered for someone in a sensitive team | *A resignation date from HR, or the account being deleted | A password reset | The HR connector brings in the dates.
+N New laptops are ordered all the time, and don't mean that someone is leaving. | People reset passwords every day for ordinary reasons.
 E The day they hand in their notice, look a little closer. | Someone resigns on Monday. The policy also looks back over their recent downloads.
 Q Investigators must see risk details without knowing whose they are at first. What does that? | A separate tenant for each investigator | *Pseudonymisation of user names | Encryption of the audit log | It's on by default, and only the right roles can turn it off.
+N That splits up the data and still shows the names. | It protects the log, but names still show to anyone who can open a case.
 E Judge the actions before you see the name. | The analyst sees "User 7F2". The name appears only once the case is approved.
 Q Which role group should someone have to investigate alerts but not change policies? | Global Administrator, for as long as the case is open | *Insider Risk Management Analysts or Investigators | Compliance Administrator | Separate roles keep the people who set the rules apart from those who read cases.
+N It's far more power than they need, for as long as the case lasts. | That role can change policies, which is what you want to avoid.
 E The referee doesn't also write the rules. | An investigator opens a case and can't lower the threshold that created it.
 Q You need to link each AI prompt and answer to the person and the files used. Where do you look first? | Message trace in the Exchange admin centre | *DSPM for AI and its activity explorer | The recommendations in Secure Score | It shows AI activity across Copilot and other apps, with sensitive data marked.
+N It follows emails. It doesn't see AI prompts. | It suggests better settings, and knows nothing about prompts.
 E A visitors' book for your AI tools. | You find one team pasting contract text into an unapproved chatbot every day.
 Q How long does Purview Audit (Standard) keep records by default? | 30 days | *180 days | 10 years | Premium keeps the key ones for a year, or up to ten with an add-on.
+N It's longer than that. Entra sign-in logs are the ones kept for 30 days. | That's the longest you can get, and it needs a Premium add-on.
 E About six months, unless you pay for more. | An incident from eight months ago is out of reach on Standard.
 Q You want strict DLP only for risky users, and warnings for everyone else. What do you use? | Two tenants | *Adaptive Protection | A mail flow rule | A person's insider risk level decides which rule applies.
+N People would have to move between tenants as their risk changes. | It treats mail by its details. It doesn't know who is risky.
 E The rules tighten for one person, not the whole office. | Someone starts copying unusual amounts of data. For them, USB copying is blocked that day.
 Q Which tool checks messages for harassment or for rules in a regulated industry? | Data loss prevention with audit turned on | *Communication Compliance | Content explorer in the Purview portal | It reviews messages in Teams, email and Copilot against your policies.
+N It looks for sensitive data leaving, not for how people talk to each other. | It shows where sensitive data sits, not how people behave.
 E A careful eye on how people talk, with privacy built in. | A threat in a Teams chat goes to a reviewer in HR, not to the person's manager.
 Q In eDiscovery, what do you do first when a court case is likely? | Export every mailbox before anything changes | *Put a hold on the people and places that matter | Delete old mail | A hold stops evidence disappearing while you work out the search.
+N That takes a long time, and people can still delete things meanwhile. | Deleting what may be evidence can break the law.
 E Freeze the scene, then start looking. | Three mailboxes and one site go on hold on the day the letter arrives.
 P An alert shows a trusted manager sharing 300 files with a personal email address at 11 pm. | What do you do first? | Suspend their account now, then tell the manager why the next day | *Open a case, look at the history and context, and involve HR or legal | Email them to ask | There may be a good reason, and tipping them off could cost you the evidence.
+N You don't know the facts yet, and there may be a good reason. | It could warn them, and evidence could disappear.
 E Look before you leap, and don't look alone. | It turns out to be wedding photos in a badly named folder. Nobody was accused of anything.

@@ -12,6 +12,7 @@ E It's a contact group someone else keeps up to date. | A rule allows traffic to
 Q Can two virtual machines in the same virtual network talk by default? | No, everything between them is blocked | *Yes, until you add rules to stop it | Only if they're in the same subnet and region | Default rules allow traffic inside the virtual network. Add your own rules to split it up.
 E Inside the house, the bedroom doors start unlocked. | One web server is broken into. With only default rules, the attacker can try the database directly.
 R New virtual networks no longer get free internet access | With API versions after 31 March 2026, new virtual networks use private subnets by default. Give them an explicit way out, such as NAT Gateway.
+B NAT Gateway
 E The back gate used to be open. Now you have to build one. | A new template deploys fine but Windows Update fails. The subnet needs a NAT gateway or a firewall route.
 Q What happened to outbound access on existing virtual networks? | It was switched off | *Nothing changed, but moving to an explicit method is still advised | They were all moved to NAT Gateway without any downtime | The default address belongs to Microsoft and can change without notice, so don't rely on it.
 E The old gate still works, but someone else holds the key. | A partner allows your servers' address through its firewall. One day the default address changes and the feed stops.
@@ -54,6 +55,7 @@ E New safes come with the building's own key-card system. | An old template expe
 C What do soft delete and purge protection do in Key Vault? | Soft delete keeps deleted items for a while. Purge protection stops anyone erasing them early.
 E It's a recycle bin with a time lock. | An attacker deletes the encryption keys. Purge protection means they can be brought back.
 R A managed identity beats a stored password | Azure gives the resource its own identity and looks after the credential, so there's nothing for you to leak or rotate.
+B credential
 E The app wears a staff badge instead of carrying a key. | A function reads from storage with its own identity. The connection string is deleted from the settings for good.
 Q When is a user-assigned managed identity the better choice? | When you want it deleted with the resource | *When several resources need the same access | When you need a password | A system-assigned one belongs to a single resource and goes when it goes.
 E One's a personal badge. The other's a team badge. | Ten identical web apps share one user-assigned identity, so there's one set of permissions to check.
