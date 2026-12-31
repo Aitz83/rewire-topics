@@ -328,15 +328,17 @@
   },
   {
    "name": "Large language models",
-   "cards": 87,
-   "version": "effad7d2",
+   "cards": 148,
+   "version": "03690bff",
    "files": [
     "llms-diagrams.json",
+    "llms-lessons.json",
     "llms.json"
    ],
    "group": "Security",
-   "pictured": 2,
-   "explained": 87
+   "pictured": 12,
+   "explained": 147,
+   "taught": 61
   },
   {
    "name": "Microsoft Defender",
@@ -529,14 +531,16 @@
   },
   {
    "name": "Samoan: First words",
-   "cards": 23,
-   "version": "590a38ca",
+   "cards": 56,
+   "version": "14de6adc",
    "files": [
+    "samoan-first-words-lessons.json",
     "samoan-first-words.json"
    ],
    "group": "Samoan",
-   "pictured": 2,
-   "explained": 22
+   "taught": 33,
+   "pictured": 11,
+   "explained": 54
   },
   {
    "name": "Samoan: Giving a speech",
@@ -689,16 +693,18 @@
   },
   {
    "name": "Zscaler",
-   "cards": 140,
-   "version": "fd017d5d",
+   "cards": 197,
+   "version": "4f927425",
    "files": [
     "zscaler-ai.json",
     "zscaler-diagrams.json",
+    "zscaler-lessons.json",
     "zscaler-platform.json"
    ],
    "group": "Security",
-   "explained": 139,
-   "pictured": 5
+   "explained": 195,
+   "pictured": 15,
+   "taught": 57
   }
  ],
  "incidents": {

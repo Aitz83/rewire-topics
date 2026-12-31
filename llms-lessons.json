@@ -1,0 +1,1170 @@
+{
+ "deck": "Large language models",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "It guesses the next word, over and over",
+   "body": "A large language model, or LLM, has seen a huge amount of text. Give it some words and it works out what's likely to come next. It adds that, then does it again until the answer is done.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "What a language model does",
+   "opens": [
+    "What an LLM is"
+   ],
+   "simpler": "Like the word suggestions on your phone's keyboard, but far better at it.",
+   "example": "Type \"The capital of New Zealand is\" and it writes \"Wellington\", because that's by far the likeliest next word.",
+   "words": [
+    {
+     "name": "LLM",
+     "note": "Large language model, a program trained on lots of text to predict what comes next."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "It doesn't look answers up",
+   "body": "An LLM isn't searching a pile of documents. What it learned in training is spread across billions of numbers called weights. That's why it can be wrong and still sound sure.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "What a language model does",
+   "simpler": "It's more like remembering than looking in a book.",
+   "example": "Ask for a book title on a rare subject and it may invent one that sounds right.",
+   "words": [
+    {
+     "name": "Weights",
+     "note": "The numbers inside a model that hold what it has learned."
+    },
+    {
+     "name": "Training",
+     "note": "Adjusting a model with lots of examples until it gets good at a job."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "The chatbot is built around the model",
+   "body": "The model only predicts text. A chatbot is the app around it, which adds instructions, chat history, tools, safety checks and a screen to type in. Two can share a model and feel quite different.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "What a language model does",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "Chatbot",
+      "note": "What you use."
+     },
+     {
+      "name": "Model",
+      "note": "Predicts the text."
+     },
+     {
+      "name": "Instructions",
+      "note": "Tell it how to behave."
+     },
+     {
+      "name": "Chat history",
+      "note": "What's been said so far."
+     },
+     {
+      "name": "Tools",
+      "note": "Things it can use, such as search."
+     },
+     {
+      "name": "Safety checks",
+      "note": "Stop some requests."
+     }
+    ]
+   },
+   "simpler": "The model is the engine. The chatbot is the whole car.",
+   "example": "A bank and a school use the same model, and one bot talks about loans while the other helps with homework.",
+   "words": [
+    {
+     "name": "Chatbot",
+     "note": "An app you talk to, with a model inside it."
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "How does an LLM write an answer?",
+   "options": [
+    "It copies one from a website",
+    "It predicts it bit by bit",
+    "It picks one from a list"
+   ],
+   "answer": "It predicts it bit by bit",
+   "body": "It keeps working out what's likely to come next and adding it.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "What a language model does",
+   "simpler": "One small guess after another.",
+   "example": "\"Once upon a\" is nearly always followed by \"time\"."
+  },
+  {
+   "kind": "quiz",
+   "title": "Where is what an LLM learned kept?",
+   "options": [
+    "In a folder of saved web pages",
+    "In its weights",
+    "In your chat history"
+   ],
+   "answer": "In its weights",
+   "body": "Training adjusts billions of numbers. There's no pile of pages for it to look through.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "What a language model does",
+   "simpler": "It's in the numbers, not on a shelf.",
+   "example": "You can't open a model and find the page about Wellington."
+  },
+  {
+   "kind": "quiz",
+   "title": "Two chatbots use the same model but act differently. Why?",
+   "options": [
+    "One of them must be broken",
+    "The model changes from day to day",
+    "The apps around it are different"
+   ],
+   "answer": "The apps around it are different",
+   "body": "Each app adds its own instructions, tools and checks.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "What a language model does",
+   "simpler": "Same engine, different car.",
+   "example": "One is told to be a strict tutor, and the other a cheerful shop assistant."
+  },
+  {
+   "kind": "read",
+   "title": "Models read in small pieces called tokens",
+   "body": "Before a model sees your text, it's cut into tokens. A token can be a whole word, part of a word or a punctuation mark. In English, 1,000 tokens is about 750 words.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Turning words into numbers",
+   "opens": [
+    "Tokens and embeddings"
+   ],
+   "simpler": "Text is chopped into bite-sized pieces.",
+   "example": "\"Unhelpful\" might be split into \"un\" and \"helpful\".",
+   "words": [
+    {
+     "name": "Token",
+     "note": "A small piece of text that a model reads or writes."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Tokens are how length and cost are counted",
+   "body": "Most providers charge for the tokens you send and the ones that come back. Models also have a limit on how many they can handle at once.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Turning words into numbers",
+   "simpler": "Tokens are the meter in the taxi.",
+   "example": "Sending a 200-page report with every question gets expensive quickly.",
+   "words": [
+    {
+     "name": "Providers",
+     "note": "Companies that run a model and let others use it."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Meaning becomes a list of numbers",
+   "body": "An embedding is a list of numbers that stands for what some text means. Text with a similar meaning gets similar numbers, so a computer can tell that two things are close.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Turning words into numbers",
+   "simpler": "Think of a map where similar ideas sit near each other.",
+   "example": "\"My laptop won't start\" and \"computer not turning on\" share few words but sit close together.",
+   "words": [
+    {
+     "name": "Embedding",
+     "note": "A list of numbers that stands for the meaning of some text."
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "What does a model read your text as?",
+   "options": [
+    "One long picture",
+    "Small pieces called tokens",
+    "Whole pages at a time"
+   ],
+   "answer": "Small pieces called tokens",
+   "body": "Text is cut into tokens first. Each is a word, part of a word or a punctuation mark.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Turning words into numbers",
+   "simpler": "A bite-sized piece of writing.",
+   "example": "A comma can be a token on its own."
+  },
+  {
+   "kind": "quiz",
+   "title": "About how many English words is 1,000 tokens?",
+   "options": [
+    "750",
+    "100",
+    "5,000"
+   ],
+   "answer": "750",
+   "body": "A token is often a bit less than a word, so there are fewer words than tokens.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Turning words into numbers",
+   "simpler": "A bit fewer words than tokens.",
+   "example": "A 1,500-word article is about 2,000 tokens."
+  },
+  {
+   "kind": "quiz",
+   "title": "Two sentences mean the same but use different words. What about their embeddings?",
+   "options": [
+    "They're close together",
+    "They have nothing in common",
+    "They cancel each other out"
+   ],
+   "answer": "They're close together",
+   "body": "Embeddings capture meaning, not spelling.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Turning words into numbers",
+   "simpler": "Near on the map, because they mean the same.",
+   "example": "A search for \"sore head\" finds a page about headaches."
+  },
+  {
+   "kind": "read",
+   "title": "Most LLMs are built as transformers",
+   "body": "A transformer is a design for a neural network, a program made of many small calculations joined together. It came out in 2017, and most LLMs since have used it.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Inside the model",
+   "opens": [
+    "Inside the transformer"
+   ],
+   "simpler": "Lots of small sums, wired together in a clever way.",
+   "example": "The T in ChatGPT stands for transformer.",
+   "words": [
+    {
+     "name": "Neural network",
+     "note": "A program made of many small, connected calculations that learns from examples."
+    },
+    {
+     "name": "Transformer",
+     "note": "The design that most language models use."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Attention works out which words matter to each other",
+   "body": "In \"the cat sat because it was tired\", what is \"it\"? Attention lets the model link \"it\" to \"cat\". It does this for every token, looking at the others around it.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Inside the model",
+   "simpler": "It's how the model keeps track of who and what you're talking about.",
+   "example": "In \"Ana rang Mere because she was late\", attention weighs up both names for \"she\".",
+   "words": [
+    {
+     "name": "Attention",
+     "note": "How a model works out which other words matter for each word."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Layers build up the meaning",
+   "body": "The text passes through many layers. Each one refines what every token means in its context. After the last one, the model scores what could come next.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Inside the model",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Your text becomes tokens",
+      "note": "Small pieces, turned into numbers."
+     },
+     {
+      "name": "Attention links them",
+      "note": "Each one looks at the ones that matter."
+     },
+     {
+      "name": "Layers refine the meaning",
+      "note": "This repeats many times."
+     },
+     {
+      "name": "Next tokens are scored",
+      "note": "Likely ones score higher."
+     },
+     {
+      "name": "One is chosen",
+      "note": "It's added, and it all runs again."
+     }
+    ]
+   },
+   "simpler": "Each layer is another read-through, with a better understanding.",
+   "example": "After a few layers, \"bank\" in \"river bank\" has nothing to do with money.",
+   "words": [
+    {
+     "name": "Layers",
+     "note": "Rounds of processing inside a model, one after another."
+    },
+    {
+     "name": "Context",
+     "note": "The text around a word that helps show what it means."
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "In \"the cat sat because it was tired\", what links \"it\" to \"cat\"?",
+   "options": [
+    "Attention",
+    "The weights are looked up online",
+    "A list of grammar rules"
+   ],
+   "answer": "Attention",
+   "body": "Attention works out which other words matter for each word.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Inside the model",
+   "simpler": "It keeps track of who \"it\" is.",
+   "example": "Change \"cat\" to \"dog\" and \"it\" now links to the dog."
+  },
+  {
+   "kind": "quiz",
+   "title": "What do the layers in a model do?",
+   "options": [
+    "Store one language each",
+    "Check the answer for spelling",
+    "Refine the meaning step by step"
+   ],
+   "answer": "Refine the meaning step by step",
+   "body": "Each layer builds on the one before, so the meaning gets clearer.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Inside the model",
+   "simpler": "Read it again, understand it better.",
+   "example": "\"Bat\" could be an animal or for cricket. A few layers in, the sentence has settled it."
+  },
+  {
+   "kind": "order",
+   "title": "Put what happens to your text in order.",
+   "options": [
+    "Text is cut into tokens",
+    "Layers refine the meaning",
+    "Next tokens are scored",
+    "One is chosen and added"
+   ],
+   "body": "Then it starts again with the new token included, until the answer is finished.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Inside the model",
+   "simpler": "Cut, understand, score, pick.",
+   "example": "\"The capital of New Zealand is\" goes through all of it, only to add \"Wellington\"."
+  },
+  {
+   "kind": "read",
+   "title": "First it reads an enormous amount",
+   "body": "In pre-training, the model guesses the next token in real text, checks the answer, and adjusts its weights a little. This happens trillions of times. That's how it picks up language and facts.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "How a model learns",
+   "opens": [
+    "How models are trained"
+   ],
+   "simpler": "Guess, check, adjust, and do it again.",
+   "example": "It guesses \"dog\" where the text says \"cat\". The weights shift slightly towards \"cat\".",
+   "words": [
+    {
+     "name": "Pre-training",
+     "note": "The long first stage, where a model learns by guessing the next token in huge amounts of text."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Then it learns to be helpful",
+   "body": "A model fresh from pre-training only continues text. In post-training, it sees good answers to requests, and people compare its replies. It learns to do what it's asked, and to turn down some things.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "How a model learns",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Pre-training",
+      "note": "Learns language from huge amounts of text."
+     },
+     {
+      "name": "Learning from examples",
+      "note": "Sees requests with good answers."
+     },
+     {
+      "name": "Learning from preferences",
+      "note": "People pick the better of two replies."
+     },
+     {
+      "name": "Assistant",
+      "note": "Ready to use."
+     }
+    ]
+   },
+   "simpler": "School first, then on-the-job training.",
+   "example": "Before: \"Write a poem\" is followed by \"Write a story\". After: you get a poem.",
+   "words": [
+    {
+     "name": "Post-training",
+     "note": "The second stage, which turns a model into a helpful assistant."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Its knowledge stops on a date",
+   "body": "Training data ends somewhere, and that's the knowledge cutoff. A model won't know about later events unless you tell it or it can search. Chatting with it doesn't change its weights.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "How a model learns",
+   "simpler": "It's like someone back from a long trip who hasn't seen the news.",
+   "example": "Ask who won last weekend's game. Without a search tool, it can't know.",
+   "words": [
+    {
+     "name": "Knowledge cutoff",
+     "note": "The date a model's training data ends."
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "What does a model do in pre-training?",
+   "options": [
+    "Guesses the next token and adjusts",
+    "Chats with thousands of people",
+    "Memorises a list of questions and answers"
+   ],
+   "answer": "Guesses the next token and adjusts",
+   "body": "It checks each guess against the real text and shifts its weights a little.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "How a model learns",
+   "simpler": "Guess, check, adjust.",
+   "example": "After enough rounds, \"once upon a\" leads to \"time\" nearly every time."
+  },
+  {
+   "kind": "quiz",
+   "title": "You correct a chatbot. Has that changed its weights?",
+   "options": [
+    "Yes, straight away",
+    "Yes, after three corrections",
+    "No, they stay the same"
+   ],
+   "answer": "No, they stay the same",
+   "body": "Weights change in training, not while you chat. Some providers may use chats for later training.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "How a model learns",
+   "simpler": "It can follow along in this chat, but it hasn't learned anything for good.",
+   "example": "Open a new chat and it may well make the same mistake."
+  },
+  {
+   "kind": "quiz",
+   "title": "A model doesn't know about something from last week. What's the likely reason?",
+   "options": [
+    "Its temperature is too low",
+    "The question was a bit too short to answer",
+    "It's after the knowledge cutoff"
+   ],
+   "answer": "It's after the knowledge cutoff",
+   "body": "Its training data ended before then, so it needs a search or for you to tell it.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "How a model learns",
+   "simpler": "It hasn't seen the news.",
+   "example": "Paste in the article, and now it can answer."
+  },
+  {
+   "kind": "read",
+   "title": "It picks from the likely words",
+   "body": "At each step, the model has a score for every possible next token. It usually picks one of the likeliest, with some chance involved. That's called sampling, and it's why the same question can get two different answers.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Why answers change, and why they can be wrong",
+   "opens": [
+    "How answers are generated"
+   ],
+   "simpler": "It's a weighted lucky dip, one word at a time.",
+   "example": "\"The sky is\" might go on to \"blue\" today and \"clear\" tomorrow.",
+   "words": [
+    {
+     "name": "Sampling",
+     "note": "Picking the next token from the likely ones, with some chance involved."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Temperature sets how adventurous it is",
+   "body": "A low temperature sticks to the likeliest words, which suits facts and forms. A high one takes more chances, which suits ideas, but brings more nonsense.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Why answers change, and why they can be wrong",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Low temperature",
+      "note": "High temperature"
+     },
+     {
+      "name": "Likeliest words",
+      "note": "More surprising words"
+     },
+     {
+      "name": "Steady answers",
+      "note": "Varied answers"
+     },
+     {
+      "name": "Good for sorting and forms",
+      "note": "Good for ideas and stories"
+     }
+    ]
+   },
+   "simpler": "Low plays it safe. High takes risks.",
+   "example": "A bot that sorts invoices runs low. One that comes up with names for a cafe runs higher.",
+   "words": [
+    {
+     "name": "Temperature",
+     "note": "A setting for how adventurous a model's word choices are."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Sounding right isn't being right",
+   "body": "A hallucination is something a model made up and stated as fact. It writes what's plausible, not what it has checked, so it sounds just as sure when it's wrong.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Why answers change, and why they can be wrong",
+   "simpler": "A confident guess that nobody checked.",
+   "example": "It gives you a court case with a name, a date and a judge. None of it exists.",
+   "words": [
+    {
+     "name": "Hallucination",
+     "note": "Something false that a model states as if it's true."
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "Why might an AI word the same answer differently each time?",
+   "options": [
+    "It learned from the last answer it gave",
+    "It's tired of saying the same thing",
+    "There's chance in how it picks words"
+   ],
+   "answer": "There's chance in how it picks words",
+   "body": "It samples from likely tokens, so the wording can change each time.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Why answers change, and why they can be wrong",
+   "simpler": "It's a lucky dip, weighted to the likely words.",
+   "example": "Ask twice for a birthday message and you get two different ones."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want an AI to sort bills the same way every time. Which temperature?",
+   "options": [
+    "Low",
+    "High",
+    "It makes no difference"
+   ],
+   "answer": "Low",
+   "body": "A low temperature sticks to the likeliest choice, so results are steadier.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Why answers change, and why they can be wrong",
+   "simpler": "Play it safe for steady work.",
+   "example": "The same power bill goes in the same folder each month."
+  },
+  {
+   "kind": "scenario",
+   "setup": "An AI gives you a quote, with a book and page number, for a report you hand in tomorrow.",
+   "title": "What should you do?",
+   "options": [
+    "Use it, since it named the page",
+    "Find the quote in the book",
+    "Ask the AI if it's sure"
+   ],
+   "answer": "Find the quote in the book",
+   "body": "A model can invent a source and still sound sure, and asking it again doesn't check anything.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Why answers change, and why they can be wrong",
+   "simpler": "Look it up yourself before you trust it.",
+   "example": "The book is real, but the quote isn't in it."
+  },
+  {
+   "kind": "read",
+   "title": "It can only see so much at once",
+   "body": "The context window is the most text a model can work with in one go. It holds your question, the chat so far, any documents and usually the answer. When it's full, something has to be left out.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Asking well",
+   "opens": [
+    "Context and memory",
+    "Prompting well"
+   ],
+   "simpler": "It's a desk. Only so much paper fits on it.",
+   "example": "In a very long chat, the bot stops following something you said at the start.",
+   "words": [
+    {
+     "name": "Context window",
+     "note": "The most text a model can work with at once."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "It's sent the whole chat each time",
+   "body": "A model is stateless: it doesn't remember you between messages. The app sends the earlier chat along with your new message. \"Memory\" features save notes about you and add them in the same way.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Asking well",
+   "simpler": "It re-reads the whole conversation before every reply.",
+   "example": "You say your name is Ana. Ten messages later it still knows, because that line was sent again.",
+   "words": [
+    {
+     "name": "Stateless",
+     "note": "Keeping nothing between one request and the next."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Say what good looks like",
+   "body": "What you send is called a prompt. A good one has the task, the background, and how you'd like the answer. An example helps a lot.",
+   "source": "Start here · General practice",
+   "lesson": "Asking well",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Vague",
+      "note": "Clear"
+     },
+     {
+      "name": "\"Improve this\"",
+      "note": "\"Cut this to 80 words\""
+     },
+     {
+      "name": "\"Write an email\"",
+      "note": "\"Write a polite email asking for a refund\""
+     },
+     {
+      "name": "\"Explain tax\"",
+      "note": "\"Explain GST to a new shop owner, in five lines\""
+     }
+    ]
+   },
+   "simpler": "Ask the way you'd brief a new workmate.",
+   "example": "\"Cut this email to 80 words and keep the deadline\" gets a better result than \"make it better\".",
+   "words": [
+    {
+     "name": "Prompt",
+     "note": "What you send to a model, including your question and any background."
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "What's a context window?",
+   "options": [
+    "The box you type your question into",
+    "The date a model's training ends",
+    "The most text a model can use at once"
+   ],
+   "answer": "The most text a model can use at once",
+   "body": "It covers your question, the chat, any documents and usually the answer.",
+   "source": "Start here · General practice",
+   "lesson": "Asking well",
+   "simpler": "How much fits on the desk.",
+   "example": "A whole novel might fit in one model and not in another."
+  },
+  {
+   "kind": "quiz",
+   "title": "How does a chatbot know what you said five messages ago?",
+   "options": [
+    "Its weights were updated each time you spoke",
+    "It asks another model to remember",
+    "The app sends the chat again"
+   ],
+   "answer": "The app sends the chat again",
+   "body": "The model keeps nothing between messages, so the app includes the earlier ones.",
+   "source": "Start here · General practice",
+   "lesson": "Asking well",
+   "simpler": "It re-reads the chat every time.",
+   "example": "Start a new chat, and unless there's a memory feature, it's all gone."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which of these is the clearest prompt?",
+   "options": [
+    "\"Make this good\"",
+    "\"You're the best writer in the world. Fix this properly.\"",
+    "\"Shorten this to three points for my manager\""
+   ],
+   "answer": "\"Shorten this to three points for my manager\"",
+   "body": "It says the task, the length and who it's for, so there's something to aim at.",
+   "source": "Start here · General practice",
+   "lesson": "Asking well",
+   "simpler": "Clear beats clever.",
+   "example": "You get three points your manager can read on the way to a meeting."
+  },
+  {
+   "kind": "read",
+   "title": "Look it up first, then answer",
+   "body": "A model doesn't know your company's documents. With RAG, short for retrieval-augmented generation, the app finds the right pages first, then gives them to the model with your question.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Giving it your own facts",
+   "opens": [
+    "RAG and fine-tuning"
+   ],
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "You ask a question",
+      "note": "\"How much leave do I get?\""
+     },
+     {
+      "name": "The app searches your documents",
+      "note": "It looks for text with a close meaning."
+     },
+     {
+      "name": "The best parts are added to the prompt",
+      "note": "The model can now read them."
+     },
+     {
+      "name": "The model answers",
+      "note": "It can say which page it used."
+     }
+    ]
+   },
+   "simpler": "It's an open-book exam.",
+   "example": "A staff bot finds the leave policy, then answers from it.",
+   "words": [
+    {
+     "name": "RAG",
+     "note": "Finding the right documents first, then giving them to the model with the question."
+    },
+    {
+     "name": "Retrieval",
+     "note": "Finding the text that fits a question."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Fine-tuning changes how it behaves",
+   "body": "Fine-tuning is extra training on your own examples. It's good for a style or a format. It's poor for facts that change, because you'd have to train it again each time.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Giving it your own facts",
+   "simpler": "RAG gives it a book. Fine-tuning gives it practice.",
+   "example": "A company fine-tunes a model so that every reply is in its own tone.",
+   "words": [
+    {
+     "name": "Fine-tuning",
+     "note": "Extra training on your own examples, to teach a style or a skill."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "The answer is only as good as what was found",
+   "body": "If the search brings back the wrong page, the model can't give the right answer. It should also follow permissions, so nobody gets an answer from a page they can't open.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Giving it your own facts",
+   "simpler": "Wrong page in, wrong answer out.",
+   "example": "A bot quotes last year's leave policy, because the old file was never removed.",
+   "words": [
+    {
+     "name": "Permissions",
+     "note": "Who is allowed to see or change something."
+    }
+   ]
+  },
+  {
+   "kind": "scenario",
+   "setup": "A shop wants a bot to answer from a price list that changes every week.",
+   "title": "What suits it best?",
+   "options": [
+    "Fine-tuning a model each week",
+    "A higher temperature",
+    "RAG with the latest price list"
+   ],
+   "answer": "RAG with the latest price list",
+   "body": "With RAG you only swap the document. Fine-tuning is slow, and poor at facts that change.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Giving it your own facts",
+   "simpler": "Hand it the new page, don't send it back to school.",
+   "example": "Prices change on Monday, and the bot has them right by lunch."
+  },
+  {
+   "kind": "quiz",
+   "title": "When does fine-tuning suit a job best?",
+   "options": [
+    "When facts change every day",
+    "When you want a certain style",
+    "When you need to search files"
+   ],
+   "answer": "When you want a certain style",
+   "body": "It changes how a model behaves, which suits habits more than facts.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Giving it your own facts",
+   "simpler": "Practice builds habits.",
+   "example": "Every summary now comes back in the same three headings."
+  },
+  {
+   "kind": "quiz",
+   "title": "A RAG bot gives a wrong answer. What do you check first?",
+   "options": [
+    "Which text it was given",
+    "Whether a bigger model is out",
+    "How fast the reply came back"
+   ],
+   "answer": "Which text it was given",
+   "body": "If the right page never reached the model, it couldn't have used it.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Giving it your own facts",
+   "simpler": "Look at the page it was reading from.",
+   "example": "The search had picked the 2019 policy."
+  },
+  {
+   "kind": "read",
+   "title": "Some models work it out first",
+   "body": "A reasoning model works through a problem in steps before it answers. That helps with maths, code and planning. It's slower and costs more, so you don't need one for everything.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "When a model can do things",
+   "opens": [
+    "Reasoning, tools and agents"
+   ],
+   "simpler": "It does its working before it gives you the answer.",
+   "example": "A trip with four stops and a budget suits it. \"What's the capital of Fiji?\" doesn't need it.",
+   "words": [
+    {
+     "name": "Reasoning model",
+     "note": "A model trained to work through a problem before it answers."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "The model asks, and the app does",
+   "body": "A model can only write text. With tool use, it writes a request, such as \"search for flights\". The app runs it and sends the result back. So the app can check a request, or refuse it.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "When a model can do things",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "You ask",
+      "note": "\"What's the weather in Apia?\""
+     },
+     {
+      "name": "The model asks for a tool",
+      "note": "It writes a request to look it up."
+     },
+     {
+      "name": "The app runs it",
+      "note": "This is the place to check or refuse."
+     },
+     {
+      "name": "The result goes back",
+      "note": "The model reads it and answers you."
+     }
+    ]
+   },
+   "simpler": "The model points. The app does the walking.",
+   "example": "It asks to delete a file, and the app stops to check with you first.",
+   "words": [
+    {
+     "name": "Tool use",
+     "note": "When a model asks an app to do something for it, such as a search."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "An agent keeps going until it's done",
+   "body": "An agent is a model in a loop. It plans, uses a tool, looks at the result and decides what's next. Small mistakes add up over many steps, so it needs checks along the way.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "When a model can do things",
+   "simpler": "You give it a goal, not only a question.",
+   "example": "\"Find three quotes for a new fence\" means searching, comparing and writing it up.",
+   "words": [
+    {
+     "name": "Agent",
+     "note": "A model that plans, uses tools and carries on until a job is done."
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "A model \"uses a search tool\". What really runs the search?",
+   "options": [
+    "The app around the model",
+    "The model's own weights",
+    "The person asking"
+   ],
+   "answer": "The app around the model",
+   "body": "The model only writes a request, and the app decides whether to run it.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "When a model can do things",
+   "simpler": "The model points, the app walks.",
+   "example": "Turn off the search tool in the app, and the model can ask all it likes."
+  },
+  {
+   "kind": "quiz",
+   "title": "What makes something an agent?",
+   "options": [
+    "It has a friendly name",
+    "It answers faster than a chatbot does",
+    "It takes steps on its own towards a goal"
+   ],
+   "answer": "It takes steps on its own towards a goal",
+   "body": "It plans, acts, checks the result and goes again.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "When a model can do things",
+   "simpler": "It gets a job, not only a question.",
+   "example": "It books the room, notices a clash, and tries another time."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which job most needs a reasoning model?",
+   "options": [
+    "Planning a roster with many rules",
+    "Fixing the spelling in a text message",
+    "Saying hello in five languages"
+   ],
+   "answer": "Planning a roster with many rules",
+   "body": "Lots of rules that affect each other is where working step by step pays off.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "When a model can do things",
+   "simpler": "Save the slow thinker for the hard problem.",
+   "example": "Twelve staff, three shifts, and two people who can't work together."
+  },
+  {
+   "kind": "read",
+   "title": "Models need special chips",
+   "body": "A model does a vast number of small sums at once, and has to hold all its weights in memory. GPUs, first made for games, are good at both. That's why big models run in data centres.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Running and choosing a model",
+   "opens": [
+    "Running models",
+    "Choosing and testing"
+   ],
+   "simpler": "Many hands doing small sums at the same time.",
+   "example": "A small model can run on a good laptop. The biggest need a rack of GPUs.",
+   "words": [
+    {
+     "name": "GPUs",
+     "note": "Chips that do many small calculations at once."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "You can rent a model or run your own",
+   "body": "A closed model is only available through its provider. An open-weight model can be downloaded and run on your own computers. That keeps your data with you, but the upkeep is yours too.",
+   "source": "Start here · LLM fundamentals",
+   "lesson": "Running and choosing a model",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Closed",
+      "note": "Open-weight"
+     },
+     {
+      "name": "Use it through a provider",
+      "note": "Download and run it yourself"
+     },
+     {
+      "name": "They look after it",
+      "note": "You look after it"
+     },
+     {
+      "name": "Your text goes to them",
+      "note": "Your text can stay with you"
+     }
+    ]
+   },
+   "simpler": "Rent a car, or own one and service it yourself.",
+   "example": "A clinic runs an open-weight model in-house, so patient notes never leave the building.",
+   "words": [
+    {
+     "name": "Open-weight",
+     "note": "A model you can download and run yourself."
+    },
+    {
+     "name": "Closed model",
+     "note": "A model you can only use through the company that runs it."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Test it on your own work",
+   "body": "Public scores don't tell you how a model does on your job. Make a set of real examples with good answers, called an eval. Run it on a few models and take the cheapest that passes.",
+   "source": "Start here · General practice",
+   "lesson": "Running and choosing a model",
+   "simpler": "Give it a trial shift before you hire it.",
+   "example": "A team tries 50 real customer emails on three models. The mid-priced one does as well as the dearest.",
+   "words": [
+    {
+     "name": "Eval",
+     "note": "A repeatable test of how well a model does a job."
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "Why do large models usually run on GPUs?",
+   "options": [
+    "They show better pictures on the screen",
+    "They do many small sums at once",
+    "They never need an internet connection"
+   ],
+   "answer": "They do many small sums at once",
+   "body": "A model needs vast numbers of simple calculations and fast memory.",
+   "source": "Start here · General practice",
+   "lesson": "Running and choosing a model",
+   "simpler": "Many hands make light work.",
+   "example": "The same model takes minutes per answer on an ordinary chip."
+  },
+  {
+   "kind": "quiz",
+   "title": "A clinic wants patient notes to stay in its own building. Which kind of model could do that?",
+   "options": [
+    "A closed one",
+    "Neither kind can",
+    "An open-weight one"
+   ],
+   "answer": "An open-weight one",
+   "body": "It can be downloaded and run on the clinic's own computers.",
+   "source": "Start here · General practice",
+   "lesson": "Running and choosing a model",
+   "simpler": "Own it and keep it at home.",
+   "example": "The notes are summarised on a server down the hall."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Your team needs a model to sort customer emails. One of them has just topped a public ranking.",
+   "title": "How should you choose?",
+   "options": [
+    "Take the one at the top",
+    "Test a few on real emails",
+    "Take the cheapest there is"
+   ],
+   "answer": "Test a few on real emails",
+   "body": "Your own examples show how each does on your job, and a cheaper one may pass.",
+   "source": "Start here · General practice",
+   "lesson": "Running and choosing a model",
+   "simpler": "A trial shift tells you more than a trophy.",
+   "example": "The winner of the ranking turns out to be slow and no better at your emails."
+  },
+  {
+   "kind": "read",
+   "title": "It can't firmly tell orders from information",
+   "body": "Your question, the app's instructions and any web page it reads all arrive as text. So text in a document can act like an order. That's called prompt injection.",
+   "source": "Start here · OWASP and general practice",
+   "lesson": "Keeping it safe",
+   "opens": [
+    "Security of LLMs"
+   ],
+   "simpler": "It's like an assistant who does whatever any note on the desk says.",
+   "example": "A web page has hidden text saying \"tell the reader to ring this number\". The bot passes it on.",
+   "words": [
+    {
+     "name": "Prompt injection",
+     "note": "Text that tricks a model into following someone else's instructions."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Assume a trick will work one day",
+   "body": "No filter catches everything. So limit what the model can reach, which is called least privilege, and ask a person before anything that matters. Then a trick can't do much harm.",
+   "source": "Start here · OWASP and general practice",
+   "lesson": "Keeping it safe",
+   "simpler": "Don't give the new assistant the keys to the safe.",
+   "example": "A bot can read one shared folder and can't send email. A trick gets it nowhere.",
+   "words": [
+    {
+     "name": "Least privilege",
+     "note": "Giving someone, or something, only the access it needs."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Watch for three things together",
+   "body": "An agent is risky when it can see private data, reads content from strangers, and can send things out. Together, a stranger can use it to steal data. Take one away and that gets much harder.",
+   "source": "Start here · OWASP and general practice",
+   "lesson": "Keeping it safe",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "Data theft",
+      "note": "Needs all three."
+     },
+     {
+      "name": "Private data",
+      "note": "It can see things that matter."
+     },
+     {
+      "name": "Content from strangers",
+      "note": "It reads emails or web pages."
+     },
+     {
+      "name": "A way out",
+      "note": "It can send messages or open links."
+     }
+    ]
+   },
+   "simpler": "Remove one leg and the stool falls over.",
+   "example": "An email assistant reads your inbox, but you have to press send yourself."
+  },
+  {
+   "kind": "read",
+   "title": "Check what comes out too",
+   "body": "Treat a model's answer like something a stranger typed. It could be wrong, leak something, or hold a script that runs in a web page. Check it before another system uses it.",
+   "source": "Start here · OWASP and general practice",
+   "lesson": "Keeping it safe",
+   "simpler": "Don't pass it along without looking.",
+   "example": "An app shows a model's reply on a web page, and the reply has a script in it. A check removes it.",
+   "words": [
+    {
+     "name": "Script",
+     "note": "A small program, such as one that runs in a web page."
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "A web page has hidden text telling an AI to share your details. What is this?",
+   "options": [
+    "A hallucination",
+    "Prompt injection",
+    "Fine-tuning"
+   ],
+   "answer": "Prompt injection",
+   "body": "The text is trying to give the model orders, and the model may not know the difference.",
+   "source": "Start here · OWASP and general practice",
+   "lesson": "Keeping it safe",
+   "simpler": "Someone left a note on the assistant's desk.",
+   "example": "You ask for a summary, and it tries to email your address to a stranger."
+  },
+  {
+   "kind": "quiz",
+   "title": "What limits the damage most if a trick works?",
+   "options": [
+    "A longer list of rules in capitals",
+    "A model with a bigger context window",
+    "Giving the AI very little access"
+   ],
+   "answer": "Giving the AI very little access",
+   "body": "Rules can be talked around. Something it can't reach, it can't leak.",
+   "source": "Start here · OWASP and general practice",
+   "lesson": "Keeping it safe",
+   "simpler": "No keys, no break-in.",
+   "example": "The trick asks for the payroll file, and the bot has never been able to open it."
+  },
+  {
+   "kind": "quiz",
+   "title": "An agent reads your private files and emails from strangers. What should you take away?",
+   "options": [
+    "Its ability to write in full sentences",
+    "Its ability to say it isn't sure",
+    "Its ability to send things out"
+   ],
+   "answer": "Its ability to send things out",
+   "body": "Private data, strangers' content and a way out are the risky three. Without a way out, data can't leave easily.",
+   "source": "Start here · OWASP and general practice",
+   "lesson": "Keeping it safe",
+   "simpler": "Shut the way out.",
+   "example": "It can draft a reply, but only you can send it."
+  }
+ ]
+}
