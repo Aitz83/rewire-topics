@@ -274,15 +274,15 @@
    "kind": "quiz",
    "title": "Will your file policies move to Purview by themselves?",
    "options": [
-    "No, plan to recreate them",
+    "No, you have to move them",
     "Yes, on the day they retire",
     "Only for customers with an E3 licence"
    ],
-   "answer": "No, plan to recreate them",
-   "body": "Microsoft has a migration guide with the gaps listed, so check each action has a match.",
+   "answer": "No, you have to move them",
+   "body": "Microsoft has a tool that copies some SharePoint and OneDrive policies, but you have to run it. Rebuild the rest by hand.",
    "source": "Changes to plan for · Microsoft Learn",
-   "simpler": "Nobody's packing your boxes for you.",
-   "example": "A team lists its nine policies, finds two are unused, and rebuilds seven as Purview DLP or auto-labelling."
+   "simpler": "The movers will carry your boxes, but you have to book them.",
+   "example": "A team has nine policies. Two are unused, the tool copies five, and they rebuild the last two by hand."
   },
   {
    "kind": "quiz",
