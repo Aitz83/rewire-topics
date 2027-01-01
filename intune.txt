@@ -2,6 +2,7 @@ D Microsoft Intune
 
 S The basics · Microsoft Learn
 R Intune sets the rules, Entra enforces them | Intune decides if a device is compliant and tells Entra ID. Conditional Access then uses that answer to let someone in or not.
+V flow | You write the rules: Such as a PIN, encryption and a recent version. | The device checks in: Usually about every eight hours. | Intune decides: The device is compliant, or it isn't. | Entra ID is told: It keeps the answer for that device. | Someone opens an app: Conditional Access looks at the answer. | In or out: A device that isn't compliant can be turned away.
 B compliant
 E Intune is the vehicle inspector. Conditional Access is the police officer who checks for the sticker. | A laptop's encryption is turned off. Intune marks it as not compliant, and the next sign-in to email is refused.
 C Compliance policy and configuration profile: what's the difference? | A compliance policy checks a device against rules. A configuration profile changes its settings.

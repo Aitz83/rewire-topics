@@ -2,6 +2,7 @@ D Microsoft Defender for Identity
 
 S What it does · Microsoft Learn
 R It watches the accounts, not the laptops | Defender for Identity spots attacks on identities: stolen credentials, privilege escalation and movement between machines. It reads what your domain controllers see and compares it with normal behaviour.
+V flow | Listen: Sensors sit on domain controllers and other identity servers. | Read: They pick up network traffic and Windows events. | Learn: It works out what's normal for each person and device. | Spot: Stolen logins, snooping and moving between machines stand out. | Join up: Alerts become part of one incident in Defender. | Act: Disable the account, end its sessions or force a new password.
 B domain controllers
 E Think of a guard on the key cabinet instead of on each door. It notices who takes which key, and when that looks odd. | A clerk's account starts listing every admin group at 2 am. No malware runs, so antivirus stays quiet, but the identity activity stands out.
 C What four jobs does Defender for Identity do? | Posture assessments, real-time detection, investigation, and response to compromised accounts.

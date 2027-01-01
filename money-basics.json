@@ -69,6 +69,27 @@
    "title": "A budget is three sums",
    "body": "Add up your income after tax. Add up what you spend and save. Take one from the other to see if you have money left or a gap.",
    "source": "Budgeting · Sorted, 2026",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Money in",
+      "note": "Your income after tax."
+     },
+     {
+      "name": "Money out",
+      "note": "What you spend and save."
+     },
+     {
+      "name": "The difference",
+      "note": "Money left, or a gap."
+     },
+     {
+      "name": "If there's money left",
+      "note": "A small emergency fund is a good first goal."
+     }
+    ]
+   },
    "blank": "income",
    "simpler": "Money in, money out, and what's left.",
    "example": "$1,000 a week comes in and $940 goes out. You have $60 to plan with."

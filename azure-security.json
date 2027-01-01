@@ -2,6 +2,40 @@
  "deck": "Azure Network and Platform Security",
  "cards": [
   {
+   "kind": "read",
+   "title": "Azure security is built in layers",
+   "body": "No single control does the whole job. Each one covers a different gap, so one mistake doesn't open everything.",
+   "source": "Network basics · Microsoft Learn",
+   "diagram": {
+    "type": "layers",
+    "parts": [
+     {
+      "name": "Rules for everything",
+      "note": "Azure Policy and management groups set what's allowed."
+     },
+     {
+      "name": "The front door",
+      "note": "A web application firewall and DDoS protection meet traffic from the internet."
+     },
+     {
+      "name": "The network",
+      "note": "Azure Firewall sits in the hub, with an NSG on each subnet."
+     },
+     {
+      "name": "Private ways in",
+      "note": "Private endpoints and Bastion avoid public addresses."
+     },
+     {
+      "name": "Secrets",
+      "note": "Key Vault and managed identities keep passwords out of code."
+     }
+    ]
+   },
+   "blank": "mistake",
+   "simpler": "A castle has a moat, walls and a locked room, and you want all three.",
+   "example": "An attacker breaks into one web server. NSGs keep them away from most other servers, and there are no passwords in the code to steal."
+  },
+  {
    "kind": "recall",
    "title": "What does a network security group (NSG) do?",
    "body": "It allows or denies traffic to a subnet or network card by address, port and protocol. Lower priority numbers are checked first.",

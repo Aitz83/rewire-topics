@@ -2,6 +2,7 @@ D Windows Autopilot
 
 S The idea · Microsoft Learn
 R Autopilot turns a shop laptop into a work laptop | The user opens the box, connects to the internet and signs in. The device sets itself up from the cloud, with no custom image.
+V flow | On the list: You or the seller registered the laptop first. | Online: It connects and downloads your setup choices. | Signed in: The user signs in with their work account. | Joined: It joins Entra ID and enrols in Intune. | Held: The status page, if you use it, waits for the apps and settings you chose. | Ready: The user reaches the desktop.
 B image
 E The laptop goes straight from the supplier to the person, and dresses itself for work. | A new starter in Dunedin gets a laptop by courier. They sign in, wait, and it's ready, though IT never touched it.
 C Which two versions of Autopilot exist? | Windows Autopilot, which needs devices registered first, and Autopilot device preparation, which doesn't.

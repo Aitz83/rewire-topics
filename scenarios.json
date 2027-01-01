@@ -2,6 +2,40 @@
  "deck": "Architect scenarios",
  "cards": [
   {
+   "kind": "read",
+   "title": "Most of these calls follow the same path",
+   "body": "See what you have, close what's exposed today, then fix what matters most and make it hard to repeat. Someone with the authority should accept whatever risk is left.",
+   "source": "How to think it through · Practice scenario, a judgement call",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "See it",
+      "note": "List what you have, who owns it and what it can reach."
+     },
+     {
+      "name": "Close it",
+      "note": "Shut what's exposed today, and check the logs."
+     },
+     {
+      "name": "Choose",
+      "note": "Fix what leads to something important first."
+     },
+     {
+      "name": "Build it in",
+      "note": "Use limits that hold when a person or an AI gets it wrong."
+     },
+     {
+      "name": "Name an owner",
+      "note": "They accept what's left in writing, with an end date."
+     }
+    ]
+   },
+   "blank": "exposed",
+   "simpler": "Look, stop the leak, pick your battles, then make it hard to happen again.",
+   "example": "Someone finds a public storage account. The team blocks it, checks who read it, then adds a policy so nobody can make another."
+  },
+  {
    "kind": "scenario",
    "setup": "Your company is giving Copilot to 2,000 staff next month. Nobody has reviewed SharePoint sharing in years.",
    "title": "What do you check first?",

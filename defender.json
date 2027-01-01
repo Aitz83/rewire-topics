@@ -6,6 +6,35 @@
    "title": "Defender is a family, not one product",
    "body": "Defender XDR joins up Endpoint, Office 365, Identity and Cloud Apps. Defender for Cloud protects servers, containers and other cloud workloads.",
    "source": "The Defender family · Microsoft Learn",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "Defender XDR",
+      "note": "Joins their alerts into one incident."
+     },
+     {
+      "name": "Endpoint",
+      "note": "Laptops, phones and servers."
+     },
+     {
+      "name": "Office 365",
+      "note": "Email, links, files and Teams."
+     },
+     {
+      "name": "Identity",
+      "note": "Active Directory accounts."
+     },
+     {
+      "name": "Cloud Apps",
+      "note": "The online apps people use."
+     },
+     {
+      "name": "Defender for Cloud",
+      "note": "Servers, containers and other cloud workloads."
+     }
+    ]
+   },
    "blank": "XDR",
    "simpler": "It's a surname shared by several people with different jobs.",
    "example": "\"We have Defender\" turns out to mean laptops only. The cloud servers had no cover at all."

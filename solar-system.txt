@@ -2,6 +2,7 @@ D The solar system
 G Everyday
 S Sun and Earth · NASA
 R Sunlight is about eight minutes old | Light takes 8.35 minutes to cover the 150 million km from the Sun to Earth. You see the Sun as it was, not as it is.
+V flow | Mercury: Sunlight gets there in about 3 minutes. | Earth: About 8 minutes. | Mars: About 13 minutes. | Jupiter: About 43 minutes. | Saturn: About 80 minutes. | Neptune: About 4 hours. | Pluto: About 5.5 hours.
 B 150
 E It's like getting a postcard that was sent eight minutes ago. | If the Sun went out right now, you'd still have about eight minutes of daylight.
 Q How much wider is the Sun than Earth? | 10 times | *About 100 times | 1,000 times | The Sun is about 1.4 million km across. Earth is about 12,756 km.

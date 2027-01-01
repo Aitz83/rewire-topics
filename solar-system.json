@@ -7,6 +7,39 @@
    "title": "Sunlight is about eight minutes old",
    "body": "Light takes 8.35 minutes to cover the 150 million km from the Sun to Earth. You see the Sun as it was, not as it is.",
    "source": "Sun and Earth · NASA",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Mercury",
+      "note": "Sunlight gets there in about 3 minutes."
+     },
+     {
+      "name": "Earth",
+      "note": "About 8 minutes."
+     },
+     {
+      "name": "Mars",
+      "note": "About 13 minutes."
+     },
+     {
+      "name": "Jupiter",
+      "note": "About 43 minutes."
+     },
+     {
+      "name": "Saturn",
+      "note": "About 80 minutes."
+     },
+     {
+      "name": "Neptune",
+      "note": "About 4 hours."
+     },
+     {
+      "name": "Pluto",
+      "note": "About 5.5 hours."
+     }
+    ]
+   },
    "blank": "150",
    "simpler": "It's like getting a postcard that was sent eight minutes ago.",
    "example": "If the Sun went out right now, you'd still have about eight minutes of daylight."

@@ -13,6 +13,7 @@ E Managers and tradespeople. | The planner says "find a way into the database". 
 C What is ARTEX's shared graph for? | It's the team's memory. It holds the facts, findings and goals so far, so each agent builds on what the others found.
 E It's a whiteboard the whole crew can read. | One agent writes down a password it found. Another uses it on a server ten seconds later.
 R ARTEX makes one person look like a team | CrowdStrike believes one campaign was probably run by a single operator, with AI agents doing most of the work.
+V flow | One person: Picks the target and the goal. | Planners: Break the goal into steps, and change the plan as results arrive. | Workers: Run ordinary hacking tools and report back. | Shared graph: Remembers every fact and finding for the whole team. | Another way: If one route is blocked, the agents simply try the next.
 B operator
 E One person with a crew of robots can do a team's work. | A lone operator goes to lunch while the agents keep working through the list of targets.
 

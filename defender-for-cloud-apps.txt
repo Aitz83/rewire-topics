@@ -1,6 +1,10 @@
 D Defender for Cloud Apps
 
 S What it does · Microsoft Learn
+R It sees the apps first, then what happens inside them | Defender for Cloud Apps finds the online apps people use and scores their risk. In apps you connect, it also watches activity and checks settings.
+V flow | Find: Firewall logs and devices show which apps people use. | Score: Each app gets a risk score out of 10. | Decide: Approve it, watch it or block it. | Watch: Odd behaviour in connected apps raises an alert. | Control: Live sessions can be limited, such as by blocking downloads. | Tidy up: App permissions and settings are checked for gaps.
+B risk
+E First you see who's at the party, then what they're doing. | It shows 300 staff using a file-sharing site that nobody approved. IT blocks it and gives them an approved one.
 C What kind of product is Defender for Cloud Apps? | A cloud access security broker (CASB) that has grown into wider SaaS security. It sees which apps are used and what happens in them.
 E It's a security camera and a guard for apps you don't host. | A company runs 30 known apps. Discovery shows staff use 640.
 C What are its four main jobs? | Find shadow IT, protect data, spot threats inside apps, and check that apps are set up safely.

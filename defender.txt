@@ -2,6 +2,7 @@ D Microsoft Defender
 
 S The Defender family · Microsoft Learn
 R Defender is a family, not one product | Defender XDR joins up Endpoint, Office 365, Identity and Cloud Apps. Defender for Cloud protects servers, containers and other cloud workloads.
+V hub | Defender XDR: Joins their alerts into one incident. | Endpoint: Laptops, phones and servers. | Office 365: Email, links, files and Teams. | Identity: Active Directory accounts. | Cloud Apps: The online apps people use. | Defender for Cloud: Servers, containers and other cloud workloads.
 B XDR
 E It's a surname shared by several people with different jobs. | "We have Defender" turns out to mean laptops only. The cloud servers had no cover at all.
 C What does XDR add over separate security tools? | It links alerts from devices, email, identities and apps into one incident, so you see the attack instead of its pieces.

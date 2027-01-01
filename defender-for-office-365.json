@@ -6,6 +6,23 @@
    "title": "Every cloud mailbox starts with basic filtering",
    "body": "Spam, malware and known phishing are filtered for everyone. Defender for Office 365 adds protection against new and targeted attacks.",
    "source": "Plans and layers · Microsoft Learn",
+   "diagram": {
+    "type": "layers",
+    "parts": [
+     {
+      "name": "Everyone has",
+      "note": "Filtering for spam, malware and known phishing."
+     },
+     {
+      "name": "Plan 1 adds",
+      "note": "Safe Links, Safe Attachments, impersonation protection and Real-time detections."
+     },
+     {
+      "name": "Plan 2 adds",
+      "note": "Threat Explorer, automated investigation, attack simulation training and advanced hunting."
+     }
+    ]
+   },
    "blank": "phishing",
    "simpler": "Everyone gets a front gate. This adds guards who open suspicious parcels.",
    "example": "A brand-new malicious file has no known signature. Basic filtering lets it by, but Safe Attachments opens it in a sandbox and sees it misbehave."

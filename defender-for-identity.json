@@ -6,6 +6,35 @@
    "title": "It watches the accounts, not the laptops",
    "body": "Defender for Identity spots attacks on identities: stolen credentials, privilege escalation and movement between machines. It reads what your domain controllers see and compares it with normal behaviour.",
    "source": "What it does · Microsoft Learn",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Listen",
+      "note": "Sensors sit on domain controllers and other identity servers."
+     },
+     {
+      "name": "Read",
+      "note": "They pick up network traffic and Windows events."
+     },
+     {
+      "name": "Learn",
+      "note": "It works out what's normal for each person and device."
+     },
+     {
+      "name": "Spot",
+      "note": "Stolen logins, snooping and moving between machines stand out."
+     },
+     {
+      "name": "Join up",
+      "note": "Alerts become part of one incident in Defender."
+     },
+     {
+      "name": "Act",
+      "note": "Disable the account, end its sessions or force a new password."
+     }
+    ]
+   },
    "blank": "domain controllers",
    "simpler": "Think of a guard on the key cabinet instead of on each door. It notices who takes which key, and when that looks odd.",
    "example": "A clerk's account starts listing every admin group at 2 am. No malware runs, so antivirus stays quiet, but the identity activity stands out."

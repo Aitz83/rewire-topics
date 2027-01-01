@@ -2,6 +2,7 @@ D Privacy and AI Law
 
 S New Zealand privacy · Privacy Commissioner
 R New Zealand privacy law is built on principles | The Privacy Act 2020 has 13 information privacy principles, plus 3A. They cover information from collection to disposal. This is general learning, not legal advice.
+V flow | Collect: Only what you need for a lawful purpose (principle 1). | Tell people: When you collect it, or get it from someone else (3 and 3A). | Keep it safe: With reasonable safeguards (5). | Let them see it: People can ask for it, and ask for it to be corrected (6 and 7). | Let it go: Don't keep it longer than you need it (9). | Send it overseas: Generally only where it gets similar protection (12).
 B 13
 E They're road rules for people's information. | A gym asks for a passport number to sell a day pass. The first question is whether it needs it at all.
 C What does principle 1 ask? | Only collect personal information you need for a lawful purpose linked to what you do.

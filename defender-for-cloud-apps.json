@@ -2,6 +2,44 @@
  "deck": "Defender for Cloud Apps",
  "cards": [
   {
+   "kind": "read",
+   "title": "It sees the apps first, then what happens inside them",
+   "body": "Defender for Cloud Apps finds the online apps people use and scores their risk. In apps you connect, it also watches activity and checks settings.",
+   "source": "What it does · Microsoft Learn",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Find",
+      "note": "Firewall logs and devices show which apps people use."
+     },
+     {
+      "name": "Score",
+      "note": "Each app gets a risk score out of 10."
+     },
+     {
+      "name": "Decide",
+      "note": "Approve it, watch it or block it."
+     },
+     {
+      "name": "Watch",
+      "note": "Odd behaviour in connected apps raises an alert."
+     },
+     {
+      "name": "Control",
+      "note": "Live sessions can be limited, such as by blocking downloads."
+     },
+     {
+      "name": "Tidy up",
+      "note": "App permissions and settings are checked for gaps."
+     }
+    ]
+   },
+   "blank": "risk",
+   "simpler": "First you see who's at the party, then what they're doing.",
+   "example": "It shows 300 staff using a file-sharing site that nobody approved. IT blocks it and gives them an approved one."
+  },
+  {
    "kind": "recall",
    "title": "What kind of product is Defender for Cloud Apps?",
    "body": "A cloud access security broker (CASB) that has grown into wider SaaS security. It sees which apps are used and what happens in them.",

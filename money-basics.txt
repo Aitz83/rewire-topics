@@ -17,6 +17,7 @@ Q Roughly how long does money take to double at 8%? | 5 years | *9 years | 20 ye
 E 72 shared between 8. | $1,000 put away for a child aged 9 could be about $2,000 when they turn 18.
 S Budgeting · Sorted, 2026
 R A budget is three sums | Add up your income after tax. Add up what you spend and save. Take one from the other to see if you have money left or a gap.
+V flow | Money in: Your income after tax. | Money out: What you spend and save. | The difference: Money left, or a gap. | If there's money left: A small emergency fund is a good first goal.
 B income
 E Money in, money out, and what's left. | $1,000 a week comes in and $940 goes out. You have $60 to plan with.
 C How much history should you look at before writing a budget? | About three months of transactions. One month can hide bills that don't come up every time.

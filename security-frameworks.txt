@@ -2,6 +2,7 @@ D Security Frameworks and NZISM
 
 S What frameworks are for · Practice
 R A framework is a map, not the journey | It helps you see what you've missed and talk about it clearly. Following one doesn't make you secure by itself.
+V hub | Frameworks: Each one answers a different question. | NIST CSF 2.0: Are all six jobs covered, from govern to recover? | CIS Controls: What should we do first? | ISO/IEC 27001: Do we manage security well enough to be certified? | NZISM: What does a New Zealand government system need? | Essential Eight: Which eight basics does Australia ask for? | NIST SP 800-53: Which controls could we choose from?
 B missed
 E A recipe book doesn't cook dinner. | A company has every policy the framework asks for. Nobody has tested a restore from backup.
 C Framework, standard, control: what's the difference? | A framework organises your thinking, a standard sets requirements you can be checked against, and a control is the thing you actually do.

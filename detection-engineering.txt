@@ -2,6 +2,7 @@ D Detection Engineering and KQL
 
 S Thinking in detections · Practice
 R A detection is a product, not a query | It has a purpose, an owner, tests, and a plan for what the analyst does next. A query without those is just noise waiting to happen.
+V flow | Idea: Pick an attack you need to catch. | Research: Find what it leaves in your logs. | Build: Write the query, and say who owns it. | Test: Run the behaviour safely and check that the alert appears. | Deploy: Turn it on, with a first step for the analyst. | Tune: Fix the noise before people stop looking. | Retire: Remove it once it no longer helps.
 B owner
 E Don't just build the alarm. Decide who answers it. | A clever rule fires at 3 am. The alert says "suspicious" and nothing else, so the analyst closes it.
 C What are the usual stages in a detection's life? | Idea, research, build, test, deploy, tune, and retire.

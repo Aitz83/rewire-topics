@@ -2,35 +2,39 @@
  "topics": [
   {
    "name": "Architect scenarios",
-   "cards": 24,
-   "version": "def7e65b",
+   "cards": 25,
+   "version": "565fa045",
    "files": [
     "scenarios.json"
    ],
    "group": "Security",
-   "explained": 24
+   "blanked": 1,
+   "pictured": 1,
+   "explained": 25
   },
   {
    "name": "ARTEX and AI attack agents",
    "cards": 45,
-   "version": "5126b452",
+   "version": "925919f2",
    "files": [
     "artex.json"
    ],
    "group": "Security",
    "blanked": 11,
+   "pictured": 1,
    "explained": 45
   },
   {
    "name": "Azure Network and Platform Security",
-   "cards": 32,
-   "version": "8590945b",
+   "cards": 33,
+   "version": "72a41441",
    "files": [
     "azure-security.json"
    ],
    "group": "Security",
-   "blanked": 2,
-   "explained": 32
+   "blanked": 3,
+   "pictured": 1,
+   "explained": 33
   },
   {
    "name": "Azure Policy",
@@ -86,35 +90,38 @@
   },
   {
    "name": "Defender for Cloud Apps",
-   "cards": 23,
-   "version": "2687c38c",
+   "cards": 24,
+   "version": "b968aa71",
    "files": [
     "defender-for-cloud-apps.json"
    ],
    "group": "Security",
-   "blanked": 1,
-   "explained": 23
+   "blanked": 2,
+   "pictured": 1,
+   "explained": 24
   },
   {
    "name": "Defender for Office 365",
    "cards": 25,
-   "version": "87ae83fa",
+   "version": "e282bcad",
    "files": [
     "defender-for-office-365.json"
    ],
    "group": "Security",
    "blanked": 1,
+   "pictured": 1,
    "explained": 25
   },
   {
    "name": "Detection Engineering and KQL",
    "cards": 33,
-   "version": "cd1cb762",
+   "version": "ffcef2ff",
    "files": [
     "detection-engineering.json"
    ],
    "group": "Security",
    "blanked": 6,
+   "pictured": 1,
    "explained": 33
   },
   {
@@ -374,23 +381,25 @@
   {
    "name": "Microsoft Defender",
    "cards": 51,
-   "version": "47d15794",
+   "version": "50072fb2",
    "files": [
     "defender.json"
    ],
    "group": "Security",
    "blanked": 8,
+   "pictured": 1,
    "explained": 51
   },
   {
    "name": "Microsoft Defender for Identity",
    "cards": 39,
-   "version": "28b47aca",
+   "version": "60958dd5",
    "files": [
     "defender-for-identity.json"
    ],
    "group": "Security",
    "blanked": 12,
+   "pictured": 1,
    "explained": 39
   },
   {
@@ -409,12 +418,13 @@
   {
    "name": "Microsoft Intune",
    "cards": 39,
-   "version": "df33a5a3",
+   "version": "f4d773b2",
    "files": [
     "intune.json"
    ],
    "group": "Security",
    "blanked": 10,
+   "pictured": 1,
    "explained": 39
   },
   {
@@ -447,12 +457,13 @@
   {
    "name": "Money basics",
    "cards": 22,
-   "version": "89d0f705",
+   "version": "cbbd2d1b",
    "files": [
     "money-basics.json"
    ],
    "group": "Everyday",
    "blanked": 6,
+   "pictured": 1,
    "explained": 22
   },
   {
@@ -471,12 +482,13 @@
   {
    "name": "Privacy and AI Law",
    "cards": 29,
-   "version": "ae815e43",
+   "version": "7a469b7a",
    "files": [
     "privacy-ai-law.json"
    ],
    "group": "Security",
    "blanked": 2,
+   "pictured": 1,
    "explained": 29
   },
   {
@@ -656,34 +668,37 @@
   {
    "name": "Security Architecture",
    "cards": 27,
-   "version": "3b81bd98",
+   "version": "7ea3c223",
    "files": [
     "security-architecture.json"
    ],
    "group": "Security",
    "blanked": 5,
+   "pictured": 1,
    "explained": 27
   },
   {
    "name": "Security Copilot",
-   "cards": 23,
-   "version": "9e55560e",
+   "cards": 24,
+   "version": "d3ab9eb3",
    "files": [
     "security-copilot.json"
    ],
    "group": "Security",
-   "blanked": 2,
-   "explained": 23
+   "blanked": 3,
+   "pictured": 1,
+   "explained": 24
   },
   {
    "name": "Security Frameworks and NZISM",
    "cards": 30,
-   "version": "9a4261dd",
+   "version": "a4877f48",
    "files": [
     "security-frameworks.json"
    ],
    "group": "Security",
    "blanked": 5,
+   "pictured": 1,
    "explained": 30
   },
   {
@@ -701,12 +716,13 @@
   {
    "name": "Staying safe online",
    "cards": 18,
-   "version": "1bdbb37e",
+   "version": "8bcb39e4",
    "files": [
     "online-safety.json"
    ],
    "group": "Everyday",
    "blanked": 4,
+   "pictured": 1,
    "explained": 18
   },
   {
@@ -725,34 +741,37 @@
   {
    "name": "The solar system",
    "cards": 19,
-   "version": "92f42bad",
+   "version": "972703d2",
    "files": [
     "solar-system.json"
    ],
    "group": "Everyday",
    "blanked": 7,
+   "pictured": 1,
    "explained": 19
   },
   {
    "name": "Vulnerability Management",
    "cards": 26,
-   "version": "1212242d",
+   "version": "9ae18996",
    "files": [
     "vulnerability-management.json"
    ],
    "group": "Security",
    "blanked": 6,
+   "pictured": 1,
    "explained": 26
   },
   {
    "name": "Windows Autopilot",
    "cards": 26,
-   "version": "077e821a",
+   "version": "732db182",
    "files": [
     "autopilot.json"
    ],
    "group": "Security",
    "blanked": 6,
+   "pictured": 1,
    "explained": 26
   },
   {

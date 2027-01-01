@@ -6,6 +6,35 @@
    "title": "Intune sets the rules, Entra enforces them",
    "body": "Intune decides if a device is compliant and tells Entra ID. Conditional Access then uses that answer to let someone in or not.",
    "source": "The basics · Microsoft Learn",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "You write the rules",
+      "note": "Such as a PIN, encryption and a recent version."
+     },
+     {
+      "name": "The device checks in",
+      "note": "Usually about every eight hours."
+     },
+     {
+      "name": "Intune decides",
+      "note": "The device is compliant, or it isn't."
+     },
+     {
+      "name": "Entra ID is told",
+      "note": "It keeps the answer for that device."
+     },
+     {
+      "name": "Someone opens an app",
+      "note": "Conditional Access looks at the answer."
+     },
+     {
+      "name": "In or out",
+      "note": "A device that isn't compliant can be turned away."
+     }
+    ]
+   },
    "blank": "compliant",
    "simpler": "Intune is the vehicle inspector. Conditional Access is the police officer who checks for the sticker.",
    "example": "A laptop's encryption is turned off. Intune marks it as not compliant, and the next sign-in to email is refused."

@@ -1,5 +1,11 @@
 D Architect scenarios
 
+S How to think it through · Practice scenario, a judgement call
+R Most of these calls follow the same path | See what you have, close what's exposed today, then fix what matters most and make it hard to repeat. Someone with the authority should accept whatever risk is left.
+V flow | See it: List what you have, who owns it and what it can reach. | Close it: Shut what's exposed today, and check the logs. | Choose: Fix what leads to something important first. | Build it in: Use limits that hold when a person or an AI gets it wrong. | Name an owner: They accept what's left in writing, with an end date.
+B exposed
+E Look, stop the leak, pick your battles, then make it hard to happen again. | Someone finds a public storage account. The team blocks it, checks who read it, then adds a policy so nobody can make another.
+
 S Copilot and data · Practice scenario, a judgement call
 P Your company is giving Copilot to 2,000 staff next month. Nobody has reviewed SharePoint sharing in years. | What do you check first? | Whether staff have done prompt training | *Which sites and files are shared too widely | Which AI model Copilot uses | Copilot answers from anything a user can already open. Broad sharing that nobody noticed becomes easy to find on day one.
 E Tidy the house before you hand out a torch. | A payroll file was shared with "everyone" in 2018. On day one, someone asks Copilot about pay and there it is.

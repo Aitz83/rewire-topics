@@ -53,6 +53,31 @@
    "title": "ARTEX makes one person look like a team",
    "body": "CrowdStrike believes one campaign was probably run by a single operator, with AI agents doing most of the work.",
    "source": "What ARTEX is · CrowdStrike and Sophos, Dec 2026",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "One person",
+      "note": "Picks the target and the goal."
+     },
+     {
+      "name": "Planners",
+      "note": "Break the goal into steps, and change the plan as results arrive."
+     },
+     {
+      "name": "Workers",
+      "note": "Run ordinary hacking tools and report back."
+     },
+     {
+      "name": "Shared graph",
+      "note": "Remembers every fact and finding for the whole team."
+     },
+     {
+      "name": "Another way",
+      "note": "If one route is blocked, the agents simply try the next."
+     }
+    ]
+   },
    "blank": "operator",
    "simpler": "One person with a crew of robots can do a team's work.",
    "example": "A lone operator goes to lunch while the agents keep working through the list of targets."

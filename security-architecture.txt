@@ -2,6 +2,7 @@ D Security Architecture
 
 S The architect's job · Security architecture
 R Architecture is the decisions that are hard to change later | Picking a firewall rule is configuration. Deciding where trust begins and ends is architecture. Spend your effort on the second kind.
+V compare | Architecture: Configuration | Where trust begins and ends: Which firewall rule to add | Which identity system everything uses: Which group someone is in | Where the data lives: Who can open a folder | Who holds the keys: How often a key is changed
 B trust
 E Paint is easy to change. Where the walls go isn't. | A team can swap its log viewer in a week. Moving from one shared admin network to separate zones takes a year.
 C What does a security architect hand over? | Principles, reference designs, patterns, decisions with their reasons, and a view of the risk that's left.

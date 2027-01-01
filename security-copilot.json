@@ -2,6 +2,40 @@
  "deck": "Security Copilot",
  "cards": [
   {
+   "kind": "read",
+   "title": "It answers from your own tools, not only from what it learned",
+   "body": "Security Copilot looks things up in your security products, then asks a language model to write the answer. You still check it before you act.",
+   "source": "What it is · Microsoft Learn",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "You ask",
+      "note": "In its own portal, or inside Defender, Entra, Intune or Purview."
+     },
+     {
+      "name": "It gathers facts",
+      "note": "Plugins fetch what fits from your tools."
+     },
+     {
+      "name": "The model writes",
+      "note": "It gets your question with those facts added."
+     },
+     {
+      "name": "The draft is checked",
+      "note": "Security Copilot adds more facts and runs safety checks."
+     },
+     {
+      "name": "You decide",
+      "note": "Look at the steps and sources it shows before you act."
+     }
+    ]
+   },
+   "blank": "language model",
+   "simpler": "It does the reading, and you do the judging.",
+   "example": "You ask about an alert. It pulls the sign-ins from Entra and the device from Defender, then sums them up. You open both before you block anyone."
+  },
+  {
    "kind": "recall",
    "title": "What is Microsoft Security Copilot?",
    "body": "An AI assistant for security and IT teams. It can sum up incidents, write queries, explain scripts and run agents over your security data.",

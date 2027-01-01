@@ -6,6 +6,35 @@
    "title": "New Zealand privacy law is built on principles",
    "body": "The Privacy Act 2020 has 13 information privacy principles, plus 3A. They cover information from collection to disposal. This is general learning, not legal advice.",
    "source": "New Zealand privacy · Privacy Commissioner",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Collect",
+      "note": "Only what you need for a lawful purpose (principle 1)."
+     },
+     {
+      "name": "Tell people",
+      "note": "When you collect it, or get it from someone else (3 and 3A)."
+     },
+     {
+      "name": "Keep it safe",
+      "note": "With reasonable safeguards (5)."
+     },
+     {
+      "name": "Let them see it",
+      "note": "People can ask for it, and ask for it to be corrected (6 and 7)."
+     },
+     {
+      "name": "Let it go",
+      "note": "Don't keep it longer than you need it (9)."
+     },
+     {
+      "name": "Send it overseas",
+      "note": "Generally only where it gets similar protection (12)."
+     }
+    ]
+   },
    "blank": "13",
    "simpler": "They're road rules for people's information.",
    "example": "A gym asks for a passport number to sell a day pass. The first question is whether it needs it at all."

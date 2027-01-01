@@ -6,6 +6,31 @@
    "title": "Architecture is the decisions that are hard to change later",
    "body": "Picking a firewall rule is configuration. Deciding where trust begins and ends is architecture. Spend your effort on the second kind.",
    "source": "The architect's job · Security architecture",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Architecture",
+      "note": "Configuration"
+     },
+     {
+      "name": "Where trust begins and ends",
+      "note": "Which firewall rule to add"
+     },
+     {
+      "name": "Which identity system everything uses",
+      "note": "Which group someone is in"
+     },
+     {
+      "name": "Where the data lives",
+      "note": "Who can open a folder"
+     },
+     {
+      "name": "Who holds the keys",
+      "note": "How often a key is changed"
+     }
+    ]
+   },
    "blank": "trust",
    "simpler": "Paint is easy to change. Where the walls go isn't.",
    "example": "A team can swap its log viewer in a week. Moving from one shared admin network to separate zones takes a year."

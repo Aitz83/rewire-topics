@@ -6,6 +6,39 @@
    "title": "A detection is a product, not a query",
    "body": "It has a purpose, an owner, tests, and a plan for what the analyst does next. A query without those is just noise waiting to happen.",
    "source": "Thinking in detections · Practice",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Idea",
+      "note": "Pick an attack you need to catch."
+     },
+     {
+      "name": "Research",
+      "note": "Find what it leaves in your logs."
+     },
+     {
+      "name": "Build",
+      "note": "Write the query, and say who owns it."
+     },
+     {
+      "name": "Test",
+      "note": "Run the behaviour safely and check that the alert appears."
+     },
+     {
+      "name": "Deploy",
+      "note": "Turn it on, with a first step for the analyst."
+     },
+     {
+      "name": "Tune",
+      "note": "Fix the noise before people stop looking."
+     },
+     {
+      "name": "Retire",
+      "note": "Remove it once it no longer helps."
+     }
+    ]
+   },
    "blank": "owner",
    "simpler": "Don't just build the alarm. Decide who answers it.",
    "example": "A clever rule fires at 3 am. The alert says \"suspicious\" and nothing else, so the analyst closes it."

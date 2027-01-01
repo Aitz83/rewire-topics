@@ -2,6 +2,7 @@ D Defender for Office 365
 
 S Plans and layers · Microsoft Learn
 R Every cloud mailbox starts with basic filtering | Spam, malware and known phishing are filtered for everyone. Defender for Office 365 adds protection against new and targeted attacks.
+V layers | Everyone has: Filtering for spam, malware and known phishing. | Plan 1 adds: Safe Links, Safe Attachments, impersonation protection and Real-time detections. | Plan 2 adds: Threat Explorer, automated investigation, attack simulation training and advanced hunting.
 B phishing
 E Everyone gets a front gate. This adds guards who open suspicious parcels. | A brand-new malicious file has no known signature. Basic filtering lets it by, but Safe Attachments opens it in a sandbox and sees it misbehave.
 C What does Plan 1 add? | Safe Links, Safe Attachments, impersonation protection and Real-time detections.

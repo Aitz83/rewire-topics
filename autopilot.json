@@ -6,6 +6,35 @@
    "title": "Autopilot turns a shop laptop into a work laptop",
    "body": "The user opens the box, connects to the internet and signs in. The device sets itself up from the cloud, with no custom image.",
    "source": "The idea · Microsoft Learn",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "On the list",
+      "note": "You or the seller registered the laptop first."
+     },
+     {
+      "name": "Online",
+      "note": "It connects and downloads your setup choices."
+     },
+     {
+      "name": "Signed in",
+      "note": "The user signs in with their work account."
+     },
+     {
+      "name": "Joined",
+      "note": "It joins Entra ID and enrols in Intune."
+     },
+     {
+      "name": "Held",
+      "note": "The status page, if you use it, waits for the apps and settings you chose."
+     },
+     {
+      "name": "Ready",
+      "note": "The user reaches the desktop."
+     }
+    ]
+   },
    "blank": "image",
    "simpler": "The laptop goes straight from the supplier to the person, and dresses itself for work.",
    "example": "A new starter in Dunedin gets a laptop by courier. They sign in, wait, and it's ready, though IT never touched it."

@@ -68,6 +68,31 @@
    "title": "Protect your email first",
    "body": "Whoever controls your email can reset your other passwords. Turn on the second step there, then for banking and social media.",
    "source": "Two-step sign-in · Own Your Online (NCSC NZ)",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Email",
+      "note": "Turn on the second step here first. Whoever controls it can reset the rest."
+     },
+     {
+      "name": "Banking",
+      "note": "Do the same here next."
+     },
+     {
+      "name": "Social media",
+      "note": "Then here, so nobody can post as you."
+     },
+     {
+      "name": "Every other account",
+      "note": "Give each one its own password, kept in a password manager."
+     },
+     {
+      "name": "Your devices",
+      "note": "Turn on automatic updates."
+     }
+    ]
+   },
    "blank": "second step",
    "simpler": "It's the spare key to everything else.",
    "example": "Someone gets into your email and presses \"forgot password\" on your bank. The code goes to them."

@@ -1,6 +1,10 @@
 D Azure Network and Platform Security
 
 S Network basics · Microsoft Learn
+R Azure security is built in layers | No single control does the whole job. Each one covers a different gap, so one mistake doesn't open everything.
+V layers | Rules for everything: Azure Policy and management groups set what's allowed. | The front door: A web application firewall and DDoS protection meet traffic from the internet. | The network: Azure Firewall sits in the hub, with an NSG on each subnet. | Private ways in: Private endpoints and Bastion avoid public addresses. | Secrets: Key Vault and managed identities keep passwords out of code.
+B mistake
+E A castle has a moat, walls and a locked room, and you want all three. | An attacker breaks into one web server. NSGs keep them away from most other servers, and there are no passwords in the code to steal.
 C What does a network security group (NSG) do? | It allows or denies traffic to a subnet or network card by address, port and protocol. Lower priority numbers are checked first.
 E It's a doorman with a numbered list, who stops at the first match. | Rule 100 allows port 443. Rule 200 denies everything. Web traffic gets in, and nothing else does.
 Q Rule 100 denies port 22 and rule 300 allows it. What happens to SSH? | Allowed, since an allow rule beats a deny rule | *Denied, since the lower number is read first | It asks an admin | Processing stops at the first match, whichever way it goes.

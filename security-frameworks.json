@@ -6,6 +6,39 @@
    "title": "A framework is a map, not the journey",
    "body": "It helps you see what you've missed and talk about it clearly. Following one doesn't make you secure by itself.",
    "source": "What frameworks are for · Practice",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "Frameworks",
+      "note": "Each one answers a different question."
+     },
+     {
+      "name": "NIST CSF 2.0",
+      "note": "Are all six jobs covered, from govern to recover?"
+     },
+     {
+      "name": "CIS Controls",
+      "note": "What should we do first?"
+     },
+     {
+      "name": "ISO/IEC 27001",
+      "note": "Do we manage security well enough to be certified?"
+     },
+     {
+      "name": "NZISM",
+      "note": "What does a New Zealand government system need?"
+     },
+     {
+      "name": "Essential Eight",
+      "note": "Which eight basics does Australia ask for?"
+     },
+     {
+      "name": "NIST SP 800-53",
+      "note": "Which controls could we choose from?"
+     }
+    ]
+   },
    "blank": "missed",
    "simpler": "A recipe book doesn't cook dinner.",
    "example": "A company has every policy the framework asks for. Nobody has tested a restore from backup."
