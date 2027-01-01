@@ -250,7 +250,7 @@
    "source": "Storage · AZ-104 outline",
    "whys": [
     "Hot is the dearest tier to store files in. It suits files that are used often.",
-    "Even at high priority, bringing a file back can take up to an hour, so it doesn't open straight away.",
+    "Even at high priority, bringing a file back can take an hour or more, so it doesn't open straight away.",
     ""
    ],
    "simpler": "The shelf in the garage, not the unit across town.",

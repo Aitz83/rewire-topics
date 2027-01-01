@@ -64,6 +64,15 @@
    "example": "Someone with three years passes and becomes an Associate of ISC2 while they earn the rest."
   },
   {
+   "kind": "read",
+   "title": "What changes in the outline on 15 April 2027",
+   "body": "There are still eight domains. Domain 1 becomes Security Governance and Risk Management, and drops from 16% to about 14%. Asset security goes up from 10% to 12%. Newer topics include deepfakes, memory-safe languages and immutable backups.",
+   "source": "About the exam · ISC2",
+   "simpler": "Same building, with a few rooms repainted.",
+   "example": "Someone who started with a 2024 book keeps it, then adds a short list of newer topics.",
+   "blank": "Asset security"
+  },
+  {
    "kind": "quiz",
    "title": "What comes first in the ISC2 code of ethics?",
    "options": [

@@ -838,7 +838,7 @@
    "body": "Each can have its own people, plugins and settings.",
    "source": "Security posture · SC-500 outline",
    "whys": [
-    "Your data isn't used to train the model.",
+    "They don't hold training data. They split up people, settings and capacity.",
     "They split up people and settings. They aren't backups.",
     ""
    ],
@@ -859,7 +859,7 @@
    "whys": [
     "It changes what it can look up, not how long the answer is.",
     "",
-    "Your incidents aren't used to train it. A plugin fetches data when you ask."
+    "A plugin fetches data when you ask. Whether Microsoft can learn from your data is a separate sharing setting."
    ],
    "simpler": "Giving it a library card.",
    "example": "Without the Intune plugin, it can't tell you about a device."

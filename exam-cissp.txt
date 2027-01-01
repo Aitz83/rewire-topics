@@ -13,6 +13,9 @@ N There's no review at the end. Each answer decides which question comes next. |
 E It's a one-way street. | A hard question eats six minutes. That time comes straight out of the ones that follow.
 C What experience do you need for CISSP? | Five years of paid work in at least two of the domains. A degree or an approved credential can cover one year.
 E Passing the test is half of it. The other half is time served. | Someone with three years passes and becomes an Associate of ISC2 while they earn the rest.
+R What changes in the outline on 15 April 2027 | There are still eight domains. Domain 1 becomes Security Governance and Risk Management, and drops from 16% to about 14%. Asset security goes up from 10% to 12%. Newer topics include deepfakes, memory-safe languages and immutable backups.
+E Same building, with a few rooms repainted. | Someone who started with a 2024 book keeps it, then adds a short list of newer topics.
+B Asset security
 
 S Risk, governance and assets · Domains 1 and 2
 Q What comes first in the ISC2 code of ethics? | Your employer, who pays for your work | *Society, the common good and public trust | The profession | The order of the canons matters: society, then honour, then your principals, then the profession.

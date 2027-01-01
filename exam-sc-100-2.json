@@ -137,6 +137,63 @@
   },
   {
    "kind": "quiz",
+   "title": "The board wants a plan for zero trust across the business, not a list of tools. Which guide fits?",
+   "options": [
+    "Microsoft's Zero Trust adoption framework",
+    "The Azure pricing calculator",
+    "The Sentinel content hub, sorted by product"
+   ],
+   "answer": "Microsoft's Zero Trust adoption framework",
+   "body": "It starts from business goals, such as secure remote work, and moves through stages.",
+   "source": "Best practices and priorities · SC-100 outline",
+   "whys": [
+    "",
+    "That works out costs. It won't give you a plan.",
+    "That holds ready-made detections and connectors, not a plan for the business."
+   ],
+   "simpler": "A building plan, not a catalogue of tools.",
+   "example": "The first goal is secure remote work, with an owner and a date for each stage."
+  },
+  {
+   "kind": "quiz",
+   "title": "You need diagrams of how Microsoft's security tools fit together across identity, devices and cloud. Where do you look?",
+   "options": [
+    "The history tab of your Secure Score",
+    "The Cybersecurity Reference Architectures",
+    "Your last penetration test report"
+   ],
+   "answer": "The Cybersecurity Reference Architectures",
+   "body": "They're known as MCRA. Use them to compare with your own design.",
+   "source": "Best practices and priorities · SC-100 outline",
+   "whys": [
+    "It shows how your score changed. It has no designs.",
+    "",
+    "That lists weak spots found in testing, not how things should fit."
+   ],
+   "simpler": "The picture on the jigsaw box.",
+   "example": "You lay your own design beside it and see that nothing covers the factory."
+  },
+  {
+   "kind": "quiz",
+   "title": "Leaders want to track one security area, such as ransomware, as a score with a target. What do you use?",
+   "options": [
+    "An initiative in Security Exposure Management",
+    "A Sentinel workbook that counts incidents",
+    "The cost dashboard in the Azure portal"
+   ],
+   "answer": "An initiative in Security Exposure Management",
+   "body": "An initiative groups related measures. You set a target score and watch the trend.",
+   "source": "Best practices and priorities · SC-100 outline",
+   "whys": [
+    "",
+    "That counts what has already happened. It doesn't measure how ready you are.",
+    "That tracks spending, not security."
+   ],
+   "simpler": "A fitness goal with a number, not \"get healthier\".",
+   "example": "The score is 54% and the target is 75%. The page shows which fixes move it most."
+  },
+  {
+   "kind": "quiz",
    "title": "You want security events kept cheaply for years, but only searched now and then. What do you design in Sentinel?",
    "options": [
     "Everything in the analytics tier, since it's the fastest to search when you need it",
@@ -287,6 +344,63 @@
    ],
    "simpler": "Open a door between the houses. Don't knock both down.",
    "example": "Someone leaves company A on Friday, and their access to company B's apps goes the same day."
+  },
+  {
+   "kind": "quiz",
+   "title": "A team is building AI agents that open company data. How should the agents sign in?",
+   "options": [
+    "With the account of the person who built them",
+    "Using one shared account for all the agents",
+    "With their own identities in Entra Agent ID"
+   ],
+   "answer": "With their own identities in Entra Agent ID",
+   "body": "You can then limit or block each agent with Conditional Access.",
+   "source": "Operations, identity and compliance · SC-100 outline",
+   "whys": [
+    "The agent would get all of that person's access, and its actions would look like theirs.",
+    "You couldn't tell the agents apart, or block one without stopping them all.",
+    ""
+   ],
+   "simpler": "Give the robot its own staff card.",
+   "example": "One agent is marked high risk. A policy blocks it, and the others keep working."
+  },
+  {
+   "kind": "quiz",
+   "title": "New staff must prove a qualification, and you don't want to store copies of certificates. What fits?",
+   "options": [
+    "A shared mailbox for scanned certificates",
+    "Microsoft Entra Verified ID",
+    "Custom security attributes on each account"
+   ],
+   "answer": "Microsoft Entra Verified ID",
+   "body": "The person keeps a signed credential in their own wallet and shows it when asked.",
+   "source": "Operations, identity and compliance · SC-100 outline",
+   "whys": [
+    "That's a pile of personal documents waiting to leak.",
+    "",
+    "Those are labels you add yourself. They don't prove a university awarded anything."
+   ],
+   "simpler": "Showing your licence without handing over a photocopy.",
+   "example": "A university issues a digital credential. A new nurse shows it, and its signature is checked."
+  },
+  {
+   "kind": "quiz",
+   "title": "You run factory systems as well as office PCs. Which extra MITRE ATT&CK matrix should your detections be checked against?",
+   "options": [
+    "ICS",
+    "Mobile",
+    "Enterprise, for a second time"
+   ],
+   "answer": "ICS",
+   "body": "ICS covers attacks on industrial control systems.",
+   "source": "Operations, identity and compliance · SC-100 outline",
+   "whys": [
+    "",
+    "That one covers attacks on phones and tablets.",
+    "That covers office networks and cloud. It misses what's special about factory equipment."
+   ],
+   "simpler": "A different map for a different city.",
+   "example": "The ICS matrix shows you wouldn't notice someone changing a pump's settings."
   },
   {
    "kind": "quiz",
@@ -554,6 +668,63 @@
    ],
    "simpler": "One coffee per person at a time.",
    "example": "A partner's broken script makes 9,000 calls a minute. It's slowed, and everyone else carries on."
+  },
+  {
+   "kind": "quiz",
+   "title": "An app keeps customer records in Azure Cosmos DB. How do you remove the risk of a leaked account key?",
+   "options": [
+    "Change the key once a year",
+    "Give each developer their own copy of the key",
+    "Turn off keys and use Entra ID roles"
+   ],
+   "answer": "Turn off keys and use Entra ID roles",
+   "body": "Apps can sign in with a managed identity, so there's no key to steal.",
+   "source": "Applications and data · SC-100 outline",
+   "whys": [
+    "A stolen key would still work until the next change.",
+    "More copies mean more places for it to leak from.",
+    ""
+   ],
+   "simpler": "Swap the spare key under the mat for a staff card.",
+   "example": "An old key is found in a code repository. It no longer opens anything."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which Defender for Cloud plan covers strange access and injection attempts on Azure Cosmos DB?",
+   "options": [
+    "Defender for Storage",
+    "Defender for Databases",
+    "Defender for App Service, set to high"
+   ],
+   "answer": "Defender for Databases",
+   "body": "It covers Azure Cosmos DB as well as SQL and open-source databases.",
+   "source": "Applications and data · SC-100 outline",
+   "whys": [
+    "That watches storage accounts, such as blobs and files.",
+    "",
+    "That watches web apps, not the database behind them."
+   ],
+   "simpler": "A guard who knows what odd looks like in a records room.",
+   "example": "An alert says someone is reading the database through Tor, which hides where they are."
+  },
+  {
+   "kind": "quiz",
+   "title": "Staff use Microsoft 365 Copilot. How do you stop it using files labelled \"Highly confidential\" in its answers?",
+   "options": [
+    "Ask staff not to open those files",
+    "A Purview DLP policy for Copilot",
+    "A Conditional Access policy for Copilot on phones"
+   ],
+   "answer": "A Purview DLP policy for Copilot",
+   "body": "The policy covers labelled files and emails.",
+   "source": "Applications and data · SC-100 outline",
+   "whys": [
+    "People forget, and Copilot could still find the files for them.",
+    "",
+    "That limits where Copilot is used, not which files it reads."
+   ],
+   "simpler": "The assistant isn't allowed in that cabinet.",
+   "example": "Someone asks for a summary of the merger plan, and Copilot answers without using that file."
   }
  ]
 }

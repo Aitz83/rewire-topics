@@ -120,7 +120,7 @@ Q You want customers to reach your own service privately from their VNets. What 
 N Peering opens whole networks to each other, and address ranges may clash. | That's still a public address on the internet, not a private connection.
 E Let them build a door into your shop. | A customer with the same address range as you can still connect.
 Q What does a service endpoint policy add? | Encryption for each request | *A limit on which storage accounts can be reached | A private address for the storage account | It helps stop data being copied to someone else's account.
-N Storage already encrypts its traffic with HTTPS. | You need a private endpoint for that.
+N It doesn't encrypt anything. It only limits which storage accounts the subnet can reach. | You need a private endpoint for that.
 E You may use the bank, but only our branch. | A server can reach your storage account but not an attacker's.
 Q What does a service endpoint cost? | *Nothing extra | A fee for each hour | A fee for each gigabyte that you send | Private endpoints charge by the hour and by the data.
 N Private endpoints charge by the hour. Service endpoints don't. | There's no charge for the data either.

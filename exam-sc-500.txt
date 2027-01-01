@@ -141,10 +141,10 @@ Q What's the easiest way to add rules, workbooks and playbooks for a product in 
 N It works, but takes far longer than using what's ready-made. | Theirs may not suit your data, and you won't get updates.
 E A kit, not loose parts. | Installing the Entra ID solution adds dozens of rule templates.
 Q What are Security Copilot workspaces for? | Storing the training data for the model | *Separating teams, with their own access and capacity | Backing up Sentinel data to another region | Each can have its own people, plugins and settings.
-N Your data isn't used to train the model. | They split up people and settings. They aren't backups.
+N They don't hold training data. They split up people, settings and capacity. | They split up people and settings. They aren't backups.
 E Separate offices in one building. | The New Zealand and Australian teams share a tenant but not their sessions.
 Q In Security Copilot, what does a plugin do? | *Lets it use data from a product | Makes its answers longer | Trains the model on your incidents | With the Sentinel plugin on, it can answer from your workspace, limited by your own access.
-N It changes what it can look up, not how long the answer is. | Your incidents aren't used to train it. A plugin fetches data when you ask.
+N It changes what it can look up, not how long the answer is. | A plugin fetches data when you ask. Whether Microsoft can learn from your data is a separate sharing setting.
 E Giving it a library card. | Without the Intune plugin, it can't tell you about a device.
 Q Defender for Cloud suggests 300 fixes. Where should you start? | At the top of the alphabet | *With those on attack paths to important data | With the newest ones, whatever they affect | Risk depends on exposure and what's behind it, not only on severity.
 N Names tell you nothing about risk. | A new one may be minor, while an old one opens the way to your data.

@@ -194,6 +194,63 @@
   },
   {
    "kind": "quiz",
+   "title": "Software you rely on reaches its end of support. What's the main risk?",
+   "options": [
+    "The licence stops working that day",
+    "New flaws won't get fixed",
+    "It runs more slowly than it used to"
+   ],
+   "answer": "New flaws won't get fixed",
+   "body": "Plan to replace it before the date. If you can't, cut it off from everything else.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "whys": [
+    "It often keeps running, which is why it's easy to forget.",
+    "",
+    "Speed isn't the problem. Holes that stay open are."
+   ],
+   "simpler": "Nobody makes parts for that car any more.",
+   "example": "A server's support ends in June. A flaw found in July stays open for good."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why doesn't degaussing wipe a solid-state drive?",
+   "options": [
+    "It only works on drives that are encrypted",
+    "The magnet needs several hours per drive",
+    "SSDs don't store data magnetically"
+   ],
+   "answer": "SSDs don't store data magnetically",
+   "body": "Use secure erase, cryptographic erase or destruction for those.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "whys": [
+    "Encryption makes no difference to a magnet.",
+    "More time won't help. There's nothing magnetic to wipe.",
+    ""
+   ],
+   "simpler": "Waving a magnet at a paper book.",
+   "example": "An office degausses 20 old laptops. The ones with SSDs still hold every file."
+  },
+  {
+   "kind": "quiz",
+   "title": "What's a CNAPP?",
+   "options": [
+    "A firewall made for containers",
+    "One platform to protect cloud apps, from code to live",
+    "A contract that sets out which side secures what in the cloud"
+   ],
+   "answer": "One platform to protect cloud apps, from code to live",
+   "body": "It stands for cloud-native application protection platform. It joins several cloud security tools into one.",
+   "source": "Risk, governance and assets · Domains 1 and 2",
+   "whys": [
+    "It covers far more than network traffic.",
+    "",
+    "That's about who does what. A CNAPP is a product."
+   ],
+   "simpler": "One doctor for the whole body, not a specialist for each part.",
+   "example": "One place shows a password left in code, an open storage bucket and a server acting oddly."
+  },
+  {
+   "kind": "quiz",
    "title": "Which model stops an adviser seeing data from two competing clients?",
    "options": [
     "Brewer-Nash (Chinese Wall)",
@@ -382,6 +439,102 @@
    ],
    "simpler": "Put the letter, envelope and all, into another envelope.",
    "example": "Someone watching the line sees two gateways talking and nothing else."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does two-person integrity mean?",
+   "options": [
+    "Two people swap jobs every few months",
+    "Two authorised people must be there for the task",
+    "A manager checks the work a week later"
+   ],
+   "answer": "Two authorised people must be there for the task",
+   "body": "Neither can act alone, and each would notice the other doing something wrong.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "That's rotation of duties. It helps uncover fraud over time.",
+    "",
+    "That's a review after the fact. Here, the second person is there while it happens."
+   ],
+   "simpler": "Two keys, two people, one vault.",
+   "example": "The company's master signing key can only be used with two named people in the room."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why move to post-quantum cryptography before a quantum computer can break today's?",
+   "options": [
+    "Data copied now could be decrypted later",
+    "It makes encryption faster on old devices",
+    "Because AES-256 has already been broken"
+   ],
+   "answer": "Data copied now could be decrypted later",
+   "body": "Start with data that has to stay secret for many years.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "",
+    "Speed isn't the reason. The new keys are often larger.",
+    "It hasn't. The bigger worry is public-key methods such as RSA, later on."
+   ],
+   "simpler": "A thief steals a locked safe today and waits for a better drill.",
+   "example": "Health records must stay private for decades, so a hospital starts with those."
+  },
+  {
+   "kind": "quiz",
+   "title": "With function as a service, what's still your job to secure?",
+   "options": [
+    "Your code, its access and its data",
+    "The servers and their patches",
+    "Nothing, because the provider runs it all"
+   ],
+   "answer": "Your code, its access and its data",
+   "body": "The provider looks after the machines. You look after what your function can do.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "",
+    "The provider patches those. You never see them.",
+    "A function with too much access can still leak everything it can reach."
+   ],
+   "simpler": "You rent the kitchen by the minute, but it's still your recipe.",
+   "example": "A small function has admin rights it doesn't need. One bug in it exposes the whole database."
+  },
+  {
+   "kind": "quiz",
+   "title": "An attacker slips bad examples into the data an AI model learns from. What's this called?",
+   "options": [
+    "Data poisoning",
+    "Prompt injection",
+    "Model theft, or extraction"
+   ],
+   "answer": "Data poisoning",
+   "body": "The model learns the wrong lesson, so control who can add training data.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "",
+    "That hides instructions in what the model reads while it's working, not in its training.",
+    "That copies the model. It doesn't change what it learned."
+   ],
+   "simpler": "Someone rewrites a few pages of the textbook.",
+   "example": "A spam filter learns from what people mark as safe. Attackers mark their own spam as safe until it gets through."
+  },
+  {
+   "kind": "scenario",
+   "setup": "The chief executive joins a video call and asks finance to pay a new supplier $80,000 today. The face and voice look right.",
+   "title": "What should finance do?",
+   "options": [
+    "Pay it, as they saw the person themselves",
+    "Ask for the request again by email",
+    "Ring the chief executive on a known number"
+   ],
+   "answer": "Ring the chief executive on a known number",
+   "body": "Faces and voices can be faked. Check in a way the caller didn't choose.",
+   "source": "Engineering and networks · Domains 3 and 4",
+   "whys": [
+    "A deepfake can copy a face and a voice well enough to fool staff.",
+    "The attacker may control that mailbox, or reply from a lookalike address.",
+    ""
+   ],
+   "simpler": "Don't trust the costume. Ring the person.",
+   "example": "The real chief executive is on a plane and knows nothing about a payment."
   },
   {
    "kind": "quiz",
@@ -614,6 +767,101 @@
   },
   {
    "kind": "quiz",
+   "title": "In a zero trust design, which part decides whether a request is allowed?",
+   "options": [
+    "The policy enforcement point",
+    "The asset inventory, kept up to date",
+    "The policy decision point"
+   ],
+   "answer": "The policy decision point",
+   "body": "The enforcement point carries out the decision, by allowing or blocking the connection.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "It acts on the decision. It doesn't make it.",
+    "It can inform the decision, but it doesn't make it.",
+    ""
+   ],
+   "simpler": "The judge decides, and the guard opens the door.",
+   "example": "The decision point sees a risky device and says no. The gateway drops the connection."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why keep an immutable backup?",
+   "options": [
+    "It restores faster than other kinds",
+    "Nobody can change or delete it for a set time",
+    "It takes up less space than a normal copy"
+   ],
+   "answer": "Nobody can change or delete it for a set time",
+   "body": "Ransomware gangs often go for backups, so keep a copy they can't touch.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "Speed depends on where it's kept, not on whether it can be changed.",
+    "",
+    "It's the same data, so being locked doesn't make it smaller."
+   ],
+   "simpler": "Written in pen and locked in a glass case.",
+   "example": "Attackers with admin rights try to delete every backup. The locked copy survives."
+  },
+  {
+   "kind": "quiz",
+   "title": "A firewall fails about once every 5,000 hours. Which measure is that?",
+   "options": [
+    "MTTR",
+    "MTBF",
+    "RPO, in working hours"
+   ],
+   "answer": "MTBF",
+   "body": "Mean time between failures shows how reliable something is. MTTR shows how fast you fix it.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "That's the average time to fix or resolve something once it breaks.",
+    "",
+    "That's how much recent data you can afford to lose."
+   ],
+   "simpler": "How long between breakdowns, not how long at the garage.",
+   "example": "Two switches cost the same. You pick the one that runs 50,000 hours between faults, not 5,000."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does XDR add to EDR?",
+   "options": [
+    "Signals from email, identity and cloud too",
+    "Cover for desktop computers",
+    "A person who watches the alerts all night"
+   ],
+   "answer": "Signals from email, identity and cloud too",
+   "body": "EDR watches devices. XDR joins what it sees there with everything else.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "",
+    "EDR already covers those.",
+    "That's a managed service, often called MDR."
+   ],
+   "simpler": "One camera on the door, against cameras that share notes.",
+   "example": "A phishing email, a strange sign-in and a new program on a laptop show up as one case."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does a SOAR tool mainly do?",
+   "options": [
+    "Stores logs so you can search them",
+    "Runs response steps automatically",
+    "Scans for missing patches every night"
+   ],
+   "answer": "Runs response steps automatically",
+   "body": "It stands for security orchestration, automation and response. People still make the risky decisions.",
+   "source": "Identity, testing and operations · Domains 5, 6 and 7",
+   "whys": [
+    "That's a SIEM.",
+    "",
+    "That's a vulnerability scanner."
+   ],
+   "simpler": "A checklist that does itself.",
+   "example": "A reported email is checked, blocked and removed from 40 inboxes before anyone opens the ticket."
+  },
+  {
+   "kind": "quiz",
    "title": "When should security requirements be gathered for new software?",
    "options": [
     "During testing, when there's something to check",
@@ -706,6 +954,44 @@
    ],
    "simpler": "It works when Sam's here.",
    "example": "A release goes well in May and badly in June, and nobody can say why."
+  },
+  {
+   "kind": "quiz",
+   "title": "What is NIST's Secure Software Development Framework?",
+   "options": [
+    "A programming language for safe code",
+    "A scanner that tests finished apps for flaws",
+    "A set of good practices to add to your own process"
+   ],
+   "answer": "A set of good practices to add to your own process",
+   "body": "It fits with agile, DevOps or any other way of building software.",
+   "source": "Secure software and mindset · Domain 8",
+   "whys": [
+    "It isn't a language. It's guidance on how to work.",
+    "Testing is one part of it. The framework covers the whole process.",
+    ""
+   ],
+   "simpler": "House rules for any kitchen, whatever's on the menu.",
+   "example": "A team that works in two-week sprints adds threat modelling and code review, and keeps its sprints."
+  },
+  {
+   "kind": "quiz",
+   "title": "Why choose a memory-safe language for new code?",
+   "options": [
+    "It prevents whole groups of bugs, like buffer overflows",
+    "It needs no testing before release",
+    "It keeps passwords out of memory while the app runs"
+   ],
+   "answer": "It prevents whole groups of bugs, like buffer overflows",
+   "body": "Rust, Go, C# and Java are examples. Old C and C++ code can be replaced a piece at a time.",
+   "source": "Secure software and mindset · Domain 8",
+   "whys": [
+    "",
+    "It removes one kind of bug. Others, such as weak access checks, still need testing.",
+    "It controls how memory is used, not what you put in it."
+   ],
+   "simpler": "A saw that stops when it touches skin.",
+   "example": "The part that opens files from strangers is rewritten in Rust first."
   }
  ]
 }

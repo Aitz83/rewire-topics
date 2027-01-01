@@ -26,7 +26,7 @@ Q Before turning on service-side auto-labelling, what does Purview make you do? 
 N A licence is needed, but it isn't a step before switching on a policy. | It's a cloud service, so there's nothing for you to restart.
 E A dress rehearsal before opening night. | The simulation shows 8,000 menus would be marked "Medical". The rule gets fixed first.
 Q You want outsiders to open protected email without a Microsoft account. What do they use? | Nothing works | *The encrypted message portal, with a one-time passcode | A password you send them in a separate email | Message encryption lets any recipient sign in or get a code.
-N The portal lets anyone read it. | A password in email can be read by anyone who gets into the mailbox.
+N The portal lets them in with a one-time passcode, so they don't need a Microsoft account. | A password in email can be read by anyone who gets into the mailbox.
 E They get a code, open the letter and read it. | A customer with a Gmail address opens a loan document in the browser.
 P Finance uses the label "Confidential". Staff in every team now put it on everything, including lunch menus. | What do you do? | Delete the label | *Clearer names, a sensible default, and auto-labelling for obvious cases | Block all sharing of Confidential files until people choose more carefully | When everything is confidential, the word means nothing.
 N Then truly confidential files have no label at all. | Work stops, and people find ways around it.

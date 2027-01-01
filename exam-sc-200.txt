@@ -59,6 +59,21 @@ E Wanted posters that the guards check automatically. | An address from a partne
 Q SOC optimisation in Sentinel mainly suggests what? | New staff rosters for the team | *Better use of your data and wider coverage | Which laptops to replace next | It points to data you pay for but don't use, and to missing detections.
 N It's about your data and detections, not who works when. | It looks at the workspace, not at old hardware.
 E An efficiency check on your alarm system. | One table costs hundreds a month, and no rule has ever read it.
+Q The on-call team wants an email when a high-severity incident opens in Defender XDR. What do you set up? | A weekly report that lists open incidents | *An incident notification rule | A custom detection rule | You pick the severity, the sources and who gets the email. It's under Email notifications in the Defender XDR settings.
+N A report looks back. It won't tell anyone when an incident opens. | That makes new alerts from a query. It doesn't email people about incidents.
+E A smoke alarm that rings your phone. | A ransomware incident opens at 2 am, and the on-call analyst gets an email instead of finding it at 8.
+Q Your hunt needs file events that Defender for Endpoint doesn't record by default. What do you set up? | Device discovery in standard mode | *Custom data collection rules | Live response on every device | The extra events go to your Sentinel workspace. The normal ones carry on as before.
+N That finds devices on your network that aren't managed. It doesn't record more file events. | Live response is for working on one device at a time, not for collecting events all day.
+E The usual cameras stay on, and you add one by the side door. | You record changes in one folder on the finance servers, and leave every other device alone.
+Q A supplier's app sends logs that don't fit any built-in Sentinel table. Where do they go? | The SecurityEvent table | *A custom table, ending in _CL | A watchlist, updated as logs arrive | A data collection rule can shape the logs on their way in.
+N That table is for Windows security events, and its columns are already set. | A watchlist is a small list to look things up in, not a place for a stream of logs.
+E A new drawer for things that don't fit the old ones. | Records from the door system land in DoorAccess_CL, ready to search beside sign-ins.
+Q You change the threshold on a Sentinel anomaly rule and want to test it first. What happens? | You edit the built-in rule, and it restarts with your number | *Your copy runs in Flighting mode beside the original | Both rules stop until you approve one | Compare the results of the two. If yours is better, switch it to Production.
+N Built-in anomaly rules can't be edited. You make a copy and change that. | The original keeps running, so you can compare them.
+E Try the new recipe while the old one's still on the menu. | Your copy finds 12 odd sign-ins where the original found 90, and the 12 are the ones that matter.
+Q Another company's antivirus runs on your devices. What lets Defender for Endpoint still clean up what it detects? | Tamper protection | *EDR in block mode | Web content filtering for those devices | It's an advanced feature for when Defender Antivirus is in passive mode. It acts on things the main antivirus missed.
+N That stops people turning protection off. It doesn't clean anything up. | That blocks kinds of website. It doesn't remove malware.
+E A second guard who's allowed to step in, not only watch. | The main antivirus misses a script. Defender sees what it's doing and stops it.
 
 S Responding to incidents · SC-200 outline
 P An alert says a laptop is running ransomware. It's still encrypting files. | What do you do first? | Collect an investigation package for the report | *Isolate the device from the network | Email the user and ask what they opened this morning | Containment comes first. The device can still talk to Defender while isolated.
@@ -92,7 +107,7 @@ Q You suspect an app is reading mail through Microsoft Graph. Which logs show it
 N They record what happens on a Windows machine, not calls to Graph. | They show network connections, but not which app read which mailbox.
 E The phone records for your cloud. | One app read every mailbox in an hour, although it was meant to manage calendars.
 Q How does Security Copilot help with an incident? | It closes incidents without anyone looking | *It summarises the incident and suggests next steps | It replaces the need for logs or detections | You still check its answer against the evidence.
-N A person still decides when an incident is finished. | It works from your logs and detections, so it needs them.
+N Its phishing agent can close false alarms, but real threats stay open for a person to investigate. | It works from your logs and detections, so it needs them.
 E A quick colleague whose work you still read. | It turns 40 alerts into one paragraph, and the analyst confirms two key facts.
 P Defender for Cloud alerts that a virtual machine is contacting a crypto-mining pool. | What's the most useful first step? | Buy a larger machine so the app keeps running | *Isolate it, then find how the attacker got in | Dismiss it, since mining doesn't steal data | Mining proves someone can run code there, which matters more than the mining.
 N A bigger machine just gives the attacker more power to use. | Whoever is mining could steal data next, as they can already run code.
@@ -106,12 +121,24 @@ E A folder for the whole investigation, not one alert. | Three incidents turn ou
 Q During an investigation, what does the evidence tab let you do? | Change which licences users have | *Review and approve actions on files and other items | Edit the logs so that they match your report | Each item has a verdict and a pending or finished action.
 N Licences are managed in the admin centre. | Logs can't be edited, and evidence should never be changed to fit a report.
 E Exhibits on a table, each with a tag. | Two files are marked malicious, and one waits for approval to be quarantined.
+Q Which Purview tool searches mailboxes, files and Teams chats for something an attacker sent? | Activity explorer | *Content search | Compliance Manager, by date | It shows how many items match and where they are. You can preview or export them.
+N That shows what people did with labelled content. It doesn't search for words in messages. | That tracks how well you meet regulations. It doesn't search anyone's content.
+E One search across every filing cabinet. | You search for a fake invoice number and find the same email in 14 mailboxes.
+Q Insider risk alerts from Purview aren't showing in the Defender portal. What do you check? | Whether the user has a Copilot licence | *The data sharing setting in insider risk management | Whether the alert is more than an hour old | Purview has to share them with other security tools before Defender can show them.
+N Copilot has nothing to do with it. These alerts come from Purview. | Age isn't the cause. Nothing reaches Defender until sharing is on.
+E The other team can't read notes you haven't shared. | With sharing on, an alert about mass downloads sits beside the same person's risky sign-in.
+Q One incident links a phishing email, a stolen sign-in and a login to a server. What does that tell you? | Three unrelated alerts share the same severity | *One attack is moving between your systems | Defender found the same alert three times | Read the attack story in order, then contain every account and device it touched.
+N Defender groups alerts because they're linked, not because they're equally serious. | Repeats would be the same event. These are three different steps.
+E Three footprints, one burglar. | You reset the user's sessions and isolate the server, and don't stop at deleting the email.
+Q Your Sentinel workspace has joined the Defender portal. What links the steps of a multi-stage attack now? | Fusion, once you turn it on | *Defender XDR's own correlation engine | Nothing, so you write rules for every step | Fusion did this in Sentinel. It's switched off when a workspace joins the Defender portal.
+N Fusion is disabled for workspaces in the Defender portal. | You can add your own rules, but Defender already links related alerts.
+E A new detective has taken over the old one's cases. | Alerts from Sentinel and Defender for Endpoint end up in one incident without anyone joining them.
 
 S Threat hunting · SC-200 outline
 Q Which table do you query for processes started on devices? | DeviceNetworkEvents | *DeviceProcessEvents | IdentityLogonEvents, joined to itself | Table names tell you what's inside.
 N That one holds network connections made by devices. | That one holds sign-ins seen by Defender for Identity, not processes.
 E Look in the right drawer first. | You search it for PowerShell started by Word.
-Q You want every sign-in to Entra ID in a Sentinel workspace. Which table? | *SigninLogs | SecurityEvent | DeviceLogonEvents for all devices | SecurityEvent holds Windows events, not cloud sign-ins.
+Q You want every sign-in to Entra ID in a Sentinel workspace. Which table? | *SigninLogs | SecurityEvent | DeviceLogonEvents for all devices | It covers people signing in themselves. Sign-ins that apps make for them in the background are in AADNonInteractiveUserSignInLogs.
 N It holds events from Windows machines, not sign-ins to Entra ID. | That shows people signing in to devices, not to Entra ID.
 E Cloud door, cloud visitor book. | You count failed sign-ins by country over a week.
 Q What does this do: `where Timestamp > ago(1h)`? | Sorts the newest rows to the top | *Keeps rows from the last hour | Waits an hour before the query starts | Put the time filter first, because it makes the rest faster.
@@ -135,3 +162,12 @@ E Keep the monthly statement, not every receipt. | Billions of firewall rows bec
 Q When would you hunt with a notebook rather than KQL alone? | To see today's incident count | *To combine data with Python analysis | To block a file hash on all devices | Notebooks add code, charts and machine learning to your queries.
 N The incidents page already shows that. | You'd add an indicator in Defender for that.
 E A workshop instead of a single tool. | A hunter clusters sign-in times to find accounts that behave like bots.
+Q A new ransomware group is in the news. Where in Defender can you read about it and see if you're exposed? | The Secure Score page | *Threat analytics | The action centre, filtered to this week | Each report covers the threat, your affected devices and what to fix.
+N It scores your settings. It doesn't explain one threat. | That lists response actions, not new threats.
+E A weather warning that also checks your roof. | The report shows 14 devices missing the update this group relies on.
+Q Why explore the Sentinel graph as well as tables? | It keeps logs for longer than the data lake does | *It shows how people, devices and data connect | Nobody needs permission to open it | You follow the lines between things, where tables would need you to join them yourself.
+N How long logs are kept depends on their tier, not the graph. | You still need the right role to see it.
+E A family tree, not a list of names. | You start at one account and see it can reach the payroll files in three steps.
+Q What does the Sentinel MCP server add to a hunt? | Free storage for logs over a year old | *A way for AI to search your security data in plain English | A copy of your logs on your laptop, for working offline | An AI model can find the right tables and run queries for you. Check the queries before you trust the answer.
+N It's a set of tools, not storage. You still pay for the data you keep. | The data stays in Sentinel. The tools query it there.
+E A helper who knows every drawer in the records room. | In your notebook, you ask for sign-ins from new countries this month. It finds the table, writes the KQL and brings back the rows.

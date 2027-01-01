@@ -44,7 +44,7 @@ Q What does zone-redundant storage protect against? | *Losing one data centre in
 N The copies are all in one region. You need geo-redundancy for that. | A deletion is copied to all three zones. Soft delete or versioning helps there.
 E Three buildings in the same town. | One building loses power, and nobody notices.
 Q Files are rarely read, but must open straight away when needed. Which tier is cheapest to store them in? | Hot | *Cold | Archive, with high priority | Archive is cheaper, but takes hours to bring back.
-N Hot is the dearest tier to store files in. It suits files that are used often. | Even at high priority, bringing a file back can take up to an hour, so it doesn't open straight away.
+N Hot is the dearest tier to store files in. It suits files that are used often. | Even at high priority, bringing a file back can take an hour or more, so it doesn't open straight away.
 E The shelf in the garage, not the unit across town. | An old report opens at once, for a small reading fee.
 Q Logs should move to a cheaper tier after 30 days and be deleted after a year. What does that? | Object replication | *A lifecycle management policy | A script that an admin runs each month | Rules act on a blob's age or last use.
 N Replication copies blobs to another account. It doesn't change their tier or age them out. | It might work, but it relies on a person, when a built-in rule does it for nothing.

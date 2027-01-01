@@ -166,7 +166,7 @@
    "source": "Information protection · SC-401 outline",
    "whys": [
     "",
-    "The portal lets anyone read it.",
+    "The portal lets them in with a one-time passcode, so they don't need a Microsoft account.",
     "A password in email can be read by anyone who gets into the mailbox."
    ],
    "simpler": "They get a code, open the letter and read it.",

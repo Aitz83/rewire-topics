@@ -31,6 +31,15 @@ E Tricks that need daily care fall apart when you're away. | A stand-in finds in
 P The business wants to launch a product that carries a risk outside its agreed appetite. | What should the security manager do? | Block the launch until the risk is back inside the appetite | *Explain the risk and options so senior management can decide | Launch it and hope | Security advises. The business owns the risk.
 N Blocking it takes a decision that belongs to the business. | Staying quiet hides a risk that management needs to accept or refuse.
 E Be the adviser, not the police. | The manager offers three options with costs. Leaders choose to delay one feature by a month.
+Q Software you rely on reaches its end of support. What's the main risk? | The licence stops working that day | *New flaws won't get fixed | It runs more slowly than it used to | Plan to replace it before the date. If you can't, cut it off from everything else.
+N It often keeps running, which is why it's easy to forget. | Speed isn't the problem. Holes that stay open are.
+E Nobody makes parts for that car any more. | A server's support ends in June. A flaw found in July stays open for good.
+Q Why doesn't degaussing wipe a solid-state drive? | It only works on drives that are encrypted | *SSDs don't store data magnetically | The magnet needs several hours per drive | Use secure erase, cryptographic erase or destruction for those.
+N Encryption makes no difference to a magnet. | More time won't help. There's nothing magnetic to wipe.
+E Waving a magnet at a paper book. | An office degausses 20 old laptops. The ones with SSDs still hold every file.
+Q What's a CNAPP? | A firewall made for containers | *One platform to protect cloud apps, from code to live | A contract that sets out which side secures what in the cloud | It stands for cloud-native application protection platform. It joins several cloud security tools into one.
+N It covers far more than network traffic. | That's about who does what. A CNAPP is a product.
+E One doctor for the whole body, not a specialist for each part. | One place shows a password left in code, an open storage bucket and a server acting oddly.
 
 S Engineering and networks · Domains 3 and 4
 Q Which model stops an adviser seeing data from two competing clients? | Bell-LaPadula (no read up) | *Brewer-Nash (Chinese Wall) | Biba (no write up, no read down) | Access changes with what you've already seen.
@@ -63,6 +72,21 @@ E It remembers who you were talking to. | A reply gets in because someone inside
 P You must connect two offices over the internet so that everything between them is encrypted. | What do you choose? | Remote desktop | *A site-to-site IPsec VPN in tunnel mode | Transport mode between the gateways | Tunnel mode wraps the whole original packet, so inside addresses are hidden too.
 N It shows you one computer's screen. It doesn't protect all traffic between two offices. | Transport mode protects only the contents, and is meant for one machine talking to another.
 E Put the letter, envelope and all, into another envelope. | Someone watching the line sees two gateways talking and nothing else.
+Q What does two-person integrity mean? | Two people swap jobs every few months | *Two authorised people must be there for the task | A manager checks the work a week later | Neither can act alone, and each would notice the other doing something wrong.
+N That's rotation of duties. It helps uncover fraud over time. | That's a review after the fact. Here, the second person is there while it happens.
+E Two keys, two people, one vault. | The company's master signing key can only be used with two named people in the room.
+Q Why move to post-quantum cryptography before a quantum computer can break today's? | It makes encryption faster on old devices | *Data copied now could be decrypted later | Because AES-256 has already been broken | Start with data that has to stay secret for many years.
+N Speed isn't the reason. The new keys are often larger. | It hasn't. The bigger worry is public-key methods such as RSA, later on.
+E A thief steals a locked safe today and waits for a better drill. | Health records must stay private for decades, so a hospital starts with those.
+Q With function as a service, what's still your job to secure? | The servers and their patches | *Your code, its access and its data | Nothing, because the provider runs it all | The provider looks after the machines. You look after what your function can do.
+N The provider patches those. You never see them. | A function with too much access can still leak everything it can reach.
+E You rent the kitchen by the minute, but it's still your recipe. | A small function has admin rights it doesn't need. One bug in it exposes the whole database.
+Q An attacker slips bad examples into the data an AI model learns from. What's this called? | Prompt injection | *Data poisoning | Model theft, or extraction | The model learns the wrong lesson, so control who can add training data.
+N That hides instructions in what the model reads while it's working, not in its training. | That copies the model. It doesn't change what it learned.
+E Someone rewrites a few pages of the textbook. | A spam filter learns from what people mark as safe. Attackers mark their own spam as safe until it gets through.
+P The chief executive joins a video call and asks finance to pay a new supplier $80,000 today. The face and voice look right. | What should finance do? | Pay it, as they saw the person themselves | *Ring the chief executive on a known number | Ask for the request again by email | Faces and voices can be faked. Check in a way the caller didn't choose.
+N A deepfake can copy a face and a voice well enough to fool staff. | The attacker may control that mailbox, or reply from a lookalike address.
+E Don't trust the costume. Ring the person. | The real chief executive is on a plane and knows nothing about a payment.
 
 S Identity, testing and operations · Domains 5, 6 and 7
 Q Which pair is true two-factor authentication? | Password and a PIN | *Smart card and PIN | Fingerprint and face | It needs two different kinds: something you know, have or are.
@@ -101,6 +125,21 @@ E Start the spare engine without stopping the first. | The recovery site handles
 P An incident has just been confirmed. Managers want systems back immediately. | What comes first? | Rebuild the server | *Contain it, so it can't spread | Write the lessons learned | Bringing systems back too early can put the attacker back too.
 N If it's still spreading, the new server can be hit as well. | Lessons come at the end, when you know what happened.
 E Stop the leak before you mop the floor. | Two servers are isolated within minutes. The rebuild starts once the way in is known.
+Q In a zero trust design, which part decides whether a request is allowed? | The policy enforcement point | *The policy decision point | The asset inventory, kept up to date | The enforcement point carries out the decision, by allowing or blocking the connection.
+N It acts on the decision. It doesn't make it. | It can inform the decision, but it doesn't make it.
+E The judge decides, and the guard opens the door. | The decision point sees a risky device and says no. The gateway drops the connection.
+Q Why keep an immutable backup? | It restores faster than other kinds | *Nobody can change or delete it for a set time | It takes up less space than a normal copy | Ransomware gangs often go for backups, so keep a copy they can't touch.
+N Speed depends on where it's kept, not on whether it can be changed. | It's the same data, so being locked doesn't make it smaller.
+E Written in pen and locked in a glass case. | Attackers with admin rights try to delete every backup. The locked copy survives.
+Q A firewall fails about once every 5,000 hours. Which measure is that? | MTTR | *MTBF | RPO, in working hours | Mean time between failures shows how reliable something is. MTTR shows how fast you fix it.
+N That's the average time to fix or resolve something once it breaks. | That's how much recent data you can afford to lose.
+E How long between breakdowns, not how long at the garage. | Two switches cost the same. You pick the one that runs 50,000 hours between faults, not 5,000.
+Q What does XDR add to EDR? | Cover for desktop computers | *Signals from email, identity and cloud too | A person who watches the alerts all night | EDR watches devices. XDR joins what it sees there with everything else.
+N EDR already covers those. | That's a managed service, often called MDR.
+E One camera on the door, against cameras that share notes. | A phishing email, a strange sign-in and a new program on a laptop show up as one case.
+Q What does a SOAR tool mainly do? | Stores logs so you can search them | *Runs response steps automatically | Scans for missing patches every night | It stands for security orchestration, automation and response. People still make the risky decisions.
+N That's a SIEM. | That's a vulnerability scanner.
+E A checklist that does itself. | A reported email is checked, blocked and removed from 40 inboxes before anyone opens the ticket.
 
 S Secure software and mindset · Domain 8
 Q When should security requirements be gathered for new software? | During testing, when there's something to check | *At the start, with the other requirements | After release | Late fixes cost far more, and some can't be made at all.
@@ -118,3 +157,9 @@ E Someone else moves your hand while you hold the pen. | You're signed in to you
 Q At the lowest maturity level in CMMI, how does work get done? | It's measured and improving | *By individual effort, and it's unpredictable | By documented processes that are the same everywhere | Success depends on people being heroes.
 N That's the top level, where work is measured and improved. | That's level 3, where processes are defined across the organisation.
 E It works when Sam's here. | A release goes well in May and badly in June, and nobody can say why.
+Q What is NIST's Secure Software Development Framework? | A programming language for safe code | *A set of good practices to add to your own process | A scanner that tests finished apps for flaws | It fits with agile, DevOps or any other way of building software.
+N It isn't a language. It's guidance on how to work. | Testing is one part of it. The framework covers the whole process.
+E House rules for any kitchen, whatever's on the menu. | A team that works in two-week sprints adds threat modelling and code review, and keeps its sprints.
+Q Why choose a memory-safe language for new code? | It needs no testing before release | *It prevents whole groups of bugs, like buffer overflows | It keeps passwords out of memory while the app runs | Rust, Go, C# and Java are examples. Old C and C++ code can be replaced a piece at a time.
+N It removes one kind of bug. Others, such as weak access checks, still need testing. | It controls how memory is used, not what you put in it.
+E A saw that stops when it touches skin. | The part that opens files from strangers is rewritten in Rust first.

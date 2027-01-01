@@ -170,7 +170,7 @@
   {
    "name": "Exam: AZ-104",
    "cards": 46,
-   "version": "4e38735f",
+   "version": "e0383a1e",
    "files": [
     "exam-az-104.json"
    ],
@@ -192,7 +192,7 @@
   {
    "name": "Exam: AZ-700",
    "cards": 46,
-   "version": "25ceb74a",
+   "version": "a9400b24",
    "files": [
     "exam-az-700.json"
    ],
@@ -202,39 +202,40 @@
   },
   {
    "name": "Exam: CISSP",
-   "cards": 68,
-   "version": "314a1bd9",
+   "cards": 84,
+   "version": "bef20784",
    "files": [
     "exam-cissp-2.json",
     "exam-cissp.json"
    ],
    "group": "Security",
-   "reasoned": 55,
-   "explained": 68
+   "reasoned": 70,
+   "explained": 84,
+   "blanked": 1
   },
   {
    "name": "Exam: SC-100",
-   "cards": 55,
-   "version": "b0efe06e",
+   "cards": 64,
+   "version": "e8f807d8",
    "files": [
     "exam-sc-100-2.json",
     "exam-sc-100.json"
    ],
    "group": "Security",
-   "reasoned": 45,
-   "explained": 55,
+   "reasoned": 54,
+   "explained": 64,
    "blanked": 1
   },
   {
    "name": "Exam: SC-200",
-   "cards": 43,
-   "version": "020e27d3",
+   "cards": 55,
+   "version": "7a61b05b",
    "files": [
     "exam-sc-200.json"
    ],
    "group": "Security",
-   "reasoned": 42,
-   "explained": 43
+   "reasoned": 54,
+   "explained": 55
   },
   {
    "name": "Exam: SC-300",
@@ -251,7 +252,7 @@
   {
    "name": "Exam: SC-401",
    "cards": 56,
-   "version": "b018e677",
+   "version": "70050d16",
    "files": [
     "exam-sc-401-2.json",
     "exam-sc-401.json"
@@ -263,7 +264,7 @@
   {
    "name": "Exam: SC-500",
    "cards": 47,
-   "version": "ee38e52e",
+   "version": "3470b476",
    "files": [
     "exam-sc-500.json"
    ],
@@ -688,11 +689,13 @@
   {
    "name": "Security news",
    "cards": 18,
-   "version": "35228c6a",
+   "version": "ee943b57",
    "files": [
     "news.json"
    ],
    "group": "News",
+   "reasoned": 6,
+   "blanked": 8,
    "explained": 18
   },
   {

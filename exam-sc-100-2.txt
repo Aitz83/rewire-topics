@@ -22,6 +22,15 @@ E Put the footpath where people already walk. | A team starts from an approved t
 Q Which tool shows how an attacker could move from an exposed machine to your key data? | Secure Score alone | *Attack path analysis | Azure Policy | Attack paths join up separate weaknesses into a route.
 N It adds up single settings, but doesn't show how they link into a route. | Policy enforces rules on resources. It doesn't map an attacker's path.
 E It draws the burglar's map before the burglar does. | A public server, a weak role and a storage account look minor alone. Together they're a route to customer data.
+Q The board wants a plan for zero trust across the business, not a list of tools. Which guide fits? | The Azure pricing calculator | *Microsoft's Zero Trust adoption framework | The Sentinel content hub, sorted by product | It starts from business goals, such as secure remote work, and moves through stages.
+N That works out costs. It won't give you a plan. | That holds ready-made detections and connectors, not a plan for the business.
+E A building plan, not a catalogue of tools. | The first goal is secure remote work, with an owner and a date for each stage.
+Q You need diagrams of how Microsoft's security tools fit together across identity, devices and cloud. Where do you look? | The history tab of your Secure Score | *The Cybersecurity Reference Architectures | Your last penetration test report | They're known as MCRA. Use them to compare with your own design.
+N It shows how your score changed. It has no designs. | That lists weak spots found in testing, not how things should fit.
+E The picture on the jigsaw box. | You lay your own design beside it and see that nothing covers the factory.
+Q Leaders want to track one security area, such as ransomware, as a score with a target. What do you use? | A Sentinel workbook that counts incidents | *An initiative in Security Exposure Management | The cost dashboard in the Azure portal | An initiative groups related measures. You set a target score and watch the trend.
+N That counts what has already happened. It doesn't measure how ready you are. | That tracks spending, not security.
+E A fitness goal with a number, not "get healthier". | The score is 54% and the target is 75%. The page shows which fixes move it most.
 
 S Operations, identity and compliance · SC-100 outline
 Q You want security events kept cheaply for years, but only searched now and then. What do you design in Sentinel? | Everything in the analytics tier, since it's the fastest to search when you need it | *Low-cost data lake storage for bulky logs, and analytics for what you alert on | Delete after 30 days | Match each log's cost to how it's used.
@@ -48,6 +57,15 @@ E A fence, not a sign. | A developer picks a US region by mistake, and the deplo
 P Two companies merge. Staff need each other's apps within weeks, but the tenants will stay separate for two years. | What do you recommend? | Move everyone into one tenant now, before anything else | *Cross-tenant sync with Conditional Access on both sides | Shared accounts for each app | Accounts appear and disappear automatically without rushing a full migration.
 N A full move takes many months, and they need access within weeks. | Nobody could tell who used them, and they'd be hard to take back.
 E Open a door between the houses. Don't knock both down. | Someone leaves company A on Friday, and their access to company B's apps goes the same day.
+Q A team is building AI agents that open company data. How should the agents sign in? | With the account of the person who built them | *With their own identities in Entra Agent ID | Using one shared account for all the agents | You can then limit or block each agent with Conditional Access.
+N The agent would get all of that person's access, and its actions would look like theirs. | You couldn't tell the agents apart, or block one without stopping them all.
+E Give the robot its own staff card. | One agent is marked high risk. A policy blocks it, and the others keep working.
+Q New staff must prove a qualification, and you don't want to store copies of certificates. What fits? | A shared mailbox for scanned certificates | *Microsoft Entra Verified ID | Custom security attributes on each account | The person keeps a signed credential in their own wallet and shows it when asked.
+N That's a pile of personal documents waiting to leak. | Those are labels you add yourself. They don't prove a university awarded anything.
+E Showing your licence without handing over a photocopy. | A university issues a digital credential. A new nurse shows it, and its signature is checked.
+Q You run factory systems as well as office PCs. Which extra MITRE ATT&CK matrix should your detections be checked against? | Mobile | *ICS | Enterprise, for a second time | ICS covers attacks on industrial control systems.
+N That one covers attacks on phones and tablets. | That covers office networks and cloud. It misses what's special about factory equipment.
+E A different map for a different city. | The ICS matrix shows you wouldn't notice someone changing a pump's settings.
 
 S Infrastructure · SC-100 outline
 Q Many Azure networks need shared firewalls and simple routing. Which design is the usual start? | Every network joined to every other | *Hub and spoke | One giant network | Shared services sit in the hub, and each workload stays in its own spoke.
@@ -94,3 +112,12 @@ E Working on the papers inside a locked box. | Two banks compare fraud data in a
 Q APIs are being called with valid tokens but far too often. What's the simplest fix in API Management? | Turn off the API at busy times | *Rate limits per client | Tokens that last longer | The policy slows one noisy client without touching the others.
 N That stops the good callers as well. | Longer tokens make it easier to call too often, and more useful if stolen.
 E One coffee per person at a time. | A partner's broken script makes 9,000 calls a minute. It's slowed, and everyone else carries on.
+Q An app keeps customer records in Azure Cosmos DB. How do you remove the risk of a leaked account key? | Change the key once a year | *Turn off keys and use Entra ID roles | Give each developer their own copy of the key | Apps can sign in with a managed identity, so there's no key to steal.
+N A stolen key would still work until the next change. | More copies mean more places for it to leak from.
+E Swap the spare key under the mat for a staff card. | An old key is found in a code repository. It no longer opens anything.
+Q Which Defender for Cloud plan covers strange access and injection attempts on Azure Cosmos DB? | Defender for Storage | *Defender for Databases | Defender for App Service, set to high | It covers Azure Cosmos DB as well as SQL and open-source databases.
+N That watches storage accounts, such as blobs and files. | That watches web apps, not the database behind them.
+E A guard who knows what odd looks like in a records room. | An alert says someone is reading the database through Tor, which hides where they are.
+Q Staff use Microsoft 365 Copilot. How do you stop it using files labelled "Highly confidential" in its answers? | Ask staff not to open those files | *A Purview DLP policy for Copilot | A Conditional Access policy for Copilot on phones | The policy covers labelled files and emails.
+N People forget, and Copilot could still find the files for them. | That limits where Copilot is used, not which files it reads.
+E The assistant isn't allowed in that cabinet. | Someone asks for a summary of the merger plan, and Copilot answers without using that file.

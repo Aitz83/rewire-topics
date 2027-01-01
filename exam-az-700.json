@@ -706,7 +706,7 @@
    "source": "Private access · AZ-700 outline",
    "whys": [
     "",
-    "Storage already encrypts its traffic with HTTPS.",
+    "It doesn't encrypt anything. It only limits which storage accounts the subnet can reach.",
     "You need a private endpoint for that."
    ],
    "simpler": "You may use the bank, but only our branch.",
