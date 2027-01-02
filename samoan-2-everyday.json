@@ -1,0 +1,361 @@
+{
+ "deck": "Samoan 2: Everyday talk",
+ "group": "Samoan",
+ "folder": "Language",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "‘Aumai brings it here and ‘ave takes it away",
+   "body": "‘Aumai le ‘api is bring me the notebook. ‘Ave le ‘api is take the notebook.",
+   "source": "Food and shopping · NCEA Gagana Sāmoa",
+   "blank": "bring",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Towards me",
+      "note": "Away from me"
+     },
+     {
+      "name": "‘aumai (bring)",
+      "note": "‘ave (take)"
+     },
+     {
+      "name": "sau (come)",
+      "note": "alu (go)"
+     },
+     {
+      "name": "fa‘atau mai (buy)",
+      "note": "fa‘atau atu (sell)"
+     }
+    ]
+   },
+   "simpler": "The mai at the end means towards me.",
+   "example": "\"‘Aumai ni mea‘ai\" is \"bring some food\"."
+  },
+  {
+   "kind": "recall",
+   "title": "How do you ask how much something costs?",
+   "body": "E fia le tau? Fia is how many or how much, and tau is the price.",
+   "source": "Food and shopping · NCEA Gagana Sāmoa",
+   "simpler": "Point and ask. It works in any shop or market.",
+   "example": "At a market stall: \"E fia le tau?\" The answer will have a number you already know."
+  },
+  {
+   "kind": "read",
+   "title": "Cheap and dear are easy to hear apart",
+   "body": "Tau is price. Taugofie is cheap, as -gofie means easy. Taugatā is expensive, as -gatā means hard.",
+   "source": "Food and shopping · NCEA Gagana Sāmoa",
+   "blank": "expensive",
+   "simpler": "An easy price or a hard price.",
+   "example": "You look at the price of fish and say \"taugatā!\""
+  },
+  {
+   "kind": "quiz",
+   "title": "You're at a stall. \"‘Ou te fa‘atau mai ni fa‘i.\" What are you doing?",
+   "options": [
+    "Selling some bananas",
+    "Buying some bananas",
+    "Cooking some bananas"
+   ],
+   "answer": "Buying some bananas",
+   "body": "Fa‘atau mai is buy, as the goods come towards you. Fa‘atau atu is sell.",
+   "source": "Food and shopping · NCEA Gagana Sāmoa",
+   "simpler": "Mai comes to you, and atu goes away from you.",
+   "example": "The stallholder is doing fa‘atau atu while you do fa‘atau mai.",
+   "whys": [
+    "Selling is fa‘atau atu, with the goods going away.",
+    "",
+    "Nothing in the sentence means cook. That's kuka."
+   ]
+  },
+  {
+   "kind": "recall",
+   "title": "Name six foods: chicken, fish, taro, rice, bread, banana.",
+   "body": "Moa is chicken, i‘a is fish and talo is taro. Alaisa is rice, falaoa is bread and fa‘i is banana.",
+   "source": "Food and shopping · NCEA Gagana Sāmoa",
+   "simpler": "Alaisa and falaoa came from the English \"rice\" and \"flour\".",
+   "example": "Read your next shopping list out loud with these six words in it."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Your plate is empty and your grandmother picks up the spoon. You really can't eat any more.",
+   "title": "What's a warm way to say so?",
+   "options": [
+    "‘Ua ou mā‘ona, fa‘afetai",
+    "‘Ua ou fia ‘ai",
+    "E fia le tau?"
+   ],
+   "answer": "‘Ua ou mā‘ona, fa‘afetai",
+   "body": "Mā‘ona is full, and fa‘afetai says thank you. You've said no without sounding cold.",
+   "source": "Food and shopping · NCEA Gagana Sāmoa",
+   "simpler": "Say you're full, then say thanks.",
+   "example": "You can add \"fa‘afetai fai mea‘ai\", thank you for the food.",
+   "whys": [
+    "",
+    "That's \"I'm hungry\", so you'd get another plate.",
+    "That asks how much it costs."
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "The day has four main parts",
+   "body": "Taeao is morning, aoauli is afternoon, afiafi is evening and pō is night.",
+   "source": "Time and days · Ministry for Pacific Peoples",
+   "blank": "evening",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Taeao",
+      "note": "Morning"
+     },
+     {
+      "name": "Aoauli",
+      "note": "Midday and afternoon"
+     },
+     {
+      "name": "Afiafi",
+      "note": "Evening"
+     },
+     {
+      "name": "Pō",
+      "note": "Night"
+     }
+    ]
+   },
+   "simpler": "Add manuia le in front and most of them become a greeting.",
+   "example": "\"Manuia le pō\" is goodnight."
+  },
+  {
+   "kind": "read",
+   "title": "The days all start with Aso",
+   "body": "Aso is day. Monday is Aso Gafua, Thursday is Aso Tofi, and Sunday is Aso Sā, the sacred day.",
+   "source": "Time and days · Ministry for Pacific Peoples",
+   "blank": "Gafua",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Aso Gafua",
+      "note": "Monday"
+     },
+     {
+      "name": "Aso Lua",
+      "note": "Tuesday"
+     },
+     {
+      "name": "Aso Lulu",
+      "note": "Wednesday"
+     },
+     {
+      "name": "Aso Tofi",
+      "note": "Thursday"
+     },
+     {
+      "name": "Aso Faraile",
+      "note": "Friday"
+     },
+     {
+      "name": "Aso To‘ona‘i",
+      "note": "Saturday"
+     },
+     {
+      "name": "Aso Sā",
+      "note": "Sunday"
+     }
+    ]
+   },
+   "simpler": "Lua is two, so Aso Lua is day two, Tuesday.",
+   "example": "Aso To‘ona‘i is Saturday, and to‘ona‘i is also the name of the big Sunday lunch."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does \"‘Ua tā le lua\" tell you?",
+   "options": [
+    "There are two people",
+    "It's two o'clock",
+    "It's Tuesday"
+   ],
+   "answer": "It's two o'clock",
+   "body": "Tā is strike, so the clock has struck two. To ask the time, say \"‘Ua tā se fia?\"",
+   "source": "Time and days · Ministry for Pacific Peoples",
+   "simpler": "The clock strikes the hour.",
+   "example": "Change the number: \"‘ua tā le tolu\" is three o'clock.",
+   "whys": [
+    "Two people would use to‘alua.",
+    "",
+    "Tuesday is Aso Lua."
+   ]
+  },
+  {
+   "kind": "recall",
+   "title": "How do you say \"It's half past six\"?",
+   "body": "‘Ua tā afa le ono. Afa is half and ono is six.",
+   "source": "Time and days · Ministry for Pacific Peoples",
+   "simpler": "Half comes before the hour.",
+   "example": "Someone asks \"‘Ua tā se fia?\" and you look at your watch."
+  },
+  {
+   "kind": "read",
+   "title": "Taeao means morning and tomorrow",
+   "body": "Ananafi is yesterday and taeao is tomorrow. Today is lenei aso, or le aso nei.",
+   "source": "Time and days · Ministry for Pacific Peoples",
+   "blank": "yesterday",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Ananafi",
+      "note": "Yesterday"
+     },
+     {
+      "name": "Le aso nei",
+      "note": "Today"
+     },
+     {
+      "name": "Taeao",
+      "note": "Tomorrow"
+     }
+    ]
+   },
+   "simpler": "The rest of the sentence tells you which taeao it is.",
+   "example": "\"Feiloa‘i taeao\" is \"see you tomorrow\"."
+  },
+  {
+   "kind": "recall",
+   "title": "How do you say this week and last week?",
+   "body": "This week is lenei vaiaso. Last week is le vaiaso ‘ua te‘a, the week that has passed.",
+   "source": "Time and days · Ministry for Pacific Peoples",
+   "simpler": "‘Ua te‘a means it's gone by.",
+   "example": "The same pattern works for years: le tausaga ‘ua te‘a is last year."
+  },
+  {
+   "kind": "read",
+   "title": "Many places start with fale",
+   "body": "Fale is house or building. Fale‘oloa is a shop, falema‘i is a hospital, and faletupe is a bank.",
+   "source": "Getting around · NCEA Gagana Sāmoa",
+   "blank": "hospital",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "Fale",
+      "note": "building"
+     },
+     {
+      "name": "fale‘oloa",
+      "note": "shop"
+     },
+     {
+      "name": "falema‘i",
+      "note": "hospital"
+     },
+     {
+      "name": "faletupe",
+      "note": "bank"
+     },
+     {
+      "name": "falesā",
+      "note": "church"
+     },
+     {
+      "name": "faleā‘oga",
+      "note": "school"
+     },
+     {
+      "name": "fale‘aiga",
+      "note": "restaurant"
+     }
+    ]
+   },
+   "simpler": "Look at what follows fale and you can often guess.",
+   "example": "Ma‘i is sick, so falema‘i is the house for the sick."
+  },
+  {
+   "kind": "recall",
+   "title": "How do you ask where the shop is?",
+   "body": "‘O fea le fale‘oloa? Swap in any place you need.",
+   "source": "Getting around · NCEA Gagana Sāmoa",
+   "simpler": "‘O fea is where is. Then name the place.",
+   "example": "\"‘O fea le falema‘i?\" gets you to the hospital."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which side is the itū agavale?",
+   "options": [
+    "The left side",
+    "The right side",
+    "The far side"
+   ],
+   "answer": "The left side",
+   "body": "Agavale is left. The right side is itū taumatau.",
+   "source": "Getting around · NCEA Gagana Sāmoa",
+   "simpler": "Agavale is left and taumatau is right.",
+   "example": "Someone giving directions says agavale and points left.",
+   "whys": [
+    "",
+    "Right is taumatau.",
+    "Far is mamao."
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Six words say where something is",
+   "body": "I luga is on top, i lalo is under, i luma is in front and i tua is behind. I totonu is inside, and i fafo is outside.",
+   "source": "Getting around · NCEA Gagana Sāmoa",
+   "blank": "behind",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "One side",
+      "note": "The other side"
+     },
+     {
+      "name": "i luga (on top)",
+      "note": "i lalo (under)"
+     },
+     {
+      "name": "i luma (in front)",
+      "note": "i tua (behind)"
+     },
+     {
+      "name": "i totonu (inside)",
+      "note": "i fafo (outside)"
+     }
+    ]
+   },
+   "simpler": "Learn them as three pairs.",
+   "example": "The kids are i fafo, outside, and the food is i totonu, inside."
+  },
+  {
+   "kind": "recall",
+   "title": "How do you say it's raining, and it's really hot?",
+   "body": "‘Ua timu is it's raining. E ‘ese le vevela is it's really hot. Cold is mālūlū.",
+   "source": "Getting around · NCEA Gagana Sāmoa",
+   "simpler": "Timu is rain and vevela is heat.",
+   "example": "Step off the plane in Apia and you may hear \"e ‘ese le vevela!\""
+  },
+  {
+   "kind": "scenario",
+   "setup": "You're at a church hall and need the toilet.",
+   "title": "What do you ask?",
+   "options": [
+    "‘O fea le faletupe?",
+    "‘O fea le faleuila?",
+    "E fia le tau?"
+   ],
+   "answer": "‘O fea le faleuila?",
+   "body": "Faleuila is toilet. ‘O fea asks where it is.",
+   "source": "Getting around · NCEA Gagana Sāmoa",
+   "simpler": "Fale is in this one too.",
+   "example": "Start with tulou if you're breaking into a conversation.",
+   "whys": [
+    "That's the bank.",
+    "",
+    "That asks for a price."
+   ]
+  }
+ ]
+}

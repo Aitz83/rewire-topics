@@ -1,0 +1,366 @@
+{
+ "deck": "Samoan 6: Reading stories and notices",
+ "group": "Samoan",
+ "folder": "Language",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "A lot of Samoan is printed without its marks",
+   "body": "Many books, signs and posts leave out the macrons and the ‘. You work out the word from the words around it.",
+   "source": "How to read it · Ministry for Pacific Peoples",
+   "blank": "signs",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "On the page",
+      "note": "It could be"
+     },
+     {
+      "name": "tama",
+      "note": "tama (boy) or tamā (father)"
+     },
+     {
+      "name": "fai",
+      "note": "fai (do) or fa‘i (banana)"
+     },
+     {
+      "name": "ulu",
+      "note": "ulu (head) or ‘ulu (breadfruit)"
+     }
+    ]
+   },
+   "simpler": "Your eyes get fewer clues than your ears do.",
+   "example": "\"Aumai le ulu\" at the dinner table is surely about the breadfruit."
+  },
+  {
+   "kind": "read",
+   "title": "Find the time marker before anything else",
+   "body": "Look for sā, na, ‘ua, ‘o lo‘o, e or ‘o le ‘ā. The word straight after it, or after a short pronoun, is usually the action.",
+   "source": "How to read it · Ministry for Pacific Peoples",
+   "blank": "action",
+   "simpler": "Marker first, action second.",
+   "example": "In \"Sā timu i le Aso To‘ona‘i\", sā points you to timu, rain."
+  },
+  {
+   "kind": "read",
+   "title": "‘Ua or le in front changes the job of a word",
+   "body": "\"‘Ua moe le tama\" is \"the boy's asleep\". \"‘O le moe a le tama\" is \"the boy's sleep\". Moe is an action in one and a thing in the other.",
+   "source": "How to read it · Ministry for Pacific Peoples",
+   "blank": "action",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "An action after ‘ua",
+      "note": "A thing after ‘o le"
+     },
+     {
+      "name": "‘Ua ma‘i le toea‘ina (the old man is sick)",
+      "note": "‘O le ma‘i o le toea‘ina (the old man's sickness)"
+     },
+     {
+      "name": "‘Ua moe le tama (the boy's asleep)",
+      "note": "‘O le moe a le tama (the boy's sleep)"
+     }
+    ]
+   },
+   "simpler": "Same word, different job.",
+   "example": "See ‘o le in front and read it as a thing."
+  },
+  {
+   "kind": "read",
+   "title": "Little words show direction",
+   "body": "After an action, mai points to the speaker and atu points away. A‘e is up, and ifo is down.",
+   "source": "How to read it · Ministry for Pacific Peoples",
+   "blank": "up",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "Direction",
+      "note": "after the action"
+     },
+     {
+      "name": "mai",
+      "note": "towards the speaker"
+     },
+     {
+      "name": "atu",
+      "note": "away from the speaker"
+     },
+     {
+      "name": "a‘e",
+      "note": "up"
+     },
+     {
+      "name": "ifo",
+      "note": "down"
+     },
+     {
+      "name": "ane",
+      "note": "along, or to the side"
+     }
+    ]
+   },
+   "simpler": "They're arrows made of words.",
+   "example": "\"‘Ua lele a‘e le manu\" is \"the bird has flown up\"."
+  },
+  {
+   "kind": "read",
+   "title": "A wet Saturday",
+   "body": "Sā timu i le Aso To‘ona‘i. Sā nofo Sina i le fale ma faitau lana tusi. Sā sau lana uō. ‘Ua fiafia Sina.",
+   "source": "Stories and conversations · Written for this topic",
+   "blank": "uō",
+   "simpler": "It rained on Saturday. Sina stayed home and read her book. Her friend came. Sina is happy.",
+   "example": "Read it once for the story, then again out loud."
+  },
+  {
+   "kind": "quiz",
+   "title": "In \"A wet Saturday\", what was Sina doing when it rained?",
+   "options": [
+    "Walking to the shop",
+    "Sleeping in her room",
+    "Reading at home"
+   ],
+   "answer": "Reading at home",
+   "body": "\"Sā nofo Sina i le fale ma faitau lana tusi\": she stayed at home and read her book.",
+   "source": "Stories and conversations · Written for this topic",
+   "simpler": "Faitau is read, and tusi is book.",
+   "example": "Ask the same question out loud: \"‘O le ā le mea sā fai e Sina?\"",
+   "whys": [
+    "Shop is fale‘oloa, and the story only says fale.",
+    "Sleep is moe, and it isn't there.",
+    ""
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "At the market",
+   "body": "Ioane: ‘O fea e te alu i ai? Sina: ‘Ou te alu i le maketi. Ioane: ‘Aiseā? Sina: E fa‘atau mai ni fa‘i ma se moa.",
+   "source": "Stories and conversations · Written for this topic",
+   "blank": "maketi",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Ioane",
+      "note": "Where are you going?"
+     },
+     {
+      "name": "Sina",
+      "note": "I'm going to the market."
+     },
+     {
+      "name": "Ioane again",
+      "note": "Why?"
+     },
+     {
+      "name": "Sina again",
+      "note": "To buy some bananas and a chicken."
+     }
+    ]
+   },
+   "simpler": "Four short lines, and each answer picks up the question.",
+   "example": "Read it with someone at home and then swap parts."
+  },
+  {
+   "kind": "quiz",
+   "title": "In \"At the market\", what will Sina bring home?",
+   "options": [
+    "Some fish and a taro",
+    "One banana and some eggs",
+    "Some bananas and a chicken"
+   ],
+   "answer": "Some bananas and a chicken",
+   "body": "Ni fa‘i is some bananas, and se moa is a chicken.",
+   "source": "Stories and conversations · Written for this topic",
+   "simpler": "Ni is some, and se is one.",
+   "example": "Change the last line to your own shopping list.",
+   "whys": [
+    "Fish is i‘a and taro is talo.",
+    "Ni makes it more than one banana, and egg is fuāmoa.",
+    ""
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "The old man",
+   "body": "‘Ua ma‘i le toea‘ina. Sā alu lona atali‘i e fa‘atau mai fuālā‘au. Sā ō mai le ‘āiga e asiasi. ‘Ua manuia le toea‘ina.",
+   "source": "Stories and conversations · Written for this topic",
+   "blank": "asiasi",
+   "simpler": "The old man got sick. His son went to buy medicine. The family came to visit. The old man is well again.",
+   "example": "Fuālā‘au means medicine or pills here. It can also mean fruit."
+  },
+  {
+   "kind": "quiz",
+   "title": "In \"The old man\", why does it say ō mai and not sau?",
+   "options": [
+    "It happened long ago",
+    "Several people came",
+    "The old man is a chief"
+   ],
+   "answer": "Several people came",
+   "body": "Sau is one person coming. The whole family came, so it's ō mai.",
+   "source": "Stories and conversations · Written for this topic",
+   "simpler": "A group gets the group form.",
+   "example": "\"Sā sau le fōma‘i\" would be one doctor coming.",
+   "whys": [
+    "The past is shown by sā.",
+    "",
+    "A chief would get a polite word, such as afio mai."
+   ]
+  },
+  {
+   "kind": "recall",
+   "title": "A tale begins \"I tala o le vavau, sā tele atua o Sāmoa.\" What does it say?",
+   "body": "In the myths and legends, Samoa had many gods. Tala o le vavau are tales from ancient times.",
+   "source": "Stories and conversations · Written for this topic",
+   "simpler": "Vavau is ancient, and atua with a small a means gods.",
+   "example": "It sets you up for a tale about the old gods, such as Tagaloa."
+  },
+  {
+   "kind": "read",
+   "title": "Sā pei o paints a picture",
+   "body": "It means was like. \"‘O fetū sā pei o taimane i le lagi i le pō\" is \"the stars were like diamonds in the night sky\".",
+   "source": "Stories and conversations · Written for this topic",
+   "blank": "stars",
+   "simpler": "This was like that.",
+   "example": "Try it yourself: \"‘o lana ‘ata‘ata sā pei o…\", her smile was like…"
+  },
+  {
+   "kind": "read",
+   "title": "These words turn up in the news",
+   "body": "Tala fou is news. Mālō can mean the government, fono is a meeting, and afā is a storm.",
+   "source": "News and notices · NCEA Gagana Sāmoa",
+   "blank": "government",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "Tala fou",
+      "note": "news"
+     },
+     {
+      "name": "mālō",
+      "note": "government"
+     },
+     {
+      "name": "fono",
+      "note": "meeting"
+     },
+     {
+      "name": "afā",
+      "note": "storm"
+     },
+     {
+      "name": "lōlōga",
+      "note": "flooding"
+     },
+     {
+      "name": "lapata‘iga",
+      "note": "warning"
+     },
+     {
+      "name": "pālemia",
+      "note": "prime minister"
+     }
+    ]
+   },
+   "simpler": "Mālō is hello, well done and government. The sentence tells you which.",
+   "example": "\"‘Ua ‘uma le fono\" is \"the meeting's finished\"."
+  },
+  {
+   "kind": "quiz",
+   "title": "A sign says \"Sā le ulaula\". What can't you do there?",
+   "options": [
+    "Smoke",
+    "Park a car",
+    "Eat or drink"
+   ],
+   "answer": "Smoke",
+   "body": "Sā here means forbidden, and ulaula is smoking.",
+   "source": "News and notices · NCEA Gagana Sāmoa",
+   "simpler": "Sā is sacred, and it's also not allowed.",
+   "example": "The same pattern works with other words, so look for sā on a sign.",
+   "whys": [
+    "",
+    "Car is ta‘avale.",
+    "Eat is ‘ai and drink is inu."
+   ]
+  },
+  {
+   "kind": "scenario",
+   "setup": "A cousin shares a post headed \"LAPATAIGA: AFA\". The marks have been left out.",
+   "title": "What should you do first?",
+   "options": [
+    "Say congratulations, as it's good news",
+    "Ignore it, as it's only an advert",
+    "Check the weather service for a storm"
+   ],
+   "answer": "Check the weather service for a storm",
+   "body": "Lapata‘iga is a warning, and afā is a storm.",
+   "source": "News and notices · NCEA Gagana Sāmoa",
+   "simpler": "Storm warning.",
+   "example": "Check the official weather page too, as old posts get shared again.",
+   "whys": [
+    "Congratulations would be fa‘amālō atu.",
+    "Lapata‘iga is a warning, so it's worth a look.",
+    ""
+   ]
+  },
+  {
+   "kind": "recall",
+   "title": "What are website, username and password in Samoan?",
+   "body": "Website is upega tafa‘ilagi. Username is igoa fatu and password is kī tatala.",
+   "source": "News and notices · NCEA Gagana Sāmoa",
+   "simpler": "Kī is key and tatala is open, so a password is an opening key.",
+   "example": "Upega is a net, so even in Samoan it's a web."
+  },
+  {
+   "kind": "read",
+   "title": "Prayers often start with an invitation",
+   "body": "\"‘Ia tātou tatalo\" is \"let us pray\". Tātou takes in everyone in the room.",
+   "source": "Church and prayer · Ministry for Pacific Peoples",
+   "blank": "everyone",
+   "simpler": "Let all of us pray.",
+   "example": "You'll hear it at church, and before a meeting or a meal."
+  },
+  {
+   "kind": "quiz",
+   "title": "\"Lo mātou Tamā o i le lagi\" is \"our heavenly Father\". Why is it mātou and not tātou?",
+   "options": [
+    "The prayer is spoken to God",
+    "Mātou is the more formal word",
+    "It's only two people praying"
+   ],
+   "answer": "The prayer is spoken to God",
+   "body": "Mātou leaves out the one you're talking to. God isn't one of the people praying.",
+   "source": "Church and prayer · Ministry for Pacific Peoples",
+   "simpler": "You're talking to God about the rest of you.",
+   "example": "It's the best example of mātou you'll hear every week.",
+   "whys": [
+    "",
+    "Both are ordinary words, and what changes is who's included.",
+    "Two people would be mā‘ua."
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "A grace thanks God for the day and the food",
+   "body": "\"Fa‘afetai mo lenei aso matagofie ma mea‘ai\" is \"thank you for this beautiful day and the food\".",
+   "source": "Church and prayer · Ministry for Pacific Peoples",
+   "blank": "beautiful",
+   "simpler": "Thanks for the day and for what's on the table.",
+   "example": "End with \"i le suafa o Iesu Keriso. Āmene\", in Jesus Christ's name, amen."
+  },
+  {
+   "kind": "recall",
+   "title": "Read this: \"Na faia e le Ali‘i le lagi ma le lalolagi.\" What does it say?",
+   "body": "The Lord made the sky and the earth. Lagi is sky or heaven, and lalolagi is the world.",
+   "source": "Church and prayer · Ministry for Pacific Peoples",
+   "simpler": "Lalolagi is lalo plus lagi: what's under the sky.",
+   "example": "Samoan Bibles often print this kind of line without the marks."
+  }
+ ]
+}

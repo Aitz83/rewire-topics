@@ -1,0 +1,270 @@
+{
+ "deck": "Samoan 1: Family and home",
+ "group": "Samoan",
+ "folder": "Language",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "‘Āiga is bigger than one household",
+   "body": "‘Āiga means family. Add potopoto and it's the extended family: aunties, uncles, cousins and everyone else who belongs.",
+   "source": "Family words · NCEA Gagana Sāmoa",
+   "blank": "potopoto",
+   "simpler": "Your ‘āiga is everyone at the reunion, not only the people you live with.",
+   "example": "\"Lo‘u ‘āiga\" is \"my family\"."
+  },
+  {
+   "kind": "read",
+   "title": "A son or daughter has two names",
+   "body": "A father's son is atali‘i, and his daughter is afafine. A mother's son is tama tama, and her daughter is tama teine.",
+   "source": "Family words · NCEA Gagana Sāmoa",
+   "blank": "atali‘i",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "A father says",
+      "note": "A mother says"
+     },
+     {
+      "name": "atali‘i (son)",
+      "note": "tama tama (son)"
+     },
+     {
+      "name": "afafine (daughter)",
+      "note": "tama teine (daughter)"
+     }
+    ]
+   },
+   "simpler": "There's one word for Dad's child and another for Mum's.",
+   "example": "A father talks about his afafine. Her mother, talking about the same girl, says tama teine."
+  },
+  {
+   "kind": "quiz",
+   "title": "A mother is talking about her son. Which word fits?",
+   "options": [
+    "atali‘i",
+    "afafine",
+    "tama tama"
+   ],
+   "answer": "tama tama",
+   "body": "A mother's son is tama tama. Atali‘i is what a father calls his son.",
+   "source": "Family words · NCEA Gagana Sāmoa",
+   "simpler": "The word follows the parent who's speaking.",
+   "example": "At the same table, a boy can be his father's atali‘i and his mother's tama tama.",
+   "whys": [
+    "That's the word for a father's son.",
+    "That's a father's daughter.",
+    ""
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Aunties and uncles are named by how they're related",
+   "body": "Your mother's sister is uso o lo‘u tinā. Your father's sister is tuafafine o lo‘u tamā. You say whose sister or brother they are.",
+   "source": "Family words · NCEA Gagana Sāmoa",
+   "blank": "tuafafine",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "In Samoan",
+      "note": "In English"
+     },
+     {
+      "name": "uso o lo‘u tinā",
+      "note": "my mother's sister"
+     },
+     {
+      "name": "tuagane o lo‘u tinā",
+      "note": "my mother's brother"
+     },
+     {
+      "name": "uso o lo‘u tamā",
+      "note": "my father's brother"
+     },
+     {
+      "name": "tuafafine o lo‘u tamā",
+      "note": "my father's sister"
+     }
+    ]
+   },
+   "simpler": "Uso is a brother's brother or a sister's sister. Tuagane and tuafafine cross over.",
+   "example": "You introduce a man as \"tuagane o lo‘u tinā\", and everyone knows which side of the family he's from."
+  },
+  {
+   "kind": "recall",
+   "title": "How do you say grandmother and grandfather?",
+   "body": "Tinā matua and tamā matua. Matua means old, or grown. Many people also say mama and papa.",
+   "source": "Family words · NCEA Gagana Sāmoa",
+   "simpler": "They're the older mother and the older father.",
+   "example": "A child might run past you calling \"Papa!\" to their grandfather."
+  },
+  {
+   "kind": "quiz",
+   "title": "Your cousin says she's the ulumatua. What is she telling you?",
+   "options": [
+    "She's the youngest",
+    "She's the eldest",
+    "She's the only girl"
+   ],
+   "answer": "She's the eldest",
+   "body": "Ulumatua is the oldest child. Uī‘i is the youngest.",
+   "source": "Family words · NCEA Gagana Sāmoa",
+   "simpler": "Ulumatua comes first and uī‘i comes last.",
+   "example": "At a family meeting, the ulumatua is often asked to help organise everyone.",
+   "whys": [
+    "The youngest child is uī‘i.",
+    "",
+    "Ulumatua is about birth order, and a boy can be one too."
+   ]
+  },
+  {
+   "kind": "recall",
+   "title": "What are the words for cousin and for husband or wife?",
+   "body": "Tausoga is cousin. To‘alua is a husband, wife or partner.",
+   "source": "Family words · NCEA Gagana Sāmoa",
+   "simpler": "To‘alua is built from lua, two: the pair of you.",
+   "example": "You can say \"‘o lo‘u tausoga\", this is my cousin, at almost any Samoan event."
+  },
+  {
+   "kind": "read",
+   "title": "Rooms start with potu",
+   "body": "Potu is room. Add what you do there: potumoe is for sleeping, potumālōlō is for resting, and potutā‘ele is for washing.",
+   "source": "At home · Samoan Language Resources",
+   "blank": "sleeping",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "Potu",
+      "note": "room"
+     },
+     {
+      "name": "potumoe",
+      "note": "bedroom"
+     },
+     {
+      "name": "potumālōlō",
+      "note": "sitting room"
+     },
+     {
+      "name": "potutā‘ele",
+      "note": "bathroom"
+     },
+     {
+      "name": "potu‘ai",
+      "note": "dining room"
+     }
+    ]
+   },
+   "simpler": "Learn potu, then swap the ending.",
+   "example": "Moe is sleep, so potumoe has to be the bedroom."
+  },
+  {
+   "kind": "recall",
+   "title": "Name four things around the house: door, window, table, chair.",
+   "body": "Faitoto‘a is door, fa‘amalama is window, laulau is table and nofoa is chair.",
+   "source": "At home · Samoan Language Resources",
+   "simpler": "Nofoa comes from nofo, to sit, so it's the thing you sit on.",
+   "example": "Touch each one as you walk past and say its name."
+  },
+  {
+   "kind": "quiz",
+   "title": "Someone smiles and says \"Nofo i lalo.\" What should you do?",
+   "options": [
+    "Come inside",
+    "Wait outside",
+    "Sit down"
+   ],
+   "answer": "Sit down",
+   "body": "Nofo is sit, and i lalo is down.",
+   "source": "At home · Samoan Language Resources",
+   "simpler": "Nofo is sit or stay, and lalo is down or under.",
+   "example": "You'll hear it as soon as you walk into someone's house.",
+   "whys": [
+    "Come in would use ulufale, which means enter.",
+    "Outside is fafo, and it isn't in the sentence.",
+    ""
+   ]
+  },
+  {
+   "kind": "recall",
+   "title": "How do you say \"switch on the light\" and \"switch off the light\"?",
+   "body": "Kī le mōlī is switch it on. Tapē le mōlī is switch it off.",
+   "source": "At home · Samoan Language Resources",
+   "simpler": "Kī comes from the English \"key\". Mōlī is light.",
+   "example": "Add fa‘amolemole to make it kinder: \"Kī le mōlī, fa‘amolemole.\""
+  },
+  {
+   "kind": "scenario",
+   "setup": "It's cold and windy. You want a child to close the door.",
+   "title": "What do you say?",
+   "options": [
+    "Tatala le faitoto‘a",
+    "Tapē le mōlī",
+    "Tapuni le faitoto‘a"
+   ],
+   "answer": "Tapuni le faitoto‘a",
+   "body": "Tapuni is close. Tatala is open, which would let in more cold air.",
+   "source": "At home · Samoan Language Resources",
+   "simpler": "Tatala opens and tapuni closes.",
+   "example": "Both work for windows too: \"Tapuni le fa‘amalama.\"",
+   "whys": [
+    "Tatala means open, so the child would open it wider.",
+    "This asks them to switch off the light.",
+    ""
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "‘Ua ou says how you feel now",
+   "body": "‘Ua ou fiafia is I'm happy. ‘Ua ou lelavā is I'm tired, and ‘ua ou ma‘i is I'm sick.",
+   "source": "How you feel · Ministry for Pacific Peoples",
+   "blank": "happy",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Samoan",
+      "note": "English"
+     },
+     {
+      "name": "‘Ua ou fiafia",
+      "note": "I'm happy"
+     },
+     {
+      "name": "‘Ua ou lelavā",
+      "note": "I'm tired"
+     },
+     {
+      "name": "‘Ua ou ma‘i",
+      "note": "I'm sick"
+     },
+     {
+      "name": "‘Ua ou ma‘alili",
+      "note": "I'm cold"
+     }
+    ]
+   },
+   "simpler": "Start with ‘ua ou, then add one word for the feeling.",
+   "example": "You get home after a long shift and say \"‘ua ou lelavā\"."
+  },
+  {
+   "kind": "read",
+   "title": "Fia means you want to do something",
+   "body": "Fia ‘ai is hungry, or wanting to eat. Fia inu is thirsty, or wanting to drink. Fia moe is sleepy, or wanting to sleep.",
+   "source": "How you feel · Ministry for Pacific Peoples",
+   "blank": "hungry",
+   "simpler": "Put fia in front of the thing your body wants.",
+   "example": "\"‘Ua ou fia ‘ai\" is \"I'm hungry\"."
+  },
+  {
+   "kind": "recall",
+   "title": "You've had enough to eat. How do you say \"I'm full\"?",
+   "body": "‘Ua ou mā‘ona.",
+   "source": "How you feel · Ministry for Pacific Peoples",
+   "simpler": "Mā‘ona means full and satisfied.",
+   "example": "An aunty reaches for your plate again. \"‘Ua ou mā‘ona, fa‘afetai\" is \"I'm full, thank you\"."
+  }
+ ]
+}

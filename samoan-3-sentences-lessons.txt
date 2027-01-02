@@ -1,0 +1,54 @@
+D Samoan 3: Building sentences
+G Samoan
+F Language
+
+L Your first sentences | The order of words | Time markers
+S Start here · Simon Fraser University
+R Start with a marker, then the action | Samoan sentences often open with a small word that says when. Next comes the action, then who did it.
+B when
+V flow | Marker: When it happens | Action: What happens | Who: The person or thing | Rest: Where, or to whom
+E When, what, who. | "Sā alu le teine": past, go, the girl. The girl went.
+W Marker: A small word at the front that says when something happens.
+R Three markers get you a long way | Sā is past, ‘o lo‘o is right now, and ‘o le ‘ā is the future.
+B future
+V flow | Sā: Past | ‘O lo‘o: Right now | ‘O le ‘ā: Future
+E Did, doing, will do. | Moe is sleep. Sā moe, ‘o lo‘o moe, ‘o le ‘ā moe.
+W Sā: Marks the past. | ‘O lo‘o: Marks something happening now. | ‘O le ‘ā: Marks the future.
+R To say I, put ou after the marker | Sā ou alu is I went. With the everyday marker te, it flips: ‘ou te alu, I go.
+B everyday
+E Sā ou, but ‘ou te. | "‘Ou te nofo i Niu Sila" is "I live in New Zealand".
+W ‘Ou: I. You'll also see it written as ou. | Te: The everyday marker, used after short words like ‘ou.
+Q What does "Sā alu le tama" mean? | The boy will go | *The boy went | The boy is going | Sā puts it in the past. Alu is go, and le tama is the boy.
+E Past, go, the boy. | Someone asks where he is, and this is the answer.
+N Will go needs ‘o le ‘ā. | Is going needs ‘o lo‘o.
+Q Which one says you're doing it right now? | Sā | ‘O le ‘ā | *‘O lo‘o | ‘O lo‘o marks something that's still going on.
+E It's the "-ing" one. | "‘O lo‘o ‘ai le tama": the boy is eating.
+N Sā says it's over. | ‘O le ‘ā says it hasn't happened yet.
+Q How do you say "I go"? | *‘Ou te alu | Te ‘ou alu | Alu te ‘ou | With te, the ‘ou goes first.
+E ‘Ou te is worth learning as one chunk. | It starts hundreds of sentences about you.
+N Te can't come before ‘ou. | The action goes last here, after ‘ou te.
+
+L Saying no, and one or many | Saying no | One or many
+S Start here too · NCEA Gagana Sāmoa
+R Lē turns a sentence into no | Put lē just before the action. ‘Ou te alu is I go, and ‘ou te lē alu is I don't go.
+B before
+E One long word flips the meaning. | "E lē lelei": it's not good.
+W Lē: Not. Hold the sound. | Lelei: Good.
+R Leai means no, and more | On its own, leai is no. It also means there isn't any: "e leai se mea" is "there's nothing".
+B nothing
+E No, or nothing there. | "Leai, fa‘afetai" is "no, thank you".
+W Leai: No, or there isn't any.
+R Le is the, se is a, ni is some | Le lā‘au is the tree and se lā‘au is a tree. Ni lā‘au is some trees.
+B tree
+V layers | le: The one we both know | se: Any one of them | ni: Some, more than one
+E The, a, some. | "‘Aumai se peni" gets you any pen at all.
+W Le: The. | Se: A, or any one. | Ni: Some, for more than one.
+Q What does "‘Ou te lē alu" mean? | I'm going soon | *I'm not going | I've already gone | Lē sits before alu and makes it no.
+E Lē says not. | You're happy on the couch, and that's that.
+N Soon would use a future marker. | Already gone would use ‘ua.
+Q You want some food, and you don't mind what. Which fits? | *‘Aumai ni mea‘ai | ‘Aumai le mea‘ai | E leai ni mea‘ai | Ni is some, so you're asking for some food.
+E Ni leaves it open. | Say it with fa‘amolemole and see what turns up.
+N Le means one certain dish you both know about. | That says there isn't any food.
+Q Which pair is right? | le is not, lē is the | *le is the, lē is not | They mean the same | The long ē makes it not.
+E Short for the, long for not. | Hold the ē when you turn something down.
+N It's the other way round. | A long vowel can change a word completely.

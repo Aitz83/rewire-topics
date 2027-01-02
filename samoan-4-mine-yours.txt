@@ -1,0 +1,55 @@
+D Samoan 4: Mine, yours and questions
+G Samoan
+F Language
+S You, me and us · NCEA Gagana Sāmoa
+R Samoan has four words for we | Count the people first: two, or three and more. Then ask whether the person you're talking to is part of it.
+B Count
+V compare | You're included: You're not included | tā‘ua (two of us): mā‘ua (two of us) | tātou (three or more): mātou (three or more)
+E T words take you in. M words leave you out. | "‘Ia tātou tatalo", let us pray, has everyone in the room praying.
+Q Your cousin says "‘O le ‘ā mātou ō i le maketi." Are you invited? | Yes, you're part of it | *No, it's them without you | Yes, but only you two | Mātou is we without the person being spoken to. Tātou would have you going too.
+E Mātou leaves you at home. | If you'd like to go, now's the time to say so.
+N That would be tātou. | Just the two of you would be tā‘ua, or tā for short.
+C How do you say "you" to one person, two people, and a group? | ‘Oe is one person, ‘oulua is two and ‘outou is three or more.
+E Lua is two, and you can hear it inside ‘oulua. | That's why "how are you?" has three forms: ‘O ā mai oe, oulua, outou.
+R Some actions change when more people do them | Alu is one person going, and ō is several. Moe is one person sleeping, and momoe is many.
+B several
+V compare | One person: More than one | alu (go): ō (go) | sau (come): ō mai (come) | moe (sleep): momoe (sleep) | nofo (sit, stay): nonofo (sit, stay) | ‘ai (eat): ‘a‘ai (eat)
+E Often a middle piece gets doubled: mo-moe, no-nofo. | "‘Ua momoe uma le ‘āiga" is "the whole family's asleep".
+Q You're calling a group of kids in for dinner. Which is right? | *Ō mai! | Sau! | Alu! | Sau calls one person. Ō mai calls more than one.
+E Sau for one, ō mai for many. | Shout "ō mai!" from the door and see how fast they run.
+N Sau is for one person. | Alu is go, and it sends one person away.
+S Mine and yours · NCEA Gagana Sāmoa
+R Some things take o and others take a | Use lo‘u for what's part of you: family, body, feelings, clothes, home. Use la‘u for what you own, make or do.
+B own
+V compare | Lo‘u (my): La‘u (my) | lo‘u tinā, my mother: la‘u galuega, my work | lo‘u lima, my hand: la‘u tusi, my book | lo‘u ofu, my clothes: la‘u mea‘ai, my food | lo‘u fale, my house: la‘u upu, my word
+E O for close to you. A for things you control. | Your hand is lo‘u lima, and the pen in it is la‘u peni.
+Q How do you say "my food"? | lo‘u mea‘ai | *la‘u mea‘ai | o‘u mea‘ai | Food takes the a form, with work, tools and things you own.
+E Food is something you have, so use a. | Guard your plate: "‘O la‘u mea‘ai!"
+N The o form is for family, body, feelings, clothes and home. | That's the o form for more than one thing.
+C What are "your" and "their", for one owner? | Your is lou or lau. His, her or their is lona or lana. The o or a follows the same rule as lo‘u and la‘u.
+E Only the end changes: lo‘u, lou, lona. | Lou igoa is your name, and lau galuega is your job.
+R Drop the l for more than one thing | La‘u tusi is my book, and a‘u tusi is my books. Lo‘u becomes o‘u in the same way.
+B books
+V compare | One thing: More than one | la‘u tusi (my book): a‘u tusi (my books) | lau tusi (your book): au tusi (your books) | lona ofu (their garment): ona ofu (their clothes)
+E It's the same trick as le: lose the l and there are more. | Hear "a‘u tusi" and you know it's a pile.
+P You're showing a friend a photo of your mum and your car. | Which pair is right? | la‘u tinā and lo‘u ta‘avale | lo‘u tinā and lo‘u ta‘avale | *lo‘u tinā and la‘u ta‘avale | Family takes o. Property such as a car takes a.
+E Mum is o, and the car is a. | The same goes for lo‘u ‘āiga and la‘u komipiuta.
+N They're swapped round. | The mother is right, but a car is property.
+S Asking questions · NCEA Gagana Sāmoa
+R A handful of question words covers most things | Ā is what, ai is who and fea is where. ‘Aiseā is why, and fa‘apefea is how.
+B why
+V hub | Question words: ask with these | ā: what | ai: who | fea: where | āfea: when, in the future | ‘aiseā: why | fa‘apefea: how
+E Learn ā, ai and fea first. | "‘O ai lou igoa?" asks for a name with who, and not what.
+R Questions about place often end in ai | "‘O fea e te nofo ai?" is "where do you live?" The ai points back to fea, the place.
+B live
+E Put where at the front and ai at the back. | "‘O fea e te faigaluega ai?" is "where do you work?"
+C When do you use anafea and when āfea? | Anafea asks about the past. Āfea asks about the future.
+E Ana- looks back, as in ananafi, yesterday. | "E te toe sau āfea?" is "when will you come again?"
+R A yes or no question can keep the same words | "‘Ua ‘uma le fono" is "the meeting's finished". Lift your voice at the end and it's a question.
+B voice
+E The tune does the work. | "‘Ua ē ‘ai?" is only a question because of how you say it.
+Q Someone asks "E fia ou tausaga?" What do they want to know? | Your birthday | *Your age | Your job | Fia is how many, and tausaga is year. How many are your years?
+E How many years have you got? | Kids at a family event ask this one straight away.
+N A birthday is aso fānau. | Your job is lau galuega.
+C Ask someone if they like rugby. | E te fiafia i le lakapī? Fiafia is happy, and with i it means to like something.
+E Are you happy with it? | Answer "‘Ioe, ‘ou te fiafia i ai", yes, I like it.

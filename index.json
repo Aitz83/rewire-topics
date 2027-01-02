@@ -590,6 +590,126 @@
    "explained": 24
   },
   {
+   "name": "Samoan 1: Family and home",
+   "cards": 27,
+   "version": "2e41847c",
+   "files": [
+    "samoan-1-family-lessons.json",
+    "samoan-1-family.json"
+   ],
+   "group": "Samoan",
+   "folder": "Language",
+   "taught": 12,
+   "reasoned": 10,
+   "blanked": 12,
+   "pictured": 5,
+   "explained": 27
+  },
+  {
+   "name": "Samoan 2: Everyday talk",
+   "cards": 30,
+   "version": "5be5429b",
+   "files": [
+    "samoan-2-everyday-lessons.json",
+    "samoan-2-everyday.json"
+   ],
+   "group": "Samoan",
+   "folder": "Language",
+   "taught": 12,
+   "reasoned": 11,
+   "blanked": 13,
+   "pictured": 8,
+   "explained": 30
+  },
+  {
+   "name": "Samoan 3: Building sentences",
+   "cards": 30,
+   "version": "d99055df",
+   "files": [
+    "samoan-3-sentences-lessons.json",
+    "samoan-3-sentences.json"
+   ],
+   "group": "Samoan",
+   "folder": "Language",
+   "taught": 12,
+   "reasoned": 11,
+   "blanked": 14,
+   "pictured": 10,
+   "explained": 29
+  },
+  {
+   "name": "Samoan 4: Mine, yours and questions",
+   "cards": 28,
+   "version": "a172d594",
+   "files": [
+    "samoan-4-mine-yours-lessons.json",
+    "samoan-4-mine-yours.json"
+   ],
+   "group": "Samoan",
+   "folder": "Language",
+   "taught": 12,
+   "reasoned": 11,
+   "blanked": 13,
+   "pictured": 8,
+   "explained": 28
+  },
+  {
+   "name": "Samoan 5: Holding a conversation",
+   "cards": 22,
+   "version": "e512a741",
+   "files": [
+    "samoan-5-conversation.json"
+   ],
+   "group": "Samoan",
+   "folder": "Language",
+   "reasoned": 6,
+   "blanked": 9,
+   "pictured": 5,
+   "explained": 21
+  },
+  {
+   "name": "Samoan 6: Reading stories and notices",
+   "cards": 20,
+   "version": "20db9673",
+   "files": [
+    "samoan-6-reading.json"
+   ],
+   "group": "Samoan",
+   "folder": "Language",
+   "reasoned": 6,
+   "blanked": 11,
+   "pictured": 5,
+   "explained": 20
+  },
+  {
+   "name": "Samoan 7: Word building and idioms",
+   "cards": 23,
+   "version": "e44f2dd9",
+   "files": [
+    "samoan-7-words-idioms.json"
+   ],
+   "group": "Samoan",
+   "folder": "Language",
+   "reasoned": 6,
+   "blanked": 11,
+   "pictured": 6,
+   "explained": 23
+  },
+  {
+   "name": "Samoan 8: Formal and chiefly words",
+   "cards": 23,
+   "version": "82241785",
+   "files": [
+    "samoan-8-formal.json"
+   ],
+   "group": "Samoan",
+   "folder": "Language",
+   "reasoned": 8,
+   "blanked": 9,
+   "pictured": 5,
+   "explained": 23
+  },
+  {
    "name": "Samoan: First words",
    "cards": 56,
    "version": "cba142e0",

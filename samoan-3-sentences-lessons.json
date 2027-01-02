@@ -1,0 +1,310 @@
+{
+ "deck": "Samoan 3: Building sentences",
+ "group": "Samoan",
+ "folder": "Language",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Start with a marker, then the action",
+   "body": "Samoan sentences often open with a small word that says when. Next comes the action, then who did it.",
+   "source": "Start here · Simon Fraser University",
+   "lesson": "Your first sentences",
+   "opens": [
+    "The order of words",
+    "Time markers"
+   ],
+   "blank": "when",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Marker",
+      "note": "When it happens"
+     },
+     {
+      "name": "Action",
+      "note": "What happens"
+     },
+     {
+      "name": "Who",
+      "note": "The person or thing"
+     },
+     {
+      "name": "Rest",
+      "note": "Where, or to whom"
+     }
+    ]
+   },
+   "simpler": "When, what, who.",
+   "example": "\"Sā alu le teine\": past, go, the girl. The girl went.",
+   "words": [
+    {
+     "name": "Marker",
+     "note": "A small word at the front that says when something happens."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Three markers get you a long way",
+   "body": "Sā is past, ‘o lo‘o is right now, and ‘o le ‘ā is the future.",
+   "source": "Start here · Simon Fraser University",
+   "lesson": "Your first sentences",
+   "blank": "future",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Sā",
+      "note": "Past"
+     },
+     {
+      "name": "‘O lo‘o",
+      "note": "Right now"
+     },
+     {
+      "name": "‘O le ‘ā",
+      "note": "Future"
+     }
+    ]
+   },
+   "simpler": "Did, doing, will do.",
+   "example": "Moe is sleep. Sā moe, ‘o lo‘o moe, ‘o le ‘ā moe.",
+   "words": [
+    {
+     "name": "Sā",
+     "note": "Marks the past."
+    },
+    {
+     "name": "‘O lo‘o",
+     "note": "Marks something happening now."
+    },
+    {
+     "name": "‘O le ‘ā",
+     "note": "Marks the future."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "To say I, put ou after the marker",
+   "body": "Sā ou alu is I went. With the everyday marker te, it flips: ‘ou te alu, I go.",
+   "source": "Start here · Simon Fraser University",
+   "lesson": "Your first sentences",
+   "blank": "everyday",
+   "simpler": "Sā ou, but ‘ou te.",
+   "example": "\"‘Ou te nofo i Niu Sila\" is \"I live in New Zealand\".",
+   "words": [
+    {
+     "name": "‘Ou",
+     "note": "I. You'll also see it written as ou."
+    },
+    {
+     "name": "Te",
+     "note": "The everyday marker, used after short words like ‘ou."
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "What does \"Sā alu le tama\" mean?",
+   "options": [
+    "The boy went",
+    "The boy will go",
+    "The boy is going"
+   ],
+   "answer": "The boy went",
+   "body": "Sā puts it in the past. Alu is go, and le tama is the boy.",
+   "source": "Start here · Simon Fraser University",
+   "lesson": "Your first sentences",
+   "simpler": "Past, go, the boy.",
+   "example": "Someone asks where he is, and this is the answer.",
+   "whys": [
+    "",
+    "Will go needs ‘o le ‘ā.",
+    "Is going needs ‘o lo‘o."
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "Which one says you're doing it right now?",
+   "options": [
+    "‘O lo‘o",
+    "Sā",
+    "‘O le ‘ā"
+   ],
+   "answer": "‘O lo‘o",
+   "body": "‘O lo‘o marks something that's still going on.",
+   "source": "Start here · Simon Fraser University",
+   "lesson": "Your first sentences",
+   "simpler": "It's the \"-ing\" one.",
+   "example": "\"‘O lo‘o ‘ai le tama\": the boy is eating.",
+   "whys": [
+    "",
+    "Sā says it's over.",
+    "‘O le ‘ā says it hasn't happened yet."
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "How do you say \"I go\"?",
+   "options": [
+    "Te ‘ou alu",
+    "Alu te ‘ou",
+    "‘Ou te alu"
+   ],
+   "answer": "‘Ou te alu",
+   "body": "With te, the ‘ou goes first.",
+   "source": "Start here · Simon Fraser University",
+   "lesson": "Your first sentences",
+   "simpler": "‘Ou te is worth learning as one chunk.",
+   "example": "It starts hundreds of sentences about you.",
+   "whys": [
+    "Te can't come before ‘ou.",
+    "The action goes last here, after ‘ou te.",
+    ""
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Lē turns a sentence into no",
+   "body": "Put lē just before the action. ‘Ou te alu is I go, and ‘ou te lē alu is I don't go.",
+   "source": "Start here too · NCEA Gagana Sāmoa",
+   "lesson": "Saying no, and one or many",
+   "opens": [
+    "Saying no",
+    "One or many"
+   ],
+   "blank": "before",
+   "simpler": "One long word flips the meaning.",
+   "example": "\"E lē lelei\": it's not good.",
+   "words": [
+    {
+     "name": "Lē",
+     "note": "Not. Hold the sound."
+    },
+    {
+     "name": "Lelei",
+     "note": "Good."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Leai means no, and more",
+   "body": "On its own, leai is no. It also means there isn't any: \"e leai se mea\" is \"there's nothing\".",
+   "source": "Start here too · NCEA Gagana Sāmoa",
+   "lesson": "Saying no, and one or many",
+   "blank": "nothing",
+   "simpler": "No, or nothing there.",
+   "example": "\"Leai, fa‘afetai\" is \"no, thank you\".",
+   "words": [
+    {
+     "name": "Leai",
+     "note": "No, or there isn't any."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Le is the, se is a, ni is some",
+   "body": "Le lā‘au is the tree and se lā‘au is a tree. Ni lā‘au is some trees.",
+   "source": "Start here too · NCEA Gagana Sāmoa",
+   "lesson": "Saying no, and one or many",
+   "blank": "tree",
+   "diagram": {
+    "type": "layers",
+    "parts": [
+     {
+      "name": "le",
+      "note": "The one we both know"
+     },
+     {
+      "name": "se",
+      "note": "Any one of them"
+     },
+     {
+      "name": "ni",
+      "note": "Some, more than one"
+     }
+    ]
+   },
+   "simpler": "The, a, some.",
+   "example": "\"‘Aumai se peni\" gets you any pen at all.",
+   "words": [
+    {
+     "name": "Le",
+     "note": "The."
+    },
+    {
+     "name": "Se",
+     "note": "A, or any one."
+    },
+    {
+     "name": "Ni",
+     "note": "Some, for more than one."
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "What does \"‘Ou te lē alu\" mean?",
+   "options": [
+    "I'm going soon",
+    "I've already gone",
+    "I'm not going"
+   ],
+   "answer": "I'm not going",
+   "body": "Lē sits before alu and makes it no.",
+   "source": "Start here too · NCEA Gagana Sāmoa",
+   "lesson": "Saying no, and one or many",
+   "simpler": "Lē says not.",
+   "example": "You're happy on the couch, and that's that.",
+   "whys": [
+    "Soon would use a future marker.",
+    "Already gone would use ‘ua.",
+    ""
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "You want some food, and you don't mind what. Which fits?",
+   "options": [
+    "‘Aumai le mea‘ai",
+    "E leai ni mea‘ai",
+    "‘Aumai ni mea‘ai"
+   ],
+   "answer": "‘Aumai ni mea‘ai",
+   "body": "Ni is some, so you're asking for some food.",
+   "source": "Start here too · NCEA Gagana Sāmoa",
+   "lesson": "Saying no, and one or many",
+   "simpler": "Ni leaves it open.",
+   "example": "Say it with fa‘amolemole and see what turns up.",
+   "whys": [
+    "Le means one certain dish you both know about.",
+    "That says there isn't any food.",
+    ""
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "Which pair is right?",
+   "options": [
+    "le is the, lē is not",
+    "le is not, lē is the",
+    "They mean the same"
+   ],
+   "answer": "le is the, lē is not",
+   "body": "The long ē makes it not.",
+   "source": "Start here too · NCEA Gagana Sāmoa",
+   "lesson": "Saying no, and one or many",
+   "simpler": "Short for the, long for not.",
+   "example": "Hold the ē when you turn something down.",
+   "whys": [
+    "",
+    "It's the other way round.",
+    "A long vowel can change a word completely."
+   ]
+  }
+ ]
+}

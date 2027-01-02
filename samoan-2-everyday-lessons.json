@@ -1,0 +1,316 @@
+{
+ "deck": "Samoan 2: Everyday talk",
+ "group": "Samoan",
+ "folder": "Language",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Mea‘ai is food",
+   "body": "Mea is thing and ‘ai is eat, so food is an eating thing. Vai is water.",
+   "source": "Start here · NCEA Gagana Sāmoa",
+   "lesson": "At the table and the shop",
+   "opens": [
+    "Food and shopping"
+   ],
+   "blank": "water",
+   "simpler": "Samoan builds words out of smaller ones.",
+   "example": "\"‘Aumai ni mea‘ai\" is \"bring some food\".",
+   "words": [
+    {
+     "name": "Mea",
+     "note": "Thing."
+    },
+    {
+     "name": "‘Ai",
+     "note": "Eat."
+    },
+    {
+     "name": "Mea‘ai",
+     "note": "Food."
+    },
+    {
+     "name": "Vai",
+     "note": "Water."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Mai comes to you and atu goes away",
+   "body": "‘Aumai is bring it here. Fa‘atau mai is buy, and fa‘atau atu is sell.",
+   "source": "Start here · NCEA Gagana Sāmoa",
+   "lesson": "At the table and the shop",
+   "blank": "bring",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Mai, towards me",
+      "note": "Atu, away from me"
+     },
+     {
+      "name": "fa‘atau mai (buy)",
+      "note": "fa‘atau atu (sell)"
+     },
+     {
+      "name": "sau mai (come here)",
+      "note": "alu atu (go away)"
+     }
+    ]
+   },
+   "simpler": "Picture the thing moving to you or away from you.",
+   "example": "When you buy fish, the fish comes to you: fa‘atau mai.",
+   "words": [
+    {
+     "name": "Mai",
+     "note": "Towards the speaker."
+    },
+    {
+     "name": "Atu",
+     "note": "Away from the speaker."
+    },
+    {
+     "name": "Fa‘atau",
+     "note": "Trade for money."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Ask the price with E fia le tau?",
+   "body": "Fia is how much, and tau is price or cost. Listen for a number in the answer.",
+   "source": "Start here · NCEA Gagana Sāmoa",
+   "lesson": "At the table and the shop",
+   "blank": "number",
+   "simpler": "One short question works for anything you can point at.",
+   "example": "\"E fia le tau?\" \"Lima talā.\" Five dollars.",
+   "words": [
+    {
+     "name": "Fia",
+     "note": "How many, or how much."
+    },
+    {
+     "name": "Tau",
+     "note": "Price."
+    },
+    {
+     "name": "Talā",
+     "note": "Dollar."
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "Fa‘atau mai or fa‘atau atu: which is buy?",
+   "options": [
+    "Fa‘atau mai",
+    "Fa‘atau atu",
+    "They both mean buy"
+   ],
+   "answer": "Fa‘atau mai",
+   "body": "Mai is towards you, and what you buy comes to you.",
+   "source": "Start here · NCEA Gagana Sāmoa",
+   "lesson": "At the table and the shop",
+   "simpler": "Mai brings it home.",
+   "example": "You do fa‘atau mai at the supermarket.",
+   "whys": [
+    "",
+    "Atu sends the goods away, so it's sell.",
+    "The little word at the end flips the meaning."
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "What does \"E fia le tau?\" ask?",
+   "options": [
+    "How much it costs",
+    "How many people",
+    "What time it is"
+   ],
+   "answer": "How much it costs",
+   "body": "Tau is price, so you're asking for the cost.",
+   "source": "Start here · NCEA Gagana Sāmoa",
+   "lesson": "At the table and the shop",
+   "simpler": "Fia asks for a number, and tau says it's a price.",
+   "example": "Ask it before the fish gets wrapped.",
+   "whys": [
+    "",
+    "People are counted with to‘a, as in to‘afia.",
+    "The time is \"‘Ua tā se fia?\""
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "What is mea‘ai?",
+   "options": [
+    "Water",
+    "Food",
+    "A price"
+   ],
+   "answer": "Food",
+   "body": "It's mea, thing, plus ‘ai, eat.",
+   "source": "Start here · NCEA Gagana Sāmoa",
+   "lesson": "At the table and the shop",
+   "simpler": "An eating thing.",
+   "example": "There's always mea‘ai at a family event.",
+   "whys": [
+    "Water is vai.",
+    "",
+    "Price is tau."
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Aso is day and pō is night",
+   "body": "Aso also starts the name of each weekday. Sunday is Aso Sā, as sā means sacred.",
+   "source": "Start here too · Ministry for Pacific Peoples",
+   "lesson": "When and where",
+   "opens": [
+    "Time and days",
+    "Getting around"
+   ],
+   "blank": "sacred",
+   "simpler": "Spot Aso and you know it's a day.",
+   "example": "\"Manuia le aso\" is \"have a good day\".",
+   "words": [
+    {
+     "name": "Aso",
+     "note": "Day."
+    },
+    {
+     "name": "Pō",
+     "note": "Night."
+    },
+    {
+     "name": "Sā",
+     "note": "Sacred, or not allowed."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Ananafi, le aso nei, taeao",
+   "body": "That's yesterday, today and tomorrow. Taeao also means morning.",
+   "source": "Start here too · Ministry for Pacific Peoples",
+   "lesson": "When and where",
+   "blank": "morning",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Ananafi",
+      "note": "Yesterday"
+     },
+     {
+      "name": "Le aso nei",
+      "note": "Today"
+     },
+     {
+      "name": "Taeao",
+      "note": "Tomorrow"
+     }
+    ]
+   },
+   "simpler": "Three words let you place almost any event.",
+   "example": "\"Feiloa‘i taeao\": see you tomorrow.",
+   "words": [
+    {
+     "name": "Ananafi",
+     "note": "Yesterday."
+    },
+    {
+     "name": "Le aso nei",
+     "note": "Today."
+    },
+    {
+     "name": "Taeao",
+     "note": "Tomorrow, or morning."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "‘O fea asks where",
+   "body": "Say ‘o fea, then the place. Fale is building, and it starts lots of place names.",
+   "source": "Start here too · Ministry for Pacific Peoples",
+   "lesson": "When and where",
+   "blank": "building",
+   "simpler": "Where is, then the thing you want.",
+   "example": "\"‘O fea le fale‘oloa?\" is \"where's the shop?\"",
+   "words": [
+    {
+     "name": "‘O fea",
+     "note": "Where is."
+    },
+    {
+     "name": "Fale",
+     "note": "House or building."
+    },
+    {
+     "name": "Fale‘oloa",
+     "note": "Shop."
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "Your friend says \"Feiloa‘i taeao.\" When will you see them?",
+   "options": [
+    "Later tonight",
+    "Yesterday",
+    "Tomorrow"
+   ],
+   "answer": "Tomorrow",
+   "body": "Feiloa‘i is meet, and taeao here is tomorrow.",
+   "source": "Start here too · Ministry for Pacific Peoples",
+   "lesson": "When and where",
+   "simpler": "Meet plus tomorrow.",
+   "example": "It's an easy way to end a chat with someone you see every day.",
+   "whys": [
+    "Night is pō.",
+    "Yesterday is ananafi, and you can't arrange to meet then.",
+    ""
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "Which day is Aso Sā?",
+   "options": [
+    "Saturday",
+    "Sunday",
+    "Monday"
+   ],
+   "answer": "Sunday",
+   "body": "Sā is sacred, and it's the day for church.",
+   "source": "Start here too · Ministry for Pacific Peoples",
+   "lesson": "When and where",
+   "simpler": "The sacred day.",
+   "example": "Much of Samoa slows down on Aso Sā.",
+   "whys": [
+    "Saturday is Aso To‘ona‘i.",
+    "",
+    "Monday is Aso Gafua."
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "What is \"‘O fea le fale‘oloa?\" asking?",
+   "options": [
+    "Who owns the shop",
+    "Where the shop is",
+    "When the shop opens"
+   ],
+   "answer": "Where the shop is",
+   "body": "‘O fea is where, and fale‘oloa is shop.",
+   "source": "Start here too · Ministry for Pacific Peoples",
+   "lesson": "When and where",
+   "simpler": "Fea always asks about a place.",
+   "example": "Change the last word to find a bank or a church.",
+   "whys": [
+    "Who is ‘o ai.",
+    "",
+    "When is āfea."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "deck": "Samoan 3: Building sentences",
+ "group": "Samoan",
+ "folder": "Language",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Samoan sentences start with what happened",
+   "body": "English says who, then what they did. Samoan usually says the time marker, the action, then who did it: \"Sā alu le teine i le fale.\"",
+   "source": "The order of words · Simon Fraser University",
+   "blank": "action",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Sā",
+      "note": "It's in the past"
+     },
+     {
+      "name": "alu",
+      "note": "go"
+     },
+     {
+      "name": "le teine",
+      "note": "the girl"
+     },
+     {
+      "name": "i le fale",
+      "note": "to the house"
+     }
+    ]
+   },
+   "simpler": "Went, the girl, to the house.",
+   "example": "You want to say \"the girl went to the house\", so start with sā alu."
+  },
+  {
+   "kind": "order",
+   "title": "Build \"The boy loves the girl\", one piece at a time.",
+   "options": [
+    "E",
+    "alofa",
+    "le tama",
+    "i le teine"
+   ],
+   "body": "The marker e comes first, then the action, then who does it, then who it's for.",
+   "source": "The order of words · Simon Fraser University",
+   "simpler": "Marker, action, who, then the rest.",
+   "example": "\"E alofa le tama i le teine.\" Swap the names and you have a new sentence."
+  },
+  {
+   "kind": "read",
+   "title": "Short words for I and you jump in front of the action",
+   "body": "\"Sā alu le teine\" is \"the girl went\". \"Sā ou alu\" is \"I went\". The little word slips in before alu.",
+   "source": "The order of words · Simon Fraser University",
+   "blank": "alu",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "A name or noun comes after",
+      "note": "A short pronoun comes before"
+     },
+     {
+      "name": "Sā alu le teine (the girl went)",
+      "note": "Sā ou alu (I went)"
+     },
+     {
+      "name": "Sā alu le tama (the boy went)",
+      "note": "Sā ia alu (he or she went)"
+     }
+    ]
+   },
+   "simpler": "Full names wait at the back, and short pronouns push in.",
+   "example": "Tell someone about your weekend with \"sā ou alu i…\" and the place."
+  },
+  {
+   "kind": "recall",
+   "title": "Say it in Samoan: \"I live in Apia.\"",
+   "body": "‘Ou te nofo i Apia. Nofo is sit, stay or live.",
+   "source": "The order of words · Simon Fraser University",
+   "simpler": "I, then te, then the action, then the place.",
+   "example": "The same pattern gives you \"‘ou te sau mai Niu Sila\", I come from New Zealand."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which is the right way to say \"I went to church\"?",
+   "options": [
+    "Sā ou alu i le lotu",
+    "Alu sā ou i le lotu",
+    "Sā alu ou i le lotu"
+   ],
+   "answer": "Sā ou alu i le lotu",
+   "body": "The marker sā leads, then ou, then the action alu.",
+   "source": "The order of words · Simon Fraser University",
+   "simpler": "Marker, me, action, place.",
+   "example": "Someone asks why you missed breakfast: \"Sā ou alu i le lotu.\"",
+   "whys": [
+    "",
+    "The marker has to come first.",
+    "The short ou goes before the action, and not after it."
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "A small word at the front tells you when",
+   "body": "Sā and na are past. ‘O lo‘o is happening right now. ‘O le ‘ā is still to come.",
+   "source": "Time markers · NCEA Gagana Sāmoa",
+   "blank": "past",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "sā, na",
+      "note": "It happened"
+     },
+     {
+      "name": "‘ua",
+      "note": "It has happened, or things are like this now"
+     },
+     {
+      "name": "‘o lo‘o",
+      "note": "It's happening right now"
+     },
+     {
+      "name": "e, te",
+      "note": "It's generally true"
+     },
+     {
+      "name": "‘o le ‘ā",
+      "note": "It will happen"
+     }
+    ]
+   },
+   "simpler": "The action word stays the same. Only the front changes.",
+   "example": "Alu is go in all of them: sā alu, ‘ua alu, ‘o lo‘o alu, e alu, ‘o le ‘ā alu."
+  },
+  {
+   "kind": "read",
+   "title": "‘Ua says things have changed",
+   "body": "Use ‘ua when something has happened and it matters now. \"‘Ua alu le fafine\" is \"the woman has gone\", so she isn't here.",
+   "source": "Time markers · NCEA Gagana Sāmoa",
+   "blank": "now",
+   "simpler": "Something has changed, and you're looking at the result.",
+   "example": "\"‘Ua timu\" says it's raining, and it wasn't before."
+  },
+  {
+   "kind": "quiz",
+   "title": "Your brother says \"‘O lo‘o moe le pepe.\" What's going on?",
+   "options": [
+    "The baby slept yesterday",
+    "The baby will sleep soon",
+    "The baby is sleeping right now"
+   ],
+   "answer": "The baby is sleeping right now",
+   "body": "‘O lo‘o means it's happening as you speak.",
+   "source": "Time markers · NCEA Gagana Sāmoa",
+   "simpler": "‘O lo‘o is \"in the middle of it\".",
+   "example": "It's a hint to keep your voice down.",
+   "whys": [
+    "That would use sā or na.",
+    "That would use ‘o le ‘ā.",
+    ""
+   ]
+  },
+  {
+   "kind": "recall",
+   "title": "Say it in Samoan: \"The day will be hot.\"",
+   "body": "‘O le ‘ā vevela le aso. Vevela is hot and aso is day.",
+   "source": "Time markers · NCEA Gagana Sāmoa",
+   "simpler": "Future marker, then hot, then the day.",
+   "example": "Change one word for \"the day will be cold\": ‘o le ‘ā mālūlū le aso."
+  },
+  {
+   "kind": "read",
+   "title": "One small mark splits \"what is\" from \"will\"",
+   "body": "‘O le ā means what is. ‘O le ‘ā, with a catch before the last ā, means will.",
+   "source": "Time markers · NCEA Gagana Sāmoa",
+   "blank": "catch",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "‘O le ā, what is",
+      "note": "‘O le ‘ā, will"
+     },
+     {
+      "name": "‘O le ā lea? (What is this?)",
+      "note": "‘O le ‘ā timu. (It will rain.)"
+     },
+     {
+      "name": "‘O le ā lau galuega? (What's your job?)",
+      "note": "‘O le ‘ā vevela le aso. (The day will be hot.)"
+     }
+    ]
+   },
+   "simpler": "Listen for the tiny stop before the last ā.",
+   "example": "\"‘O le ā lau galuega?\" asks \"what's your job?\""
+  },
+  {
+   "kind": "scenario",
+   "setup": "You're telling your aunty about last night's dinner.",
+   "title": "Which marker starts your sentences?",
+   "options": [
+    "‘O le ‘ā",
+    "‘O lo‘o",
+    "Sā"
+   ],
+   "answer": "Sā",
+   "body": "The dinner is over, so you need the past marker. Na works as well.",
+   "source": "Time markers · NCEA Gagana Sāmoa",
+   "simpler": "It's finished, so use sā.",
+   "example": "\"Sā ou alu i le fale‘aiga\" is \"I went to the restaurant\".",
+   "whys": [
+    "That's for things still to come.",
+    "That's for things happening as you speak.",
+    ""
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Put lē before the action to say not",
+   "body": "E lelei is it's good. E lē lelei is it's not good. \"‘Ou te lē alu\" is \"I'm not going\".",
+   "source": "Saying no · Wikipedia",
+   "blank": "good",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Yes",
+      "note": "No"
+     },
+     {
+      "name": "E lelei (it's good)",
+      "note": "E lē lelei (it's not good)"
+     },
+     {
+      "name": "‘Ou te alu (I go)",
+      "note": "‘Ou te lē alu (I don't go)"
+     }
+    ]
+   },
+   "simpler": "Marker, then lē, then the action.",
+   "example": "You can't make a family barbecue: \"‘Ou te lē alu.\""
+  },
+  {
+   "kind": "recall",
+   "title": "What's the difference between le and lē?",
+   "body": "Le is the. Lē, held longer, is not.",
+   "source": "Saying no · Wikipedia",
+   "simpler": "The long one says no.",
+   "example": "Rush it and \"‘ou te lē alu\" loses its no, so hold that ē."
+  },
+  {
+   "kind": "read",
+   "title": "Le‘i means not yet",
+   "body": "Lē is simply not. Le‘i says it hasn't happened so far, but it still might.",
+   "source": "Saying no · Wikipedia",
+   "blank": "might",
+   "simpler": "Not yet, as opposed to no.",
+   "example": "The washing's still wet: \"E le‘i mago ofu lā\", those clothes aren't dry yet."
+  },
+  {
+   "kind": "quiz",
+   "title": "What does \"E leai se mea\" mean?",
+   "options": [
+    "There's nothing",
+    "It isn't good",
+    "Don't do that"
+   ],
+   "answer": "There's nothing",
+   "body": "Leai here means there isn't any, and mea is thing.",
+   "source": "Saying no · Wikipedia",
+   "simpler": "Leai is no, and it's also none.",
+   "example": "You open an empty fridge: \"E leai se mea!\"",
+   "whys": [
+    "",
+    "Not good is e lē lelei.",
+    "Don't is ‘aua."
+   ]
+  },
+  {
+   "kind": "recall",
+   "title": "How do you tell someone not to do something?",
+   "body": "Start with ‘aua for don't, as in \"‘Aua le ulavale\", don't be naughty. Sōia is for something they've already started: stop it.",
+   "source": "Saying no · Wikipedia",
+   "simpler": "‘Aua comes before they start and sōia comes after.",
+   "example": "\"Sōia e te faitala!\" is \"stop gossiping!\""
+  },
+  {
+   "kind": "read",
+   "title": "Take the away and you get more than one",
+   "body": "Le lā‘au is the tree. Lā‘au, with nothing in front, is trees. There's no s on the end to help you.",
+   "source": "One or many · NCEA Gagana Sāmoa",
+   "blank": "trees",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "One",
+      "note": "More than one"
+     },
+     {
+      "name": "le lā‘au (the tree)",
+      "note": "lā‘au (the trees)"
+     },
+     {
+      "name": "se peni (a pen)",
+      "note": "ni peni (some pens)"
+     }
+    ]
+   },
+   "simpler": "No le usually means many.",
+   "example": "\"‘O le tusi\" is the book, and \"‘o tusi\" is books."
+  },
+  {
+   "kind": "quiz",
+   "title": "Any pen will do. What do you ask for?",
+   "options": [
+    "‘Aumai le peni",
+    "‘Aumai ni peni",
+    "‘Aumai se peni"
+   ],
+   "answer": "‘Aumai se peni",
+   "body": "Se is a, so any one pen is fine. Le would mean one certain pen.",
+   "source": "One or many · NCEA Gagana Sāmoa",
+   "simpler": "Le is that one, and se is any one.",
+   "example": "You need to sign a card and don't mind whose pen it is.",
+   "whys": [
+    "Le is the pen you both know about.",
+    "Ni asks for more than one.",
+    ""
+   ]
+  }
+ ]
+}

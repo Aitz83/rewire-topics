@@ -1,0 +1,404 @@
+{
+ "deck": "Samoan 8: Formal and chiefly words",
+ "group": "Samoan",
+ "folder": "Language",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Some everyday words have a respectful twin",
+   "body": "Gagana fa‘aaloalo swaps certain words to honour the person you're talking to. Most of the sentence stays the same.",
+   "source": "How polite words work · Ministry for Pacific Peoples",
+   "blank": "honour",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Everyday",
+      "note": "Respectful"
+     },
+     {
+      "name": "fale (house)",
+      "note": "maota, or laoa"
+     },
+     {
+      "name": "inu (drink)",
+      "note": "taumafa"
+     },
+     {
+      "name": "maile (dog)",
+      "note": "ta‘ifau"
+     },
+     {
+      "name": "igoa (name)",
+      "note": "suafa"
+     }
+    ]
+   },
+   "simpler": "You change a few words, and not the whole language.",
+   "example": "Ask an elder \"‘O ai lou suafa?\" and not \"igoa\"."
+  },
+  {
+   "kind": "read",
+   "title": "Use polite words for them and never for yourself",
+   "body": "You honour the other person. Even a chief doesn't use the chiefly words about themselves.",
+   "source": "How polite words work · Ministry for Pacific Peoples",
+   "blank": "themselves",
+   "simpler": "Lift others, and keep yourself plain.",
+   "example": "Ask a chief for their suafa, then give your own igoa."
+  },
+  {
+   "kind": "quiz",
+   "title": "Who should you use respectful words with?",
+   "options": [
+    "Only people with a matai title",
+    "Only people in your own family",
+    "Chiefs, ministers, officials and strangers"
+   ],
+   "answer": "Chiefs, ministers, officials and strangers",
+   "body": "They began as chiefs' language, but they're also a courtesy to clergy, officials and people you don't know.",
+   "source": "How polite words work · Ministry for Pacific Peoples",
+   "simpler": "If in doubt, be polite.",
+   "example": "You don't need a title to be greeted with respect.",
+   "whys": [
+    "Strangers and ministers get them too.",
+    "Family matters, but the words go far wider.",
+    ""
+   ]
+  },
+  {
+   "kind": "scenario",
+   "setup": "A visitor asks your name. You want to be correct.",
+   "title": "What do you say?",
+   "options": [
+    "‘O lo‘u suafa ‘o Sina",
+    "‘O lau afioga ‘o Sina",
+    "‘O lo‘u igoa ‘o Sina"
+   ],
+   "answer": "‘O lo‘u igoa ‘o Sina",
+   "body": "Igoa is the plain word, and it's the one to use about yourself.",
+   "source": "How polite words work · Ministry for Pacific Peoples",
+   "simpler": "Plain words for me, polite words for you.",
+   "example": "Then ask for theirs: \"‘O ai lou suafa?\"",
+   "whys": [
+    "Suafa is the respectful word, so you'd be honouring yourself.",
+    "Afioga is a title of address for someone of high rank.",
+    ""
+   ]
+  },
+  {
+   "kind": "recall",
+   "title": "A chief's house isn't called a fale. What is it called?",
+   "body": "Maota for an ali‘i or a minister, and laoa for a tulāfale.",
+   "source": "How polite words work · Ministry for Pacific Peoples",
+   "simpler": "The house changes its name with the person in it.",
+   "example": "A speech may welcome you into \"lenei maota\", this house."
+  },
+  {
+   "kind": "read",
+   "title": "Each kind of matai has a form of address",
+   "body": "Lau afioga, or lau susuga, is for an ali‘i. Lau tōfā, or lau fetalaiga, is for a tulāfale.",
+   "source": "Greeting by title · Ministry for Pacific Peoples",
+   "blank": "fetalaiga",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "For an ali‘i",
+      "note": "For a tulāfale"
+     },
+     {
+      "name": "lau afioga, or lau susuga",
+      "note": "lau tōfā, or lau fetalaiga"
+     },
+     {
+      "name": "Afio maia (welcome)",
+      "note": "Maliu maia (welcome)"
+     },
+     {
+      "name": "faletua (his wife)",
+      "note": "tausi (his wife)"
+     }
+    ]
+   },
+   "simpler": "Find out who they are before you greet them.",
+   "example": "Ask a relative quietly: \"Is he an ali‘i or a tulāfale?\""
+  },
+  {
+   "kind": "recall",
+   "title": "Greet two people: the high chief Leota, and the orator Tiatia.",
+   "body": "Tālofa lau afioga Leota. Tālofa lau fetalaiga Tiatia.",
+   "source": "Greeting by title · Ministry for Pacific Peoples",
+   "simpler": "Hello, then the form of address, then the title name.",
+   "example": "Say both out loud, as you might need them at the same door."
+  },
+  {
+   "kind": "quiz",
+   "title": "Which greeting welcomes the orator Tiatia and his wife?",
+   "options": [
+    "Afio maia lau afioga Tiatia ma le faletua",
+    "Maliu maia lau tōfā Tiatia ma le faletua",
+    "Maliu maia lau tōfā Tiatia ma le tausi"
+   ],
+   "answer": "Maliu maia lau tōfā Tiatia ma le tausi",
+   "body": "An orator gets maliu and tōfā, and his wife is the tausi.",
+   "source": "Greeting by title · Ministry for Pacific Peoples",
+   "simpler": "Three words have to match: maliu, tōfā, tausi.",
+   "example": "Get all three right at the door and the older people will notice.",
+   "whys": [
+    "All three words here belong to an ali‘i.",
+    "The start is right, but faletua is the wife of an ali‘i.",
+    ""
+   ]
+  },
+  {
+   "kind": "recall",
+   "title": "How do you greet a teacher, or someone who works for the government?",
+   "body": "Use lau susuga: \"Tālofa lau susuga a le faiā‘oga Uili\", greetings, teacher Uili.",
+   "source": "Greeting by title · Ministry for Pacific Peoples",
+   "simpler": "Susuga is for respected people, title or not.",
+   "example": "Use it at a parent-teacher evening."
+  },
+  {
+   "kind": "quiz",
+   "title": "How would you formally greet the prime minister?",
+   "options": [
+    "Tālofa lau tōfā a le pālemia",
+    "Mālō, pālemia",
+    "Tālofa lau afioga a le pālemia"
+   ],
+   "answer": "Tālofa lau afioga a le pālemia",
+   "body": "Prime ministers and members of parliament are addressed as afioga.",
+   "source": "Greeting by title · Ministry for Pacific Peoples",
+   "simpler": "High office gets afioga.",
+   "example": "You'd hear it at the opening of a big community event.",
+   "whys": [
+    "Tōfā is for an orator.",
+    "Mālō by itself is casual.",
+    ""
+   ]
+  },
+  {
+   "kind": "scenario",
+   "setup": "A visitor arrives at the hall. You can see they're important, but you don't know their title.",
+   "title": "What's the safest welcome?",
+   "options": [
+    "Maliu mai",
+    "Sau i totonu",
+    "Susū mai"
+   ],
+   "answer": "Susū mai",
+   "body": "Susū mai suits ministers, some high chiefs, and anyone whose status you don't know.",
+   "source": "Greeting by title · Ministry for Pacific Peoples",
+   "simpler": "If you don't know, use susū mai.",
+   "example": "Then ask someone who they are before the speeches begin.",
+   "whys": [
+    "Maliu mai is for an orator, so it's a guess.",
+    "That's plain \"come inside\", fine for a friend.",
+    ""
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "There's a polite way to say sit",
+   "body": "Nofo is the everyday word. Use afio for a high chief, and alaala for an orator.",
+   "source": "Everyday actions, politely · Samoan Language Resources",
+   "blank": "orator",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Who's sitting",
+      "note": "The word"
+     },
+     {
+      "name": "a friend",
+      "note": "nofo"
+     },
+     {
+      "name": "a high chief",
+      "note": "afio"
+     },
+     {
+      "name": "an orator",
+      "note": "alaala"
+     }
+    ]
+   },
+   "simpler": "It's the same chair with a different word.",
+   "example": "Afio does a lot of work: it's also come, go and be present."
+  },
+  {
+   "kind": "read",
+   "title": "Taumafa is a safe polite word for eating and drinking",
+   "body": "You'll also hear tausami for eating. Sources don't agree on which chief it's for, so follow the family you're with.",
+   "source": "Everyday actions, politely · Samoan Language Resources",
+   "blank": "family",
+   "simpler": "Learn taumafa first, and listen for the rest.",
+   "example": "You invite an elder to the table with taumafa, and keep ‘ai for yourself."
+  },
+  {
+   "kind": "recall",
+   "title": "How do you politely say look and speak?",
+   "body": "Va‘ai becomes silasila. Tautala becomes saunoa for a high chief or minister, and fetalai for an orator.",
+   "source": "Everyday actions, politely · Samoan Language Resources",
+   "simpler": "Silasila looks. Saunoa and fetalai speak.",
+   "example": "\"Toe saunoa mai\" asks someone to say it again, with respect."
+  },
+  {
+   "kind": "read",
+   "title": "Body, clothes and sleep have polite words too",
+   "body": "Lā‘ei is clothes, a‘ao is an arm or a leg, and alalafaga is a village.",
+   "source": "Everyday actions, politely · Samoan Language Resources",
+   "blank": "village",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Everyday",
+      "note": "Respectful"
+     },
+     {
+      "name": "ofu (clothes)",
+      "note": "lā‘ei"
+     },
+     {
+      "name": "lima, vae (arm, leg)",
+      "note": "a‘ao"
+     },
+     {
+      "name": "nu‘u (village)",
+      "note": "alalafaga"
+     },
+     {
+      "name": "tagi (cry)",
+      "note": "tutulu"
+     },
+     {
+      "name": "moe (sleep)",
+      "note": "tōfā"
+     }
+    ]
+   },
+   "simpler": "You don't need to say them all yet, but you'll hear them.",
+   "example": "Tōfā is sleep, goodbye and an orator's form of address."
+  },
+  {
+   "kind": "quiz",
+   "title": "You want to praise an orator after a speech. Which line fits?",
+   "options": [
+    "Mālō lava fetalai lau tōfā",
+    "Mālō lava le ‘ai",
+    "Mālō lava saunoa lau afioga"
+   ],
+   "answer": "Mālō lava fetalai lau tōfā",
+   "body": "Fetalai and tōfā are both words for an orator.",
+   "source": "Everyday actions, politely · Samoan Language Resources",
+   "simpler": "Well spoken, orator.",
+   "example": "Say it as you shake hands afterwards.",
+   "whys": [
+    "",
+    "That praises the eating.",
+    "It's respectful, but saunoa and afioga suit a high chief."
+   ]
+  },
+  {
+   "kind": "recall",
+   "title": "How do you politely say man, woman, and someone's son or daughter?",
+   "body": "Ali‘i is a gentleman and tama‘ita‘i is a lady. Alo is the polite word for a son or daughter.",
+   "source": "Everyday actions, politely · Samoan Language Resources",
+   "simpler": "Ali‘i means chief, and it's also \"sir\".",
+   "example": "At work: \"ali‘i tausi ma‘i\" is a male nurse, and \"tama‘ita‘i tausi ma‘i\" is a female nurse."
+  },
+  {
+   "kind": "read",
+   "title": "Death has its own careful words",
+   "body": "Oti is the plain word, and it sounds harsh about a person of rank. Maliu is the gentle one.",
+   "source": "Formal moments · NCEA Gagana Sāmoa",
+   "blank": "gentle",
+   "diagram": {
+    "type": "layers",
+    "parts": [
+     {
+      "name": "maliu",
+      "note": "a respectful word for anyone"
+     },
+     {
+      "name": "tu‘umālō",
+      "note": "for a high chief"
+     },
+     {
+      "name": "usufono",
+      "note": "for an orator"
+     }
+    ]
+   },
+   "simpler": "Use maliu if you aren't sure.",
+   "example": "In a message to a grieving family, choose maliu and not oti."
+  },
+  {
+   "kind": "quiz",
+   "title": "A notice says an orator has \"usufono\". What has happened?",
+   "options": [
+    "He has left a meeting early",
+    "He has called a village meeting",
+    "He has passed away"
+   ],
+   "answer": "He has passed away",
+   "body": "Usufono is the respectful word for an orator's death. Tu‘umālō is used for a high chief.",
+   "source": "Formal moments · NCEA Gagana Sāmoa",
+   "simpler": "It contains fono, meeting, but it's about a death.",
+   "example": "Knowing it could save you an awkward reply.",
+   "whys": [
+    "The word fono is in there, but it isn't about leaving.",
+    "That guess comes from fono too. The whole word means a death.",
+    ""
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "People play their own gifts down",
+   "body": "Someone giving a very fine mat may call it launiu, a coconut leaf. It keeps the giver from sounding proud.",
+   "source": "Formal moments · NCEA Gagana Sāmoa",
+   "blank": "coconut leaf",
+   "simpler": "Praise what others give, and shrink what you give.",
+   "example": "If someone says their mat is only a leaf, answer with praise."
+  },
+  {
+   "kind": "recall",
+   "title": "When would you say \"Vae atu!\"?",
+   "body": "As you're about to say something that might be out of place. It's a polite \"if I may say so\".",
+   "source": "Formal moments · NCEA Gagana Sāmoa",
+   "simpler": "Ask pardon, then speak.",
+   "example": "Use it before you disagree with someone older."
+  },
+  {
+   "kind": "read",
+   "title": "Ia mālū le vai i lou finagalo",
+   "body": "May your mind be like cool water. It asks someone for forgiveness. Finagalo is a respectful word for a person's wishes or mind.",
+   "source": "Formal moments · NCEA Gagana Sāmoa",
+   "blank": "forgiveness",
+   "simpler": "Let your feelings cool.",
+   "example": "A speaker says it after a mistake with someone's title."
+  },
+  {
+   "kind": "scenario",
+   "setup": "At a formal meeting you need the group to follow the decision everyone agreed on.",
+   "title": "Which opening is respectful?",
+   "options": [
+    "‘Aua le popole",
+    "Fa‘amolemole lau susuga",
+    "Sōia le tautala"
+   ],
+   "answer": "Fa‘amolemole lau susuga",
+   "body": "Lau susuga honours the person, and fa‘amolemole makes it a request.",
+   "source": "Formal moments · NCEA Gagana Sāmoa",
+   "simpler": "Please, honoured one, then the request.",
+   "example": "More formal speakers open with \"Malie maia lau susuga\".",
+   "whys": [
+    "That's \"don't worry\", which skips the request.",
+    "",
+    "That tells them to stop talking."
+   ]
+  }
+ ]
+}

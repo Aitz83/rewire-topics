@@ -1,0 +1,323 @@
+{
+ "deck": "Samoan 4: Mine, yours and questions",
+ "group": "Samoan",
+ "folder": "Language",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Samoan has four words for we",
+   "body": "Count the people first: two, or three and more. Then ask whether the person you're talking to is part of it.",
+   "source": "You, me and us · NCEA Gagana Sāmoa",
+   "blank": "Count",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "You're included",
+      "note": "You're not included"
+     },
+     {
+      "name": "tā‘ua (two of us)",
+      "note": "mā‘ua (two of us)"
+     },
+     {
+      "name": "tātou (three or more)",
+      "note": "mātou (three or more)"
+     }
+    ]
+   },
+   "simpler": "T words take you in. M words leave you out.",
+   "example": "\"‘Ia tātou tatalo\", let us pray, has everyone in the room praying."
+  },
+  {
+   "kind": "quiz",
+   "title": "Your cousin says \"‘O le ‘ā mātou ō i le maketi.\" Are you invited?",
+   "options": [
+    "No, it's them without you",
+    "Yes, you're part of it",
+    "Yes, but only you two"
+   ],
+   "answer": "No, it's them without you",
+   "body": "Mātou is we without the person being spoken to. Tātou would have you going too.",
+   "source": "You, me and us · NCEA Gagana Sāmoa",
+   "simpler": "Mātou leaves you at home.",
+   "example": "If you'd like to go, now's the time to say so.",
+   "whys": [
+    "",
+    "That would be tātou.",
+    "Just the two of you would be tā‘ua, or tā for short."
+   ]
+  },
+  {
+   "kind": "recall",
+   "title": "How do you say \"you\" to one person, two people, and a group?",
+   "body": "‘Oe is one person, ‘oulua is two and ‘outou is three or more.",
+   "source": "You, me and us · NCEA Gagana Sāmoa",
+   "simpler": "Lua is two, and you can hear it inside ‘oulua.",
+   "example": "That's why \"how are you?\" has three forms: ‘O ā mai oe, oulua, outou."
+  },
+  {
+   "kind": "read",
+   "title": "Some actions change when more people do them",
+   "body": "Alu is one person going, and ō is several. Moe is one person sleeping, and momoe is many.",
+   "source": "You, me and us · NCEA Gagana Sāmoa",
+   "blank": "several",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "One person",
+      "note": "More than one"
+     },
+     {
+      "name": "alu (go)",
+      "note": "ō (go)"
+     },
+     {
+      "name": "sau (come)",
+      "note": "ō mai (come)"
+     },
+     {
+      "name": "moe (sleep)",
+      "note": "momoe (sleep)"
+     },
+     {
+      "name": "nofo (sit, stay)",
+      "note": "nonofo (sit, stay)"
+     },
+     {
+      "name": "‘ai (eat)",
+      "note": "‘a‘ai (eat)"
+     }
+    ]
+   },
+   "simpler": "Often a middle piece gets doubled: mo-moe, no-nofo.",
+   "example": "\"‘Ua momoe uma le ‘āiga\" is \"the whole family's asleep\"."
+  },
+  {
+   "kind": "quiz",
+   "title": "You're calling a group of kids in for dinner. Which is right?",
+   "options": [
+    "Sau!",
+    "Ō mai!",
+    "Alu!"
+   ],
+   "answer": "Ō mai!",
+   "body": "Sau calls one person. Ō mai calls more than one.",
+   "source": "You, me and us · NCEA Gagana Sāmoa",
+   "simpler": "Sau for one, ō mai for many.",
+   "example": "Shout \"ō mai!\" from the door and see how fast they run.",
+   "whys": [
+    "Sau is for one person.",
+    "",
+    "Alu is go, and it sends one person away."
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Some things take o and others take a",
+   "body": "Use lo‘u for what's part of you: family, body, feelings, clothes, home. Use la‘u for what you own, make or do.",
+   "source": "Mine and yours · NCEA Gagana Sāmoa",
+   "blank": "own",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Lo‘u (my)",
+      "note": "La‘u (my)"
+     },
+     {
+      "name": "lo‘u tinā, my mother",
+      "note": "la‘u galuega, my work"
+     },
+     {
+      "name": "lo‘u lima, my hand",
+      "note": "la‘u tusi, my book"
+     },
+     {
+      "name": "lo‘u ofu, my clothes",
+      "note": "la‘u mea‘ai, my food"
+     },
+     {
+      "name": "lo‘u fale, my house",
+      "note": "la‘u upu, my word"
+     }
+    ]
+   },
+   "simpler": "O for close to you. A for things you control.",
+   "example": "Your hand is lo‘u lima, and the pen in it is la‘u peni."
+  },
+  {
+   "kind": "quiz",
+   "title": "How do you say \"my food\"?",
+   "options": [
+    "lo‘u mea‘ai",
+    "o‘u mea‘ai",
+    "la‘u mea‘ai"
+   ],
+   "answer": "la‘u mea‘ai",
+   "body": "Food takes the a form, with work, tools and things you own.",
+   "source": "Mine and yours · NCEA Gagana Sāmoa",
+   "simpler": "Food is something you have, so use a.",
+   "example": "Guard your plate: \"‘O la‘u mea‘ai!\"",
+   "whys": [
+    "The o form is for family, body, feelings, clothes and home.",
+    "That's the o form for more than one thing.",
+    ""
+   ]
+  },
+  {
+   "kind": "recall",
+   "title": "What are \"your\" and \"their\", for one owner?",
+   "body": "Your is lou or lau. His, her or their is lona or lana. The o or a follows the same rule as lo‘u and la‘u.",
+   "source": "Mine and yours · NCEA Gagana Sāmoa",
+   "simpler": "Only the end changes: lo‘u, lou, lona.",
+   "example": "Lou igoa is your name, and lau galuega is your job."
+  },
+  {
+   "kind": "read",
+   "title": "Drop the l for more than one thing",
+   "body": "La‘u tusi is my book, and a‘u tusi is my books. Lo‘u becomes o‘u in the same way.",
+   "source": "Mine and yours · NCEA Gagana Sāmoa",
+   "blank": "books",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "One thing",
+      "note": "More than one"
+     },
+     {
+      "name": "la‘u tusi (my book)",
+      "note": "a‘u tusi (my books)"
+     },
+     {
+      "name": "lau tusi (your book)",
+      "note": "au tusi (your books)"
+     },
+     {
+      "name": "lona ofu (their garment)",
+      "note": "ona ofu (their clothes)"
+     }
+    ]
+   },
+   "simpler": "It's the same trick as le: lose the l and there are more.",
+   "example": "Hear \"a‘u tusi\" and you know it's a pile."
+  },
+  {
+   "kind": "scenario",
+   "setup": "You're showing a friend a photo of your mum and your car.",
+   "title": "Which pair is right?",
+   "options": [
+    "lo‘u tinā and la‘u ta‘avale",
+    "la‘u tinā and lo‘u ta‘avale",
+    "lo‘u tinā and lo‘u ta‘avale"
+   ],
+   "answer": "lo‘u tinā and la‘u ta‘avale",
+   "body": "Family takes o. Property such as a car takes a.",
+   "source": "Mine and yours · NCEA Gagana Sāmoa",
+   "simpler": "Mum is o, and the car is a.",
+   "example": "The same goes for lo‘u ‘āiga and la‘u komipiuta.",
+   "whys": [
+    "",
+    "They're swapped round.",
+    "The mother is right, but a car is property."
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "A handful of question words covers most things",
+   "body": "Ā is what, ai is who and fea is where. ‘Aiseā is why, and fa‘apefea is how.",
+   "source": "Asking questions · NCEA Gagana Sāmoa",
+   "blank": "why",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "Question words",
+      "note": "ask with these"
+     },
+     {
+      "name": "ā",
+      "note": "what"
+     },
+     {
+      "name": "ai",
+      "note": "who"
+     },
+     {
+      "name": "fea",
+      "note": "where"
+     },
+     {
+      "name": "āfea",
+      "note": "when, in the future"
+     },
+     {
+      "name": "‘aiseā",
+      "note": "why"
+     },
+     {
+      "name": "fa‘apefea",
+      "note": "how"
+     }
+    ]
+   },
+   "simpler": "Learn ā, ai and fea first.",
+   "example": "\"‘O ai lou igoa?\" asks for a name with who, and not what."
+  },
+  {
+   "kind": "read",
+   "title": "Questions about place often end in ai",
+   "body": "\"‘O fea e te nofo ai?\" is \"where do you live?\" The ai points back to fea, the place.",
+   "source": "Asking questions · NCEA Gagana Sāmoa",
+   "blank": "live",
+   "simpler": "Put where at the front and ai at the back.",
+   "example": "\"‘O fea e te faigaluega ai?\" is \"where do you work?\""
+  },
+  {
+   "kind": "recall",
+   "title": "When do you use anafea and when āfea?",
+   "body": "Anafea asks about the past. Āfea asks about the future.",
+   "source": "Asking questions · NCEA Gagana Sāmoa",
+   "simpler": "Ana- looks back, as in ananafi, yesterday.",
+   "example": "\"E te toe sau āfea?\" is \"when will you come again?\""
+  },
+  {
+   "kind": "read",
+   "title": "A yes or no question can keep the same words",
+   "body": "\"‘Ua ‘uma le fono\" is \"the meeting's finished\". Lift your voice at the end and it's a question.",
+   "source": "Asking questions · NCEA Gagana Sāmoa",
+   "blank": "voice",
+   "simpler": "The tune does the work.",
+   "example": "\"‘Ua ē ‘ai?\" is only a question because of how you say it."
+  },
+  {
+   "kind": "quiz",
+   "title": "Someone asks \"E fia ou tausaga?\" What do they want to know?",
+   "options": [
+    "Your birthday",
+    "Your job",
+    "Your age"
+   ],
+   "answer": "Your age",
+   "body": "Fia is how many, and tausaga is year. How many are your years?",
+   "source": "Asking questions · NCEA Gagana Sāmoa",
+   "simpler": "How many years have you got?",
+   "example": "Kids at a family event ask this one straight away.",
+   "whys": [
+    "A birthday is aso fānau.",
+    "Your job is lau galuega.",
+    ""
+   ]
+  },
+  {
+   "kind": "recall",
+   "title": "Ask someone if they like rugby.",
+   "body": "E te fiafia i le lakapī? Fiafia is happy, and with i it means to like something.",
+   "source": "Asking questions · NCEA Gagana Sāmoa",
+   "simpler": "Are you happy with it?",
+   "example": "Answer \"‘Ioe, ‘ou te fiafia i ai\", yes, I like it."
+  }
+ ]
+}

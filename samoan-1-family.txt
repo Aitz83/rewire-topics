@@ -1,0 +1,50 @@
+D Samoan 1: Family and home
+G Samoan
+F Language
+S Family words · NCEA Gagana Sāmoa
+R ‘Āiga is bigger than one household | ‘Āiga means family. Add potopoto and it's the extended family: aunties, uncles, cousins and everyone else who belongs.
+B potopoto
+E Your ‘āiga is everyone at the reunion, not only the people you live with. | "Lo‘u ‘āiga" is "my family".
+R A son or daughter has two names | A father's son is atali‘i, and his daughter is afafine. A mother's son is tama tama, and her daughter is tama teine.
+B atali‘i
+V compare | A father says: A mother says | atali‘i (son): tama tama (son) | afafine (daughter): tama teine (daughter)
+E There's one word for Dad's child and another for Mum's. | A father talks about his afafine. Her mother, talking about the same girl, says tama teine.
+Q A mother is talking about her son. Which word fits? | atali‘i | *tama tama | afafine | A mother's son is tama tama. Atali‘i is what a father calls his son.
+E The word follows the parent who's speaking. | At the same table, a boy can be his father's atali‘i and his mother's tama tama.
+N That's the word for a father's son. | That's a father's daughter.
+R Aunties and uncles are named by how they're related | Your mother's sister is uso o lo‘u tinā. Your father's sister is tuafafine o lo‘u tamā. You say whose sister or brother they are.
+B tuafafine
+V compare | In Samoan: In English | uso o lo‘u tinā: my mother's sister | tuagane o lo‘u tinā: my mother's brother | uso o lo‘u tamā: my father's brother | tuafafine o lo‘u tamā: my father's sister
+E Uso is a brother's brother or a sister's sister. Tuagane and tuafafine cross over. | You introduce a man as "tuagane o lo‘u tinā", and everyone knows which side of the family he's from.
+C How do you say grandmother and grandfather? | Tinā matua and tamā matua. Matua means old, or grown. Many people also say mama and papa.
+E They're the older mother and the older father. | A child might run past you calling "Papa!" to their grandfather.
+Q Your cousin says she's the ulumatua. What is she telling you? | She's the youngest | She's the only girl | *She's the eldest | Ulumatua is the oldest child. Uī‘i is the youngest.
+E Ulumatua comes first and uī‘i comes last. | At a family meeting, the ulumatua is often asked to help organise everyone.
+N The youngest child is uī‘i. | Ulumatua is about birth order, and a boy can be one too.
+C What are the words for cousin and for husband or wife? | Tausoga is cousin. To‘alua is a husband, wife or partner.
+E To‘alua is built from lua, two: the pair of you. | You can say "‘o lo‘u tausoga", this is my cousin, at almost any Samoan event.
+S At home · Samoan Language Resources
+R Rooms start with potu | Potu is room. Add what you do there: potumoe is for sleeping, potumālōlō is for resting, and potutā‘ele is for washing.
+B sleeping
+V hub | Potu: room | potumoe: bedroom | potumālōlō: sitting room | potutā‘ele: bathroom | potu‘ai: dining room
+E Learn potu, then swap the ending. | Moe is sleep, so potumoe has to be the bedroom.
+C Name four things around the house: door, window, table, chair. | Faitoto‘a is door, fa‘amalama is window, laulau is table and nofoa is chair.
+E Nofoa comes from nofo, to sit, so it's the thing you sit on. | Touch each one as you walk past and say its name.
+Q Someone smiles and says "Nofo i lalo." What should you do? | *Sit down | Come inside | Wait outside | Nofo is sit, and i lalo is down.
+E Nofo is sit or stay, and lalo is down or under. | You'll hear it as soon as you walk into someone's house.
+N Come in would use ulufale, which means enter. | Outside is fafo, and it isn't in the sentence.
+C How do you say "switch on the light" and "switch off the light"? | Kī le mōlī is switch it on. Tapē le mōlī is switch it off.
+E Kī comes from the English "key". Mōlī is light. | Add fa‘amolemole to make it kinder: "Kī le mōlī, fa‘amolemole."
+P It's cold and windy. You want a child to close the door. | What do you say? | Tatala le faitoto‘a | *Tapuni le faitoto‘a | Tapē le mōlī | Tapuni is close. Tatala is open, which would let in more cold air.
+E Tatala opens and tapuni closes. | Both work for windows too: "Tapuni le fa‘amalama."
+N Tatala means open, so the child would open it wider. | This asks them to switch off the light.
+S How you feel · Ministry for Pacific Peoples
+R ‘Ua ou says how you feel now | ‘Ua ou fiafia is I'm happy. ‘Ua ou lelavā is I'm tired, and ‘ua ou ma‘i is I'm sick.
+B happy
+V compare | Samoan: English | ‘Ua ou fiafia: I'm happy | ‘Ua ou lelavā: I'm tired | ‘Ua ou ma‘i: I'm sick | ‘Ua ou ma‘alili: I'm cold
+E Start with ‘ua ou, then add one word for the feeling. | You get home after a long shift and say "‘ua ou lelavā".
+R Fia means you want to do something | Fia ‘ai is hungry, or wanting to eat. Fia inu is thirsty, or wanting to drink. Fia moe is sleepy, or wanting to sleep.
+B hungry
+E Put fia in front of the thing your body wants. | "‘Ua ou fia ‘ai" is "I'm hungry".
+C You've had enough to eat. How do you say "I'm full"? | ‘Ua ou mā‘ona.
+E Mā‘ona means full and satisfied. | An aunty reaches for your plate again. "‘Ua ou mā‘ona, fa‘afetai" is "I'm full, thank you".

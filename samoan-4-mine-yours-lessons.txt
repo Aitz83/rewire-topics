@@ -1,0 +1,54 @@
+D Samoan 4: Mine, yours and questions
+G Samoan
+F Language
+
+L We, you and mine | You, me and us | Mine and yours
+S Start here · NCEA Gagana Sāmoa
+R There's a we with you and a we without you | Tātou is all of us, and you're in it. Mātou is us, but not you.
+B all
+V compare | You're in: You're out | tātou (all of us): mātou (us, not you) | tā‘ua (you and me): mā‘ua (the two of us, not you)
+E T takes you in. M leaves you out. | "Tātou ō!" gets you off the couch. Let's go!
+W Tātou: We, including you, for three or more. | Mātou: We, but not you, for three or more.
+R My can be lo‘u or la‘u | Lo‘u goes with family, your body and your home. La‘u goes with your work, your food and your things.
+B home
+V compare | Lo‘u: La‘u | lo‘u tinā, my mother: la‘u galuega, my job | lo‘u fale, my house: la‘u mea‘ai, my food
+E O for close to you, a for what you have or do. | You say lo‘u ‘āiga for your family and la‘u tusi for your book.
+W Lo‘u: My, for family, body and home. | La‘u: My, for work, food and things.
+R Your follows the same rule | Lou igoa is your name. Lau galuega is your job.
+B job
+E Lo‘u and lou, la‘u and lau. Listen for the catch. | "‘O ai lou igoa?" asks for your name.
+W Lou: Your, in the o group. | Lau: Your, in the a group.
+Q "Tātou ō i le lotu." Who's going to church? | *Everyone, and you too | The others, but not you | Only the person talking | Tātou includes the person being spoken to.
+E If it starts with t, get your shoes. | You've just been invited, or told.
+N That would be mātou. | One person would be ‘ou.
+Q Which is "my family"? | la‘u ‘āiga | *lo‘u ‘āiga | lau ‘āiga | Family takes the o form.
+E Family is close to you, so use o. | Use it when you introduce everyone at the table.
+N La‘u is for work, food and things. | Lau is your, and it's the a group as well.
+Q "‘O le ā lau galuega?" What's being asked? | Your name | Your age | *Your job | Galuega is work, and lau is your.
+E What is your work? | Answer with "‘O a‘u ‘o le…" and your job.
+N Name is igoa. | Age is asked with tausaga, years.
+
+L Ask me anything | Asking questions
+S Start here too · NCEA Gagana Sāmoa
+R Three question words do most of the work | ‘O ā is what, ‘o ai is who and ‘o fea is where.
+B who
+V layers | ‘O le ā: What is | ‘O ai: Who is | ‘O fea: Where is
+E What, who, where. | Point and ask "‘O le ā lea?", what's this?
+W Ā: What. | Ai: Who. | Fea: Where.
+R Ask about one person with e te | E te is you, for an action. "E te fiafia i le lakapī?" is "do you like rugby?"
+B rugby
+E E te is you, doing something. | "‘O fea e te nofo ai?" is "where do you live?"
+W E te: You, before an action. | Fiafia i: To like.
+R Ask how many with fia | "E fia le tau?" asks a price. "E fia ou tausaga?" asks someone's age.
+B price
+E Fia always wants a number back. | For people, it's to‘afia: how many people?
+W Fia: How many, or how much. | Tausaga: Year.
+Q What does "‘O fea e te nofo ai?" ask? | *Where you live | Who you live with | What you're doing | Fea is where, and nofo is stay or live.
+E Where do you stay? | It's often the second question after your name.
+N Who is ai on its own at the front: ‘o ai. | What is ā.
+Q You want to know who someone is. How does your question start? | ‘O fea | ‘O le ā | *‘O ai | Ai is who.
+E Ai at the front asks for a person. | "‘O ai lea?" is "who's this?"
+N Fea asks where. | ‘O le ā asks what something is.
+Q Which question wants a number? | ‘O ai lou igoa? | *E fia le tau? | ‘O fea le fale? | Fia asks how many or how much.
+E Hear fia, think number. | "E fia ou tausaga?" wants a number too.
+N That wants a name. | That wants a place.

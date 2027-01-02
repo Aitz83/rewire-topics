@@ -1,0 +1,62 @@
+D Samoan 3: Building sentences
+G Samoan
+F Language
+S The order of words · Simon Fraser University
+R Samoan sentences start with what happened | English says who, then what they did. Samoan usually says the time marker, the action, then who did it: "Sā alu le teine i le fale."
+B action
+V flow | Sā: It's in the past | alu: go | le teine: the girl | i le fale: to the house
+E Went, the girl, to the house. | You want to say "the girl went to the house", so start with sā alu.
+O Build "The boy loves the girl", one piece at a time. | E | alofa | le tama | i le teine | The marker e comes first, then the action, then who does it, then who it's for.
+E Marker, action, who, then the rest. | "E alofa le tama i le teine." Swap the names and you have a new sentence.
+R Short words for I and you jump in front of the action | "Sā alu le teine" is "the girl went". "Sā ou alu" is "I went". The little word slips in before alu.
+B alu
+V compare | A name or noun comes after: A short pronoun comes before | Sā alu le teine (the girl went): Sā ou alu (I went) | Sā alu le tama (the boy went): Sā ia alu (he or she went)
+E Full names wait at the back, and short pronouns push in. | Tell someone about your weekend with "sā ou alu i…" and the place.
+C Say it in Samoan: "I live in Apia." | ‘Ou te nofo i Apia. Nofo is sit, stay or live.
+E I, then te, then the action, then the place. | The same pattern gives you "‘ou te sau mai Niu Sila", I come from New Zealand.
+Q Which is the right way to say "I went to church"? | Alu sā ou i le lotu | Sā alu ou i le lotu | *Sā ou alu i le lotu | The marker sā leads, then ou, then the action alu.
+E Marker, me, action, place. | Someone asks why you missed breakfast: "Sā ou alu i le lotu."
+N The marker has to come first. | The short ou goes before the action, and not after it.
+S Time markers · NCEA Gagana Sāmoa
+R A small word at the front tells you when | Sā and na are past. ‘O lo‘o is happening right now. ‘O le ‘ā is still to come.
+B past
+V flow | sā, na: It happened | ‘ua: It has happened, or things are like this now | ‘o lo‘o: It's happening right now | e, te: It's generally true | ‘o le ‘ā: It will happen
+E The action word stays the same. Only the front changes. | Alu is go in all of them: sā alu, ‘ua alu, ‘o lo‘o alu, e alu, ‘o le ‘ā alu.
+R ‘Ua says things have changed | Use ‘ua when something has happened and it matters now. "‘Ua alu le fafine" is "the woman has gone", so she isn't here.
+B now
+E Something has changed, and you're looking at the result. | "‘Ua timu" says it's raining, and it wasn't before.
+Q Your brother says "‘O lo‘o moe le pepe." What's going on? | The baby slept yesterday | *The baby is sleeping right now | The baby will sleep soon | ‘O lo‘o means it's happening as you speak.
+E ‘O lo‘o is "in the middle of it". | It's a hint to keep your voice down.
+N That would use sā or na. | That would use ‘o le ‘ā.
+C Say it in Samoan: "The day will be hot." | ‘O le ‘ā vevela le aso. Vevela is hot and aso is day.
+E Future marker, then hot, then the day. | Change one word for "the day will be cold": ‘o le ‘ā mālūlū le aso.
+R One small mark splits "what is" from "will" | ‘O le ā means what is. ‘O le ‘ā, with a catch before the last ā, means will.
+B catch
+V compare | ‘O le ā, what is: ‘O le ‘ā, will | ‘O le ā lea? (What is this?): ‘O le ‘ā timu. (It will rain.) | ‘O le ā lau galuega? (What's your job?): ‘O le ‘ā vevela le aso. (The day will be hot.)
+E Listen for the tiny stop before the last ā. | "‘O le ā lau galuega?" asks "what's your job?"
+P You're telling your aunty about last night's dinner. | Which marker starts your sentences? | ‘O le ‘ā | *Sā | ‘O lo‘o | The dinner is over, so you need the past marker. Na works as well.
+E It's finished, so use sā. | "Sā ou alu i le fale‘aiga" is "I went to the restaurant".
+N That's for things still to come. | That's for things happening as you speak.
+S Saying no · Wikipedia
+R Put lē before the action to say not | E lelei is it's good. E lē lelei is it's not good. "‘Ou te lē alu" is "I'm not going".
+B good
+V compare | Yes: No | E lelei (it's good): E lē lelei (it's not good) | ‘Ou te alu (I go): ‘Ou te lē alu (I don't go)
+E Marker, then lē, then the action. | You can't make a family barbecue: "‘Ou te lē alu."
+C What's the difference between le and lē? | Le is the. Lē, held longer, is not.
+E The long one says no. | Rush it and "‘ou te lē alu" loses its no, so hold that ē.
+R Le‘i means not yet | Lē is simply not. Le‘i says it hasn't happened so far, but it still might.
+B might
+E Not yet, as opposed to no. | The washing's still wet: "E le‘i mago ofu lā", those clothes aren't dry yet.
+Q What does "E leai se mea" mean? | It isn't good | *There's nothing | Don't do that | Leai here means there isn't any, and mea is thing.
+E Leai is no, and it's also none. | You open an empty fridge: "E leai se mea!"
+N Not good is e lē lelei. | Don't is ‘aua.
+C How do you tell someone not to do something? | Start with ‘aua for don't, as in "‘Aua le ulavale", don't be naughty. Sōia is for something they've already started: stop it.
+E ‘Aua comes before they start and sōia comes after. | "Sōia e te faitala!" is "stop gossiping!"
+S One or many · NCEA Gagana Sāmoa
+R Take the away and you get more than one | Le lā‘au is the tree. Lā‘au, with nothing in front, is trees. There's no s on the end to help you.
+B trees
+V compare | One: More than one | le lā‘au (the tree): lā‘au (the trees) | se peni (a pen): ni peni (some pens)
+E No le usually means many. | "‘O le tusi" is the book, and "‘o tusi" is books.
+Q Any pen will do. What do you ask for? | ‘Aumai le peni | *‘Aumai se peni | ‘Aumai ni peni | Se is a, so any one pen is fine. Le would mean one certain pen.
+E Le is that one, and se is any one. | You need to sign a card and don't mind whose pen it is.
+N Le is the pen you both know about. | Ni asks for more than one.

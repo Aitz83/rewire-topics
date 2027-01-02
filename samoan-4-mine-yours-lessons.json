@@ -1,0 +1,309 @@
+{
+ "deck": "Samoan 4: Mine, yours and questions",
+ "group": "Samoan",
+ "folder": "Language",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "There's a we with you and a we without you",
+   "body": "Tātou is all of us, and you're in it. Mātou is us, but not you.",
+   "source": "Start here · NCEA Gagana Sāmoa",
+   "lesson": "We, you and mine",
+   "opens": [
+    "You, me and us",
+    "Mine and yours"
+   ],
+   "blank": "all",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "You're in",
+      "note": "You're out"
+     },
+     {
+      "name": "tātou (all of us)",
+      "note": "mātou (us, not you)"
+     },
+     {
+      "name": "tā‘ua (you and me)",
+      "note": "mā‘ua (the two of us, not you)"
+     }
+    ]
+   },
+   "simpler": "T takes you in. M leaves you out.",
+   "example": "\"Tātou ō!\" gets you off the couch. Let's go!",
+   "words": [
+    {
+     "name": "Tātou",
+     "note": "We, including you, for three or more."
+    },
+    {
+     "name": "Mātou",
+     "note": "We, but not you, for three or more."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "My can be lo‘u or la‘u",
+   "body": "Lo‘u goes with family, your body and your home. La‘u goes with your work, your food and your things.",
+   "source": "Start here · NCEA Gagana Sāmoa",
+   "lesson": "We, you and mine",
+   "blank": "home",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Lo‘u",
+      "note": "La‘u"
+     },
+     {
+      "name": "lo‘u tinā, my mother",
+      "note": "la‘u galuega, my job"
+     },
+     {
+      "name": "lo‘u fale, my house",
+      "note": "la‘u mea‘ai, my food"
+     }
+    ]
+   },
+   "simpler": "O for close to you, a for what you have or do.",
+   "example": "You say lo‘u ‘āiga for your family and la‘u tusi for your book.",
+   "words": [
+    {
+     "name": "Lo‘u",
+     "note": "My, for family, body and home."
+    },
+    {
+     "name": "La‘u",
+     "note": "My, for work, food and things."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Your follows the same rule",
+   "body": "Lou igoa is your name. Lau galuega is your job.",
+   "source": "Start here · NCEA Gagana Sāmoa",
+   "lesson": "We, you and mine",
+   "blank": "job",
+   "simpler": "Lo‘u and lou, la‘u and lau. Listen for the catch.",
+   "example": "\"‘O ai lou igoa?\" asks for your name.",
+   "words": [
+    {
+     "name": "Lou",
+     "note": "Your, in the o group."
+    },
+    {
+     "name": "Lau",
+     "note": "Your, in the a group."
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "\"Tātou ō i le lotu.\" Who's going to church?",
+   "options": [
+    "Everyone, and you too",
+    "The others, but not you",
+    "Only the person talking"
+   ],
+   "answer": "Everyone, and you too",
+   "body": "Tātou includes the person being spoken to.",
+   "source": "Start here · NCEA Gagana Sāmoa",
+   "lesson": "We, you and mine",
+   "simpler": "If it starts with t, get your shoes.",
+   "example": "You've just been invited, or told.",
+   "whys": [
+    "",
+    "That would be mātou.",
+    "One person would be ‘ou."
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "Which is \"my family\"?",
+   "options": [
+    "la‘u ‘āiga",
+    "lo‘u ‘āiga",
+    "lau ‘āiga"
+   ],
+   "answer": "lo‘u ‘āiga",
+   "body": "Family takes the o form.",
+   "source": "Start here · NCEA Gagana Sāmoa",
+   "lesson": "We, you and mine",
+   "simpler": "Family is close to you, so use o.",
+   "example": "Use it when you introduce everyone at the table.",
+   "whys": [
+    "La‘u is for work, food and things.",
+    "",
+    "Lau is your, and it's the a group as well."
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "\"‘O le ā lau galuega?\" What's being asked?",
+   "options": [
+    "Your name",
+    "Your age",
+    "Your job"
+   ],
+   "answer": "Your job",
+   "body": "Galuega is work, and lau is your.",
+   "source": "Start here · NCEA Gagana Sāmoa",
+   "lesson": "We, you and mine",
+   "simpler": "What is your work?",
+   "example": "Answer with \"‘O a‘u ‘o le…\" and your job.",
+   "whys": [
+    "Name is igoa.",
+    "Age is asked with tausaga, years.",
+    ""
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Three question words do most of the work",
+   "body": "‘O ā is what, ‘o ai is who and ‘o fea is where.",
+   "source": "Start here too · NCEA Gagana Sāmoa",
+   "lesson": "Ask me anything",
+   "opens": [
+    "Asking questions"
+   ],
+   "blank": "who",
+   "diagram": {
+    "type": "layers",
+    "parts": [
+     {
+      "name": "‘O le ā",
+      "note": "What is"
+     },
+     {
+      "name": "‘O ai",
+      "note": "Who is"
+     },
+     {
+      "name": "‘O fea",
+      "note": "Where is"
+     }
+    ]
+   },
+   "simpler": "What, who, where.",
+   "example": "Point and ask \"‘O le ā lea?\", what's this?",
+   "words": [
+    {
+     "name": "Ā",
+     "note": "What."
+    },
+    {
+     "name": "Ai",
+     "note": "Who."
+    },
+    {
+     "name": "Fea",
+     "note": "Where."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Ask about one person with e te",
+   "body": "E te is you, for an action. \"E te fiafia i le lakapī?\" is \"do you like rugby?\"",
+   "source": "Start here too · NCEA Gagana Sāmoa",
+   "lesson": "Ask me anything",
+   "blank": "rugby",
+   "simpler": "E te is you, doing something.",
+   "example": "\"‘O fea e te nofo ai?\" is \"where do you live?\"",
+   "words": [
+    {
+     "name": "E te",
+     "note": "You, before an action."
+    },
+    {
+     "name": "Fiafia i",
+     "note": "To like."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Ask how many with fia",
+   "body": "\"E fia le tau?\" asks a price. \"E fia ou tausaga?\" asks someone's age.",
+   "source": "Start here too · NCEA Gagana Sāmoa",
+   "lesson": "Ask me anything",
+   "blank": "price",
+   "simpler": "Fia always wants a number back.",
+   "example": "For people, it's to‘afia: how many people?",
+   "words": [
+    {
+     "name": "Fia",
+     "note": "How many, or how much."
+    },
+    {
+     "name": "Tausaga",
+     "note": "Year."
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "What does \"‘O fea e te nofo ai?\" ask?",
+   "options": [
+    "Who you live with",
+    "Where you live",
+    "What you're doing"
+   ],
+   "answer": "Where you live",
+   "body": "Fea is where, and nofo is stay or live.",
+   "source": "Start here too · NCEA Gagana Sāmoa",
+   "lesson": "Ask me anything",
+   "simpler": "Where do you stay?",
+   "example": "It's often the second question after your name.",
+   "whys": [
+    "Who is ai on its own at the front: ‘o ai.",
+    "",
+    "What is ā."
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "You want to know who someone is. How does your question start?",
+   "options": [
+    "‘O ai",
+    "‘O fea",
+    "‘O le ā"
+   ],
+   "answer": "‘O ai",
+   "body": "Ai is who.",
+   "source": "Start here too · NCEA Gagana Sāmoa",
+   "lesson": "Ask me anything",
+   "simpler": "Ai at the front asks for a person.",
+   "example": "\"‘O ai lea?\" is \"who's this?\"",
+   "whys": [
+    "",
+    "Fea asks where.",
+    "‘O le ā asks what something is."
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "Which question wants a number?",
+   "options": [
+    "‘O ai lou igoa?",
+    "E fia le tau?",
+    "‘O fea le fale?"
+   ],
+   "answer": "E fia le tau?",
+   "body": "Fia asks how many or how much.",
+   "source": "Start here too · NCEA Gagana Sāmoa",
+   "lesson": "Ask me anything",
+   "simpler": "Hear fia, think number.",
+   "example": "\"E fia ou tausaga?\" wants a number too.",
+   "whys": [
+    "That wants a name.",
+    "",
+    "That wants a place."
+   ]
+  }
+ ]
+}

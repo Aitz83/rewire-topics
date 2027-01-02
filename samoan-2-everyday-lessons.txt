@@ -1,0 +1,53 @@
+D Samoan 2: Everyday talk
+G Samoan
+F Language
+
+L At the table and the shop | Food and shopping
+S Start here · NCEA Gagana Sāmoa
+R Mea‘ai is food | Mea is thing and ‘ai is eat, so food is an eating thing. Vai is water.
+B water
+E Samoan builds words out of smaller ones. | "‘Aumai ni mea‘ai" is "bring some food".
+W Mea: Thing. | ‘Ai: Eat. | Mea‘ai: Food. | Vai: Water.
+R Mai comes to you and atu goes away | ‘Aumai is bring it here. Fa‘atau mai is buy, and fa‘atau atu is sell.
+B bring
+V compare | Mai, towards me: Atu, away from me | fa‘atau mai (buy): fa‘atau atu (sell) | sau mai (come here): alu atu (go away)
+E Picture the thing moving to you or away from you. | When you buy fish, the fish comes to you: fa‘atau mai.
+W Mai: Towards the speaker. | Atu: Away from the speaker. | Fa‘atau: Trade for money.
+R Ask the price with E fia le tau? | Fia is how much, and tau is price or cost. Listen for a number in the answer.
+B number
+E One short question works for anything you can point at. | "E fia le tau?" "Lima talā." Five dollars.
+W Fia: How many, or how much. | Tau: Price. | Talā: Dollar.
+Q Fa‘atau mai or fa‘atau atu: which is buy? | *Fa‘atau mai | Fa‘atau atu | They both mean buy | Mai is towards you, and what you buy comes to you.
+E Mai brings it home. | You do fa‘atau mai at the supermarket.
+N Atu sends the goods away, so it's sell. | The little word at the end flips the meaning.
+Q What does "E fia le tau?" ask? | How many people | *How much it costs | What time it is | Tau is price, so you're asking for the cost.
+E Fia asks for a number, and tau says it's a price. | Ask it before the fish gets wrapped.
+N People are counted with to‘a, as in to‘afia. | The time is "‘Ua tā se fia?"
+Q What is mea‘ai? | Water | A price | *Food | It's mea, thing, plus ‘ai, eat.
+E An eating thing. | There's always mea‘ai at a family event.
+N Water is vai. | Price is tau.
+
+L When and where | Time and days | Getting around
+S Start here too · Ministry for Pacific Peoples
+R Aso is day and pō is night | Aso also starts the name of each weekday. Sunday is Aso Sā, as sā means sacred.
+B sacred
+E Spot Aso and you know it's a day. | "Manuia le aso" is "have a good day".
+W Aso: Day. | Pō: Night. | Sā: Sacred, or not allowed.
+R Ananafi, le aso nei, taeao | That's yesterday, today and tomorrow. Taeao also means morning.
+B morning
+V flow | Ananafi: Yesterday | Le aso nei: Today | Taeao: Tomorrow
+E Three words let you place almost any event. | "Feiloa‘i taeao": see you tomorrow.
+W Ananafi: Yesterday. | Le aso nei: Today. | Taeao: Tomorrow, or morning.
+R ‘O fea asks where | Say ‘o fea, then the place. Fale is building, and it starts lots of place names.
+B building
+E Where is, then the thing you want. | "‘O fea le fale‘oloa?" is "where's the shop?"
+W ‘O fea: Where is. | Fale: House or building. | Fale‘oloa: Shop.
+Q Your friend says "Feiloa‘i taeao." When will you see them? | Later tonight | Yesterday | *Tomorrow | Feiloa‘i is meet, and taeao here is tomorrow.
+E Meet plus tomorrow. | It's an easy way to end a chat with someone you see every day.
+N Night is pō. | Yesterday is ananafi, and you can't arrange to meet then.
+Q Which day is Aso Sā? | Saturday | *Sunday | Monday | Sā is sacred, and it's the day for church.
+E The sacred day. | Much of Samoa slows down on Aso Sā.
+N Saturday is Aso To‘ona‘i. | Monday is Aso Gafua.
+Q What is "‘O fea le fale‘oloa?" asking? | *Where the shop is | Who owns the shop | When the shop opens | ‘O fea is where, and fale‘oloa is shop.
+E Fea always asks about a place. | Change the last word to find a bank or a church.
+N Who is ‘o ai. | When is āfea.

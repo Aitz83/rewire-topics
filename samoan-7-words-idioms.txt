@@ -1,0 +1,75 @@
+D Samoan 7: Word building and idioms
+G Samoan
+F Language
+S Building words · Ministry for Pacific Peoples
+R Fa‘a- makes something happen | Lelei is good and fa‘alelei is improve. Mamā is clean and fa‘amamā is to clean.
+B improve
+V compare | Without fa‘a-: With fa‘a- | lelei (good): fa‘alelei (improve) | mamā (clean): fa‘amamā (to clean) | mālosi (strong): fa‘amālosi (strengthen) | galo (forget): fa‘agalo (make someone forget)
+E Fa‘a- turns what something is into making it so. | You've shouted fa‘amālosi at a game. It's "be strong".
+R Fa‘a- can also mean in the way of, or how many times | Fa‘asāmoa is the Samoan way. Fa‘alua is twice, and fa‘atolu is three times.
+B twice
+E In the style of, or a number of times. | "Sā ou alu fa‘alua" is "I went twice".
+R -ga turns an action into a thing | Galue is to work and galuega is a job. Amata is to begin and amataga is the beginning.
+B beginning
+V compare | The action: The thing | galue (to work): galuega (work, a job) | amata (to begin): amataga (the beginning) | fa‘aipoipo (to marry): fa‘aipoipoga (a wedding) | moe (to sleep): moega (a bed)
+E Add -ga and you can put le in front. | "I le amataga" is "in the beginning", as the Bible opens.
+C Palapala is mud and loi is an ant. What do palapalā and lōia mean? | Palapalā is muddy and lōia is covered in ants. The extra a means covered in, or full of.
+E Mud becomes muddy. | You left the sugar out, and now it's lōia.
+Q Fai is do, and -gofie means easy. A road is faigatā. What's it like? | It's short and easy | It's new and wide | *It's hard going | -gatā is the opposite of -gofie, so faigatā is difficult.
+E -gofie is easy and -gatā is hard. | Taugofie, easy price, is cheap. Taugatā, hard price, is dear.
+N Easy would be faigofie. | New is fou and wide is lautele.
+R Fe- and -a‘i put two sides together | Sui is swap and fesuia‘i is swap with each other. Feiloa‘i is meet, which takes two as well.
+B swap with each other
+V compare | One side: Both sides | sui (change, swap): fesuia‘i (swap with each other) | lagolago (support): felagolagoma‘i (lean on each other) | fīnau (argue): fefīnaua‘i (argue with each other)
+E Wrap the action in fe- and -a‘i and it goes both ways. | Felagolagoma‘i is a good word for a family, or for a team.
+Q You know fa‘atau is buy or sell. What would fefa‘ataua‘iga be? | A shop | *Trade | A price | Fe- and -a‘i make it go both ways, and -ga turns it into a thing: buying and selling with each other.
+E Take it apart: both ways, buy and sell, the thing. | You'll meet it in news about countries and business.
+N A shop is fale‘oloa. | Price is tau.
+R Doubling changes how much or how many | Savali is one person walking, and savavali is several. Savalivali is a stroll.
+B stroll
+V compare | The doubling: What it does | savali, savavali: one walks, many walk | savali, savalivali: walk, go for a stroll | tusi, tusitusi: write, keep writing
+E One beat doubled is often more people. Two beats doubled is often more of the action. | "Tā savalivali" is "let's go for a stroll".
+C How does Samoan make words for new things? | It borrows a sound (komiti, committee), stretches an old word (uila, lightning, now electricity too), or joins words (falemeli, house of mail, for post office).
+E Borrow it, stretch it or build it. | Wig is lauulu fa‘apipi‘i, hair that's stuck on.
+S Finer grammar · Simon Fraser University
+R A small e can mark who did it | "‘Ua maua e le leoleo le gaoi" is "the police officer has caught the thief". The e sits in front of the one who acted.
+B thief
+V flow | ‘Ua maua: has caught | e le leoleo: the police officer did it | le gaoi: the thief, who was caught
+E Find the e and you've found who did it. | "Na faia e le Ali‘i le lagi" works the same way: the Lord made it.
+Q "‘Ua maua e le gaoi le leoleo." Who did the catching this time? | The police officer | *The thief | Nobody, as it hasn't happened | The e is in front of le gaoi now, so the thief is the one who acted.
+E The e moved, so the story flipped. | One small word turns a good day for the police into a bad one.
+N Le leoleo has no e in front, so it's the one who was caught. | ‘Ua says it has happened.
+R -ina and -a often put the spotlight on what was done | Fa‘asā is forbid, and "‘ua fa‘asāina" is "it's been forbidden". You don't have to say who did it.
+B forbidden
+E The ending lets you leave out the person. | Notices and official letters use it a lot.
+R There's a ladder from blunt to polite | Leaga is bad. Lē lelei is not good, and fa‘alēlelei is softer still.
+B softer
+V flow | leaga: Bad, and blunt | lē lelei: Not good | fa‘alēlelei: Not so good, and the most polite
+E Say what it isn't, and it lands more softly. | Someone asks about their cooking. Reach for the far end of the ladder.
+C How do ‘aua and auā differ? | ‘Aua, with the catch at the front, is don't. Auā, with the long end, is because.
+E Catch for don't, stretch for because. | "‘Aua le popole" is "don't worry".
+R Samoan compares by saying both sides | "E lelei lenei, ‘a e leaga lenā" is this is good, but that is bad. It can mean this one is better.
+B better
+E Put the two next to each other and let people judge. | For the most, use sili ona: "sili ona lelei" is best, or much better.
+C What do ne‘i and vaganā do? | Ne‘i is in case, or so that something bad doesn't happen. Vaganā is except or unless.
+E Ne‘i warns you, and vaganā leaves something out. | Someone hands you a coat "ne‘i timu", in case it rains.
+S Idioms · NCEA Gagana Sāmoa
+R E lē sua se lolo i se popo e tasi | One coconut won't give you enough oil. A hard job needs more than one person's hands and ideas.
+B coconut
+E Ask for help. | Say it when someone's trying to organise a whole wedding alone.
+R Ia seu le manu, ‘ae taga‘i i le galu | Catch the bird, but watch the waves. Go after what you want, and keep an eye out for danger.
+B waves
+E Chase the prize with your eyes open. | It fits someone rushing into a deal, and it suits security work too.
+C When would you say "‘O le upega e fili i le pō, ‘ae talatala i le ao"? | When people are tired and stuck. The net tangles at night and is untangled by day, so come back to it in the morning.
+E Sleep on it. | A family meeting has gone past midnight, and nobody agrees.
+Q At the end of a very long meeting, someone says "‘Ua vela le fala." What do they mean? | The room needs some fresh air | The food is ready | *It's been a long sitting | The mat is warm, because everyone's been sitting on it for so long.
+E We've sat here so long that the mat's hot. | It gets a laugh, and people start to wrap up.
+N It's about time and not the air. | Vela can mean cooked, but fala is a mat.
+Q Your cousin wants the new job but is scared to apply. Which saying fits? | E tasi, ‘ae afe | *‘Ua mana‘o i le ufi, ‘ae fefe i le papa | E leai se tagata e tū fa‘amauga | Wanting the yam but fearing the rock: you want the prize and not the hard digging.
+E Want it, but scared of what it takes. | Say it kindly, then help them with the form.
+N Only one, but worth a thousand. It's praise. | No one stands alone like a mountain, so it's about needing others.
+C What does "E leai se tagata e tū fa‘amauga" teach? | No one stands like a mountain. Everybody has someone they depend on.
+E Mauga is mountain, and fa‘a- makes it like a mountain. | Use it for a friend who won't accept help.
+P You're hosting, and you think the food looks a bit small for your guests. | Which saying is the traditional apology? | *E lumāfale i moana, ‘ae tua i le papa | O a‘u nei, ae o oe taeao | E tasi, ‘ae afe | The sea is in front of the house and rocks are behind, so there was nowhere to grow more. It excuses a small table.
+E We've only sea and rock, so forgive the food. | Guests will usually answer by praising the meal.
+N Me today, you tomorrow. It's about taking turns. | Only one, but worth a thousand, which would praise your own food.

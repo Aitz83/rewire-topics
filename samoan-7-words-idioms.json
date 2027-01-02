@@ -1,0 +1,395 @@
+{
+ "deck": "Samoan 7: Word building and idioms",
+ "group": "Samoan",
+ "folder": "Language",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Fa‘a- makes something happen",
+   "body": "Lelei is good and fa‘alelei is improve. Mamā is clean and fa‘amamā is to clean.",
+   "source": "Building words · Ministry for Pacific Peoples",
+   "blank": "improve",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Without fa‘a-",
+      "note": "With fa‘a-"
+     },
+     {
+      "name": "lelei (good)",
+      "note": "fa‘alelei (improve)"
+     },
+     {
+      "name": "mamā (clean)",
+      "note": "fa‘amamā (to clean)"
+     },
+     {
+      "name": "mālosi (strong)",
+      "note": "fa‘amālosi (strengthen)"
+     },
+     {
+      "name": "galo (forget)",
+      "note": "fa‘agalo (make someone forget)"
+     }
+    ]
+   },
+   "simpler": "Fa‘a- turns what something is into making it so.",
+   "example": "You've shouted fa‘amālosi at a game. It's \"be strong\"."
+  },
+  {
+   "kind": "read",
+   "title": "Fa‘a- can also mean in the way of, or how many times",
+   "body": "Fa‘asāmoa is the Samoan way. Fa‘alua is twice, and fa‘atolu is three times.",
+   "source": "Building words · Ministry for Pacific Peoples",
+   "blank": "twice",
+   "simpler": "In the style of, or a number of times.",
+   "example": "\"Sā ou alu fa‘alua\" is \"I went twice\"."
+  },
+  {
+   "kind": "read",
+   "title": "-ga turns an action into a thing",
+   "body": "Galue is to work and galuega is a job. Amata is to begin and amataga is the beginning.",
+   "source": "Building words · Ministry for Pacific Peoples",
+   "blank": "beginning",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "The action",
+      "note": "The thing"
+     },
+     {
+      "name": "galue (to work)",
+      "note": "galuega (work, a job)"
+     },
+     {
+      "name": "amata (to begin)",
+      "note": "amataga (the beginning)"
+     },
+     {
+      "name": "fa‘aipoipo (to marry)",
+      "note": "fa‘aipoipoga (a wedding)"
+     },
+     {
+      "name": "moe (to sleep)",
+      "note": "moega (a bed)"
+     }
+    ]
+   },
+   "simpler": "Add -ga and you can put le in front.",
+   "example": "\"I le amataga\" is \"in the beginning\", as the Bible opens."
+  },
+  {
+   "kind": "recall",
+   "title": "Palapala is mud and loi is an ant. What do palapalā and lōia mean?",
+   "body": "Palapalā is muddy and lōia is covered in ants. The extra a means covered in, or full of.",
+   "source": "Building words · Ministry for Pacific Peoples",
+   "simpler": "Mud becomes muddy.",
+   "example": "You left the sugar out, and now it's lōia."
+  },
+  {
+   "kind": "quiz",
+   "title": "Fai is do, and -gofie means easy. A road is faigatā. What's it like?",
+   "options": [
+    "It's hard going",
+    "It's short and easy",
+    "It's new and wide"
+   ],
+   "answer": "It's hard going",
+   "body": "-gatā is the opposite of -gofie, so faigatā is difficult.",
+   "source": "Building words · Ministry for Pacific Peoples",
+   "simpler": "-gofie is easy and -gatā is hard.",
+   "example": "Taugofie, easy price, is cheap. Taugatā, hard price, is dear.",
+   "whys": [
+    "",
+    "Easy would be faigofie.",
+    "New is fou and wide is lautele."
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Fe- and -a‘i put two sides together",
+   "body": "Sui is swap and fesuia‘i is swap with each other. Feiloa‘i is meet, which takes two as well.",
+   "source": "Building words · Ministry for Pacific Peoples",
+   "blank": "swap with each other",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "One side",
+      "note": "Both sides"
+     },
+     {
+      "name": "sui (change, swap)",
+      "note": "fesuia‘i (swap with each other)"
+     },
+     {
+      "name": "lagolago (support)",
+      "note": "felagolagoma‘i (lean on each other)"
+     },
+     {
+      "name": "fīnau (argue)",
+      "note": "fefīnaua‘i (argue with each other)"
+     }
+    ]
+   },
+   "simpler": "Wrap the action in fe- and -a‘i and it goes both ways.",
+   "example": "Felagolagoma‘i is a good word for a family, or for a team."
+  },
+  {
+   "kind": "quiz",
+   "title": "You know fa‘atau is buy or sell. What would fefa‘ataua‘iga be?",
+   "options": [
+    "A shop",
+    "A price",
+    "Trade"
+   ],
+   "answer": "Trade",
+   "body": "Fe- and -a‘i make it go both ways, and -ga turns it into a thing: buying and selling with each other.",
+   "source": "Building words · Ministry for Pacific Peoples",
+   "simpler": "Take it apart: both ways, buy and sell, the thing.",
+   "example": "You'll meet it in news about countries and business.",
+   "whys": [
+    "A shop is fale‘oloa.",
+    "Price is tau.",
+    ""
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Doubling changes how much or how many",
+   "body": "Savali is one person walking, and savavali is several. Savalivali is a stroll.",
+   "source": "Building words · Ministry for Pacific Peoples",
+   "blank": "stroll",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "The doubling",
+      "note": "What it does"
+     },
+     {
+      "name": "savali, savavali",
+      "note": "one walks, many walk"
+     },
+     {
+      "name": "savali, savalivali",
+      "note": "walk, go for a stroll"
+     },
+     {
+      "name": "tusi, tusitusi",
+      "note": "write, keep writing"
+     }
+    ]
+   },
+   "simpler": "One beat doubled is often more people. Two beats doubled is often more of the action.",
+   "example": "\"Tā savalivali\" is \"let's go for a stroll\"."
+  },
+  {
+   "kind": "recall",
+   "title": "How does Samoan make words for new things?",
+   "body": "It borrows a sound (komiti, committee), stretches an old word (uila, lightning, now electricity too), or joins words (falemeli, house of mail, for post office).",
+   "source": "Building words · Ministry for Pacific Peoples",
+   "simpler": "Borrow it, stretch it or build it.",
+   "example": "Wig is lauulu fa‘apipi‘i, hair that's stuck on."
+  },
+  {
+   "kind": "read",
+   "title": "A small e can mark who did it",
+   "body": "\"‘Ua maua e le leoleo le gaoi\" is \"the police officer has caught the thief\". The e sits in front of the one who acted.",
+   "source": "Finer grammar · Simon Fraser University",
+   "blank": "thief",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "‘Ua maua",
+      "note": "has caught"
+     },
+     {
+      "name": "e le leoleo",
+      "note": "the police officer did it"
+     },
+     {
+      "name": "le gaoi",
+      "note": "the thief, who was caught"
+     }
+    ]
+   },
+   "simpler": "Find the e and you've found who did it.",
+   "example": "\"Na faia e le Ali‘i le lagi\" works the same way: the Lord made it."
+  },
+  {
+   "kind": "quiz",
+   "title": "\"‘Ua maua e le gaoi le leoleo.\" Who did the catching this time?",
+   "options": [
+    "The thief",
+    "The police officer",
+    "Nobody, as it hasn't happened"
+   ],
+   "answer": "The thief",
+   "body": "The e is in front of le gaoi now, so the thief is the one who acted.",
+   "source": "Finer grammar · Simon Fraser University",
+   "simpler": "The e moved, so the story flipped.",
+   "example": "One small word turns a good day for the police into a bad one.",
+   "whys": [
+    "",
+    "Le leoleo has no e in front, so it's the one who was caught.",
+    "‘Ua says it has happened."
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "-ina and -a often put the spotlight on what was done",
+   "body": "Fa‘asā is forbid, and \"‘ua fa‘asāina\" is \"it's been forbidden\". You don't have to say who did it.",
+   "source": "Finer grammar · Simon Fraser University",
+   "blank": "forbidden",
+   "simpler": "The ending lets you leave out the person.",
+   "example": "Notices and official letters use it a lot."
+  },
+  {
+   "kind": "read",
+   "title": "There's a ladder from blunt to polite",
+   "body": "Leaga is bad. Lē lelei is not good, and fa‘alēlelei is softer still.",
+   "source": "Finer grammar · Simon Fraser University",
+   "blank": "softer",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "leaga",
+      "note": "Bad, and blunt"
+     },
+     {
+      "name": "lē lelei",
+      "note": "Not good"
+     },
+     {
+      "name": "fa‘alēlelei",
+      "note": "Not so good, and the most polite"
+     }
+    ]
+   },
+   "simpler": "Say what it isn't, and it lands more softly.",
+   "example": "Someone asks about their cooking. Reach for the far end of the ladder."
+  },
+  {
+   "kind": "recall",
+   "title": "How do ‘aua and auā differ?",
+   "body": "‘Aua, with the catch at the front, is don't. Auā, with the long end, is because.",
+   "source": "Finer grammar · Simon Fraser University",
+   "simpler": "Catch for don't, stretch for because.",
+   "example": "\"‘Aua le popole\" is \"don't worry\"."
+  },
+  {
+   "kind": "read",
+   "title": "Samoan compares by saying both sides",
+   "body": "\"E lelei lenei, ‘a e leaga lenā\" is this is good, but that is bad. It can mean this one is better.",
+   "source": "Finer grammar · Simon Fraser University",
+   "blank": "better",
+   "simpler": "Put the two next to each other and let people judge.",
+   "example": "For the most, use sili ona: \"sili ona lelei\" is best, or much better."
+  },
+  {
+   "kind": "recall",
+   "title": "What do ne‘i and vaganā do?",
+   "body": "Ne‘i is in case, or so that something bad doesn't happen. Vaganā is except or unless.",
+   "source": "Finer grammar · Simon Fraser University",
+   "simpler": "Ne‘i warns you, and vaganā leaves something out.",
+   "example": "Someone hands you a coat \"ne‘i timu\", in case it rains."
+  },
+  {
+   "kind": "read",
+   "title": "E lē sua se lolo i se popo e tasi",
+   "body": "One coconut won't give you enough oil. A hard job needs more than one person's hands and ideas.",
+   "source": "Idioms · NCEA Gagana Sāmoa",
+   "blank": "coconut",
+   "simpler": "Ask for help.",
+   "example": "Say it when someone's trying to organise a whole wedding alone."
+  },
+  {
+   "kind": "read",
+   "title": "Ia seu le manu, ‘ae taga‘i i le galu",
+   "body": "Catch the bird, but watch the waves. Go after what you want, and keep an eye out for danger.",
+   "source": "Idioms · NCEA Gagana Sāmoa",
+   "blank": "waves",
+   "simpler": "Chase the prize with your eyes open.",
+   "example": "It fits someone rushing into a deal, and it suits security work too."
+  },
+  {
+   "kind": "recall",
+   "title": "When would you say \"‘O le upega e fili i le pō, ‘ae talatala i le ao\"?",
+   "body": "When people are tired and stuck. The net tangles at night and is untangled by day, so come back to it in the morning.",
+   "source": "Idioms · NCEA Gagana Sāmoa",
+   "simpler": "Sleep on it.",
+   "example": "A family meeting has gone past midnight, and nobody agrees."
+  },
+  {
+   "kind": "quiz",
+   "title": "At the end of a very long meeting, someone says \"‘Ua vela le fala.\" What do they mean?",
+   "options": [
+    "The room needs some fresh air",
+    "The food is ready",
+    "It's been a long sitting"
+   ],
+   "answer": "It's been a long sitting",
+   "body": "The mat is warm, because everyone's been sitting on it for so long.",
+   "source": "Idioms · NCEA Gagana Sāmoa",
+   "simpler": "We've sat here so long that the mat's hot.",
+   "example": "It gets a laugh, and people start to wrap up.",
+   "whys": [
+    "It's about time and not the air.",
+    "Vela can mean cooked, but fala is a mat.",
+    ""
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "Your cousin wants the new job but is scared to apply. Which saying fits?",
+   "options": [
+    "E tasi, ‘ae afe",
+    "E leai se tagata e tū fa‘amauga",
+    "‘Ua mana‘o i le ufi, ‘ae fefe i le papa"
+   ],
+   "answer": "‘Ua mana‘o i le ufi, ‘ae fefe i le papa",
+   "body": "Wanting the yam but fearing the rock: you want the prize and not the hard digging.",
+   "source": "Idioms · NCEA Gagana Sāmoa",
+   "simpler": "Want it, but scared of what it takes.",
+   "example": "Say it kindly, then help them with the form.",
+   "whys": [
+    "Only one, but worth a thousand. It's praise.",
+    "No one stands alone like a mountain, so it's about needing others.",
+    ""
+   ]
+  },
+  {
+   "kind": "recall",
+   "title": "What does \"E leai se tagata e tū fa‘amauga\" teach?",
+   "body": "No one stands like a mountain. Everybody has someone they depend on.",
+   "source": "Idioms · NCEA Gagana Sāmoa",
+   "simpler": "Mauga is mountain, and fa‘a- makes it like a mountain.",
+   "example": "Use it for a friend who won't accept help."
+  },
+  {
+   "kind": "scenario",
+   "setup": "You're hosting, and you think the food looks a bit small for your guests.",
+   "title": "Which saying is the traditional apology?",
+   "options": [
+    "O a‘u nei, ae o oe taeao",
+    "E tasi, ‘ae afe",
+    "E lumāfale i moana, ‘ae tua i le papa"
+   ],
+   "answer": "E lumāfale i moana, ‘ae tua i le papa",
+   "body": "The sea is in front of the house and rocks are behind, so there was nowhere to grow more. It excuses a small table.",
+   "source": "Idioms · NCEA Gagana Sāmoa",
+   "simpler": "We've only sea and rock, so forgive the food.",
+   "example": "Guests will usually answer by praising the meal.",
+   "whys": [
+    "Me today, you tomorrow. It's about taking turns.",
+    "Only one, but worth a thousand, which would praise your own food.",
+    ""
+   ]
+  }
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "deck": "Samoan 1: Family and home",
+ "group": "Samoan",
+ "folder": "Language",
+ "cards": [
+  {
+   "kind": "read",
+   "title": "Start with ‘āiga, your family",
+   "body": "‘Āiga is family, near and far. Your parents are your mātua, and the children are the fānau.",
+   "source": "Start here · NCEA Gagana Sāmoa",
+   "lesson": "Who's who in the family",
+   "opens": [
+    "Family words"
+   ],
+   "blank": "mātua",
+   "simpler": "Three words cover the whole house.",
+   "example": "At a reunion you'll hear ‘āiga again and again.",
+   "words": [
+    {
+     "name": "‘Āiga",
+     "note": "Family, including relatives."
+    },
+    {
+     "name": "Mātua",
+     "note": "Parents."
+    },
+    {
+     "name": "Fānau",
+     "note": "Children."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Birth order has its own words",
+   "body": "Ulumatua is the oldest child. Uī‘i is the youngest child.",
+   "source": "Start here · NCEA Gagana Sāmoa",
+   "lesson": "Who's who in the family",
+   "blank": "oldest",
+   "simpler": "Ulumatua is first and uī‘i is last.",
+   "example": "Ask a group of cousins who is the ulumatua, and watch everyone point.",
+   "words": [
+    {
+     "name": "Ulumatua",
+     "note": "The oldest child."
+    },
+    {
+     "name": "Uī‘i",
+     "note": "The youngest child."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Grandparents are the older mother and father",
+   "body": "Tinā matua is grandmother and tamā matua is grandfather. Matua means old or grown.",
+   "source": "Start here · NCEA Gagana Sāmoa",
+   "lesson": "Who's who in the family",
+   "blank": "grandmother",
+   "simpler": "You already know tinā and tamā. Add matua and go up a generation.",
+   "example": "\"‘O lo‘u tinā matua\" is \"she's my grandmother\".",
+   "words": [
+    {
+     "name": "Tinā matua",
+     "note": "Grandmother."
+    },
+    {
+     "name": "Tamā matua",
+     "note": "Grandfather."
+    },
+    {
+     "name": "Matua",
+     "note": "Old, or grown."
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "Which word means the whole family, relatives included?",
+   "options": [
+    "‘āiga",
+    "fānau",
+    "ulumatua"
+   ],
+   "answer": "‘āiga",
+   "body": "‘Āiga is the whole family. Fānau is the children.",
+   "source": "Start here · NCEA Gagana Sāmoa",
+   "lesson": "Who's who in the family",
+   "simpler": "‘Āiga is the biggest circle.",
+   "example": "Your ‘āiga can fill a hall.",
+   "whys": [
+    "",
+    "Fānau is only the children.",
+    "Ulumatua is one person, the oldest child."
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "Who is the uī‘i?",
+   "options": [
+    "The oldest child",
+    "The grandmother",
+    "The youngest child"
+   ],
+   "answer": "The youngest child",
+   "body": "Uī‘i is the youngest, and ulumatua is the oldest.",
+   "source": "Start here · NCEA Gagana Sāmoa",
+   "lesson": "Who's who in the family",
+   "simpler": "The uī‘i came last.",
+   "example": "The uī‘i might be the one getting away with everything.",
+   "whys": [
+    "The oldest is the ulumatua.",
+    "Grandmother is tinā matua.",
+    ""
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "Tamā is father. Who is your tamā matua?",
+   "options": [
+    "Your uncle",
+    "Your grandfather",
+    "Your eldest brother"
+   ],
+   "answer": "Your grandfather",
+   "body": "Matua means old or grown, so it's the older father.",
+   "source": "Start here · NCEA Gagana Sāmoa",
+   "lesson": "Who's who in the family",
+   "simpler": "Go up one generation by adding matua.",
+   "example": "Your tamā matua is your mum's dad or your dad's dad.",
+   "whys": [
+    "An uncle is named by whose brother he is, such as uso o lo‘u tamā.",
+    "",
+    "The eldest child is the ulumatua."
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Fale is house and potu is room",
+   "body": "Rooms are built from potu. Moe is sleep, so potumoe is the bedroom.",
+   "source": "Start here too · Samoan Language Resources",
+   "lesson": "Around the house",
+   "opens": [
+    "At home",
+    "How you feel"
+   ],
+   "blank": "bedroom",
+   "simpler": "Room plus what you do there.",
+   "example": "Potutā‘ele is the bathroom, from tā‘ele, to wash.",
+   "words": [
+    {
+     "name": "Fale",
+     "note": "House."
+    },
+    {
+     "name": "Potu",
+     "note": "Room."
+    },
+    {
+     "name": "Moe",
+     "note": "Sleep."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Two useful pairs: open and close, up and down",
+   "body": "Tatala is open and tapuni is close. Luga is up or on top, and lalo is down or under.",
+   "source": "Start here too · Samoan Language Resources",
+   "lesson": "Around the house",
+   "blank": "under",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "One way",
+      "note": "The other way"
+     },
+     {
+      "name": "tatala (open)",
+      "note": "tapuni (close)"
+     },
+     {
+      "name": "luga (up, on top)",
+      "note": "lalo (down, under)"
+     }
+    ]
+   },
+   "simpler": "Learn them as opposites and you get two for one.",
+   "example": "\"Nofo i lalo\" is \"sit down\".",
+   "words": [
+    {
+     "name": "Tatala",
+     "note": "Open."
+    },
+    {
+     "name": "Tapuni",
+     "note": "Close."
+    },
+    {
+     "name": "Luga",
+     "note": "Up, or on top."
+    },
+    {
+     "name": "Lalo",
+     "note": "Down, or under."
+    }
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Say how you feel with ‘ua ou",
+   "body": "‘Ua ou lelavā is I'm tired. ‘Ua ou fia ‘ai is I'm hungry.",
+   "source": "Start here too · Samoan Language Resources",
+   "lesson": "Around the house",
+   "blank": "tired",
+   "simpler": "‘Ua ou, then the feeling.",
+   "example": "You walk in from work: \"‘Ua ou lelavā.\"",
+   "words": [
+    {
+     "name": "‘Ua ou",
+     "note": "I am, for how things are now."
+    },
+    {
+     "name": "Lelavā",
+     "note": "Tired."
+    },
+    {
+     "name": "Fia ‘ai",
+     "note": "Hungry, or wanting to eat."
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "Moe is sleep. What's a potumoe?",
+   "options": [
+    "A kitchen",
+    "A bathroom",
+    "A bedroom"
+   ],
+   "answer": "A bedroom",
+   "body": "Potu is room, so it's the sleeping room.",
+   "source": "Start here too · Samoan Language Resources",
+   "lesson": "Around the house",
+   "simpler": "Room plus sleep.",
+   "example": "Kids get sent to the potumoe at bedtime.",
+   "whys": [
+    "A kitchen is for cooking, and moe is sleep.",
+    "The bathroom is potutā‘ele.",
+    ""
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "\"Tapuni le faitoto‘a.\" What are you being asked to do with the door?",
+   "options": [
+    "Close it",
+    "Open it",
+    "Paint it"
+   ],
+   "answer": "Close it",
+   "body": "Tapuni is close and tatala is open.",
+   "source": "Start here too · Samoan Language Resources",
+   "lesson": "Around the house",
+   "simpler": "Tapuni shuts things.",
+   "example": "Someone calls it out because the rain is blowing in.",
+   "whys": [
+    "",
+    "Open is tatala.",
+    "Paint is vali."
+   ]
+  },
+  {
+   "kind": "quiz",
+   "title": "Which one means \"I'm hungry\"?",
+   "options": [
+    "‘Ua ou lelavā",
+    "‘Ua ou fiafia",
+    "‘Ua ou fia ‘ai"
+   ],
+   "answer": "‘Ua ou fia ‘ai",
+   "body": "Fia is want and ‘ai is eat, so it's \"I want to eat\".",
+   "source": "Start here too · Samoan Language Resources",
+   "lesson": "Around the house",
+   "simpler": "Wanting to eat is being hungry.",
+   "example": "Say it at a Samoan house and you won't be hungry for long.",
+   "whys": [
+    "That's \"I'm tired\".",
+    "That's \"I'm happy\". Fiafia only looks like fia.",
+    ""
+   ]
+  }
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "deck": "Samoan 5: Holding a conversation",
+ "group": "Samoan",
+ "folder": "Language",
+ "cards": [
+  {
+   "kind": "recall",
+   "title": "How do you ask someone to say that again?",
+   "body": "Fa‘amolemole, toe fai mai lau tala. For someone you want to show respect to, say \"Fa‘amolemole, toe saunoa mai.\"",
+   "source": "Keeping it going · NCEA Gagana Sāmoa",
+   "simpler": "Toe is again. Saunoa is a polite word for speak.",
+   "example": "Say the first to a cousin and the second to a minister."
+  },
+  {
+   "kind": "read",
+   "title": "Toe in front means again",
+   "body": "Toe fai mai is say it again. Toe feiloa‘i is see you again, and toe fo‘i is go back.",
+   "source": "Keeping it going · NCEA Gagana Sāmoa",
+   "blank": "go back",
+   "simpler": "Put toe before an action to repeat it.",
+   "example": "You miss a word on the phone: \"Toe fai mai?\""
+  },
+  {
+   "kind": "quiz",
+   "title": "Someone asks \"‘O le ā le uiga o lau tala?\" What do they want?",
+   "options": [
+    "They want you to talk more quietly",
+    "They want to change the subject",
+    "They want to know what you mean"
+   ],
+   "answer": "They want to know what you mean",
+   "body": "Uiga is meaning, and lau tala is what you're saying.",
+   "source": "Keeping it going · NCEA Gagana Sāmoa",
+   "simpler": "What's the meaning of your talk?",
+   "example": "It's your chance to put it in simpler words.",
+   "whys": [
+    "Nothing in it is about volume. Leo is voice.",
+    "They're staying on your subject and asking for more.",
+    ""
+   ]
+  },
+  {
+   "kind": "recall",
+   "title": "You're stuck. How do you ask for help?",
+   "body": "Fa‘amolemole, fesoasoani mai! Fesoasoani is help, and mai brings it to you.",
+   "source": "Keeping it going · NCEA Gagana Sāmoa",
+   "simpler": "Help, towards me.",
+   "example": "It works for a heavy box and for a hard sentence."
+  },
+  {
+   "kind": "scenario",
+   "setup": "Your aunty tells a long story at dinner, and you only followed half of it.",
+   "title": "What keeps the talk going in Samoan?",
+   "options": [
+    "Say \"‘Ua ‘uma le tala\", and change the subject",
+    "Nod and laugh whenever the other people laugh",
+    "Say \"Fa‘amolemole, toe fai mai\", and name the part you lost"
+   ],
+   "answer": "Say \"Fa‘amolemole, toe fai mai\", and name the part you lost",
+   "body": "Asking again in Samoan keeps you in the talk, and you hear the hard part twice.",
+   "source": "Keeping it going · NCEA Gagana Sāmoa",
+   "simpler": "Ask again, in Samoan, about one small part.",
+   "example": "\"Toe fai mai\" gets you a slower version and often a smile.",
+   "whys": [
+    "That says the story's finished, which cuts it off.",
+    "You'd get through dinner, but you'd miss the story and the practice.",
+    ""
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Start your opinion with ‘ou te manatu",
+   "body": "Manatu is to think, or a thought. \"‘O le ā sou manatu?\" asks for someone else's view.",
+   "source": "Giving your view · NCEA Gagana Sāmoa",
+   "blank": "thought",
+   "simpler": "I think, then what you think.",
+   "example": "Someone asks \"‘O le ā sou manatu?\" and you start \"‘Ou te manatu…\""
+  },
+  {
+   "kind": "read",
+   "title": "Agree and disagree without a fuss",
+   "body": "\"‘Ou te ioeina\" is I agree, and \"‘ou te lē ioeina\" is I don't. \"‘O le mea moni lenā!\" is that's true!",
+   "source": "Giving your view · NCEA Gagana Sāmoa",
+   "blank": "true",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "Agree",
+      "note": "Disagree"
+     },
+     {
+      "name": "‘Ou te ioeina (I agree)",
+      "note": "‘Ou te lē ioeina (I disagree)"
+     },
+     {
+      "name": "‘Ioe (yes)",
+      "note": "Leai (no)"
+     }
+    ]
+   },
+   "simpler": "Ioeina is built from ‘ioe, yes.",
+   "example": "To agree strongly, add matuā and lava: \"‘Ou te matuā ioeina lava!\""
+  },
+  {
+   "kind": "read",
+   "title": "Atonu softens a guess",
+   "body": "Atonu is maybe. \"Atonu e timu mulimuli ane\" is \"it might rain later\".",
+   "source": "Giving your view · NCEA Gagana Sāmoa",
+   "blank": "later",
+   "simpler": "Put atonu first and nobody can hold you to it.",
+   "example": "\"Atonu e sau o ia\" is \"he or she might come\"."
+  },
+  {
+   "kind": "quiz",
+   "title": "\"‘Ou te lē o mautinoa.\" What are they telling you?",
+   "options": [
+    "They don't agree with you",
+    "They didn't hear you",
+    "They aren't sure about it"
+   ],
+   "answer": "They aren't sure about it",
+   "body": "Mautinoa is sure or certain, and lē o makes it not.",
+   "source": "Giving your view · NCEA Gagana Sāmoa",
+   "simpler": "I'm not certain.",
+   "example": "It's an honest answer when someone asks who's coming.",
+   "whys": [
+    "Disagree is ‘ou te lē ioeina.",
+    "Hear is fa‘alogo, and it isn't in the sentence.",
+    ""
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Two useful helpers both end in ona",
+   "body": "E tatau ona is should or must. E mafai ona is can. What to do comes straight after.",
+   "source": "Giving your view · NCEA Gagana Sāmoa",
+   "blank": "can",
+   "diagram": {
+    "type": "compare",
+    "parts": [
+     {
+      "name": "E tatau ona",
+      "note": "E mafai ona"
+     },
+     {
+      "name": "should, must",
+      "note": "can, is possible"
+     },
+     {
+      "name": "E tatau ona tātou faitau i aso uma (we should read every day)",
+      "note": "E mafai ona e tusi? (can you write it?)"
+     }
+    ]
+   },
+   "simpler": "Tatau pushes you. Mafai lets you.",
+   "example": "\"E tatau ona e fa‘ata‘ita‘i lenei fale‘aiga\" is \"you should try this restaurant\"."
+  },
+  {
+   "kind": "recall",
+   "title": "Say it in Samoan: \"It's important.\"",
+   "body": "E tāua. \"E tāua mo le si‘osi‘omaga\" is \"it's important for the environment\".",
+   "source": "Giving your view · NCEA Gagana Sāmoa",
+   "simpler": "Tāua is important, and mo is for.",
+   "example": "Start a point at a family meeting with \"e tāua\"."
+  },
+  {
+   "kind": "read",
+   "title": "Six joining words make longer sentences",
+   "body": "Ma is and, ‘ae is but, and auā is because. ‘Āfai is if, po‘o is or, and o lea lā is so.",
+   "source": "Joining ideas · NCEA Gagana Sāmoa",
+   "blank": "because",
+   "diagram": {
+    "type": "hub",
+    "parts": [
+     {
+      "name": "Joining words",
+      "note": "link two ideas"
+     },
+     {
+      "name": "ma",
+      "note": "and"
+     },
+     {
+      "name": "‘ae",
+      "note": "but"
+     },
+     {
+      "name": "auā",
+      "note": "because"
+     },
+     {
+      "name": "‘āfai",
+      "note": "if"
+     },
+     {
+      "name": "po‘o",
+      "note": "or"
+     },
+     {
+      "name": "o lea lā",
+      "note": "so, therefore"
+     }
+    ]
+   },
+   "simpler": "Say two short sentences, then glue them together.",
+   "example": "\"‘Ou te fia alu, ‘ae ‘ua ou lelavā\": I want to go, but I'm tired."
+  },
+  {
+   "kind": "recall",
+   "title": "Finish the idea: \"E gaogao le pasi auā…\" (The bus is empty because…)",
+   "body": "… le timu, the rain. Gaogao is empty, and auā gives the reason.",
+   "source": "Joining ideas · NCEA Gagana Sāmoa",
+   "simpler": "What happened, then auā, then why.",
+   "example": "Use it whenever someone asks ‘aiseā, why."
+  },
+  {
+   "kind": "read",
+   "title": "‘A can also mean if",
+   "body": "\"‘A e lē su‘esu‘e, e lē manuia au su‘ega\" is \"if you don't study, you won't pass your exams\".",
+   "source": "Joining ideas · NCEA Gagana Sāmoa",
+   "blank": "exams",
+   "simpler": "If you don't do this, that won't happen.",
+   "example": "It's the sort of line parents have ready."
+  },
+  {
+   "kind": "quiz",
+   "title": "\"E ui ina timu, sā ō mai le ‘āiga.\" What happened?",
+   "options": [
+    "The family came even though it was raining",
+    "The family stayed home because it rained",
+    "The family came, and then it rained"
+   ],
+   "answer": "The family came even though it was raining",
+   "body": "E ui ina is although. Ō mai is came, for a group.",
+   "source": "Joining ideas · NCEA Gagana Sāmoa",
+   "simpler": "Even though, then what happened anyway.",
+   "example": "Use it when something didn't stop you.",
+   "whys": [
+    "",
+    "Because is auā, and ō mai says they came.",
+    "E ui ina says the rain didn't stop them. It doesn't say what came first."
+   ]
+  },
+  {
+   "kind": "read",
+   "title": "Put steps in order with three phrases",
+   "body": "Muamua is first, o le isi is next, and mulimuli is last.",
+   "source": "Joining ideas · NCEA Gagana Sāmoa",
+   "blank": "next",
+   "diagram": {
+    "type": "flow",
+    "parts": [
+     {
+      "name": "Muamua",
+      "note": "First"
+     },
+     {
+      "name": "O le isi",
+      "note": "Next"
+     },
+     {
+      "name": "Mulimuli",
+      "note": "Last"
+     }
+    ]
+   },
+   "simpler": "First, the next one, last.",
+   "example": "Explain a recipe or a plan at work with the same three words."
+  },
+  {
+   "kind": "order",
+   "title": "You're planning a birthday party. Put the steps in order.",
+   "options": [
+    "Muamua: filifili se aso",
+    "O le isi: fai se lisi o mālō",
+    "Mulimuli: fa‘atau mai mea‘ai"
+   ],
+   "body": "Choose a day, make a list of guests, then buy the food. The first word of each line tells you where it goes.",
+   "source": "Joining ideas · NCEA Gagana Sāmoa",
+   "simpler": "Look for muamua and mulimuli, and the middle sorts itself out.",
+   "example": "Filifili is choose, fai is make and fa‘atau mai is buy."
+  },
+  {
+   "kind": "recall",
+   "title": "How do you say \"before\" and \"after\" for actions?",
+   "body": "A‘o le‘i is before, and ina ua uma is after it's finished.",
+   "source": "Joining ideas · NCEA Gagana Sāmoa",
+   "simpler": "Le‘i is not yet, so a‘o le‘i is \"while it's not yet done\".",
+   "example": "Parents say \"a‘o le‘i alu\", before you go, and then a list of jobs follows."
+  },
+  {
+   "kind": "read",
+   "title": "Say you'll get back to someone",
+   "body": "\"‘Ou te toe logo atu taeao\" is \"I'll come back to you tomorrow\". Swap the end for i le vaiaso fou, next week.",
+   "source": "Work and messages · Ministry for Pacific Peoples",
+   "blank": "next week",
+   "simpler": "I'll let you know again, then when.",
+   "example": "It's a safe reply when you need time to check something."
+  },
+  {
+   "kind": "recall",
+   "title": "How can you open and close an email?",
+   "body": "Open with \"Talosia ‘o ‘e manuia\", I hope you're well. Close with \"Soifua ma ia manuia\", kind regards.",
+   "source": "Work and messages · Ministry for Pacific Peoples",
+   "simpler": "A wish for their health at both ends.",
+   "example": "One Samoan line at the top and bottom warms up an English email."
+  },
+  {
+   "kind": "quiz",
+   "title": "An email says \"Silasila ane i le pepa ‘ua fa‘apipi‘i atu.\" What should you look for?",
+   "options": [
+    "An attached document",
+    "A link to a meeting",
+    "A missed phone call"
+   ],
+   "answer": "An attached document",
+   "body": "Pepa is paper or document, and fa‘apipi‘i is stick on, or attach. Silasila is a polite word for look.",
+   "source": "Work and messages · Ministry for Pacific Peoples",
+   "simpler": "Look at the paper stuck to this.",
+   "example": "Check it's from someone you know before you open it, as with any attachment.",
+   "whys": [
+    "",
+    "A meeting is a fono, and it isn't mentioned.",
+    "A call would use vili."
+   ]
+  },
+  {
+   "kind": "scenario",
+   "setup": "You're replying to a Samoan community leader two weeks late.",
+   "title": "Which opening line fits best?",
+   "options": [
+    "Toe feiloa‘i",
+    "E leai se mea",
+    "Fa‘amalie atu i le tuai atu o se tali"
+   ],
+   "answer": "Fa‘amalie atu i le tuai atu o se tali",
+   "body": "It says sorry for the late reply. Tuai is late and tali is answer.",
+   "source": "Work and messages · Ministry for Pacific Peoples",
+   "simpler": "Say sorry first, then answer.",
+   "example": "Follow it with the help they asked for, and close with soifua ma ia manuia.",
+   "whys": [
+    "That's \"see you again\", which ends a chat.",
+    "That means \"there's nothing\".",
+    ""
+   ]
+  }
+ ]
+}
