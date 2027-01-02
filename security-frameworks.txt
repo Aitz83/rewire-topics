@@ -1,6 +1,7 @@
 D Security Frameworks and NZISM
 
 S What frameworks are for · Practice
+U none
 R A framework is a map, not the journey | It helps you see what you've missed and talk about it clearly. Following one doesn't make you secure by itself.
 V hub | Frameworks: Each one answers a different question. | NIST CSF 2.0: Are all six jobs covered, from govern to recover? | CIS Controls: What should we do first? | ISO/IEC 27001: Do we manage security well enough to be certified? | NZISM: What does a New Zealand government system need? | Essential Eight: Which eight basics does Australia ask for? | NIST SP 800-53: Which controls could we choose from?
 B missed
@@ -75,6 +76,7 @@ B DMARC
 E It swaps a private club for good public locks that everyone can use. | A supplier emails an agency. Now both sides use the same open standards, so no special gateway is needed.
 
 S Using them well · Practice
+U none
 P A board member asks, "Are we secure?" You have 30 seconds. | What's the best answer? | "Yes, we passed the audit with no serious findings" | *"Here are our top risks, and what we need from you" | "Nobody is ever secure" | Give them a decision they can make, not a feeling.
 E Tell the captain about the rocks, not just that the boat is nice. | "Our biggest risk is supplier access. We've cut it by half. We need your backing to finish it by June."
 C What makes good evidence for a control? | It's recent, comes from the system itself, and shows the control working, not only that a policy exists.

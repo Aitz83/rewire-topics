@@ -111,6 +111,7 @@
    "title": "A wet Saturday",
    "body": "Sā timu i le Aso To‘ona‘i. Sā nofo Sina i le fale ma faitau lana tusi. Sā sau lana uō. ‘Ua fiafia Sina.",
    "source": "Stories and conversations · Written for this topic",
+   "general": true,
    "blank": "uō",
    "simpler": "It rained on Saturday. Sina stayed home and read her book. Her friend came. Sina is happy.",
    "example": "Read it once for the story, then again out loud."
@@ -126,6 +127,7 @@
    "answer": "Reading at home",
    "body": "\"Sā nofo Sina i le fale ma faitau lana tusi\": she stayed at home and read her book.",
    "source": "Stories and conversations · Written for this topic",
+   "general": true,
    "simpler": "Faitau is read, and tusi is book.",
    "example": "Ask the same question out loud: \"‘O le ā le mea sā fai e Sina?\"",
    "whys": [
@@ -139,6 +141,7 @@
    "title": "At the market",
    "body": "Ioane: ‘O fea e te alu i ai? Sina: ‘Ou te alu i le maketi. Ioane: ‘Aiseā? Sina: E fa‘atau mai ni fa‘i ma se moa.",
    "source": "Stories and conversations · Written for this topic",
+   "general": true,
    "blank": "maketi",
    "diagram": {
     "type": "flow",
@@ -175,6 +178,7 @@
    "answer": "Some bananas and a chicken",
    "body": "Ni fa‘i is some bananas, and se moa is a chicken.",
    "source": "Stories and conversations · Written for this topic",
+   "general": true,
    "simpler": "Ni is some, and se is one.",
    "example": "Change the last line to your own shopping list.",
    "whys": [
@@ -188,6 +192,7 @@
    "title": "The old man",
    "body": "‘Ua ma‘i le toea‘ina. Sā alu lona atali‘i e fa‘atau mai fuālā‘au. Sā ō mai le ‘āiga e asiasi. ‘Ua manuia le toea‘ina.",
    "source": "Stories and conversations · Written for this topic",
+   "general": true,
    "blank": "asiasi",
    "simpler": "The old man got sick. His son went to buy medicine. The family came to visit. The old man is well again.",
    "example": "Fuālā‘au means medicine or pills here. It can also mean fruit."
@@ -203,6 +208,7 @@
    "answer": "Several people came",
    "body": "Sau is one person coming. The whole family came, so it's ō mai.",
    "source": "Stories and conversations · Written for this topic",
+   "general": true,
    "simpler": "A group gets the group form.",
    "example": "\"Sā sau le fōma‘i\" would be one doctor coming.",
    "whys": [
@@ -216,6 +222,7 @@
    "title": "A tale begins \"I tala o le vavau, sā tele atua o Sāmoa.\" What does it say?",
    "body": "In the myths and legends, Samoa had many gods. Tala o le vavau are tales from ancient times.",
    "source": "Stories and conversations · Written for this topic",
+   "general": true,
    "simpler": "Vavau is ancient, and atua with a small a means gods.",
    "example": "It sets you up for a tale about the old gods, such as Tagaloa."
   },
@@ -224,6 +231,7 @@
    "title": "Sā pei o paints a picture",
    "body": "It means was like. \"‘O fetū sā pei o taimane i le lagi i le pō\" is \"the stars were like diamonds in the night sky\".",
    "source": "Stories and conversations · Written for this topic",
+   "general": true,
    "blank": "stars",
    "simpler": "This was like that.",
    "example": "Try it yourself: \"‘o lana ‘ata‘ata sā pei o…\", her smile was like…"

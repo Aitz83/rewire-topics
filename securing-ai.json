@@ -110,11 +110,11 @@
   {
    "kind": "read",
    "title": "Hidden isn't the same as secured",
-   "body": "Restricted Content Discovery buys time. A site someone used recently can still surface for them, so finish by fixing the permissions.",
+   "body": "Restricted Content Discovery buys time. It keeps a site out of Copilot and company-wide search, but anyone with access can still open it. Finish by fixing the permissions.",
    "source": "SharePoint controls for Copilot · Microsoft Learn",
    "blank": "permissions",
    "simpler": "A curtain isn't a lock.",
-   "example": "A team hides a site and calls it done. Someone who opened a file there yesterday can still find it."
+   "example": "A team hides a site and calls it done. Someone with last month's link still opens the salary file."
   },
   {
    "kind": "recall",

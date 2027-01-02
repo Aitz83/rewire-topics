@@ -7,6 +7,7 @@
    "title": "What DevOps means",
    "body": "The people who build software and the people who run it work as one team, with small changes, automation and quick feedback.",
    "source": "The idea · General practice",
+   "general": true,
    "blank": "automation",
    "diagram": {
     "type": "flow",
@@ -47,6 +48,7 @@
    "answer": "It ships small changes often and fixes problems fast",
    "body": "Tools and titles help, but the point is how work flows and how quickly the team learns.",
    "source": "The idea · General practice",
+   "general": true,
    "simpler": "Owning running shoes doesn't make you a runner.",
    "example": "One company renamed its operations team \"DevOps\". Releases still took six weeks."
   },
@@ -55,6 +57,7 @@
    "title": "Why are small changes safer than big ones?",
    "body": "There's less to go wrong, less to read and less to search when something breaks. Going back is easier too.",
    "source": "The idea · General practice",
+   "general": true,
    "simpler": "Carry the shopping in a few trips and you drop less.",
    "example": "A 20-line change breaks the login page. Finding the cause takes four minutes."
   },
@@ -63,6 +66,7 @@
    "title": "What does a blameless review ask?",
    "body": "What in the system let this happen, not who did it. People share more when they aren't afraid.",
    "source": "The idea · General practice",
+   "general": true,
    "simpler": "Fix the slippery floor. Don't sack the person who fell.",
    "example": "An engineer deleted the wrong table. The review found that test and live looked identical on screen."
   },
@@ -71,6 +75,7 @@
    "title": "What's the difference between continuous delivery and continuous deployment?",
    "body": "Delivery means every change is ready to go live, and a person decides when. Deployment means it goes live by itself once checks pass.",
    "source": "Pipelines · General practice",
+   "general": true,
    "simpler": "Dinner is plated, or dinner is served.",
    "example": "The bank uses delivery, with a release button. Its marketing site uses deployment."
   },
@@ -79,6 +84,7 @@
    "title": "What does continuous integration mean?",
    "body": "Everyone merges small changes into the shared code often, and each one is built and tested automatically.",
    "source": "Pipelines · General practice",
+   "general": true,
    "simpler": "Do the dishes after each meal, not once a month.",
    "example": "Two people change the same file on Tuesday. They find out on Tuesday, not three weeks later."
   },
@@ -93,6 +99,7 @@
    "answer": "What you tested is exactly what you release",
    "body": "Rebuilding for each stage can bring in different parts. One package means one thing to trust.",
    "source": "Pipelines · General practice",
+   "general": true,
    "simpler": "Serve the cake you tasted, not a second one.",
    "example": "A rebuild picked up a newer library and broke live. Now the tested package is the one that ships."
   },
@@ -108,6 +115,7 @@
    ],
    "body": "Quick checks come first, so a mistake is caught in minutes and cheaply.",
    "source": "Pipelines · General practice",
+   "general": true,
    "simpler": "Taste the sauce before you cater the wedding.",
    "example": "A spelling mistake fails in 40 seconds instead of after a 30-minute deployment."
   },
@@ -122,6 +130,7 @@
    "answer": "People stop believing failures",
    "body": "Once red means \"try again\", a real failure is waved through too.",
    "source": "Pipelines · General practice",
+   "general": true,
    "simpler": "The smoke alarm that goes off for toast gets its battery taken out.",
    "example": "A true failure is rerun three times and shipped. The unreliable test is fixed the next day."
   },
@@ -130,6 +139,7 @@
    "title": "What is a canary release?",
    "body": "Send a new version to a small share of users first, watch it, then widen it.",
    "source": "Releasing safely · General practice",
+   "general": true,
    "simpler": "Dip a toe in before you jump.",
    "example": "At 5% of users, errors double. The team goes back, and the other 95% never notice."
   },
@@ -138,6 +148,7 @@
    "title": "What is a blue-green deployment?",
    "body": "Two matching environments. One is live while the other gets the new version, then traffic switches over.",
    "source": "Releasing safely · General practice",
+   "general": true,
    "simpler": "Build the new bridge beside the old one, then move the cones.",
    "example": "The new version fails at 9:02. Traffic is back on the old one by 9:03."
   },
@@ -152,6 +163,7 @@
    "answer": "Release code now and turn it on later",
    "body": "It separates putting code live from showing it to people. Old flags need clearing out.",
    "source": "Releasing safely · General practice",
+   "general": true,
    "simpler": "Wire the lamp today, flip the switch on Friday.",
    "example": "A new checkout is live but hidden for a week. It's turned on for staff first."
   },
@@ -167,6 +179,7 @@
    "answer": "Go back to the last good version",
    "body": "Get people working again, then investigate. The code will still be there in an hour.",
    "source": "Releasing safely · General practice",
+   "general": true,
    "simpler": "Put out the fire before you look for the match.",
    "example": "Payments return in four minutes. The cause, a missing setting, is found over coffee."
   },
@@ -245,6 +258,7 @@
    "title": "What's an error budget?",
    "body": "The amount of failure your target allows. At 99.9%, that's about 43 minutes in 30 days.",
    "source": "Running it · General practice",
+   "general": true,
    "simpler": "Pocket money for risk. When it's gone, you stop spending.",
    "example": "The budget is used up by the 12th. New features wait while the team makes the service steadier."
   },
@@ -253,6 +267,7 @@
    "title": "What are the three main signals for understanding a system?",
    "body": "Metrics show that something changed, traces show where, and logs show the detail.",
    "source": "Running it · General practice",
+   "general": true,
    "simpler": "A temperature, an X-ray and the patient's own story.",
    "example": "Response time jumps. A trace points to one database call, and its log names the slow query."
   },
@@ -267,6 +282,7 @@
    "answer": "Customers can't sign in",
    "body": "Wake people for harm to users. The rest can wait for morning.",
    "source": "Running it · General practice",
+   "general": true,
    "simpler": "Ring the bell for fire, not for a warm oven.",
    "example": "The team deletes 60 alerts. The five that remain are answered every time."
   },
@@ -275,6 +291,7 @@
    "title": "What is toil?",
    "body": "Repeated manual work that keeps things going but makes nothing better. Automate it when it keeps growing.",
    "source": "Running it · General practice",
+   "general": true,
    "simpler": "Bailing water every day when you could fix the boat.",
    "example": "Restarting a service each morning took ten minutes. Fixing the leak took a day, once."
   },
@@ -283,6 +300,7 @@
    "title": "What is platform engineering?",
    "body": "A team builds easy, safe paths that other teams use to ship, and treats those teams as its customers.",
    "source": "Running it · General practice",
+   "general": true,
    "simpler": "Lay a footpath and people stop crossing the mud.",
    "example": "A new service used to need nine tickets. Now it's one form, with logging and security included."
   },

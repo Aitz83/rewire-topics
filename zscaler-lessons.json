@@ -6,6 +6,7 @@
    "title": "The old way was a wall around the office",
    "body": "Companies used to keep their apps in one building and put a firewall around it. People working elsewhere used a VPN to get inside. Once you were in, you could reach a lot.",
    "source": "Start here · Security fundamentals",
+   "general": true,
    "lesson": "Why companies are leaving the VPN",
    "opens": [
     "Zero Trust Exchange"
@@ -29,6 +30,7 @@
    "title": "Zero trust checks every request",
    "body": "Zero trust means being on the network earns you nothing. Each time you open an app, your identity, your device and your access are checked. You get that one app and no more.",
    "source": "Start here · Security fundamentals",
+   "general": true,
    "lesson": "Why companies are leaving the VPN",
    "blank": "device",
    "simpler": "Instead of one front door, every room has its own lock.",
@@ -391,6 +393,7 @@
    "title": "Most web traffic is sealed on its way",
    "body": "The padlock in your browser means TLS is on. Its job is to encrypt what you send, so no one along the way can read it. That's good for privacy, but it also hides viruses.",
    "source": "Start here · Security fundamentals",
+   "general": true,
    "lesson": "Looking inside locked traffic",
    "opens": [
     "TLS inspection",
@@ -830,6 +833,7 @@
    "title": "Go slowly, one group at a time",
    "body": "A rollout changes how everyone connects, and that can break things. Start with the IT team, then a friendly team, then everyone. Each group finds problems while they're still small.",
    "source": "Start here · Field practice, not from Zscaler's docs",
+   "general": true,
    "lesson": "Fixing slow apps and rolling it out",
    "blank": "friendly",
    "simpler": "Test the water with a toe, not the whole company.",
@@ -852,6 +856,7 @@
    "answer": "Which step is causing the delay",
    "body": "ZDX measures the laptop, Wi-Fi, provider and app, so you can see where the time goes.",
    "source": "Start here · Field practice, not from Zscaler's docs",
+   "general": true,
    "lesson": "Fixing slow apps and rolling it out",
    "simpler": "It finds the weak link.",
    "example": "The delay turns out to be a home router in a cupboard."
@@ -867,6 +872,7 @@
    "answer": "Poor",
    "body": "Scores from 0 to 33 are poor. Good starts at 66.",
    "source": "Start here · Field practice, not from Zscaler's docs",
+   "general": true,
    "lesson": "Fixing slow apps and rolling it out",
    "simpler": "Higher is better, and 30 is near the bottom.",
    "example": "IT looks into it that morning, not next week."
@@ -881,6 +887,7 @@
    ],
    "body": "Small groups find the problems first, so fewer people are affected.",
    "source": "Start here · Field practice, not from Zscaler's docs",
+   "general": true,
    "lesson": "Fixing slow apps and rolling it out",
    "simpler": "Small, bigger, everyone.",
    "example": "The third group hardly notices the change, because the first two found the bugs."

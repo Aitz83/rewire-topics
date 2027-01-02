@@ -2,6 +2,7 @@ D Large language models
 
 L What a language model does | What an LLM is
 S Start here · LLM fundamentals
+U none
 R It guesses the next word, over and over | A large language model, or LLM, has seen a huge amount of text. Give it some words and it works out what's likely to come next. It adds that, then does it again until the answer is done.
 B likely
 E Like the word suggestions on your phone's keyboard, but far better at it. | Type "The capital of New Zealand is" and it writes "Wellington", because that's by far the likeliest next word.
@@ -24,6 +25,7 @@ E Same engine, different car. | One is told to be a strict tutor, and the other 
 
 L Turning words into numbers | Tokens and embeddings
 S Start here · LLM fundamentals
+U none
 R Models read in small pieces called tokens | Before a model sees your text, it's cut into tokens. A token can be a whole word, part of a word or a punctuation mark. In English, 1,000 tokens is about 750 words.
 B 750
 E Text is chopped into bite-sized pieces. | "Unhelpful" might be split into "un" and "helpful".
@@ -45,6 +47,7 @@ E Near on the map, because they mean the same. | A search for "sore head" finds 
 
 L Inside the model | Inside the transformer
 S Start here · LLM fundamentals
+U none
 R Most LLMs are built as transformers | A transformer is a design for a neural network, a program made of many small calculations joined together. It came out in 2017, and most LLMs since have used it.
 B neural network
 E Lots of small sums, wired together in a clever way. | The T in ChatGPT stands for transformer.
@@ -66,6 +69,7 @@ E Cut, understand, score, pick. | "The capital of New Zealand is" goes through a
 
 L How a model learns | How models are trained
 S Start here · LLM fundamentals
+U none
 R First it reads an enormous amount | In pre-training, the model guesses the next token in real text, checks the answer, and adjusts its weights a little. This happens trillions of times. That's how it picks up language and facts.
 B pre-training
 E Guess, check, adjust, and do it again. | It guesses "dog" where the text says "cat". The weights shift slightly towards "cat".
@@ -88,6 +92,7 @@ E It hasn't seen the news. | Paste in the article, and now it can answer.
 
 L Why answers change, and why they can be wrong | How answers are generated
 S Start here · LLM fundamentals
+U none
 R It picks from the likely words | At each step, the model has a score for every possible next token. It usually picks one of the likeliest, with some chance involved. That's called sampling, and it's why the same question can get two different answers.
 B sampling
 E It's a weighted lucky dip, one word at a time. | "The sky is" might go on to "blue" today and "clear" tomorrow.
@@ -110,6 +115,7 @@ E Look it up yourself before you trust it. | The book is real, but the quote isn
 
 L Asking well | Context and memory | Prompting well
 S Start here · LLM fundamentals
+U none
 R It can only see so much at once | The context window is the most text a model can work with in one go. It holds your question, the chat so far, any documents and usually the answer. When it's full, something has to be left out.
 B context window
 E It's a desk. Only so much paper fits on it. | In a very long chat, the bot stops following something you said at the start.
@@ -119,6 +125,7 @@ B stateless
 E It re-reads the whole conversation before every reply. | You say your name is Ana. Ten messages later it still knows, because that line was sent again.
 W Stateless: Keeping nothing between one request and the next.
 S Start here · General practice
+U none
 R Say what good looks like | What you send is called a prompt. A good one has the task, the background, and how you'd like the answer. An example helps a lot.
 B prompt
 V compare | Vague: Clear | "Improve this": "Cut this to 80 words" | "Write an email": "Write a polite email asking for a refund" | "Explain tax": "Explain GST to a new shop owner, in five lines"
@@ -133,6 +140,7 @@ E Clear beats clever. | You get three points your manager can read on the way to
 
 L Giving it your own facts | RAG and fine-tuning
 S Start here · LLM fundamentals
+U none
 R Look it up first, then answer | A model doesn't know your company's documents. With RAG, short for retrieval-augmented generation, the app finds the right pages first, then gives them to the model with your question.
 B RAG
 V flow | You ask a question: "How much leave do I get?" | The app searches your documents: It looks for text with a close meaning. | The best parts are added to the prompt: The model can now read them. | The model answers: It can say which page it used.
@@ -155,6 +163,7 @@ E Look at the page it was reading from. | The search had picked the 2019 policy.
 
 L When a model can do things | Reasoning, tools and agents
 S Start here · LLM fundamentals
+U none
 R Some models work it out first | A reasoning model works through a problem in steps before it answers. That helps with maths, code and planning. It's slower and costs more, so you don't need one for everything.
 B reasoning
 E It does its working before it gives you the answer. | A trip with four stops and a budget suits it. "What's the capital of Fiji?" doesn't need it.
@@ -177,6 +186,7 @@ E Save the slow thinker for the hard problem. | Twelve staff, three shifts, and 
 
 L Running and choosing a model | Running models | Choosing and testing
 S Start here · LLM fundamentals
+U none
 R Models need special chips | A model does a vast number of small sums at once, and has to hold all its weights in memory. GPUs, first made for games, are good at both. That's why big models run in data centres.
 B GPUs
 E Many hands doing small sums at the same time. | A small model can run on a good laptop. The biggest need a rack of GPUs.
@@ -187,6 +197,7 @@ V compare | Closed: Open-weight | Use it through a provider: Download and run it
 E Rent a car, or own one and service it yourself. | A clinic runs an open-weight model in-house, so patient notes never leave the building.
 W Open-weight: A model you can download and run yourself. | Closed model: A model you can only use through the company that runs it.
 S Start here · General practice
+U none
 R Test it on your own work | Public scores don't tell you how a model does on your job. Make a set of real examples with good answers, called an eval. Run it on a few models and take the cheapest that passes.
 B eval
 E Give it a trial shift before you hire it. | A team tries 50 real customer emails on three models. The mid-priced one does as well as the dearest.

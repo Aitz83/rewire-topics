@@ -1,6 +1,7 @@
 D Purview: Data Loss Prevention
 
 S Rules and priority · Microsoft Learn
+U https://learn.microsoft.com/en-us/purview/dlp-learn-about-dlp | 2027-01
 R What happens when DLP sees a file being shared | A rule is a sentence: if this data goes there, do this. Purview works through it every time.
 B rule
 V flow | Someone shares something: By email, Teams, SharePoint, a USB stick or a browser. | Is the place covered?: The policy only looks where you pointed it. | Does the content match?: It checks information types, labels and how many. | Do any exceptions apply?: Some people or partners may be left out. | Act: Record it, show a tip, ask for a reason, or block. | Alert: A person looks at the ones that matter.

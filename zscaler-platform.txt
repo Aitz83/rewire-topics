@@ -154,6 +154,7 @@ C What is Zscaler Deception? | Fake passwords, apps and servers that nobody shou
 E Leave out a wallet with a bell on it. | A fake "backup-admin" login sits on a laptop. Someone uses it, and you know they're inside.
 
 S Rollout tips · Field practice, not from Zscaler's docs
+U none
 R Run App Connectors in pairs at least | One connector is a single point of failure for every app behind it. Add enough that you can lose one, or patch one, at peak time.
 B single point of failure
 E Never have only one bridge. | One connector is updated at noon and 12 apps go dark. With two, nobody notices.

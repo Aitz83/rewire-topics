@@ -786,6 +786,7 @@
    "title": "Start with one question a day",
    "body": "\"What are the top five critical risks, and who owns them?\" gets more fixed than a dashboard with 4,000 findings.",
    "source": "Running it well · General practice",
+   "general": true,
    "simpler": "Pick five things and give each a name.",
    "example": "A ten-minute daily chat clears more in a month than a yearly project to \"fix everything\"."
   },
@@ -794,6 +795,7 @@
    "title": "Which plans should you turn on first with a small budget?",
    "body": "A sensible start is Defender CSPM, Servers on key machines, and the cheap broad ones such as Resource Manager and Key Vault. Then add plans by risk.",
    "source": "Running it well · General practice",
+   "general": true,
    "simpler": "Buy the map first, then guards for the best rooms.",
    "example": "A team covers its 15 key servers, vaults and the control plane, and leaves test machines for later."
   },
@@ -802,6 +804,7 @@
    "title": "How do Defender for Cloud and Sentinel work together?",
    "body": "Defender for Cloud detects threats in cloud workloads. Sentinel collects those alerts next to your other logs, so you can hunt and automate across everything.",
    "source": "Running it well · General practice",
+   "general": true,
    "simpler": "One is an expert witness. The other runs the whole case.",
    "example": "A cloud alert meets a VPN log in Sentinel, and together they show who it was."
   },
@@ -810,6 +813,7 @@
    "title": "How do you stop the same misconfiguration coming back?",
    "body": "Enforce it with Azure Policy or in the pipeline. Many recommendations have a deny option that blocks new resources with that fault.",
    "source": "Running it well · General practice",
+   "general": true,
    "simpler": "Don't mop again. Fix the tap.",
    "example": "Public storage keeps coming back. A policy that refuses to create it ends the problem for good."
   }

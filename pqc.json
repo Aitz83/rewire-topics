@@ -263,6 +263,7 @@
    "title": "What's the first step in a post-quantum migration?",
    "body": "A cryptography inventory: where you use public-key algorithms, in what product, protecting what, and for how long.",
    "source": "Planning a migration · General practice",
+   "general": true,
    "simpler": "Count the locks before you order new ones.",
    "example": "A team expects 30 uses and finds 200, including a badge printer and an old backup tool."
   },
@@ -271,6 +272,7 @@
    "title": "What is a CBOM?",
    "body": "A cryptography bill of materials. It lists the algorithms, keys, certificates and libraries in a system, much like an SBOM lists software.",
    "source": "Planning a migration · General practice",
+   "general": true,
    "simpler": "It's an ingredients list, but for locks.",
    "example": "A flaw is found in one library. The list shows in minutes which six systems use it."
   },
@@ -279,6 +281,7 @@
    "title": "What is crypto-agility?",
    "body": "Being able to swap an algorithm through settings or an update, without rebuilding the system.",
    "source": "Planning a migration · General practice",
+   "general": true,
    "simpler": "It's a lamp with a changeable bulb.",
    "example": "One team changes a setting and is done. Another has the algorithm written into its code and needs a year."
   },
@@ -293,6 +296,7 @@
    "answer": "A VPN carrying health records",
    "body": "Long-lived secrets crossing networks you don't control are the most exposed to harvesting.",
    "source": "Planning a migration · General practice",
+   "general": true,
    "simpler": "Move the things that stay secret longest and travel furthest.",
    "example": "Medical data crosses the internet every day and matters for life. The brochure site can wait."
   },
@@ -301,6 +305,7 @@
    "title": "Name four places people forget they use public-key cryptography.",
    "body": "Any four of VPNs, SSH, code signing, device firmware, smart cards, email encryption, backups and links between services.",
    "source": "Planning a migration · General practice",
+   "general": true,
    "simpler": "The locks you never see are the ones you forget.",
    "example": "Websites are done, and then someone asks how the office door cards are signed."
   },
@@ -309,6 +314,7 @@
    "title": "Long-lived devices are the hard part",
    "body": "A controller installed today may still be running in 2040. Ask how its firmware signatures will be updated before you buy it.",
    "source": "Planning a migration · General practice",
+   "general": true,
    "blank": "firmware",
    "simpler": "Think about the thing that'll still be bolted to the wall in 2040.",
    "example": "A water pump controller can only trust one old signature type. Replacing it means a site visit."
@@ -318,6 +324,7 @@
    "title": "What should you ask a vendor about post-quantum support?",
    "body": "Which standards, in which version, when it's on by default, and whether the module has been validated.",
    "source": "Planning a migration · General practice",
+   "general": true,
    "simpler": "\"Which one, since when, is it on, and who checked?\"",
    "example": "A vendor says \"quantum-ready\". The four questions show that it's a beta that is off by default."
   },
@@ -332,6 +339,7 @@
    "answer": "Ask for ML-KEM and ML-DSA instead",
    "body": "Trust public standards that have been attacked for years, not claims you can't check.",
    "source": "Planning a migration · General practice",
+   "general": true,
    "simpler": "Don't trust a lock that nobody else has been allowed to pick.",
    "example": "A salesperson won't explain the method \"for security reasons\". That's your answer."
   },
@@ -340,6 +348,7 @@
    "title": "How is quantum key distribution different from post-quantum cryptography?",
    "body": "QKD uses special hardware and physics to share keys. Post-quantum cryptography is software, which is why it's what most organisations will use.",
    "source": "Planning a migration · General practice",
+   "general": true,
    "simpler": "One needs a special pipe between two buildings. The other is an update.",
    "example": "A bank tries QKD between two sites. Its 10,000 laptops get the new maths through a normal patch."
   }

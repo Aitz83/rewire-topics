@@ -2,6 +2,7 @@ D Zscaler
 
 L Why companies are leaving the VPN | Zero Trust Exchange
 S Start here · Security fundamentals
+U none
 R The old way was a wall around the office | Companies used to keep their apps in one building and put a firewall around it. People working elsewhere used a VPN to get inside. Once you were in, you could reach a lot.
 B VPN
 E It worked like a castle: hard to get in, easy to wander around once you were. | Someone steals a worker's VPN password. They're now on the company network and can start looking for servers.
@@ -69,6 +70,7 @@ E It's the difference between which shop you enter and what you do there. | A de
 
 L Looking inside locked traffic | TLS inspection | Post-quantum
 S Start here · Security fundamentals
+U none
 R Most web traffic is sealed on its way | The padlock in your browser means TLS is on. Its job is to encrypt what you send, so no one along the way can read it. That's good for privacy, but it also hides viruses.
 B TLS
 E It's a sealed envelope. Good things and bad things both fit inside. | A bank page and a virus can both arrive with a padlock showing.
@@ -150,6 +152,7 @@ B probe
 E Like a report card for how an app feels to use. | A team's score drops from 80 to 25 on Monday morning. IT starts looking before anyone rings.
 W Probe: A small automatic test that measures how something is working.
 S Start here · Field practice, not from Zscaler's docs
+U none
 R Go slowly, one group at a time | A rollout changes how everyone connects, and that can break things. Start with the IT team, then a friendly team, then everyone. Each group finds problems while they're still small.
 B friendly
 E Test the water with a toe, not the whole company. | A developer tool breaks in week one. It's fixed before the other 900 people get the change.

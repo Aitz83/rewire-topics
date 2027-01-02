@@ -6,6 +6,7 @@
    "title": "Architecture is the decisions that are hard to change later",
    "body": "Picking a firewall rule is configuration. Deciding where trust begins and ends is architecture. Spend your effort on the second kind.",
    "source": "The architect's job · Security architecture",
+   "general": true,
    "diagram": {
     "type": "compare",
     "parts": [
@@ -40,6 +41,7 @@
    "title": "What does a security architect hand over?",
    "body": "Principles, reference designs, patterns, decisions with their reasons, and a view of the risk that's left.",
    "source": "The architect's job · Security architecture",
+   "general": true,
    "simpler": "They draw the plans and explain them. Others lay the bricks.",
    "example": "A project gets a one-page pattern for public web apps, so it doesn't have to invent its own login and logging."
   },
@@ -54,6 +56,7 @@
    "answer": "What are you protecting, and from whom?",
    "body": "Without knowing the asset and the threat, no control can be called enough.",
    "source": "The architect's job · Security architecture",
+   "general": true,
    "simpler": "You can't choose a lock until you know what's in the room.",
    "example": "A lunch menu site and a payroll system get the same question. The answers lead to very different designs."
   },
@@ -62,6 +65,7 @@
    "title": "What's the difference between a policy, a standard and a pattern?",
    "body": "A policy says what must be true. A standard gives the measurable rule. A pattern shows a proven way to build it.",
    "source": "The architect's job · Security architecture",
+   "general": true,
    "simpler": "Policy: drive safely. Standard: 50 km/h. Pattern: a roundabout design that works.",
    "example": "Policy says protect data in transit. The standard says TLS 1.2 or later. The pattern shows a gateway that handles it."
   },
@@ -70,6 +74,7 @@
    "title": "Every control needs an owner",
    "body": "A design with a control nobody runs is a design without that control. Name who runs it, who watches it and who pays.",
    "source": "The architect's job · Security architecture",
+   "general": true,
    "blank": "pays",
    "simpler": "An alarm with no one listening is just noise.",
    "example": "A design includes file monitoring. Two years on, alerts still go to a mailbox belonging to someone who left."
@@ -85,6 +90,7 @@
    "answer": "A failed design",
    "body": "People work around controls that stop them doing their job, so the real security ends up worse.",
    "source": "The architect's job · Security architecture",
+   "general": true,
    "simpler": "A door so heavy that everyone props it open isn't secure.",
    "example": "File sharing is locked down so hard that staff send customer lists from personal email instead."
   },
@@ -229,6 +235,7 @@
    "title": "What goes in an architecture decision record (ADR)?",
    "body": "The context, the decision, the options you rejected, and the consequences. Keep it to about a page.",
    "source": "Reviews and decisions · Security architecture",
+   "general": true,
    "simpler": "It's a note to the future person asking \"why on earth did they do that?\"",
    "example": "Three years later a new architect finds the ADR, sees the old limit has gone, and changes the design with confidence."
   },
@@ -237,6 +244,7 @@
    "title": "What four questions sit behind any threat model?",
    "body": "What are we building? What can go wrong? What will we do about it? Did we do a good job?",
    "source": "Reviews and decisions · Security architecture",
+   "general": true,
    "simpler": "It's planning a trip: where, what could go wrong, what to pack, how did it go.",
    "example": "Asking \"what can go wrong?\" of a file upload finds a path where one customer can fetch another's files."
   },
@@ -245,6 +253,7 @@
    "title": "Draw the trust boundaries first",
    "body": "Mark every place data crosses from one level of trust to another. Most of your real findings sit on those lines.",
    "source": "Reviews and decisions · Security architecture",
+   "general": true,
    "blank": "findings",
    "simpler": "Look hardest where the road crosses the border.",
    "example": "A diagram shows a supplier's server writing straight into the core database. Nobody had noticed the arrow."
@@ -261,6 +270,7 @@
    "answer": "Rank the risks, fix the worst before launch and agree dates for the rest",
    "body": "Clear ranking lets the business make a real choice. Blocking everything or nothing takes the choice away.",
    "source": "Reviews and decisions · Security architecture",
+   "general": true,
    "simpler": "Stop the bleeding first, then book the surgery.",
    "example": "Named admin accounts and basic logs go in before launch. Network changes get an owner and a date next month."
   },
@@ -276,6 +286,7 @@
    "answer": "Approve it for a set time, with other controls and an owner",
    "body": "Exceptions happen. What hurts is the exception nobody remembers.",
    "source": "Reviews and decisions · Security architecture",
+   "general": true,
    "simpler": "A temporary pass should have an expiry date on it.",
    "example": "The old system goes behind an access gateway that does ask for MFA, and the exception ends in June."
   },
@@ -291,6 +302,7 @@
    "answer": "The one the team can run well, unless the gap really matters",
    "body": "A tool that's run well beats a better one that's run badly. Write the reasoning down.",
    "source": "Reviews and decisions · Security architecture",
+   "general": true,
    "simpler": "The best camera is the one you know how to use.",
    "example": "The new tool finds 3% more threats in a lab. Six months later its alerts still aren't connected to anything."
   },
@@ -299,6 +311,7 @@
    "title": "What is residual risk?",
    "body": "The risk left after your controls. Someone with the authority to do so should accept it, in writing.",
    "source": "Reviews and decisions · Security architecture",
+   "general": true,
    "simpler": "It's the rain that still gets in after you fix the roof.",
    "example": "Backups are good, but a full restore takes two days. The operations director signs that off as acceptable."
   },
@@ -313,6 +326,7 @@
    "answer": "The business owner of the system",
    "body": "Architects explain risk. The person who'd live with the harm should own the choice.",
    "source": "Reviews and decisions · Security architecture",
+   "general": true,
    "simpler": "The surveyor reports on the house. The buyer decides.",
    "example": "An architect says the old portal could leak records. The service owner decides to fund the replacement."
   }

@@ -62,6 +62,7 @@ C What still isn't post-quantum in most TLS sessions today? | The certificates. 
 E The conversation is safe for later, but the ID card is still the old kind. | A site shows the new key exchange, yet its certificate still says RSA or ECDSA.
 
 S Planning a migration · General practice
+U none
 C What's the first step in a post-quantum migration? | A cryptography inventory: where you use public-key algorithms, in what product, protecting what, and for how long.
 E Count the locks before you order new ones. | A team expects 30 uses and finds 200, including a badge printer and an old backup tool.
 C What is a CBOM? | A cryptography bill of materials. It lists the algorithms, keys, certificates and libraries in a system, much like an SBOM lists software.

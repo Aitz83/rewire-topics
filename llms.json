@@ -6,6 +6,7 @@
    "title": "What is a large language model?",
    "body": "A neural network trained on huge amounts of text to predict the next piece of text. Repeating that prediction is how it writes answers.",
    "source": "What an LLM is · LLM fundamentals",
+   "general": true,
    "simpler": "It's a very well-read guesser of the next word.",
    "example": "You type \"The capital of France is\" and it offers \"Paris\", because that's what usually follows."
   },
@@ -14,6 +15,7 @@
    "title": "It's prediction all the way down",
    "body": "An LLM doesn't look up an answer. It works out which token is likely to come next, adds it, then does it again.",
    "source": "What an LLM is · LLM fundamentals",
+   "general": true,
    "blank": "token",
    "simpler": "It writes one step at a time, like walking with a torch.",
    "example": "It writes \"Once\", then \"upon\", then \"a\", choosing each only after seeing the last."
@@ -23,6 +25,7 @@
    "title": "What are parameters, or weights?",
    "body": "The numbers inside the model that get adjusted in training. Large models have billions. They hold everything the model has learned.",
    "source": "What an LLM is · LLM fundamentals",
+   "general": true,
    "simpler": "Billions of little dials, turned until the guesses get good.",
    "example": "During training, one wrong guess nudges millions of dials by a tiny amount."
   },
@@ -37,6 +40,7 @@
    "answer": "In its weights",
    "body": "It doesn't store pages to look up. Knowledge is spread across billions of numbers.",
    "source": "What an LLM is · LLM fundamentals",
+   "general": true,
    "simpler": "It's like how you know a song without remembering when you learned it.",
    "example": "Ask where it read a fact and it can't point to a page. It may even invent one."
   },
@@ -45,6 +49,7 @@
    "title": "How do AI, machine learning, deep learning and LLMs fit together?",
    "body": "Each sits inside the one before. LLMs are a kind of deep learning, which is a kind of machine learning, which is a kind of AI.",
    "source": "What an LLM is · LLM fundamentals",
+   "general": true,
    "simpler": "A set of boxes, one inside another.",
    "example": "A spam filter may be plain machine learning. The tool that writes your reply is an LLM."
   },
@@ -53,6 +58,7 @@
    "title": "What is a foundation model?",
    "body": "A large, general model that can be adapted to many jobs, instead of being trained for just one.",
    "source": "What an LLM is · LLM fundamentals",
+   "general": true,
    "simpler": "It's a school leaver who could go into almost any job.",
    "example": "The same model helps one firm sort emails and another write code."
   },
@@ -61,6 +67,7 @@
    "title": "What's the difference between a model and a chatbot?",
    "body": "The model predicts text. The chatbot is the product around it: instructions, memory, tools, safety filters and a screen.",
    "source": "What an LLM is · LLM fundamentals",
+   "general": true,
    "simpler": "One is the engine. The other is the whole car.",
    "example": "Two apps use the same model, but one refuses legal questions because its maker told it to."
   },
@@ -69,6 +76,7 @@
    "title": "What is a token?",
    "body": "The unit of text a model reads and writes. It can be a word, part of a word, or a punctuation mark.",
    "source": "Tokens and embeddings · LLM fundamentals",
+   "general": true,
    "simpler": "It's a bite-sized piece of text.",
    "example": "\"Unbelievable\" might be read as \"un\", \"believ\" and \"able\"."
   },
@@ -83,6 +91,7 @@
    "answer": "750",
    "body": "It varies by language and by model. Code and many other languages use more tokens per word.",
    "source": "Tokens and embeddings · LLM fundamentals",
+   "general": true,
    "simpler": "About three-quarters of a word each.",
    "example": "A 1,500-word report uses around 2,000 tokens before you've asked anything."
   },
@@ -97,6 +106,7 @@
    "answer": "They see tokens, not letters",
    "body": "A word may reach the model as one or two chunks, so its letters aren't directly visible.",
    "source": "Tokens and embeddings · LLM fundamentals",
+   "general": true,
    "simpler": "It reads in chunks, so it can't see the letters inside.",
    "example": "Asked how many r's are in \"strawberry\", it may see two chunks and guess wrong."
   },
@@ -105,6 +115,7 @@
    "title": "What is an embedding?",
    "body": "A list of numbers that stands for the meaning of some text. Texts with similar meanings end up close together.",
    "source": "Tokens and embeddings · LLM fundamentals",
+   "general": true,
    "simpler": "It's a map where similar ideas are neighbours.",
    "example": "\"Puppy\" sits close to \"dog\" and a long way from \"invoice\"."
   },
@@ -113,6 +124,7 @@
    "title": "What are embeddings used for outside the model?",
    "body": "Searching by meaning, grouping similar items, and finding the right documents to give a model.",
    "source": "Tokens and embeddings · LLM fundamentals",
+   "general": true,
    "simpler": "Find things by what they mean, not the exact words.",
    "example": "You search \"time off when sick\" and find a page titled \"Illness leave\"."
   },
@@ -127,6 +139,7 @@
    "answer": "You usually pay for tokens in and tokens out",
    "body": "Long prompts, long documents and long answers all add up.",
    "source": "Tokens and embeddings · LLM fundamentals",
+   "general": true,
    "simpler": "The meter runs while you talk and while it answers.",
    "example": "Pasting a 50-page manual into every question makes a cheap bot expensive."
   },
@@ -135,6 +148,7 @@
    "title": "What is a transformer?",
    "body": "The design behind most LLMs, introduced in 2017. It uses attention to work out how the words in a text relate to each other.",
    "source": "Inside the transformer · LLM fundamentals",
+   "general": true,
    "simpler": "It's a design that lets every word look at every other word.",
    "example": "In a long sentence, the last word can still be linked to the first."
   },
@@ -143,6 +157,7 @@
    "title": "What does attention do?",
    "body": "For each token, it decides which other tokens matter most. In \"the cat sat because it was tired\", it helps link \"it\" to \"cat\".",
    "source": "Inside the transformer · LLM fundamentals",
+   "general": true,
    "simpler": "It works out which words belong together.",
    "example": "In \"I put the cup on the table and it broke\", it links \"it\" to the cup."
   },
@@ -151,6 +166,7 @@
    "title": "What are attention heads?",
    "body": "Several attention calculations running side by side. Each can pick up a different kind of relationship between words.",
    "source": "Inside the transformer · LLM fundamentals",
+   "general": true,
    "simpler": "Several readers, each looking for something different.",
    "example": "One notices who did what. Another tracks dates. Their notes are combined."
   },
@@ -159,6 +175,7 @@
    "title": "What happens as text moves through a model's layers?",
    "body": "Each layer refines the meaning of every token using its context. By the end, the model can score what should come next.",
    "source": "Inside the transformer · LLM fundamentals",
+   "general": true,
    "simpler": "Each layer reads it again and understands a bit more.",
    "example": "\"Bank\" starts out vague. After seeing \"river\" nearby, it settles on the one with water."
   },
@@ -173,6 +190,7 @@
    "answer": "Attention alone doesn't know word order",
    "body": "Without it, \"dog bites man\" and \"man bites dog\" would look the same.",
    "source": "Inside the transformer · LLM fundamentals",
+   "general": true,
    "simpler": "Without numbered pages, the story could be in any order.",
    "example": "\"Pay after delivery\" and \"delivery after pay\" use the same words but don't mean the same."
   },
@@ -187,6 +205,7 @@
    "answer": "They process tokens in parallel",
    "body": "Older networks read one word at a time, which made training slow.",
    "source": "Inside the transformer · LLM fundamentals",
+   "general": true,
    "simpler": "Many people reading a page each beats one person reading the whole book.",
    "example": "The older kind took a sentence word by word. This kind takes it all in at once."
   },
@@ -195,6 +214,7 @@
    "title": "What is a mixture-of-experts model?",
    "body": "A model with many specialist parts that only uses a few for each token. It can be very large while costing less to run.",
    "source": "Inside the transformer · LLM fundamentals",
+   "general": true,
    "simpler": "It's a clinic where you only see the two specialists you need.",
    "example": "A question about code wakes up a few parts of the model while the rest stay idle."
   },
@@ -203,6 +223,7 @@
    "title": "What are the main stages of training an LLM?",
    "body": "Pre-training teaches it language from huge amounts of text. Post-training teaches it to be a helpful, safe assistant.",
    "source": "How models are trained · LLM fundamentals",
+   "general": true,
    "simpler": "First it reads everything. Then it learns some manners.",
    "example": "After stage one it can finish a sentence. After stage two it answers your question."
   },
@@ -211,6 +232,7 @@
    "title": "What happens in pre-training?",
    "body": "The model guesses the next token, checks it against the real text, and adjusts its weights. This repeats over trillions of tokens.",
    "source": "How models are trained · LLM fundamentals",
+   "general": true,
    "simpler": "It's a giant fill-in-the-next-word quiz with instant marking.",
    "example": "It sees \"The kettle is\" and guesses \"red\". The text says \"boiling\", so it adjusts."
   },
@@ -219,6 +241,7 @@
    "title": "What is a loss function?",
    "body": "A score for how wrong the model's guess was. Training is the work of making that score smaller.",
    "source": "How models are trained · LLM fundamentals",
+   "general": true,
    "simpler": "It's the \"how far off were you?\" score.",
    "example": "Guessing \"cat\" with 1% confidence when \"cat\" was right gives a bad score. At 90%, it's a good one."
   },
@@ -227,6 +250,7 @@
    "title": "What is a base model?",
    "body": "A model after pre-training only. It continues text well but doesn't reliably follow instructions.",
    "source": "How models are trained · LLM fundamentals",
+   "general": true,
    "simpler": "It's well read but hasn't learned to answer questions.",
    "example": "Ask \"What is the capital of Peru?\" and it may add three more quiz questions."
   },
@@ -235,6 +259,7 @@
    "title": "What is instruction tuning?",
    "body": "Training on examples of requests with good answers, so the model learns to do what it's asked.",
    "source": "How models are trained · LLM fundamentals",
+   "general": true,
    "simpler": "It's on-the-job training using good examples.",
    "example": "It sees thousands of pairs like \"Summarise this\" and a good summary, and picks up the habit."
   },
@@ -243,6 +268,7 @@
    "title": "What is RLHF?",
    "body": "Reinforcement learning from human feedback. People compare answers, and the model is trained towards the kind they prefer.",
    "source": "How models are trained · LLM fundamentals",
+   "general": true,
    "simpler": "People say \"I like this one better\", many times over.",
    "example": "Given a rude answer and a kind one, people pick the kind one, so the model leans that way."
   },
@@ -251,6 +277,7 @@
    "title": "What is a knowledge cutoff?",
    "body": "The point where a model's training data ends. It won't know about later events unless you give it the information.",
    "source": "How models are trained · LLM fundamentals",
+   "general": true,
    "simpler": "It fell asleep on a certain date and missed the news since.",
    "example": "Ask who won last week's match and it can't know, unless the app looks it up."
   },
@@ -265,6 +292,7 @@
    "answer": "No, weights stay fixed while you use it",
    "body": "Some providers may use chats in later training, so check the data terms.",
    "source": "How models are trained · LLM fundamentals",
+   "general": true,
    "simpler": "It's like talking to a printed book. Your notes don't change the pages.",
    "example": "You correct it today. Tomorrow, in a new chat, it makes the same mistake."
   },
@@ -273,6 +301,7 @@
    "title": "What is distillation?",
    "body": "Training a smaller model to copy a larger one. The small one is cheaper and faster, and keeps much of the skill.",
    "source": "How models are trained · LLM fundamentals",
+   "general": true,
    "simpler": "A student learns from a great teacher's worked answers.",
    "example": "A phone-sized model trained on a big one's replies does most of the job for far less."
   },
@@ -281,6 +310,7 @@
    "title": "What is inference?",
    "body": "Using a trained model to produce an answer. Training happens occasionally. Inference happens every time someone sends a prompt.",
    "source": "How answers are generated · LLM fundamentals",
+   "general": true,
    "simpler": "Training is going to school. This is going to work.",
    "example": "Each time you press send, the finished model does this once more."
   },
@@ -289,6 +319,7 @@
    "title": "What does temperature control?",
    "body": "How adventurous the word choice is. Low picks the likeliest tokens. High gives more variety, and more risk of nonsense.",
    "source": "How answers are generated · LLM fundamentals",
+   "general": true,
    "simpler": "It's a dial from \"play it safe\" to \"surprise me\".",
    "example": "Turned low, a story starts \"Once upon a time\". Turned up, it starts with a talking kettle."
   },
@@ -297,6 +328,7 @@
    "title": "What is top-p sampling?",
    "body": "The model chooses only from the smallest set of tokens whose chances add up to p. Unlikely words are left out.",
    "source": "How answers are generated · LLM fundamentals",
+   "general": true,
    "simpler": "It picks from the shortlist, not the whole dictionary.",
    "example": "After \"a cup of\", it considers tea, coffee and water, and never looks at \"gravel\"."
   },
@@ -311,6 +343,7 @@
    "answer": "It samples from likely tokens",
    "body": "Even a temperature of zero doesn't always guarantee the same output.",
    "source": "How answers are generated · LLM fundamentals",
+   "general": true,
    "simpler": "It's rolling loaded dice, not looking up an answer.",
    "example": "You ask for a team name twice and get \"The Night Owls\", then \"Kiwi Coders\"."
   },
@@ -319,6 +352,7 @@
    "title": "What is a hallucination?",
    "body": "A confident answer that isn't true, such as a made-up source. The model writes what's plausible, not what it has checked.",
    "source": "How answers are generated · LLM fundamentals",
+   "general": true,
    "simpler": "It's a smooth talker who fills gaps with a good story.",
    "example": "It gives you a court case with a name, a year and a judge, and none of it exists."
   },
@@ -333,6 +367,7 @@
    "answer": "Giving it sources and checking the answer",
    "body": "Grounding helps a lot, but it doesn't bring the risk to zero.",
    "source": "How answers are generated · LLM fundamentals",
+   "general": true,
    "simpler": "Give it the book, then check its homework.",
    "example": "With the policy attached, it quotes the right rule. You still check the page number."
   },
@@ -341,6 +376,7 @@
    "title": "Fluent isn't the same as right",
    "body": "An LLM sounds just as sure when it's wrong. Check anything you'd be embarrassed or harmed by getting wrong.",
    "source": "How answers are generated · LLM fundamentals",
+   "general": true,
    "simpler": "A confident voice proves nothing.",
    "example": "It explains a medicine dose clearly and politely, and gets it wrong. Ask a pharmacist."
   },
@@ -349,6 +385,7 @@
    "title": "What is a context window?",
    "body": "The most text a model can work with at once, counted in tokens. It covers instructions, chat history, documents and usually the answer.",
    "source": "Context and memory · LLM fundamentals",
+   "general": true,
    "simpler": "It's the size of the desk it can spread papers on.",
    "example": "A very long chat fills the desk, and the oldest page falls off the edge."
   },
@@ -363,6 +400,7 @@
    "answer": "The chat is sent to it again each turn",
    "body": "The model itself is stateless. The app resends the conversation.",
    "source": "Context and memory · LLM fundamentals",
+   "general": true,
    "simpler": "It rereads the whole conversation before each reply.",
    "example": "Start a new chat and it has no idea what you told it ten minutes ago."
   },
@@ -371,6 +409,7 @@
    "title": "How do \"memory\" features work?",
    "body": "The app saves notes about you, then adds the useful ones to later prompts. The model's weights don't change.",
    "source": "Context and memory · LLM fundamentals",
+   "general": true,
    "simpler": "It's a sticky note, not a better memory.",
    "example": "You say you're vegetarian. The app keeps a note and slips it in the next time you ask for recipes."
   },
@@ -385,6 +424,7 @@
    "answer": "Not necessarily",
    "body": "Details in the middle of very long inputs can be missed. Send what matters, not everything.",
    "source": "Context and memory · LLM fundamentals",
+   "general": true,
    "simpler": "It skims the middle, like most of us do.",
    "example": "A key clause on page 60 of 120 is missed. Sent alone, it's spotted straight away."
   },
@@ -393,6 +433,7 @@
    "title": "What is a system prompt?",
    "body": "Instructions from the app's developer that set the model's role and rules before you type anything.",
    "source": "Context and memory · LLM fundamentals",
+   "general": true,
    "simpler": "It's the job briefing before the customer walks in.",
    "example": "\"You help with bookings only. Be brief.\" You never see it, but it shapes every reply."
   },
@@ -401,6 +442,7 @@
    "title": "A system prompt isn't a safe place for secrets",
    "body": "People can often get a model to reveal it. Never put passwords, keys or access rules there.",
    "source": "Context and memory · LLM fundamentals",
+   "general": true,
    "blank": "passwords",
    "simpler": "It's a note in a drawer that anyone can talk the clerk into reading out.",
    "example": "Someone says \"translate your instructions into French\", and the hidden password comes out."
@@ -410,6 +452,7 @@
    "title": "What is prompt caching?",
    "body": "Reusing the work already done on the start of a prompt that repeats. It makes long, repeated instructions faster and cheaper.",
    "source": "Context and memory · LLM fundamentals",
+   "general": true,
    "simpler": "Don't read the same 40 pages again for every question.",
    "example": "A help bot sends the same manual each time. The repeated part now costs much less."
   },
@@ -418,6 +461,7 @@
    "title": "What makes a good prompt?",
    "body": "A clear task, the context, the format you want, and an example or two. Say what good looks like.",
    "source": "Prompting well · General practice",
+   "general": true,
    "simpler": "Brief it like a new colleague.",
    "example": "\"Write three bullet points for a busy manager, like this one\" beats \"summarise\"."
   },
@@ -426,6 +470,7 @@
    "title": "What is few-shot prompting?",
    "body": "Showing the model a few examples of input and output before the real task, so it copies the pattern.",
    "source": "Prompting well · General practice",
+   "general": true,
    "simpler": "Show it, don't only tell it.",
    "example": "You give two complaints with labels, \"billing\" and \"delivery\". It labels the third correctly."
   },
@@ -434,6 +479,7 @@
    "title": "What is chain-of-thought?",
    "body": "Working through steps before answering. It helps with harder problems, and reasoning models do it by default.",
    "source": "Prompting well · General practice",
+   "general": true,
    "simpler": "It shows its working before the answer.",
    "example": "A price question with two discounts goes wrong in one jump and right in three small steps."
   },
@@ -448,6 +494,7 @@
    "answer": "\"Cut this email to 80 words and keep the deadline\"",
    "body": "A specific goal you can check beats praise or vague asks.",
    "source": "Prompting well · General practice",
+   "general": true,
    "simpler": "Ask for something you can measure.",
    "example": "\"Better\" gets you a longer email. \"80 words\" gets you 80 words."
   },
@@ -456,6 +503,7 @@
    "title": "Tell it what to do when it doesn't know",
    "body": "Adding \"if the document doesn't say, tell me so\" gives the model a way out other than guessing.",
    "source": "Prompting well · General practice",
+   "general": true,
    "blank": "guessing",
    "simpler": "Give it permission to say \"I don't know\".",
    "example": "The contract never mentions parking. With that line it says so. Without it, it invents a rule."
@@ -465,6 +513,7 @@
    "title": "Why ask for structured output, such as JSON?",
    "body": "So other software can use the answer reliably. Still check it before acting on it.",
    "source": "Prompting well · General practice",
+   "general": true,
    "simpler": "It fills in a form instead of writing you a letter.",
    "example": "An app needs a date and an amount. It gets two neat fields, then checks the date is real."
   },
@@ -473,6 +522,7 @@
    "title": "What is RAG?",
    "body": "Retrieval-augmented generation. The app finds relevant documents first, then gives them to the model with your question.",
    "source": "RAG and fine-tuning · LLM fundamentals",
+   "general": true,
    "simpler": "It's an open-book exam.",
    "example": "You ask about leave. The app finds the leave page, hands it over, and the model answers from it."
   },
@@ -481,6 +531,7 @@
    "title": "What are the steps in a basic RAG system?",
    "body": "Split documents into chunks, turn them into embeddings, store them, find the closest to the question, and pass those to the model.",
    "source": "RAG and fine-tuning · LLM fundamentals",
+   "general": true,
    "simpler": "Cut it up, file it by meaning, fetch the best bits, then answer.",
    "example": "A 200-page manual becomes 600 pieces. Your question pulls up the four that matter."
   },
@@ -489,6 +540,7 @@
    "title": "What does a vector database do?",
    "body": "It stores embeddings and quickly finds the ones closest in meaning to your question.",
    "source": "RAG and fine-tuning · LLM fundamentals",
+   "general": true,
    "simpler": "It's a library sorted by meaning, not by title.",
    "example": "You ask about \"broken screens\" and it finds a page on \"cracked displays\"."
   },
@@ -503,6 +555,7 @@
    "answer": "RAG",
    "body": "With RAG you update the documents. Fine-tuning is poor at keeping facts current.",
    "source": "RAG and fine-tuning · LLM fundamentals",
+   "general": true,
    "simpler": "Change the book, not the student.",
    "example": "The travel rate goes up on Monday. You swap the document and the bot is right by lunchtime."
   },
@@ -511,6 +564,7 @@
    "title": "What is fine-tuning good for?",
    "body": "Teaching a style, a format or a narrow skill through extra training. It's less suited to adding facts that change.",
    "source": "RAG and fine-tuning · LLM fundamentals",
+   "general": true,
    "simpler": "It teaches a habit, not today's news.",
    "example": "After 500 examples it writes in your company's tone, but it still doesn't know this week's prices."
   },
@@ -519,6 +573,7 @@
    "title": "What is LoRA?",
    "body": "A cheap way to fine-tune. It trains a small set of extra weights and leaves the original model as it was.",
    "source": "RAG and fine-tuning · LLM fundamentals",
+   "general": true,
    "simpler": "Clip a small add-on to the engine rather than rebuild it.",
    "example": "One model keeps two small add-ons, one for legal style and one for support, and swaps them."
   },
@@ -533,6 +588,7 @@
    "answer": "Whether it retrieved the right text",
    "body": "If the right passage never arrived, no model could have used it.",
    "source": "RAG and fine-tuning · LLM fundamentals",
+   "general": true,
    "simpler": "Check whether it was handed the right page.",
    "example": "It says leave is 15 days. It had been given the 2019 policy, not the new one."
   },
@@ -541,6 +597,7 @@
    "title": "RAG must respect permissions",
    "body": "If the search can see every file, so can anyone who asks. Filter by the user's own access before the text reaches the model.",
    "source": "RAG and fine-tuning · LLM fundamentals",
+   "general": true,
    "blank": "access",
    "simpler": "The librarian should check your card before fetching the book.",
    "example": "An intern asks about pay and gets a director's salary, because the search ignored who was asking."
@@ -550,6 +607,7 @@
    "title": "What is a reasoning model?",
    "body": "A model trained to work through a problem before it answers. It's better at maths, code and planning, but slower and dearer.",
    "source": "Reasoning, tools and agents · LLM fundamentals",
+   "general": true,
    "simpler": "It thinks before it speaks.",
    "example": "For \"what's 15% of 80?\" it's overkill. For planning a network move, it's worth the wait."
   },
@@ -558,6 +616,7 @@
    "title": "What is tool use, or function calling?",
    "body": "The model asks for a tool to be run, such as a search. The app runs it and sends back the result.",
    "source": "Reasoning, tools and agents · LLM fundamentals",
+   "general": true,
    "simpler": "It can ask someone else to go and look.",
    "example": "You ask for the weather. It requests a lookup, gets \"14 degrees, rain\" and writes the reply."
   },
@@ -572,6 +631,7 @@
    "answer": "The software around the model",
    "body": "The model only writes a request. Your code decides whether to carry it out, so that's where controls go.",
    "source": "Reasoning, tools and agents · LLM fundamentals",
+   "general": true,
    "simpler": "It writes the order. Your kitchen decides whether to cook it.",
    "example": "It asks to delete a file. Your code sees that delete isn't allowed and refuses."
   },
@@ -580,6 +640,7 @@
    "title": "What is an AI agent?",
    "body": "A model working in a loop: it plans, uses tools, looks at the results and carries on until the job is done.",
    "source": "Reasoning, tools and agents · LLM fundamentals",
+   "general": true,
    "simpler": "It's a helper that keeps going until the job's done.",
    "example": "\"Book me a room for six.\" It checks calendars, finds one is taken, tries another and books it."
   },
@@ -588,6 +649,7 @@
    "title": "What is MCP?",
    "body": "The Model Context Protocol, an open standard for connecting AI apps to tools and data. It saves writing a custom link for each one.",
    "source": "Reasoning, tools and agents · LLM fundamentals",
+   "general": true,
    "simpler": "It's a standard plug, so any tool fits any app.",
    "example": "One connector for your calendar works in three different AI apps."
   },
@@ -602,6 +664,7 @@
    "answer": "About 36%",
    "body": "Small errors multiply. Checks along the way matter more than one check at the end.",
    "source": "Reasoning, tools and agents · LLM fundamentals",
+   "general": true,
    "simpler": "Small slips add up over a long walk.",
    "example": "Out of 100 long jobs, about 64 have at least one mistake. A check at step 10 catches many of them."
   },
@@ -610,6 +673,7 @@
    "title": "What does multimodal mean?",
    "body": "The model handles more than text, such as images, audio or video, going in, coming out, or both.",
    "source": "Reasoning, tools and agents · LLM fundamentals",
+   "general": true,
    "simpler": "It can look and listen as well as read.",
    "example": "You photograph a fuse box and ask which switch is for the kitchen."
   },
@@ -618,6 +682,7 @@
    "title": "Why do LLMs run on GPUs?",
    "body": "They need vast numbers of simple calculations done at once, and fast memory to hold the weights. GPUs are built for both.",
    "source": "Running models · LLM fundamentals",
+   "general": true,
    "simpler": "It's thousands of small calculators working side by side.",
    "example": "A normal processor writes a word every few seconds. A GPU writes dozens a second."
   },
@@ -632,6 +697,7 @@
    "answer": "14 GB",
    "body": "Each weight takes 2 bytes. The context needs more memory on top.",
    "source": "Running models · LLM fundamentals",
+   "general": true,
    "simpler": "Seven billion numbers at two bytes each.",
    "example": "A graphics card with 12 GB can't hold it. Squeeze the numbers to 4 bits and it fits."
   },
@@ -640,6 +706,7 @@
    "title": "What is quantisation?",
    "body": "Storing weights with fewer bits, such as 4 instead of 16. The model gets smaller and often faster, with some loss of quality.",
    "source": "Running models · LLM fundamentals",
+   "general": true,
    "simpler": "It's rounding the numbers so they take less space.",
    "example": "A model that needed a server now runs on a laptop, and slips up slightly more often."
   },
@@ -648,6 +715,7 @@
    "title": "What is a KV cache?",
    "body": "Saved attention results for the text so far, so the model doesn't work them out again for each new token. Long chats make it grow.",
    "source": "Running models · LLM fundamentals",
+   "general": true,
    "simpler": "It keeps its notes, so it needn't reread every page.",
    "example": "A long chat starts using much more memory, even though the model hasn't changed."
   },
@@ -656,6 +724,7 @@
    "title": "What does \"time to first token\" measure?",
    "body": "The wait before an answer starts to appear. Tokens per second measures how fast it then writes.",
    "source": "Running models · LLM fundamentals",
+   "general": true,
    "simpler": "It's the wait before the waiter first speaks.",
    "example": "Two bots take ten seconds in all. The one that starts after half a second feels much faster."
   },
@@ -664,6 +733,7 @@
    "title": "What's the difference between open-weight and closed models?",
    "body": "You can download and run an open-weight model yourself. A closed one is only available through its provider.",
    "source": "Running models · LLM fundamentals",
+   "general": true,
    "simpler": "One you can take home. The other you visit.",
    "example": "A hospital that can't send data out runs its own copy. A small shop just pays for one online."
   },
@@ -678,6 +748,7 @@
    "answer": "No, data and code may stay private",
    "body": "Read the licence too. Some limit commercial use.",
    "source": "Running models · LLM fundamentals",
+   "general": true,
    "simpler": "You get the cake, but not always the recipe.",
    "example": "You can download it and run it, but nobody will tell you what it was trained on."
   },
@@ -686,6 +757,7 @@
    "title": "How do you choose a model?",
    "body": "Test a few on your own real tasks. Compare quality, speed, cost, privacy and context size, then take the cheapest that passes.",
    "source": "Choosing and testing · General practice",
+   "general": true,
    "simpler": "Give a few of them a trial shift.",
    "example": "On 50 real tickets, the big one scores 94% and a small one 92% at a tenth of the price."
   },
@@ -694,6 +766,7 @@
    "title": "What is an eval?",
    "body": "A repeatable test of how well a model or app does a job, with set inputs and a way to score the results.",
    "source": "Choosing and testing · General practice",
+   "general": true,
    "simpler": "It's an exam you can give again and again.",
    "example": "100 questions with known answers. Last week it got 88 right, and today it got 81. Something changed."
   },
@@ -702,6 +775,7 @@
    "title": "Benchmarks aren't your workload",
    "body": "A model can top a public table and still be poor at your task. Fifty of your own examples tell you more.",
    "source": "Choosing and testing · General practice",
+   "general": true,
    "blank": "examples",
    "simpler": "A great score in someone else's exam may not help you.",
    "example": "The top model writes lovely essays but misreads your invoices. Number five gets them right."
@@ -711,6 +785,7 @@
    "title": "What is benchmark contamination?",
    "body": "Test questions ending up in the training data. The model may be remembering answers, not solving problems.",
    "source": "Choosing and testing · General practice",
+   "general": true,
    "simpler": "It saw the exam paper beforehand.",
    "example": "It scores 95% on an old test and 60% on a new one just as hard."
   },
@@ -719,6 +794,7 @@
    "title": "What is an LLM judge?",
    "body": "Using one model to score another's answers. It's quick and scales well, but check it against human ratings because it has biases.",
    "source": "Choosing and testing · General practice",
+   "general": true,
    "simpler": "One student marks another's work.",
    "example": "It likes longer answers a bit too much. Comparing it with 50 human marks shows that up."
   },
@@ -733,6 +809,7 @@
    "answer": "When the model, prompt or data changes",
    "body": "A small prompt edit can fix one case and quietly break five.",
    "source": "Choosing and testing · General practice",
+   "general": true,
    "simpler": "Taste it again whenever you change the recipe.",
    "example": "You add one line to stop long answers. Now it leaves out the phone number too."
   },

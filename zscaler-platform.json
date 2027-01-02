@@ -633,6 +633,7 @@
    "title": "Run App Connectors in pairs at least",
    "body": "One connector is a single point of failure for every app behind it. Add enough that you can lose one, or patch one, at peak time.",
    "source": "Rollout tips · Field practice, not from Zscaler's docs",
+   "general": true,
    "blank": "single point of failure",
    "simpler": "Never have only one bridge.",
    "example": "One connector is updated at noon and 12 apps go dark. With two, nobody notices."
@@ -642,6 +643,7 @@
    "title": "A private app fails through ZPA for everyone. What should you check first?",
    "body": "Whether the App Connector itself can resolve the name and reach the app on that port. The connector makes the final connection.",
    "source": "Rollout tips · Field practice, not from Zscaler's docs",
+   "general": true,
    "simpler": "Ask the person standing next to the door whether it opens.",
    "example": "From the connector, the app's name doesn't resolve. Fix the DNS and everyone's back."
   },
@@ -656,6 +658,7 @@
    "answer": "Working out who really uses which app",
    "body": "App discovery and owner sign-off take longer than the technology.",
    "source": "Rollout tips · Field practice, not from Zscaler's docs",
+   "general": true,
    "simpler": "The locks are easy. Finding out who needs a key is hard.",
    "example": "The agent is installed in two weeks. Agreeing who uses 200 old apps takes six months."
   },
@@ -664,6 +667,7 @@
    "title": "Roll out TLS inspection in rings",
    "body": "Start with IT, then a friendly team, then everyone. Developer tools often keep their own certificate stores and break first.",
    "source": "Rollout tips · Field practice, not from Zscaler's docs",
+   "general": true,
    "blank": "certificate",
    "simpler": "Test the water with your own toe first.",
    "example": "IT finds that a coding tool breaks on day one. It's fixed before 500 developers ever see it."
@@ -673,6 +677,7 @@
    "title": "What's your plan if the security cloud goes down?",
    "body": "Decide it now: which apps fail open, which fail closed, and who makes the call. Test it before you need it.",
    "source": "Rollout tips · Field practice, not from Zscaler's docs",
+   "general": true,
    "simpler": "Know where the torch is before the power goes out.",
    "example": "The plan says email stays open, finance stays shut, and the duty manager decides."
   },

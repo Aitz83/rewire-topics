@@ -106,6 +106,7 @@ B web pages
 E Find every letterbox before you decide where to put the guard. | The team remembers chat and uploads. The diagram shows a third way in: names in the customer database.
 
 S When it goes wrong · Practice
+U none
 P Your support bot starts giving out discount codes it shouldn't. | What do you do first? | Retrain the model on examples of correct replies | *Limit or stop the bot, and save the logs | Post about it | Stop the harm and keep the evidence. The cause comes next.
 E Turn off the tap, then look for the leak. | The bot is switched to "talk to a person". The logs then show that one hidden instruction in a web page caused it.
 C What logs do you need to investigate an AI incident? | Prompts, replies, tool calls, documents retrieved, the user or agent identity, and versions of the model and prompt.

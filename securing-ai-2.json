@@ -416,6 +416,7 @@
    "answer": "Limit or stop the bot, and save the logs",
    "body": "Stop the harm and keep the evidence. The cause comes next.",
    "source": "When it goes wrong · Practice",
+   "general": true,
    "simpler": "Turn off the tap, then look for the leak.",
    "example": "The bot is switched to \"talk to a person\". The logs then show that one hidden instruction in a web page caused it."
   },
@@ -424,6 +425,7 @@
    "title": "What logs do you need to investigate an AI incident?",
    "body": "Prompts, replies, tool calls, documents retrieved, the user or agent identity, and versions of the model and prompt.",
    "source": "When it goes wrong · Practice",
+   "general": true,
    "simpler": "To replay the film, you need every scene.",
    "example": "The team has prompts but no tool calls. They know what was asked, but not what the agent did."
   },
@@ -438,6 +440,7 @@
    "answer": "Run your safety and quality tests again",
    "body": "Behaviour can shift, so old results may not hold.",
    "source": "When it goes wrong · Practice",
+   "general": true,
    "simpler": "A new cook with the same recipe can still make a different meal.",
    "example": "After an update the bot follows a trick it used to refuse. The test set catches it the same day."
   },
@@ -446,6 +449,7 @@
    "title": "Buying AI is a supply chain decision",
    "body": "Ask where data goes, whether it's used for training, how long it's kept, and who else is involved.",
    "source": "When it goes wrong · Practice",
+   "general": true,
    "blank": "training",
    "simpler": "Read the label before you eat it.",
    "example": "A meeting notes tool looks great. Its terms allow training on recordings, so the team asks for an opt-out in writing."
@@ -455,6 +459,7 @@
    "title": "What should an acceptable use policy for AI say, at the least?",
    "body": "Which tools are approved, what data may go in, when a person must check the result, and who to ask.",
    "source": "When it goes wrong · Practice",
+   "general": true,
    "simpler": "Which tools, what goes in, who checks, who helps.",
    "example": "Someone wants to translate a contract. The one-page policy points to the approved tool, and they don't need to guess."
   }

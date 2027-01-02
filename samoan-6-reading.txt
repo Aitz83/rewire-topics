@@ -18,6 +18,7 @@ B up
 V hub | Direction: after the action | mai: towards the speaker | atu: away from the speaker | a‘e: up | ifo: down | ane: along, or to the side
 E They're arrows made of words. | "‘Ua lele a‘e le manu" is "the bird has flown up".
 S Stories and conversations · Written for this topic
+U none
 R A wet Saturday | Sā timu i le Aso To‘ona‘i. Sā nofo Sina i le fale ma faitau lana tusi. Sā sau lana uō. ‘Ua fiafia Sina.
 B uō
 E It rained on Saturday. Sina stayed home and read her book. Her friend came. Sina is happy. | Read it once for the story, then again out loud.

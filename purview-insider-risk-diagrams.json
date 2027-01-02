@@ -6,6 +6,8 @@
    "title": "How an insider risk case grows",
    "body": "Nobody is accused by a machine. Signals add up to an alert, and a person decides what it means.",
    "source": "How a policy works · Microsoft Learn",
+   "link": "https://learn.microsoft.com/en-us/purview/insider-risk-management",
+   "checked": "2027-01",
    "blank": "alert",
    "diagram": {
     "type": "flow",
@@ -44,6 +46,7 @@
    "title": "DLP and insider risk look at different things",
    "body": "They work best together. DLP judges a single action, and insider risk judges a pattern.",
    "source": "The idea · Microsoft Learn",
+   "general": true,
    "blank": "pattern",
    "diagram": {
     "type": "compare",

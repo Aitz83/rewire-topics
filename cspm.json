@@ -7,6 +7,7 @@
    "title": "What CSPM does all day",
    "body": "Cloud security posture management keeps checking how your cloud is set up, compares it with a standard and tells you what to fix.",
    "source": "The idea · General practice",
+   "general": true,
    "blank": "standard",
    "diagram": {
     "type": "flow",
@@ -41,6 +42,7 @@
    "title": "What kind of problem does CSPM look for?",
    "body": "Settings, not break-ins. Public storage, open ports, weak encryption, missing logs and accounts with too much access.",
    "source": "The idea · General practice",
+   "general": true,
    "simpler": "It checks whether the windows are open, not whether someone has climbed in.",
    "example": "It flags a database that accepts connections from anywhere. Nobody has attacked it yet, which is the point."
   },
@@ -55,6 +57,7 @@
    "answer": "Workload protection, often called CWPP",
    "body": "CSPM checks how things are set up. Workload protection watches what's running.",
    "source": "The idea · General practice",
+   "general": true,
    "simpler": "One checks the locks. The other listens for footsteps.",
    "example": "CSPM had flagged the server's open port last month. Workload protection caught the malware that came through it."
   },
@@ -63,6 +66,7 @@
    "title": "What does CNAPP mean?",
    "body": "Cloud-native application protection platform. One product that joins posture, workload protection, permissions and code security.",
    "source": "The idea · General practice",
+   "general": true,
    "simpler": "It's the whole security office, not just the inspector.",
    "example": "A leaked key in code, an over-powered account and an exposed server show up as one problem, not three."
   },
@@ -71,6 +75,7 @@
    "title": "Under shared responsibility, who fixes a storage account left open to the world?",
    "body": "You do. The provider secures the cloud itself, and you secure how you set it up.",
    "source": "The idea · General practice",
+   "general": true,
    "simpler": "The landlord looks after the building. You still have to lock your own door.",
    "example": "The provider's data centre is spotless. The breach came from a setting a customer ticked."
   },
@@ -79,6 +84,7 @@
    "title": "What is configuration drift?",
    "body": "When what's running slowly stops matching what was agreed, usually through small manual changes.",
    "source": "The idea · General practice",
+   "general": true,
    "simpler": "A tidy room gets messy one jacket at a time.",
    "example": "A port is opened during an outage at 2 am. Six months later nobody remembers, but CSPM does."
   },
@@ -93,6 +99,7 @@
    "answer": "A public storage account with customer files",
    "body": "Anyone can reach it, and it holds something worth taking. Exposure plus sensitive data is the worst pairing.",
    "source": "What goes wrong most · General practice",
+   "general": true,
    "simpler": "An open door matters more when the safe is behind it.",
    "example": "Both findings are marked high. The team fixes the public files first and the backup on Friday."
   },
@@ -101,6 +108,7 @@
    "title": "A long-lived link can be worse than a public folder",
    "body": "A shared access signature is a link with permission built in. If it leaks, whoever has it gets in, and it's hard to see who's using it.",
    "source": "What goes wrong most · General practice",
+   "general": true,
    "blank": "shared access signature",
    "simpler": "It's a master key printed on a postcard.",
    "example": "In 2023, researchers found a Microsoft AI team's link in a public code repository. It opened 38 terabytes of internal data."
@@ -110,6 +118,7 @@
    "title": "Why do machine identities matter so much in CSPM?",
    "body": "Apps and servers have accounts too. If one is hacked, the attacker gets everything that account can reach.",
    "source": "What goes wrong most · General practice",
+   "general": true,
    "simpler": "Steal the cleaner's keys and you can open every room they clean.",
    "example": "A web server's identity can read every storage account in the subscription. It only ever needed one."
   },
@@ -124,6 +133,7 @@
    "answer": "You couldn't tell what happened after a break-in",
    "body": "Missing logs don't let anyone in, but they leave you blind when someone does get in.",
    "source": "What goes wrong most · General practice",
+   "general": true,
    "simpler": "No camera means no footage.",
    "example": "After an incident, the first question is what they touched. Without logs, the honest answer is \"we don't know\"."
   },
@@ -132,6 +142,7 @@
    "title": "What is an orphaned resource, and why care?",
    "body": "Something still running that nobody owns. It isn't patched or watched, so it becomes an easy way in.",
    "source": "What goes wrong most · General practice",
+   "general": true,
    "simpler": "It's the spare key you forgot you gave out.",
    "example": "A demo site from two years ago still has a database connection. The person who built it has left."
   },
@@ -140,6 +151,7 @@
    "title": "Four things turn a finding into a real risk",
    "body": "Can an attacker reach it? Is it weak? Can they go further from it? Is there something valuable at the end? The more yeses, the sooner you fix it.",
    "source": "Choosing what to fix · General practice",
+   "general": true,
    "blank": "reach",
    "diagram": {
     "type": "flow",
@@ -176,6 +188,7 @@
    "answer": "Close the paths that lead to sensitive data",
    "body": "Volume isn't risk. Breaking one attack path can be worth more than closing hundreds of small findings.",
    "source": "Choosing what to fix · General practice",
+   "general": true,
    "simpler": "Bail out the biggest hole first.",
    "example": "One change to a network rule breaks nine attack paths. It takes ten minutes."
   },
@@ -184,6 +197,7 @@
    "title": "What makes a good owner for a finding?",
    "body": "The team that can change it, found through tags or the subscription. Security sets the rule, but rarely owns the resource.",
    "source": "Choosing what to fix · General practice",
+   "general": true,
    "simpler": "Send the bill to the person who ordered.",
    "example": "Untagged resources go to nobody. The team makes an owner tag compulsory and the backlog starts to move."
   },
@@ -198,6 +212,7 @@
    "answer": "Record an exemption with a reason and an end date",
    "body": "An exemption keeps the decision visible and brings it back for another look.",
    "source": "Choosing what to fix · General practice",
+   "general": true,
    "simpler": "Write \"accepted until June\" on it, not \"never mind\".",
    "example": "In June the exemption runs out. The supplier has a new version, and the setting can finally change."
   },
@@ -206,6 +221,7 @@
    "title": "Why fix the template as well as the resource?",
    "body": "If the code still has the mistake, the next deployment puts it back.",
    "source": "Choosing what to fix · General practice",
+   "general": true,
    "simpler": "Mopping the floor doesn't stop the tap.",
    "example": "A bucket is made private by hand on Monday. Tuesday's pipeline makes it public again."
   },
@@ -302,6 +318,7 @@
    ],
    "body": "Seeing everything comes first. Blocking comes last, once you know what it would break.",
    "source": "Running it well · General practice",
+   "general": true,
    "simpler": "Look, decide, share out, fix, then lock.",
    "example": "A team that blocked first broke three live systems. The second time, it watched for a month."
   },
@@ -316,6 +333,7 @@
    "answer": "How long serious findings stay open",
    "body": "Fewer days open means less time for an attacker. Counting findings mostly measures the tool.",
    "source": "Running it well · General practice",
+   "general": true,
    "simpler": "Judge the fire brigade by how fast it arrives.",
    "example": "Serious findings went from 60 days open to 9. That's the line the board remembers."
   },
@@ -324,6 +342,7 @@
    "title": "Automatic fixing needs a short, safe list",
    "body": "Let the tool correct things that are never right, such as public access on private storage. Leave anything that could stop a service to a person.",
    "source": "Running it well · General practice",
+   "general": true,
    "blank": "public access",
    "simpler": "Let the machine close windows, not demolish walls.",
    "example": "Public access is removed within minutes. Changing a firewall rule still opens a ticket."

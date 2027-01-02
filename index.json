@@ -3,7 +3,7 @@
   {
    "name": "Architect scenarios",
    "cards": 25,
-   "version": "565fa045",
+   "version": "73f8c8a6",
    "files": [
     "scenarios.json"
    ],
@@ -65,7 +65,7 @@
   {
    "name": "CSPM: Cloud security posture",
    "cards": 26,
-   "version": "f9186245",
+   "version": "875acbd0",
    "files": [
     "cspm.json"
    ],
@@ -78,7 +78,7 @@
   {
    "name": "Defender for Cloud",
    "cards": 82,
-   "version": "8695e197",
+   "version": "2ae42788",
    "files": [
     "defender-for-cloud-diagrams.json",
     "defender-for-cloud.json"
@@ -115,7 +115,7 @@
   {
    "name": "Detection Engineering and KQL",
    "cards": 33,
-   "version": "ffcef2ff",
+   "version": "96fe515d",
    "files": [
     "detection-engineering.json"
    ],
@@ -127,7 +127,7 @@
   {
    "name": "DevOps",
    "cards": 24,
-   "version": "d132e6de",
+   "version": "e055f6de",
    "files": [
     "devops.json"
    ],
@@ -140,7 +140,7 @@
   {
    "name": "DevSecOps",
    "cards": 24,
-   "version": "ce09ed28",
+   "version": "9b0e8faa",
    "files": [
     "devsecops.json"
    ],
@@ -153,7 +153,7 @@
   {
    "name": "DSPM for AI",
    "cards": 24,
-   "version": "d2f42824",
+   "version": "cea6ef79",
    "files": [
     "dspm-ai.json"
    ],
@@ -366,7 +366,7 @@
   {
    "name": "Large language models",
    "cards": 148,
-   "version": "bcd1318d",
+   "version": "9fbc78bc",
    "files": [
     "llms-diagrams.json",
     "llms-lessons.json",
@@ -469,7 +469,7 @@
   {
    "name": "Post-quantum cryptography",
    "cards": 36,
-   "version": "60619b35",
+   "version": "e1e9b3de",
    "files": [
     "pqc-diagrams.json",
     "pqc.json"
@@ -494,7 +494,7 @@
   {
    "name": "Purview: Data Loss Prevention",
    "cards": 43,
-   "version": "44f448c5",
+   "version": "b6a29333",
    "files": [
     "purview-dlp-diagrams.json",
     "purview-dlp.json"
@@ -507,7 +507,7 @@
   {
    "name": "Purview: Insider Risk Management",
    "cards": 42,
-   "version": "9e13a649",
+   "version": "d8dbe4a3",
    "files": [
     "purview-insider-risk-diagrams.json",
     "purview-insider-risk.json"
@@ -670,7 +670,7 @@
   {
    "name": "Samoan 6: Reading stories and notices",
    "cards": 20,
-   "version": "20db9673",
+   "version": "3c0a0938",
    "files": [
     "samoan-6-reading.json"
    ],
@@ -774,7 +774,7 @@
   {
    "name": "Securing Copilot and AI",
    "cards": 126,
-   "version": "fa572923",
+   "version": "30bd913c",
    "files": [
     "securing-ai-2.json",
     "securing-ai-diagrams.json",
@@ -788,7 +788,7 @@
   {
    "name": "Security Architecture",
    "cards": 27,
-   "version": "7ea3c223",
+   "version": "1ba883d3",
    "files": [
     "security-architecture.json"
    ],
@@ -812,7 +812,7 @@
   {
    "name": "Security Frameworks and NZISM",
    "cards": 30,
-   "version": "a4877f48",
+   "version": "68851439",
    "files": [
     "security-frameworks.json"
    ],
@@ -848,7 +848,7 @@
   {
    "name": "Terraform",
    "cards": 25,
-   "version": "67d7624a",
+   "version": "1190e49d",
    "files": [
     "terraform.json"
    ],
@@ -873,7 +873,7 @@
   {
    "name": "Vulnerability Management",
    "cards": 26,
-   "version": "9ae18996",
+   "version": "f30e47a1",
    "files": [
     "vulnerability-management.json"
    ],
@@ -897,7 +897,7 @@
   {
    "name": "Zscaler",
    "cards": 197,
-   "version": "eab66080",
+   "version": "d5fff01c",
    "files": [
     "zscaler-ai.json",
     "zscaler-diagrams.json",

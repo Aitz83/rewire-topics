@@ -2,6 +2,7 @@ D DevOps
 F Cloud and DevOps
 
 S The idea · General practice
+U none
 R What DevOps means | The people who build software and the people who run it work as one team, with small changes, automation and quick feedback.
 B automation
 V flow | Plan: Agree on the next small change. | Build: Write it and test it automatically. | Release: Ship it the same way every time. | Run: Watch how it behaves. | Learn: Feed that into the next plan.
@@ -14,6 +15,7 @@ C What does a blameless review ask? | What in the system let this happen, not wh
 E Fix the slippery floor. Don't sack the person who fell. | An engineer deleted the wrong table. The review found that test and live looked identical on screen.
 
 S Pipelines · General practice
+U none
 C What's the difference between continuous delivery and continuous deployment? | Delivery means every change is ready to go live, and a person decides when. Deployment means it goes live by itself once checks pass.
 E Dinner is plated, or dinner is served. | The bank uses delivery, with a release button. Its marketing site uses deployment.
 C What does continuous integration mean? | Everyone merges small changes into the shared code often, and each one is built and tested automatically.
@@ -26,6 +28,7 @@ Q Tests sometimes fail for no reason, so the team reruns them until they pass. W
 E The smoke alarm that goes off for toast gets its battery taken out. | A true failure is rerun three times and shipped. The unreliable test is fixed the next day.
 
 S Releasing safely · General practice
+U none
 C What is a canary release? | Send a new version to a small share of users first, watch it, then widen it.
 E Dip a toe in before you jump. | At 5% of users, errors double. The team goes back, and the other 95% never notice.
 C What is a blue-green deployment? | Two matching environments. One is live while the other gets the new version, then traffic switches over.
@@ -48,6 +51,7 @@ C Why shouldn't you rank teams by these numbers? | Teams do different work, and 
 E Weigh yourself against last month, not against your neighbour. | Told to deploy more, a team splits one change into ten. The number improves and nothing else does.
 
 S Running it · General practice
+U none
 C What's an error budget? | The amount of failure your target allows. At 99.9%, that's about 43 minutes in 30 days.
 E Pocket money for risk. When it's gone, you stop spending. | The budget is used up by the 12th. New features wait while the team makes the service steadier.
 C What are the three main signals for understanding a system? | Metrics show that something changed, traces show where, and logs show the detail.

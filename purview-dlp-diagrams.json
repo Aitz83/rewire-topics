@@ -6,6 +6,8 @@
    "title": "What happens when DLP sees a file being shared",
    "body": "A rule is a sentence: if this data goes there, do this. Purview works through it every time.",
    "source": "Rules and priority · Microsoft Learn",
+   "link": "https://learn.microsoft.com/en-us/purview/dlp-learn-about-dlp",
+   "checked": "2027-01",
    "blank": "rule",
    "diagram": {
     "type": "flow",

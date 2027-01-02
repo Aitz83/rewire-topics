@@ -7,6 +7,7 @@
    "title": "What DevSecOps means",
    "body": "Security is part of building software from the first line, done by the same people with the same tools, not a gate at the end.",
    "source": "The idea · General practice",
+   "general": true,
    "blank": "gate",
    "diagram": {
     "type": "flow",
@@ -47,6 +48,7 @@
    "answer": "Check for problems earlier in the work",
    "body": "Earlier is cheaper, because the code is fresh in someone's mind. You still need checks in the running system.",
    "source": "The idea · General practice",
+   "general": true,
    "simpler": "Proofread before you print.",
    "example": "A warning appears while the developer is typing. It's fixed before anyone else sees it."
   },
@@ -55,6 +57,7 @@
    "title": "What makes a security check that developers don't switch off?",
    "body": "It's fast, rarely wrong, and says how to fix the problem.",
    "source": "The idea · General practice",
+   "general": true,
    "simpler": "A good coach, not a car alarm.",
    "example": "The team turns on 12 trusted rules instead of 900. People start fixing what they flag."
   },
@@ -63,6 +66,7 @@
    "title": "What are the four questions of threat modelling?",
    "body": "What are we building? What can go wrong? What will we do about it? Did we do a good job?",
    "source": "The idea · General practice",
+   "general": true,
    "simpler": "A pre-mortem over coffee.",
    "example": "Thirty minutes at a whiteboard shows that anyone can guess an invoice number and read it."
   },
@@ -71,6 +75,7 @@
    "title": "What's the difference between SAST and DAST?",
    "body": "SAST reads the code without running it. DAST attacks the running app from outside.",
    "source": "The checks · General practice",
+   "general": true,
    "simpler": "Read the recipe, or taste the soup.",
    "example": "SAST finds a risky query. DAST finds a login page that allows unlimited guesses."
   },
@@ -85,6 +90,7 @@
    "answer": "Software composition analysis",
    "body": "It lists the open-source parts you use and matches them with known flaws and licences.",
    "source": "The checks · General practice",
+   "general": true,
    "simpler": "Check the ingredients you bought, not just the ones you grew.",
    "example": "A flaw is announced at 8 am. By 8:10 the team knows which four services use that library."
   },
@@ -93,6 +99,7 @@
    "title": "What is an SBOM?",
    "body": "A software bill of materials: a list of every part inside a piece of software, with versions.",
    "source": "The checks · General practice",
+   "general": true,
    "simpler": "The ingredients label.",
    "example": "When Log4j hit in 2021, teams with a list searched it. Teams without one searched for weeks."
   },
@@ -101,6 +108,7 @@
    "title": "What does secret scanning with push protection do?",
    "body": "It spots keys and passwords in code, and stops the push before they reach the repository.",
    "source": "The checks · General practice",
+   "general": true,
    "simpler": "A hand on your shoulder before you post the key with the letter.",
    "example": "A developer pastes a cloud key to test something. The push is refused, and no clean-up is needed."
   },
@@ -115,6 +123,7 @@
    "answer": "Revoke the key and make a new one",
    "body": "It's still in the history, and scanners find keys within minutes. Treat it as stolen.",
    "source": "The checks · General practice",
+   "general": true,
    "simpler": "Taking down the photo of your key doesn't change the lock.",
    "example": "The old key is revoked at 10:05. The logs show someone tried it at 10:07."
   },
@@ -129,6 +138,7 @@
    ],
    "body": "Narrow it down first. A flaw that's reachable and under attack beats a high score nobody can reach.",
    "source": "The checks · General practice",
+   "general": true,
    "simpler": "Triage, like an emergency room.",
    "example": "Five hundred becomes eleven. Two of those are on the list of flaws under attack, and they're fixed today."
   },
@@ -248,6 +258,7 @@
    "title": "Why use OIDC between a pipeline and the cloud?",
    "body": "The pipeline gets a short-lived token for each run, so there's no long-lived key to store or leak.",
    "source": "Doing it well · General practice",
+   "general": true,
    "simpler": "A visitor badge that fades by tonight.",
    "example": "The team deletes 14 stored cloud keys. The next audit takes an afternoon."
   },
@@ -256,6 +267,7 @@
    "title": "What's a security champion?",
    "body": "A developer in each team with extra security training, who answers first questions and knows when to call for help.",
    "source": "Doing it well · General practice",
+   "general": true,
    "simpler": "The person on each floor with the first-aid kit.",
    "example": "A champion spots a risky design in week one. The security team hears about it before any code exists."
   },
@@ -271,6 +283,7 @@
    "answer": "Record it and update it next week",
    "body": "If nothing can reach it, the risk today is low. Write down why, and set a date.",
    "source": "Doing it well · General practice",
+   "general": true,
    "simpler": "A cracked window in a locked, empty shed.",
    "example": "It's updated on Tuesday with a normal release. Nobody lost a weekend."
   },
@@ -285,6 +298,7 @@
    "answer": "Time from finding a serious flaw to fixing it",
    "body": "It covers the whole chain: finding it, reaching the right person, fixing it and shipping.",
    "source": "Doing it well · General practice",
+   "general": true,
    "simpler": "Count the fires put out, not the alarms fitted.",
    "example": "Serious flaws took 45 days to fix. A year later it's six."
   }

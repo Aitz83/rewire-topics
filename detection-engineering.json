@@ -6,6 +6,7 @@
    "title": "A detection is a product, not a query",
    "body": "It has a purpose, an owner, tests, and a plan for what the analyst does next. A query without those is just noise waiting to happen.",
    "source": "Thinking in detections · Practice",
+   "general": true,
    "diagram": {
     "type": "flow",
     "parts": [
@@ -48,6 +49,7 @@
    "title": "What are the usual stages in a detection's life?",
    "body": "Idea, research, build, test, deploy, tune, and retire.",
    "source": "Thinking in detections · Practice",
+   "general": true,
    "simpler": "Detections are born, grow up, and eventually need to retire.",
    "example": "A rule for an old VPN still runs a year after the VPN was switched off. Nobody ever planned its end."
   },
@@ -62,6 +64,7 @@
    "answer": "A threat that matters to you, then the data it leaves behind",
    "body": "Start with the attacker's behaviour, then ask if you can see it.",
    "source": "Thinking in detections · Practice",
+   "general": true,
    "simpler": "Decide what you're fishing for before you buy the net.",
    "example": "The team fears stolen session tokens. It checks which logs would show one, and finds it doesn't collect them yet."
   },
@@ -70,6 +73,7 @@
    "title": "Why map detections to MITRE ATT&CK?",
    "body": "It gives you a common language and shows which attacker techniques you can't see.",
    "source": "Thinking in detections · Practice",
+   "general": true,
    "simpler": "It's a map with your blind spots coloured in.",
    "example": "The map shows 14 rules for the first break-in and none for data leaving. The next month's work is clear."
   },
@@ -78,6 +82,7 @@
    "title": "Coverage maps can flatter you",
    "body": "One weak rule turns a box green. Ask whether the rule would catch a real attacker, not whether it exists.",
    "source": "Thinking in detections · Practice",
+   "general": true,
    "blank": "green",
    "simpler": "A smoke alarm in the hallway doesn't mean every room is covered.",
    "example": "A technique has a green box. A test shows the rule catches only one old tool by name."
@@ -93,6 +98,7 @@
    "answer": "How they behave",
    "body": "Detect the behaviour and swapping tools won't help them.",
    "source": "Thinking in detections · Practice",
+   "general": true,
    "simpler": "They can change their coat, but not the way they walk.",
    "example": "A rule looks for one tool's name and the attacker renames it. A rule for \"reads every password store\" still fires."
   },
@@ -255,6 +261,7 @@
    "title": "False positives cost trust",
    "body": "Each one teaches analysts to click \"close\". Fix a noisy rule quickly, or turn it off until you can.",
    "source": "Tuning and testing · Practice",
+   "general": true,
    "blank": "noisy",
    "simpler": "The boy who cried wolf wasn't wrong every time, only often enough.",
    "example": "A rule fires 200 times a week and is always harmless. The one real case is closed in four seconds."
@@ -270,6 +277,7 @@
    "answer": "Exclude that server from that behaviour only, and write down why",
    "body": "A narrow exception keeps the rule sharp everywhere else.",
    "source": "Tuning and testing · Practice",
+   "general": true,
    "simpler": "Excuse one person, don't cancel the exam.",
    "example": "The server is on a watchlist with a review date. A month later the rule catches the same behaviour from a laptop."
   },
@@ -278,6 +286,7 @@
    "title": "How can you test a detection without waiting for an attacker?",
    "body": "Run the behaviour safely in a test setup, for example with an attack simulation tool, and check that the alert appears.",
    "source": "Tuning and testing · Practice",
+   "general": true,
    "simpler": "Press the test button on the smoke alarm.",
    "example": "The simulation runs and nothing fires. A log source had stopped two weeks before."
   },
@@ -286,6 +295,7 @@
    "title": "Why keep detections in source control?",
    "body": "You get history, review and an easy way back. You can also deploy the same rules everywhere.",
    "source": "Tuning and testing · Practice",
+   "general": true,
    "simpler": "If someone breaks the recipe, you can see who, when and how to undo it.",
    "example": "A small edit makes a rule silent. The history shows the change, and it's reversed in a minute."
   },
@@ -294,6 +304,7 @@
    "title": "A silent rule needs checking too",
    "body": "No alerts can mean no attacks, or broken data. Alert when a log source goes quiet.",
    "source": "Tuning and testing · Practice",
+   "general": true,
    "blank": "log source",
    "simpler": "If the baby monitor makes no sound at all, check the battery.",
    "example": "Firewall logs stop on a Sunday. The \"no data\" alert means someone fixes it on Monday, not in March."
@@ -303,6 +314,7 @@
    "title": "What should you alert on around Conditional Access?",
    "body": "Policies being changed, disabled or deleted, and new exclusions. Attackers and tired admins both weaken them.",
    "source": "Useful detections · Practice",
+   "general": true,
    "simpler": "Watch the people who can switch off the alarm.",
    "example": "A policy moves to report-only on a Friday evening. The alert reaches the owner, who didn't do it."
   },
@@ -317,6 +329,7 @@
    "answer": "A new inbox rule that hides or forwards mail",
    "body": "Attackers hide replies so that the owner doesn't notice.",
    "source": "Useful detections · Practice",
+   "general": true,
    "simpler": "The thief redirects your post before spending your money.",
    "example": "A rule moves any mail with \"invoice\" to an old folder. That's found before the payment goes out."
   },
@@ -325,6 +338,7 @@
    "title": "How might stolen app credentials show up?",
    "body": "A service principal signing in from a new country or network, or calling APIs it never used before.",
    "source": "Useful detections · Practice",
+   "general": true,
    "simpler": "The robot has started taking a different route to work.",
    "example": "An app that only reads calendars starts listing every user at 4 am, from a hosting company's address."
   },
@@ -340,6 +354,7 @@
    "answer": "Treat the one account as compromised, then check what it did",
    "body": "That's a password spray that worked. The success is the incident.",
    "source": "Useful detections · Practice",
+   "general": true,
    "simpler": "Ignore the 300 doors he tried and go to the one that opened.",
    "example": "The account had added a new phone for MFA within two minutes. The team removes it and revokes the sessions."
   },
@@ -354,6 +369,7 @@
    "answer": "Look for traffic to known AI sites in proxy, DNS or Defender data",
    "body": "Group by site and team. You're looking for a need to meet as well as a risk.",
    "source": "Useful detections · Practice",
+   "general": true,
    "simpler": "Follow the footprints to where people are already walking.",
    "example": "One tool is used by 70 people in design. They get an approved one that does the same job."
   },
@@ -362,6 +378,7 @@
    "title": "What makes a good alert title and description?",
    "body": "What happened, to whom, why it matters, and the first thing to check.",
    "source": "Useful detections · Practice",
+   "general": true,
    "simpler": "Write it for someone who's just been woken up.",
    "example": "\"New Global Admin added outside PIM by (name). Check for a change ticket.\" The on-call person knows what to do."
   }

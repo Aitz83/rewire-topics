@@ -1,6 +1,7 @@
 D Security Architecture
 
 S The architect's job · Security architecture
+U none
 R Architecture is the decisions that are hard to change later | Picking a firewall rule is configuration. Deciding where trust begins and ends is architecture. Spend your effort on the second kind.
 V compare | Architecture: Configuration | Where trust begins and ends: Which firewall rule to add | Which identity system everything uses: Which group someone is in | Where the data lives: Who can open a folder | Who holds the keys: How often a key is changed
 B trust
@@ -50,6 +51,7 @@ Q Your cloud team wants ready-made security guidance mapped to CIS and NIST cont
 E It's a checklist already translated into the languages auditors speak. | An audit asks for NIST evidence. The team starts from the benchmark's mapping instead of a blank sheet.
 
 S Reviews and decisions · Security architecture
+U none
 C What goes in an architecture decision record (ADR)? | The context, the decision, the options you rejected, and the consequences. Keep it to about a page.
 E It's a note to the future person asking "why on earth did they do that?" | Three years later a new architect finds the ADR, sees the old limit has gone, and changes the design with confidence.
 C What four questions sit behind any threat model? | What are we building? What can go wrong? What will we do about it? Did we do a good job?

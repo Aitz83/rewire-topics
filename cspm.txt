@@ -2,6 +2,7 @@ D CSPM: Cloud security posture
 F Cloud and DevOps
 
 S The idea · General practice
+U none
 R What CSPM does all day | Cloud security posture management keeps checking how your cloud is set up, compares it with a standard and tells you what to fix.
 B standard
 V flow | Find: List every resource in every cloud account. | Check: Compare each setting with a standard. | Rank: Put the risky ones first, not the loudest. | Fix: Send it to the owner, or correct it automatically. | Prevent: Block the same mistake next time.
@@ -18,6 +19,7 @@ C What is configuration drift? | When what's running slowly stops matching what 
 E A tidy room gets messy one jacket at a time. | A port is opened during an outage at 2 am. Six months later nobody remembers, but CSPM does.
 
 S What goes wrong most · General practice
+U none
 Q Which one should worry you most? | A test server with no backup | *A public storage account with customer files | A virtual machine with an old name tag that breaks the naming rules | Anyone can reach it, and it holds something worth taking. Exposure plus sensitive data is the worst pairing.
 E An open door matters more when the safe is behind it. | Both findings are marked high. The team fixes the public files first and the backup on Friday.
 R A long-lived link can be worse than a public folder | A shared access signature is a link with permission built in. If it leaks, whoever has it gets in, and it's hard to see who's using it.
@@ -31,6 +33,7 @@ C What is an orphaned resource, and why care? | Something still running that nob
 E It's the spare key you forgot you gave out. | A demo site from two years ago still has a database connection. The person who built it has left.
 
 S Choosing what to fix · General practice
+U none
 R Four things turn a finding into a real risk | Can an attacker reach it? Is it weak? Can they go further from it? Is there something valuable at the end? The more yeses, the sooner you fix it.
 B reach
 V flow | Reachable: It's open to the internet or a partner. | Weak: It has a flaw or a bad setting. | Connected: Its account can reach other things. | Valuable: Customer data or a key system is at the end.
@@ -63,6 +66,7 @@ P Your company uses Azure for most things and has two small AWS accounts. | Whic
 E Two inboxes means one gets ignored. | The two AWS accounts turn out to hold the marketing database. They were nobody's job until they joined the queue.
 
 S Running it well · General practice
+U none
 O Put a CSPM rollout in a sensible order | Connect every account | Agree which standard to check against | Give findings owners | Fix the worst paths | Block repeats with policy | Seeing everything comes first. Blocking comes last, once you know what it would break.
 E Look, decide, share out, fix, then lock. | A team that blocked first broke three live systems. The second time, it watched for a month.
 Q Which number best shows CSPM is working? | How many findings the tool produces | *How long serious findings stay open | How many rules are turned on | Fewer days open means less time for an attacker. Counting findings mostly measures the tool.

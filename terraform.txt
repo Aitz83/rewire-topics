@@ -46,6 +46,7 @@ C How do you bring something built by hand under Terraform? | Use an import bloc
 E Adopt it, don't rebuild it. | A network built in 2021 is imported on a quiet Tuesday. Nothing goes down.
 
 S Working safely · General practice
+U none
 O Put a safe change in order | Open a pull request | Run format, checks and a security scan | Review the plan | Approve it | Apply that saved plan | Applying the saved plan means what was approved is what runs.
 E Measure, check, sign, cut. | A reviewer spots "destroy" on line 40 of the plan. The change goes back before anything is lost.
 Q What should a pipeline use to sign in to the cloud when it runs Terraform? | An admin password in a variable | A key kept in the repository | *A short-lived token through OIDC | The cloud trusts the pipeline's identity for a few minutes, so there's no stored secret to steal.

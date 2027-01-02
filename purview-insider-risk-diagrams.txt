@@ -1,12 +1,14 @@
 D Purview: Insider Risk Management
 
 S How a policy works · Microsoft Learn
+U https://learn.microsoft.com/en-us/purview/insider-risk-management | 2027-01
 R How an insider risk case grows | Nobody is accused by a machine. Signals add up to an alert, and a person decides what it means.
 B alert
 V flow | A trigger: Such as a resignation date from HR. | Signals add up: Downloads, copies to USB and renamed files are scored. | An alert is raised: Names are hidden from the analyst by default. | A person reviews it: Most alerts are explained and closed. | A case is opened: Only if it needs a proper look, with HR or legal. | An outcome: A reminder, more training, or an investigation.
 E Smoke first, then a look, then maybe the fire brigade. | Someone resigns and copies 900 files. The analyst checks and finds a handover their manager asked for.
 
 S The idea · Microsoft Learn
+U none
 R DLP and insider risk look at different things | They work best together. DLP judges a single action, and insider risk judges a pattern.
 B pattern
 V compare | DLP: Insider Risk | Looks at one action: Looks at a pattern over days | Asks "is this data allowed there?": Asks "is this unusual for this person?" | Can block straight away: Raises an alert for a person | Same rules for everyone: Scores each person's own behaviour

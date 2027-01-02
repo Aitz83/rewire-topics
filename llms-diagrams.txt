@@ -1,12 +1,14 @@
 D Large language models
 
 S Inside the transformer · LLM fundamentals
+U none
 R From your words to the next word | A language model does one thing over and over: guess the next small piece of text.
 B guess
 V flow | Text becomes tokens: Small pieces, often parts of words. | Tokens become numbers: Lists that capture meaning. | Attention links them: Each token looks at the others that matter. | Layers refine it: Dozens of rounds build up the meaning. | Every possible token gets a score: The likely ones score higher. | One is picked: It's added to the text, and the whole thing runs again.
 E A very good guesser who writes one piece at a time. | For "The capital of New Zealand is", "Wellington" scores far above "Auckland".
 
 S RAG and fine-tuning · LLM fundamentals
+U none
 R RAG and fine-tuning fix different problems | If the model lacks facts, look them up. If it has the wrong habits, train it.
 B facts
 V compare | RAG: Fine-tuning | Looks things up when asked: Changes the model beforehand | Good for facts that change: Good for style and format | Can show its sources: Can't point to a source | Update a document and it's current: Train again to update it

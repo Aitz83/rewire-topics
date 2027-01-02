@@ -208,6 +208,7 @@
    ],
    "body": "Applying the saved plan means what was approved is what runs.",
    "source": "Working safely · General practice",
+   "general": true,
    "simpler": "Measure, check, sign, cut.",
    "example": "A reviewer spots \"destroy\" on line 40 of the plan. The change goes back before anything is lost."
   },
@@ -222,6 +223,7 @@
    "answer": "A short-lived token through OIDC",
    "body": "The cloud trusts the pipeline's identity for a few minutes, so there's no stored secret to steal.",
    "source": "Working safely · General practice",
+   "general": true,
    "simpler": "A day pass, not a cut key.",
    "example": "The repository leaks. There's no cloud key in it, so there's nothing to change in a hurry."
   },
@@ -230,6 +232,7 @@
    "title": "What does the dependency lock file do?",
    "body": "It records the exact provider versions and their checksums. Commit it, so everyone gets the same ones.",
    "source": "Working safely · General practice",
+   "general": true,
    "simpler": "The recipe names the brand of flour.",
    "example": "A new provider version breaks a setting. The pipeline doesn't notice, because it's still on the locked one."
   },
@@ -244,6 +247,7 @@
    "answer": "Pin a version and read what it does",
    "body": "A module runs with your permissions. Pinning means it can't change under you.",
    "source": "Working safely · General practice",
+   "general": true,
    "simpler": "Read the label before you add it to the soup.",
    "example": "A popular module opens SSH to the world by default. Someone read it first."
   },
@@ -259,6 +263,7 @@
    "answer": "Stop and find out why",
    "body": "An unexpected destroy often means a rename, drift or the wrong state. Finding out costs minutes.",
    "source": "Working safely · General practice",
+   "general": true,
    "simpler": "When the dentist picks up the wrong chart, speak up.",
    "example": "The pipeline was pointed at the test settings. Ten minutes of questions saved a long night."
   },

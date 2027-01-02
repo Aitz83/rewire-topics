@@ -2,6 +2,7 @@ D DevSecOps
 F Cloud and DevOps
 
 S The idea · General practice
+U none
 R What DevSecOps means | Security is part of building software from the first line, done by the same people with the same tools, not a gate at the end.
 B gate
 V flow | Plan: Ask what could go wrong. | Code: Catch mistakes and secrets while typing. | Build: Check the parts you borrowed. | Release: Prove what you're shipping. | Run: Watch it and feed back.
@@ -14,6 +15,7 @@ C What are the four questions of threat modelling? | What are we building? What 
 E A pre-mortem over coffee. | Thirty minutes at a whiteboard shows that anyone can guess an invoice number and read it.
 
 S The checks · General practice
+U none
 C What's the difference between SAST and DAST? | SAST reads the code without running it. DAST attacks the running app from outside.
 E Read the recipe, or taste the soup. | SAST finds a risky query. DAST finds a login page that allows unlimited guesses.
 Q Most of your app is code you downloaded. Which check covers it? | SAST on your own files | *Software composition analysis | A yearly penetration test | It lists the open-source parts you use and matches them with known flaws and licences.
@@ -53,6 +55,7 @@ Q Why is a workflow that uses pull_request_target risky? | It runs more slowly |
 E Letting a visitor cook while the safe is open. | A two-line pull request prints the publishing token. Nobody even had to approve it.
 
 S Doing it well · General practice
+U none
 C Why use OIDC between a pipeline and the cloud? | The pipeline gets a short-lived token for each run, so there's no long-lived key to store or leak.
 E A visitor badge that fades by tonight. | The team deletes 14 stored cloud keys. The next audit takes an afternoon.
 C What's a security champion? | A developer in each team with extra security training, who answers first questions and knows when to call for help.

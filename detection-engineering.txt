@@ -1,6 +1,7 @@
 D Detection Engineering and KQL
 
 S Thinking in detections · Practice
+U none
 R A detection is a product, not a query | It has a purpose, an owner, tests, and a plan for what the analyst does next. A query without those is just noise waiting to happen.
 V flow | Idea: Pick an attack you need to catch. | Research: Find what it leaves in your logs. | Build: Write the query, and say who owns it. | Test: Run the behaviour safely and check that the alert appears. | Deploy: Turn it on, with a first step for the analyst. | Tune: Fix the noise before people stop looking. | Retire: Remove it once it no longer helps.
 B owner
@@ -56,6 +57,7 @@ C Why put a list in a let statement? | You name it once and reuse it, which make
 E Write the guest list at the top of the page, not in every sentence. | Three parts of a query use the same admin names. When someone leaves, you change one line.
 
 S Tuning and testing · Practice
+U none
 R False positives cost trust | Each one teaches analysts to click "close". Fix a noisy rule quickly, or turn it off until you can.
 B noisy
 E The boy who cried wolf wasn't wrong every time, only often enough. | A rule fires 200 times a week and is always harmless. The one real case is closed in four seconds.
@@ -70,6 +72,7 @@ B log source
 E If the baby monitor makes no sound at all, check the battery. | Firewall logs stop on a Sunday. The "no data" alert means someone fixes it on Monday, not in March.
 
 S Useful detections · Practice
+U none
 C What should you alert on around Conditional Access? | Policies being changed, disabled or deleted, and new exclusions. Attackers and tired admins both weaken them.
 E Watch the people who can switch off the alarm. | A policy moves to report-only on a Friday evening. The alert reaches the owner, who didn't do it.
 Q Which sign is worth a rule for a hijacked mailbox? | One person reading a lot of email in a day | *A new inbox rule that hides or forwards mail | A changed signature | Attackers hide replies so that the owner doesn't notice.

@@ -1,6 +1,7 @@
 D Large language models
 
 S What an LLM is · LLM fundamentals
+U none
 C What is a large language model? | A neural network trained on huge amounts of text to predict the next piece of text. Repeating that prediction is how it writes answers.
 E It's a very well-read guesser of the next word. | You type "The capital of France is" and it offers "Paris", because that's what usually follows.
 R It's prediction all the way down | An LLM doesn't look up an answer. It works out which token is likely to come next, adds it, then does it again.
@@ -18,6 +19,7 @@ C What's the difference between a model and a chatbot? | The model predicts text
 E One is the engine. The other is the whole car. | Two apps use the same model, but one refuses legal questions because its maker told it to.
 
 S Tokens and embeddings · LLM fundamentals
+U none
 C What is a token? | The unit of text a model reads and writes. It can be a word, part of a word, or a punctuation mark.
 E It's a bite-sized piece of text. | "Unbelievable" might be read as "un", "believ" and "able".
 Q Roughly how many English words is 1,000 tokens? | 100 | *750 | 2,000 | It varies by language and by model. Code and many other languages use more tokens per word.
@@ -32,6 +34,7 @@ Q Why do tokens matter to your budget? | They don't | *You usually pay for token
 E The meter runs while you talk and while it answers. | Pasting a 50-page manual into every question makes a cheap bot expensive.
 
 S Inside the transformer · LLM fundamentals
+U none
 C What is a transformer? | The design behind most LLMs, introduced in 2017. It uses attention to work out how the words in a text relate to each other.
 E It's a design that lets every word look at every other word. | In a long sentence, the last word can still be linked to the first.
 C What does attention do? | For each token, it decides which other tokens matter most. In "the cat sat because it was tired", it helps link "it" to "cat".
@@ -48,6 +51,7 @@ C What is a mixture-of-experts model? | A model with many specialist parts that 
 E It's a clinic where you only see the two specialists you need. | A question about code wakes up a few parts of the model while the rest stay idle.
 
 S How models are trained · LLM fundamentals
+U none
 C What are the main stages of training an LLM? | Pre-training teaches it language from huge amounts of text. Post-training teaches it to be a helpful, safe assistant.
 E First it reads everything. Then it learns some manners. | After stage one it can finish a sentence. After stage two it answers your question.
 C What happens in pre-training? | The model guesses the next token, checks it against the real text, and adjusts its weights. This repeats over trillions of tokens.
@@ -68,6 +72,7 @@ C What is distillation? | Training a smaller model to copy a larger one. The sma
 E A student learns from a great teacher's worked answers. | A phone-sized model trained on a big one's replies does most of the job for far less.
 
 S How answers are generated · LLM fundamentals
+U none
 C What is inference? | Using a trained model to produce an answer. Training happens occasionally. Inference happens every time someone sends a prompt.
 E Training is going to school. This is going to work. | Each time you press send, the finished model does this once more.
 C What does temperature control? | How adventurous the word choice is. Low picks the likeliest tokens. High gives more variety, and more risk of nonsense.
@@ -84,6 +89,7 @@ R Fluent isn't the same as right | An LLM sounds just as sure when it's wrong. C
 E A confident voice proves nothing. | It explains a medicine dose clearly and politely, and gets it wrong. Ask a pharmacist.
 
 S Context and memory · LLM fundamentals
+U none
 C What is a context window? | The most text a model can work with at once, counted in tokens. It covers instructions, chat history, documents and usually the answer.
 E It's the size of the desk it can spread papers on. | A very long chat fills the desk, and the oldest page falls off the edge.
 Q How does a chatbot remember what you said earlier? | Its weights are updated after each message | *The chat is sent to it again each turn | It writes notes in a diary that you can't see | The model itself is stateless. The app resends the conversation.
@@ -101,6 +107,7 @@ C What is prompt caching? | Reusing the work already done on the start of a prom
 E Don't read the same 40 pages again for every question. | A help bot sends the same manual each time. The repeated part now costs much less.
 
 S Prompting well · General practice
+U none
 C What makes a good prompt? | A clear task, the context, the format you want, and an example or two. Say what good looks like.
 E Brief it like a new colleague. | "Write three bullet points for a busy manager, like this one" beats "summarise".
 C What is few-shot prompting? | Showing the model a few examples of input and output before the real task, so it copies the pattern.
@@ -116,6 +123,7 @@ C Why ask for structured output, such as JSON? | So other software can use the a
 E It fills in a form instead of writing you a letter. | An app needs a date and an amount. It gets two neat fields, then checks the date is real.
 
 S RAG and fine-tuning · LLM fundamentals
+U none
 C What is RAG? | Retrieval-augmented generation. The app finds relevant documents first, then gives them to the model with your question.
 E It's an open-book exam. | You ask about leave. The app finds the leave page, hands it over, and the model answers from it.
 C What are the steps in a basic RAG system? | Split documents into chunks, turn them into embeddings, store them, find the closest to the question, and pass those to the model.
@@ -135,6 +143,7 @@ B access
 E The librarian should check your card before fetching the book. | An intern asks about pay and gets a director's salary, because the search ignored who was asking.
 
 S Reasoning, tools and agents · LLM fundamentals
+U none
 C What is a reasoning model? | A model trained to work through a problem before it answers. It's better at maths, code and planning, but slower and dearer.
 E It thinks before it speaks. | For "what's 15% of 80?" it's overkill. For planning a network move, it's worth the wait.
 C What is tool use, or function calling? | The model asks for a tool to be run, such as a search. The app runs it and sends back the result.
@@ -151,6 +160,7 @@ C What does multimodal mean? | The model handles more than text, such as images,
 E It can look and listen as well as read. | You photograph a fuse box and ask which switch is for the kitchen.
 
 S Running models · LLM fundamentals
+U none
 C Why do LLMs run on GPUs? | They need vast numbers of simple calculations done at once, and fast memory to hold the weights. GPUs are built for both.
 E It's thousands of small calculators working side by side. | A normal processor writes a word every few seconds. A GPU writes dozens a second.
 Q About how much memory do the weights of a 7-billion-parameter model need at 16 bits each? | 1 GB | 7 GB | *14 GB | Each weight takes 2 bytes. The context needs more memory on top.
@@ -167,6 +177,7 @@ Q Does open-weight mean fully open source? | Yes, open-weight is just the newer 
 E You get the cake, but not always the recipe. | You can download it and run it, but nobody will tell you what it was trained on.
 
 S Choosing and testing · General practice
+U none
 C How do you choose a model? | Test a few on your own real tasks. Compare quality, speed, cost, privacy and context size, then take the cheapest that passes.
 E Give a few of them a trial shift. | On 50 real tickets, the big one scores 94% and a small one 92% at a tenth of the price.
 C What is an eval? | A repeatable test of how well a model or app does a job, with set inputs and a way to score the results.

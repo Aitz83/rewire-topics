@@ -2,10 +2,12 @@ D DSPM for AI
 F Data protection
 
 S The idea · Microsoft Learn
+U https://learn.microsoft.com/en-us/purview/dspm-for-ai | 2027-01
 R What DSPM for AI is for | It shows how people use AI at work, what sensitive data is involved, and what to do about it. It covers Copilot, agents and outside AI sites.
 B sensitive
 V hub | DSPM for AI: One place to see and protect AI use. | See: Who uses which AI, and what they put in. | Assess: Which files are shared too widely. | Protect: Ready-made policies for prompts and uploads. | Comply: Keep, find and review AI conversations.
 E It's the control room for AI and your data. | Before Copilot goes live, the team learns that 40 people already paste work into other AI sites.
+U https://learn.microsoft.com/en-us/purview/data-security-posture-management-learn-about | 2027-01
 C What's the difference between CSPM and DSPM? | CSPM looks at how the cloud is set up. DSPM looks at the data: where it is, who can reach it and how it's protected.
 E One checks the building. The other checks the filing cabinets. | CSPM says the storage account is locked. DSPM says it holds passports and 900 people have a key.
 C Which four questions does DSPM answer? | What data do we have? Where is it? Who can get to it? How is it protected?
@@ -17,31 +19,38 @@ Q You're starting fresh with AI data security in Purview. Which version do you o
 E Learn the kitchen you'll be cooking in. | A new admin skips the classic pages and starts with the current version's setup tasks.
 
 S Getting ready · Microsoft Learn
+U https://learn.microsoft.com/en-us/purview/dspm-for-ai-considerations | 2027-01
 C What has to be on before you see Copilot activity? | Microsoft Purview Audit. It's on by default for new tenants, but check older ones.
 E No recorder, no recording. | The reports are empty. Auditing was turned off years ago and nobody noticed.
 Q What do you need to see visits to outside AI sites from Windows computers? | Only a Copilot licence | *Devices onboarded and the Purview browser extension | A new firewall at every office that inspects traffic | The signals come from the device and the browser, so both need setting up.
 E You can't watch a door with no camera on it. | Half the laptops aren't onboarded, so the report shows half the story.
 C What does pay-as-you-go billing cover here? | Protecting AI apps other than Microsoft 365 Copilot. The portal tells you when a setting needs it.
 E Copilot is on the plan. Other AI is on the meter. | The team models the cost before turning on capture for its own Foundry app.
+U https://learn.microsoft.com/en-us/purview/dspm-for-ai | 2027-01
 Q You turn on the suggested policies at 9 am. When should you expect useful results? | Within ten minutes | *After about a day | After the next licence renewal | Allow at least 24 hours before you judge what you see.
 E Let the net sit in the water before you pull it up. | A manager asks for numbers at lunch. The honest answer is tomorrow.
 
 S Oversharing · Microsoft Learn
+U https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy | 2027-01
 R Copilot doesn't break permissions. It uses them | It only finds what a person can already open. If a file was shared with everyone years ago, Copilot makes it easy to find.
 B open
 E The door was always unlocked. Now there's a guide who knows every door. | Someone asks about pay bands and gets a real answer, from a file nobody knew was open.
-C What does the default data risk assessment do? | It checks your 100 busiest SharePoint sites for oversharing each week, without being asked. Results take about four days the first time.
+U https://learn.microsoft.com/en-us/purview/dspm-for-ai | 2027-01
+C What does the default data risk assessment do? | It checks your 100 busiest SharePoint sites for oversharing each week, without being asked.
 E A weekly walk past the busiest rooms. | The first report finds a project site shared with the whole company, full of contracts.
 Q Your custom assessment finished last week and you've since fixed the sharing. How do you see the change? | Wait for the same one to refresh | *Run a new assessment | Turn auditing off and on | A custom assessment is a snapshot. Its results don't update.
 E A photo doesn't change when you tidy the room. | The team duplicates the old assessment, runs it again and shows before and after.
 C What can item-level scanning do that a site summary can't? | Point to each file with a risky link, then label it, tell the site owner or remove the link. It covers SharePoint, up to 10 sites at a time.
 E From "this room is messy" to "this paper, on this desk". | It finds 60 files open to anyone with the link. The owner is emailed about 58, and two links go today.
-Q Copilot goes live on Monday and one site is badly overshared. What's the quickest safe step? | Delete the site and rebuild it after launch | *Use Restricted Content Discovery on that site | Remove Copilot from everybody | Copilot and wide search stop turning up the site's files, except ones a person used recently. Permissions don't change, so the owner still has to fix them.
+U https://learn.microsoft.com/en-us/sharepoint/restricted-content-discovery | 2027-01
+Q Copilot goes live on Monday and one site is badly overshared. What's the quickest safe step? | Delete the site and rebuild it after launch | *Use Restricted Content Discovery on that site | Remove Copilot from everybody | Copilot and company-wide search stop turning up the site's files, even ones a person used recently. Permissions don't change, so the owner still has to fix them.
 E Close the reading room while you sort the shelves. | The HR site is held back for three weeks. Copilot launches on time without it.
 
 S Protecting prompts · Microsoft Learn
+U https://learn.microsoft.com/en-us/purview/ai-m365-copilot | 2027-01
 C What does "Protect sensitive data from Copilot processing" do? | It creates a DLP policy that stops Copilot and agents using files with the sensitivity labels you pick.
 E Some folders are stamped "not for the assistant". | Files labelled Highly Confidential still open for people, but Copilot won't summarise them.
+U https://learn.microsoft.com/en-us/purview/ai-other-apps | 2027-01
 Q Someone pastes customer card numbers into an outside AI site in Edge. Which policy can block it as they press send? | A retention policy | *A DLP policy for AI apps in Edge | A sensitivity label on the web page | It reads the prompt as it's sent and stops common kinds of sensitive information.
 E A guard at the door, not a camera in the car park. | The prompt is stopped with a message. The person removes the numbers and carries on.
 C What does Adaptive Protection add to AI policies? | The rule gets tougher for people whose risk is raised, and stays light for everyone else.
@@ -52,12 +61,15 @@ Q Which Purview feature does NOT work for outside AI apps such as ChatGPT and Ge
 E Your stamp means nothing in someone else's office. | A labelled file's text is pasted into a chatbot. The label stays behind, so DLP has to catch the content.
 
 S Agents and evidence · Microsoft Learn
+U https://learn.microsoft.com/en-us/purview/data-security-posture-management-learn-about | 2027-01
 C What does the AI observability page show? | Your AI agents, how active they've been in the last 30 days, which are high risk and which handled sensitive data.
 E A staff list for the workers who aren't people. | The page lists 86 agents. The team knew about 20.
+U https://learn.microsoft.com/en-us/purview/ai-other-apps | 2027-01
 C Who can read the actual prompts and answers? | Only people with the right role, such as Content Explorer Content Viewer. Others see that something happened, not the words.
 E You can see that a letter was sent without being allowed to open it. | An analyst sees a sensitive match. A named investigator, with approval, reads the prompt.
 Q Your report shows AI visits, but no prompt text from another AI app. What's the likely reason? | The app has no users | *The collection policy doesn't capture content | Prompts from other apps can't be seen in Purview | Capturing content is a separate choice, and some ready-made policies leave it off.
 E The visitor book was kept. The conversation wasn't recorded. | The team decides it needs the text for one high-risk app only, and edits that policy.
+U none
 O Put a safe Copilot rollout in order | Check auditing is on | Run a data risk assessment | Fix or hold back overshared sites | Turn on policies in test mode | Enforce them and go live | You can't fix what you can't see, and you shouldn't block what you haven't tested.
 E See, sort, test, then open the doors. | Six weeks in, the pilot team has Copilot, and the two worst sites are still held back on purpose.
 P A manager says, "Just block every AI site and we're safe." | What's your best answer? | Agree, and block them all today | *Offer an approved tool, watch the rest and block sensitive data | Do nothing for now, because people always find a way round blocks | People who are only blocked often move to phones, where you see nothing. A good approved option keeps the work in sight.

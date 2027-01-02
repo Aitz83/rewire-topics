@@ -187,6 +187,7 @@ C When should you use an exemption? | When a risk is accepted or handled another
 E It's a signed note saying "we know", with a date on it. | A public website is meant to be public. The exemption says so, and comes up again in a year.
 
 S Running it well · General practice
+U none
 R Start with one question a day | "What are the top five critical risks, and who owns them?" gets more fixed than a dashboard with 4,000 findings.
 E Pick five things and give each a name. | A ten-minute daily chat clears more in a month than a yearly project to "fix everything".
 C Which plans should you turn on first with a small budget? | A sensible start is Defender CSPM, Servers on key machines, and the cheap broad ones such as Resource Manager and Key Vault. Then add plans by risk.

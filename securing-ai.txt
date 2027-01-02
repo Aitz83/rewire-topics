@@ -25,9 +25,9 @@ Q You need a site hidden from Copilot today, but staff must keep opening it dire
 E Hide it from search, but keep the door as it is. | An audit needs two weeks to fix a site's permissions. Until then, it's kept out of Copilot.
 Q A finance site was shared with the whole company by mistake. What actually closes the hole? | Restricted Content Discovery | A policy in the Copilot admin page | *Restricted Access Control | Hiding the site from Copilot leaves it open to anyone with the link. You need to cut the access itself.
 E If the wrong people have keys, hiding the door isn't enough. | Someone still has last year's link to the finance site. Only cutting access stops them.
-R Hidden isn't the same as secured | Restricted Content Discovery buys time. A site someone used recently can still surface for them, so finish by fixing the permissions.
+R Hidden isn't the same as secured | Restricted Content Discovery buys time. It keeps a site out of Copilot and company-wide search, but anyone with access can still open it. Finish by fixing the permissions.
 B permissions
-E A curtain isn't a lock. | A team hides a site and calls it done. Someone who opened a file there yesterday can still find it.
+E A curtain isn't a lock. | A team hides a site and calls it done. Someone with last month's link still opens the salary file.
 C Which reports show overshared SharePoint sites? | The data access governance reports in SharePoint Advanced Management. They cover sharing links, broad access and site permissions.
 E They're a list of doors left open. | The report puts a site with 12,000 readers at the top. It was meant for eight people.
 C What is a site access review? | You ask the site's owner to check and fix who has access. They know the content better than IT does.
